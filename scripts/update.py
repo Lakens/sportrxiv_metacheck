@@ -1,0 +1,1818 @@
+# The scheduled run: lists SportRxiv preprints with its OAI-PMH list and reads
+# each one's page on SportRxiv, sends its file to the SURF server for metacheck's
+# checks, and saves the results in data/. GitHub runs it every hour (.github/workflows/update.yml).
+# Uses only the Python standard library.
+#
+#   python scripts/update.py [--minutes 50] [--max 0] [--data-dir data] [--site-dir .]
+#   python scripts/update.py --redo jc6rp_v1 qgef5_v2   (check these again; their
+#                     files are overwritten)
+#
+# Order: preprints published since the last run, newest first. Older
+# preprints are not checked (BACKFILL_LIMIT is 0; with a higher number, older
+# ones are checked one day at a time going back when no new one is waiting,
+# until that many have been sent to the server). A preprint is checked in the
+# version that is its newest when it is checked; the reports on its older
+# versions stay.
+#
+# Each preprint, named by its SportRxiv number with its version (e.g. 1198_v1):
+#   <site-dir>/<id>/index.html  the server's checklist report; the font and
+#                     logo it carries are linked to the site's identical copies
+#   <data-dir>/papers/<id>.json.gz  the SportRxiv details and everything the
+#                     server returned except the report page (saved above),
+#                     with the paper as converted (`paper`: its full text,
+#                     sections, references, tables), which metacheck can read
+#                     again
+#
+# Other files in the data folder:
+#   index.json        one line per checked preprint, for the list of reports
+#   tally.json        the numbers on the landing page
+#   modules/<module>.json  the findings of one check in every preprint, for
+#                     the page of examples per check (modules/index.html),
+#                     because the full results are not on the website
+#   state.json       where the run is: the newest preprint listed, the next
+#                     older day to list, the preprints waiting, and those
+#                     skipped or failed
+
+import argparse
+import base64
+import collections
+import datetime as dt
+import glob
+import gzip
+from html import escape as html_escape, unescape as html_unescape
+import json
+import math
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import uuid
+
+from test_surf_jobs import post_job, SERVER
+
+# SportRxiv runs on Open Preprint Systems (PKP's software for preprint servers),
+# not on the OSF. Its preprints are listed with its OAI-PMH list (no key),
+# and each preprint's details, its version and its file are read from its
+# page (the citation_ tags that Google Scholar reads, and the version the
+# page shows).
+SITE_NAME = "SportRxiv"
+OAI = "https://sportrxiv.org/index.php/server/oai"
+PAGE = "https://sportrxiv.org/index.php/server/preprint/view/{pk}"
+OAI_ID = r"<identifier>oai:ojs\.scholarsportal\.info:preprint/(\d+)</identifier>"           # a record's preprint number
+VERSION = r'class="preprint_version">\s*Version (\d+)\s*<'   # the version the page shows
+STAMP_COUNTS = True   # a record whose datestamp changed is looked at again
+FILE_LINKS = r'class="obj_galley_link file" href="https://sportrxiv\.org/index\.php/server/preprint/view/(\d+/\d+)"'   # the page's links to its main files
+FILE_URL = "https://sportrxiv.org/index.php/server/preprint/download/{m}"   # such a file's download address
+# The OAI list's datestamp is the moment a record last changed (a new
+# version, or an edit of its details), in UTC, so new versions are found too.
+# A changed record whose version was checked already is left alone.
+UA = "sportrxiv_metacheck (github.com/Lakens/sportrxiv_metacheck)"
+# Several sites send preprints to the SURF server (psyarxiv_metacheck,
+# medrxiv_metacheck, this one and others),
+# each only when the server is idle. After its own job ends, a run waits
+# REST_SECONDS before it sends the next one, and a waiting run asks the server
+# every POLL_SECONDS; so the other site, waiting, gets its turn, and the two
+# take turns. medrxiv_metacheck's update.py has the same two numbers.
+REST_SECONDS = 60
+POLL_SECONDS = 15
+# A job is sent while fewer than SERVER_PLACES jobs run on the server (and
+# none waits). Each site has at most one job there. The server has 4 places
+# since 18 November 2026; with 3 here the sites' jobs never take the fourth,
+# which stays free for other people (Daniel, 18 November 2026). medrxiv_metacheck
+# has the same.
+SERVER_PLACES = 3
+# the checks the SURF server runs for its regular report; with run_code=true the
+# server adds reproducibility_check, which runs the paper's code in the sandbox.
+# ethics_check comes last: it reads the results of power, stat_p_exact,
+# stat_check, repo_check, data_check and prereg_check (metacheck #695, point 18)
+MODULES = ("power,marginal,prereg_check,ref_pubpeer,ref_retraction,"
+           "ref_replication,stat_check,stat_p_exact,stat_p_nonsig,stat_effect_size,"
+           "repo_check,code_check,data_check,codebook_check,ethics_check")
+FILE_TYPES = {"pdf": "application/pdf",
+              "docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"}
+MAX_BYTES = 50 * 1024 ** 2      # the server refuses larger files (api.R MAX_UPLOAD_BYTES)
+JOB_WAIT_MINUTES = 85           # the server stops a job after 70 minutes (60, and 10 for its report)
+MAX_TRIES = 2                   # a preprint whose job fails is tried this often
+BACKFILL_LIMIT = 0              # older preprints sent to the server, at most (none:
+                                # only new preprints are checked; Daniel, 6 December 2026)
+# A result is current when metacheck CURRENT_FROM or newer made it, after
+# CURRENT_SINCE: the moment that version was installed on the SURF server
+# (the server keeps repo_check's `ownership` and `table_not_checked` since
+# 17 November 2026). Older results are checked again (`rerun`), from the paper
+# as converted that they hold and with the files their check downloaded (on
+# pCloud), after new preprints and before older days; the page of totals counts
+# only current results. Raise these two to check every preprint again after a
+# later improvement of metacheck.
+CURRENT_FROM = "0.4.4.25"
+CURRENT_SINCE = "2026-11-19T09:10:35+00:00"   # metacheck 0.4.4.25 installed on the server
+MAX_REQUEST = 495 * 1024 ** 2   # the server takes at most 500 MB in one request (api.R)
+FIRST_DAY = dt.date.fromisoformat("2021-08-12")  # SportRxiv's first preprints
+# files the report page carries inside it that the site has too
+SHARED_FILES = {"font/ttf": "fonts/Cabin.ttf", "image/png": "images/logo.png"}
+
+
+# Keys (passwords for paid services) that authors left in their files can end
+# up in metacheck's result, and GitHub refuses to store a file that contains
+# one. So everything saved is searched for keys, and each key found is
+# replaced by KEY_REMOVED. The rules are those of the secret scanner
+# betterleaks (https://github.com/betterleaks/betterleaks, MIT licence, (c) the
+# betterleaks authors, who also made gitleaks), as collected in
+# key_patterns.json by make_key_patterns.py, which says which rules are taken
+# and why. Each rule is tried only on text that contains one of its
+# keywords, as betterleaks does. Of a match, only the key is replaced: the
+# rule's group for it, else its first group that found text, else all of it.
+# A find is kept out, as betterleaks does, when it is less random than the
+# rule asks (its minimum entropy) or is a placeholder (such as ${API_KEY}).
+KEY_REMOVED = "[key removed]"
+KEY_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "key_patterns.json")
+KEY_PATTERNS = None     # read on first use
+KEY_IGNORE = None
+
+
+def key_patterns():
+    global KEY_PATTERNS, KEY_IGNORE
+    if KEY_PATTERNS is None:
+        with open(KEY_FILE, encoding="utf-8") as f:
+            d = json.load(f)
+        KEY_PATTERNS = [{"name": p["name"], "re": re.compile(p["regex"]), "keywords": p["keywords"],
+                         "group": p.get("group"), "entropy": p.get("entropy")} for p in d["patterns"]]
+        KEY_IGNORE = {"patterns": [re.compile(x) for x in d["ignore"]["patterns"]],
+                      "texts": d["ignore"]["texts"]}
+    return KEY_PATTERNS
+
+
+def not_a_key(secret, p):
+    # betterleaks' filters: too little entropy for this rule, or a placeholder
+    e = p["entropy"]
+    if e and (entropy(secret) <= e["min"] if e["strict"] else entropy(secret) < e["min"]):
+        return True
+    return (any(x.search(secret) for x in KEY_IGNORE["patterns"])
+            or any(t in secret for t in KEY_IGNORE["texts"]))
+
+
+def entropy(s):
+    # Shannon entropy in bits per character, as betterleaks computes it
+    n = len(s)
+    return -sum(c / n * math.log2(c / n) for c in collections.Counter(s).values()) if n else 0
+
+
+KEY_WINDOW = 5000   # characters searched on either side of a keyword
+
+
+def windows(low, keywords):
+    # the stretches of text within KEY_WINDOW characters of a keyword, joined
+    # where they overlap. TruffleHog likewise tries a detector's patterns on
+    # each piece of about 10,000 characters that contains one of its
+    # keywords. It also keeps a long text fast: Python's searches are much
+    # slower than those of Go, the language betterleaks is written in.
+    if len(low) <= 2 * KEY_WINDOW:
+        return [(0, len(low))] if any(k in low for k in keywords) else []
+    spans = []
+    for k in keywords:
+        i = low.find(k)
+        while i != -1:
+            spans.append((max(0, i - KEY_WINDOW), min(len(low), i + len(k) + KEY_WINDOW)))
+            i = low.find(k, i + 1)
+    out = []
+    for a, b in sorted(spans):
+        if out and a <= out[-1][1]:
+            out[-1] = (out[-1][0], max(out[-1][1], b))
+        else:
+            out.append((a, b))
+    return out
+
+
+def key_spans(text, patterns):
+    # (start, end, pattern name) of each key the patterns find in text
+    low = text.lower()
+    spans = []
+    for p in patterns:
+        parts = windows(low, p["keywords"]) if p["keywords"] else [(0, len(text))]
+        for a, b in parts:
+            for m in p["re"].finditer(text, a, b):
+                g = p["group"] or next((i for i in range(1, (m.re.groups or 0) + 1) if m.group(i)), 0)
+                if not_a_key(m.group(g), p):
+                    continue
+                if m.end(g) > m.start(g):
+                    spans.append((m.start(g), m.end(g), p["name"]))
+    return spans
+
+
+def remove_keys(obj, found):
+    # obj (a result: dictionaries, lists, text) with every key in its text
+    # replaced by KEY_REMOVED, in the names of dictionary entries too;
+    # `found` counts the keys removed, by pattern
+    whole = json.dumps(obj, ensure_ascii=False).lower()
+    # only the patterns with a keyword somewhere in obj, tried on each text
+    patterns = [p for p in key_patterns()
+                if not p["keywords"] or any(k in whole for k in p["keywords"])]
+    if not patterns:
+        return obj
+
+    def clean(text):
+        spans = sorted(key_spans(text, patterns))
+        if not spans:
+            return text
+        out, pos = [], 0
+        for start, end, name in spans:
+            if start < pos:              # inside a key already replaced
+                if end > pos:
+                    pos = end
+                continue
+            found[name] = found.get(name, 0) + 1
+            out += [text[pos:start], KEY_REMOVED]
+            pos = end
+        return "".join(out) + text[pos:]
+
+    def walk(x):
+        if isinstance(x, str):
+            return clean(x)
+        if isinstance(x, list):
+            return [walk(v) for v in x]
+        if isinstance(x, dict):
+            return {walk(k): walk(v) for k, v in x.items()}
+        return x
+    return walk(obj)
+
+
+class ServerDown(Exception):
+    pass
+
+
+class NotStored(Exception):
+    # GitHub could not be reached, or refused for another reason than a key
+    pass
+
+
+def get(url, raw=False, tries=4):
+    url = urllib.parse.quote(url, safe=":/?&=[]%,._-~")
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=300) as r:
+                data = r.read()
+            return data if raw else json.loads(data)
+        except urllib.error.HTTPError as e:
+            if e.code == 404 or i == tries - 1:
+                raise
+            time.sleep(60 if e.code == 429 else 10)   # 429: asked to slow down
+        except (urllib.error.URLError, TimeoutError):
+            if i == tries - 1:
+                raise
+            time.sleep(10)
+
+
+def oai_records(since_day):
+    # (preprint number, datestamp, deleted) of every record of the OAI list
+    # from the given day on, following its pages (resumptionToken)
+    out = []
+    url = f"{OAI}?verb=ListRecords&metadataPrefix=oai_dc&from={since_day}"
+    while url:
+        xml = get(url, raw=True).decode("utf-8", "replace")
+        if 'code="noRecordsMatch"' in xml:
+            break
+        if "<error" in xml:
+            raise ValueError("the OAI list answered: " + re.search(r"<error[^>]*>[^<]*", xml).group(0))
+        for rec in xml.split("<record>")[1:]:
+            pk = re.search(OAI_ID, rec)
+            stamp = re.search(r"<datestamp>([^<]+)</datestamp>", rec)
+            if pk and stamp:
+                out.append((pk.group(1), stamp.group(1), 'status="deleted"' in rec))
+        token = re.search(r"<resumptionToken[^>]*>([^<]+)</resumptionToken>", xml)
+        url = f"{OAI}?verb=ListRecords&resumptionToken={token.group(1).strip()}" if token else None
+    return out
+
+
+def page_details(pk):
+    # the preprint's details from its page: title, authors, DOI, the
+    # addresses of its current files (the PDF the citation tag names first,
+    # then the other main files the page links, such as a Word file; not the
+    # supplementary ones) and its current version (None when the page does
+    # not show it)
+    html = get(PAGE.format(pk=pk), raw=True).decode("utf-8", "replace")
+
+    def tags(name):
+        return [html_unescape(v).strip() for v in
+                re.findall(r'<meta name="%s" content="([^"]*)"' % name, html)]
+    version = re.search(VERSION, html)
+    doi = (tags("citation_doi") or [None])[0]
+    return {"title": (tags("citation_title") or [None])[0], "authors": tags("citation_author"),
+            "doi": f"https://doi.org/{doi}" if doi else None,
+            "date": (tags("citation_online_date") or tags("citation_publication_date") or [None])[0],
+            "files": list(dict.fromkeys(tags("citation_pdf_url")
+                                        + [FILE_URL.format(m=m) for m in re.findall(FILE_LINKS, html)])),
+            "version": int(version.group(1)) if version else None}
+
+
+def download(url):
+    # the file and its name, from the Content-Disposition header (else None).
+    # A file that is not a PDF or Word file by its type, or larger than
+    # MAX_BYTES by its length, is not read: (None, None). (A main file can be
+    # a large archive of data and code.)
+    for i in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=300) as r:
+                cd = r.headers.get("Content-Disposition") or ""
+                ctype = (r.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+                size = int(r.headers.get("Content-Length") or 0)
+                if (ctype not in set(FILE_TYPES.values()) | {"application/octet-stream", "application/msword"}
+                        or size > MAX_BYTES):
+                    return None, None
+                data = r.read()
+            m = (re.search(r"filename\*=UTF-8''([^;]+)", cd)
+                 or re.search(r'filename="([^"]+)"', cd) or re.search(r"filename=([^;]+)", cd))
+            return data, (urllib.parse.unquote(m.group(1)).strip() if m else None)
+        except urllib.error.HTTPError as e:
+            if e.code == 404 or i == 3:
+                raise
+            time.sleep(60 if e.code == 429 else 10)
+        except (urllib.error.URLError, TimeoutError):
+            if i == 3:
+                raise
+            time.sleep(10)
+
+
+def load(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return default
+
+
+def save(path, obj):
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8", newline="\n") as f:   # the same on Windows
+        json.dump(obj, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    os.replace(tmp, path)
+
+# Each preprint's result is stored gzipped, as <papers_dir>/<id>.json.gz (since
+# 18 November 2026): a result can be tens of MB as JSON (79.7 MB for the
+# largest medRxiv one), close to GitHub's limit of 100 MB per file, and gzip
+# makes results about 8 times smaller. Results stored before are plain
+# <id>.json: convert_results() gzips them at the start of a run, and
+# load_result() reads either. The gzip header holds no time or file name, so
+# the same result always gives the same file.
+def result_paths(papers_dir, osf_id):
+    base = os.path.join(papers_dir, osf_id)
+    return base + ".json.gz", base + ".json"
+
+
+def load_result(papers_dir, osf_id, default=None):
+    # the stored result (a dict), or `default` when there is none; when both a
+    # gzipped and a plain file exist (a run of the older script wrote one after
+    # the change), the one checked last
+    found = []
+    for path in result_paths(papers_dir, osf_id):
+        try:
+            opener = gzip.open if path.endswith(".gz") else open
+            with opener(path, "rt", encoding="utf-8") as f:
+                found.append(json.load(f))
+        except FileNotFoundError:
+            pass
+    if not found:
+        return default
+    return max(found, key=lambda r: str(r.get("checked") or ""))
+
+
+def save_result_file(papers_dir, osf_id, obj):
+    # writes the result gzipped and removes a plain file of the same preprint
+    gz, plain = result_paths(papers_dir, osf_id)
+    data = (json.dumps(obj, ensure_ascii=False, indent=1) + "\n").encode("utf-8")
+    tmp = gz + ".tmp"
+    with open(tmp, "wb") as raw, gzip.GzipFile(filename="", mode="wb", fileobj=raw, mtime=0) as f:
+        f.write(data)
+    os.replace(tmp, gz)
+    if os.path.exists(plain):
+        os.remove(plain)
+
+
+def convert_results(papers_dir):
+    # gzips every result still stored as plain JSON; returns how many
+    n = 0
+    for plain in sorted(glob.glob(os.path.join(papers_dir, "*.json"))):
+        osf_id = os.path.basename(plain)[:-len(".json")]
+        save_result_file(papers_dir, osf_id, load_result(papers_dir, osf_id))
+        n += 1
+    return n
+
+
+def split_id(osf_id):
+    base, _, v = osf_id.partition("_v")
+    return base, int(v) if v.isdigit() else 1
+
+
+def reported(index, osf_id):
+    # this version, or a newer version of the same preprint, has a report
+    base, version = split_id(osf_id)
+    return any(p["base_id"] == base and p["version"] >= version for p in index.values())
+
+
+def version_key(v):
+    # "0.4.4.5" as (0, 4, 4, 5), to compare versions; () when there is none
+    return tuple(int(x) for x in re.findall(r"\d+", str(v or "")))
+
+
+def is_current(result):
+    # made by metacheck CURRENT_FROM or newer, on the server as it is since
+    # CURRENT_SINCE (see there)
+    checked = dt.datetime.fromisoformat(result.get("checked") or "2000-01-01T00:00:00+00:00")
+    if checked.tzinfo is None:
+        checked = checked.replace(tzinfo=dt.timezone.utc)
+    return (version_key(result.get("metacheck_version")) >= version_key(CURRENT_FROM)
+            and checked >= dt.datetime.fromisoformat(CURRENT_SINCE))
+
+
+def queue_reruns(state, index, papers_dir):
+    # every checked preprint whose result is not current, newest first, after
+    # the new preprints (and --redo) at the front of the queue and before the
+    # older ones; not those already waiting, nor those whose new check failed
+    # (`rerun_failed`). Returns how many were added.
+    waiting = {q["id"] for q in state["queue"]}
+    todo = []
+    for osf_id, line in index.items():
+        if osf_id in waiting or osf_id in state["rerun_failed"]:
+            continue
+        result = load_result(papers_dir, osf_id)
+        if result and not is_current(result):
+            todo.append({"id": osf_id, "published": line.get("published"), "source": "rerun"})
+    todo.sort(key=lambda q: q["published"] or "", reverse=True)
+    front = 0
+    while front < len(state["queue"]) and state["queue"][front]["source"] in ("new", "redo"):
+        front += 1
+    state["queue"][front:front] = todo
+    return len(todo)
+
+
+# A repository's platform sometimes does not answer while a paper is checked
+# (the OSF gave "HTTP 500" for both repositories of y56mv_v1 on 4 December
+# 2026, and answered normally the next day; 8 of the first 1,994 results).
+# Metacheck then says so in the report ("the OSF API did not answer"), and
+# the report describes none of that repository's files. Such a preprint is
+# checked again by itself, as with --redo: at the start of a run, when its
+# check is at least AGAIN_HOURS old, and at most AGAIN_TRIES times. It is
+# recognised by NO_ANSWER in the summary of the repository or preregistration
+# check; other reasons a repository could not be read (private, not found, a
+# request limit) are not passing ones and are left as they are.
+# state.json keeps them under `again`: {id: {"tries", "checked", "why"}}; an
+# entry goes when a later check has no such line, and stays, with all its
+# tries used, when the platform never answered (watch.py reports those).
+NO_ANSWER = "did not answer"
+AGAIN_HOURS = 6
+AGAIN_TRIES = 2
+
+
+def unanswered(modules):
+    # the lines of the repository and preregistration checks' summaries that
+    # say a platform did not answer
+    out = []
+    for name in ("repo_check", "prereg_check"):
+        text = str((modules.get(name) or {}).get("summary_text") or "")
+        out += [line.strip(" -")[:300] for line in text.splitlines() if NO_ANSWER in line]
+    return out
+
+
+def plan_again(state, osf_id, modules, checked=None):
+    # after a check: notes the preprint for another check when a platform did
+    # not answer, and drops the note when all answered
+    again = state.setdefault("again", {})
+    found = unanswered(modules)
+    if not found:
+        again.pop(osf_id, None)
+        return
+    note = again.setdefault(osf_id, {"tries": 0})
+    note["checked"] = checked or dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    note["why"] = found[0]
+    print(f"{osf_id}: a platform did not answer; "
+          + (f"checked again in {AGAIN_HOURS} hours or later" if note["tries"] < AGAIN_TRIES
+             else "not checked again (all tries used)"), flush=True)
+
+
+def queue_again(state, index, papers_dir):
+    # puts the preprints noted by plan_again() at the front of the queue, as
+    # --redo does. The first time (no `again` in the state yet), the results
+    # stored before are searched for them. Returns how many were added.
+    if "again" not in state:
+        state["again"] = {}
+        for osf_id in index:
+            result = load_result(papers_dir, osf_id) or {}
+            if unanswered(result.get("modules") or {}):
+                state["again"][osf_id] = {"tries": 0, "checked": result.get("checked"),
+                                          "why": unanswered(result["modules"])[0]}
+    waiting = {q["id"] for q in state["queue"]}
+    now = dt.datetime.now(dt.timezone.utc)
+    n = 0
+    for osf_id, note in state["again"].items():
+        if note["tries"] >= AGAIN_TRIES or osf_id in waiting or osf_id not in index:
+            continue
+        checked = dt.datetime.fromisoformat(note.get("checked") or "2000-01-01T00:00:00+00:00")
+        if checked.tzinfo is None:
+            checked = checked.replace(tzinfo=dt.timezone.utc)
+        if now - checked < dt.timedelta(hours=AGAIN_HOURS):
+            continue
+        note["tries"] += 1
+        state["queue"].insert(0, {"id": osf_id, "published": None, "source": "redo"})
+        n += 1
+    return n
+
+
+def known(state, index, osf_id):
+    # waiting, skipped, failed, or reported
+    if osf_id in state["skipped"] or osf_id in state["failed"]:
+        return True
+    if any(q["id"] == osf_id for q in state["queue"]):
+        return True
+    return reported(index, osf_id)
+
+
+def list_new(state, index):
+    # records of the OAI list that are new or changed since the last
+    # listing, newest first, before the preprints already waiting. `newest`
+    # is the moment of the last listing (this computer's clock, UTC), and
+    # `listed` the records that listing saw ({number: datestamp}). The
+    # OAI list's `from` takes whole days, so it is asked from the day before
+    # the last listing; a record is looked at when it was not in the last
+    # listing, or (with STAMP_COUNTS) its datestamp changed. The datestamps
+    # are not compared with a time: EcoEvoRxiv's moved by 5 and 8 hours
+    # between requests on 6 December 2026 (time zones), so there a record is
+    # recognised by its number alone. Its page gives its current version, and a
+    # version already known is left alone. The first run only notes the
+    # records of the last two days, so the checks start with the records
+    # after them.
+    now = dt.datetime.now(dt.timezone.utc)
+    if state["newest"] is None:
+        since = (now - dt.timedelta(days=2)).date().isoformat()
+        state["listed"] = {pk: stamp for pk, stamp, _ in oai_records(since)}
+        state["newest"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        state["backfill_day"] = state["newest"][:10]
+        return
+    since = (dt.date.fromisoformat(state["newest"][:10]) - dt.timedelta(days=1)).isoformat()
+    found = oai_records(since)
+    listed = state.get("listed") or {}
+    new = []
+    for pk, stamp, deleted in sorted(found, key=lambda r: r[1], reverse=True):
+        if deleted or (pk in listed and (listed[pk] == stamp or not STAMP_COUNTS)):
+            continue
+        try:
+            version = page_details(pk)["version"]
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                continue
+            raise
+        osf_id = f"{pk}_v{version or 1}"
+        if not known(state, index, osf_id) and osf_id not in [q["id"] for q in new]:
+            new.append({"id": osf_id, "published": stamp, "source": "new"})
+    state["listed"] = {pk: stamp for pk, stamp, _ in found}
+    state["newest"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    state["queue"] = new + state["queue"]
+
+
+def list_older_day(state, index):
+    # older preprints are not listed on this site (BACKFILL_LIMIT is 0)
+    return False
+
+
+def run_job(name, data, ctype, downloaded=None):
+    # a check returns the JSON result; report=true adds the report page
+    # (report_html), paper=true the paper as converted (`paper`: its full text,
+    # sections, references, tables, ..., as metacheck reads it). With pCloud
+    # (pcloud_on()), keep_files=true: the server also keeps what the checks
+    # downloaded and the folders the code ran in, as a .zip, fetched here.
+    # downloaded: the .zip an earlier check kept (bytes), whose files the
+    # server uses instead of fetching them again. Returns the result, an error,
+    # and what the server said about the kept files (its `files`, with `zip`:
+    # where the .zip was saved, or `error`).
+    fields = {"kind": "check", "report": "true", "paper": "true", "report_type": "checklist",
+              "modules": MODULES, "run_code": "true", "crossref": "true"}
+    if pcloud_on():
+        fields["keep_files"] = "true"
+    try:
+        job = post_job(fields, file=(name, data, ctype), downloaded=downloaded)
+    except urllib.error.HTTPError as e:
+        if e.code >= 500:
+            raise ServerDown(f"the server answered {e.code}")
+        return None, f"the server refused the file ({e.code}): {e.read().decode(errors='replace')[:300]}", None
+    except (urllib.error.URLError, TimeoutError) as e:
+        raise ServerDown(str(e))
+    remember_job(job["id"])
+    end = time.time() + JOB_WAIT_MINUTES * 60
+    while time.time() < end:
+        time.sleep(15)
+        try:
+            status = get(f"{SERVER}/jobs/{job['id']}")
+        except (urllib.error.URLError, TimeoutError) as e:
+            raise ServerDown(str(e))
+        if status.get("status") == "done":
+            result = get(f"{SERVER}/jobs/{job['id']}/result")
+            kept = fetch_kept_files(job["id"], status) if pcloud_on() else None
+            remember_job(None)
+            return result, None, kept
+        if status.get("status") == "failed":
+            remember_job(None)
+            return None, status.get("error") or "the job failed", None
+    # still on the server: stop here rather than send a second job next to it
+    raise ServerDown(f"job {job['id']} still running after {JOB_WAIT_MINUTES} minutes")
+
+
+def fetch_kept_files(job_id, status):
+    # the .zip of a job with keep_files, saved in a temporary file (deleted
+    # once it is on pCloud, store_on_pcloud()); the server keeps it one hour
+    kept = dict(status.get("files") or {"status": "not given"})
+    if not status.get("files_url"):
+        return kept
+    fd, path = tempfile.mkstemp(suffix=".zip")
+    try:
+        req = urllib.request.Request(f"{SERVER}/jobs/{job_id}/files", headers={"User-Agent": UA})
+        with os.fdopen(fd, "wb") as f, urllib.request.urlopen(req, timeout=900) as r:
+            shutil.copyfileobj(r, f, 1 << 20)
+        kept["zip"] = path
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        os.remove(path)
+        kept["error"] = f"could not fetch the .zip from the server: {e}"
+    return kept
+
+
+# ── Storing the files on pCloud ───────────────────────────────────────────────
+# With the secrets PCLOUD_TOKEN and PCLOUD_HOST (set by scripts/pcloud_login.py
+# in medrxiv_metacheck, run once by hand), each checked preprint's file, and
+# the .zip of what the checks downloaded from its repositories and the folders
+# its code ran in (keep_files), are put in PCLOUD_FOLDER/<id>/ on Daniel's
+# pCloud (P:\metacheck_downloads). Without the secrets nothing is stored there.
+# A file pCloud already has is replaced (pCloud keeps the old one as a
+# revision). A failed upload does not stop the report; the preprint is listed
+# in state.json under `not_stored`.
+PCLOUD_FOLDER = "/metacheck_downloads/sportrxiv"
+
+
+class PcloudError(Exception):
+    pass
+
+
+def pcloud_on():
+    return bool(os.environ.get("PCLOUD_TOKEN") and os.environ.get("PCLOUD_HOST"))
+
+
+def pcloud_call(method, params, body=None, headers=None, timeout=120):
+    # the key goes in the address, which is never printed
+    url = (f"https://{os.environ['PCLOUD_HOST']}/{method}?"
+           + urllib.parse.urlencode(dict(params, access_token=os.environ["PCLOUD_TOKEN"])))
+    req = urllib.request.Request(url, data=body, headers=dict(headers or {}, **{"User-Agent": UA}),
+                                 method="POST")
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        res = json.load(r)
+    if res.get("result") != 0:
+        raise PcloudError(f"{method}: pCloud answered {res.get('result')} {res.get('error')}")
+    return res
+
+
+def pcloud_upload(folder, name, data=None, path=None):
+    # one file, sent in parts (a .zip can be 1 GB) as the form pCloud's
+    # uploadfile reads; nopartial: a file that did not arrive whole is not kept
+    boundary = uuid.uuid4().hex
+    safe = re.sub(r'["\r\n\\]', "_", name)
+    head = (f'--{boundary}\r\nContent-Disposition: form-data; name="file"; filename="{safe}"\r\n'
+            "Content-Type: application/octet-stream\r\n\r\n").encode()
+    tail = f"\r\n--{boundary}--\r\n".encode()
+    size = len(data) if data is not None else os.path.getsize(path)
+
+    def body():
+        yield head
+        if data is not None:
+            yield data
+        else:
+            with open(path, "rb") as f:
+                while chunk := f.read(1 << 20):
+                    yield chunk
+        yield tail
+
+    pcloud_call("uploadfile", {"path": folder, "nopartial": 1}, body(),
+                {"Content-Type": f"multipart/form-data; boundary={boundary}",
+                 "Content-Length": str(len(head) + size + len(tail))}, timeout=1800)
+
+
+def pcloud_fetch(path, limit):
+    # the bytes of a file on pCloud; None (with the reason printed) when it is
+    # larger than `limit` bytes or cannot be fetched
+    try:
+        size = pcloud_call("stat", {"path": path})["metadata"]["size"]
+        if size > limit:
+            print(f"{path}: {size // 1024 ** 2} MB, too large to send with the check; "
+                  "its files are downloaded again", flush=True)
+            return None
+        link = pcloud_call("getfilelink", {"path": path})
+        req = urllib.request.Request(f"https://{link['hosts'][0]}{link['path']}", headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=1800) as r:
+            return r.read()
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError, KeyError, PcloudError) as e:
+        print(f"{path}: could not be fetched from pCloud ({e}); its files are downloaded again", flush=True)
+        return None
+
+
+def store_on_pcloud(osf_id, name, data, kept):
+    # the preprint's file (data: None when it is already there, as for a
+    # rerun) and the kept .zip in PCLOUD_FOLDER/<osf_id>/; returns what is
+    # stored there (for the result file), or raises PcloudError. The .zip's
+    # temporary file is deleted either way.
+    folder = f"{PCLOUD_FOLDER}/{osf_id}"
+    kept = dict(kept or {})
+    zip_path = kept.pop("zip", None)
+    try:
+        for attempt in range(3):
+            try:
+                pcloud_call("createfolderifnotexists", {"path": folder})
+                if data is not None:
+                    pcloud_upload(folder, name, data=data)
+                if zip_path:
+                    pcloud_upload(folder, "files.zip", path=zip_path)
+                break
+            except (urllib.error.URLError, TimeoutError, OSError, ValueError, PcloudError) as e:
+                if attempt == 2:
+                    raise PcloudError(str(e)) from None
+                time.sleep(30)
+    finally:
+        if zip_path:
+            os.remove(zip_path)
+    return {"folder": folder, "preprint_file": name,
+            "files_zip": "files.zip" if zip_path else None, "kept_files": kept}
+
+
+# One preprint of this site at a time on the server (see SERVER_PLACES): the
+# job this script has on the server is kept in <data-dir>/current_job.json
+# (committed with the data, so the next run sees it, even when GitHub stopped
+# this one), and no job is sent while it runs.
+CURRENT_JOB = os.path.join("data", "current_job.json")   # set in main()
+
+
+LAST_JOB_END = 0.0      # when this run's last job ended (time.time()); see REST_SECONDS
+
+
+def remember_job(job_id):
+    global LAST_JOB_END
+    if not job_id:
+        LAST_JOB_END = time.time()
+    save(CURRENT_JOB, {"id": job_id, "sent": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
+         if job_id else {})
+
+
+def server_idle():
+    # True when the server answers, runs fewer than SERVER_PLACES jobs and
+    # has none waiting, and no job of ours left by an earlier run is still
+    # there (its record is cleared once it has finished); False otherwise,
+    # also when it cannot be reached. False too in the REST_SECONDS after this
+    # run's own job ended, so that the other site's run gets its turn.
+    if time.time() - LAST_JOB_END < REST_SECONDS:
+        return False
+    try:
+        if previous_job_running():
+            return False
+        health = get(f"{SERVER}/health", tries=1)
+    except (urllib.error.URLError, TimeoutError, ValueError):
+        return False
+    return (health.get("status") == "ok" and (health.get("jobs_running") or 0) < SERVER_PLACES
+            and not health.get("jobs_waiting"))
+
+
+def pause(stop_at, seconds):
+    # waits `seconds`, but not past stop_at; False when the run's time is up
+    left = stop_at - time.time()
+    if left <= 0:
+        return False
+    time.sleep(min(seconds, left))
+    return time.time() < stop_at
+
+
+def previous_job_running():
+    job_id = load(CURRENT_JOB, {}).get("id")
+    if not job_id:
+        return False
+    try:
+        status = get(f"{SERVER}/jobs/{job_id}")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:                    # finished over an hour ago: gone
+            remember_job(None)
+            return False
+        raise
+    if status.get("status") in ("done", "failed"):
+        remember_job(None)
+        return False
+    return True
+
+
+def drop_converter_note(html):
+    # the line the server puts at the top of a report saying what converted
+    # the file (worker.R, .add_converter_note()); the converter is kept in the
+    # result file (`converter`)
+    return re.sub(r'<div class="metacheck-converter"[^>]*>.*?</div>', "", html, count=1, flags=re.S)
+
+
+def full_text_html(paper):
+    # the paper's text as metacheck read it (the converted paper's `text`, one
+    # row per sentence), as a folded block like the report's own: each
+    # section's heading, then its paragraphs. Headings of sections without
+    # text of their own (such as "Methods" above "Data") are kept, in order.
+    rows = (paper or {}).get("text") or []
+    if not rows:
+        return ""
+    headers = {}
+    for s in (paper.get("section") or []):
+        try:
+            headers[int(s["section_id"])] = s.get("header") or ""
+        except (KeyError, TypeError, ValueError):
+            pass
+    out, para, last_sec, last_par = [], [], None, None
+
+    def end_paragraph():
+        if para:
+            out.append("<p>" + html_escape(" ".join(para)) + "</p>")
+            para.clear()
+
+    for r in rows:
+        try:
+            sec = int(r.get("section_id"))
+        except (TypeError, ValueError):
+            sec = last_sec
+        if sec != last_sec and sec is not None:
+            end_paragraph()
+            # going forward: also the headings of the sections in between
+            first = last_sec + 1 if last_sec is not None and sec > last_sec else sec
+            for s in range(first, sec + 1):
+                if headers.get(s):
+                    out.append("<h3>" + html_escape(headers[s]) + "</h3>")
+            last_sec, last_par = sec, None
+        if r.get("paragraph_id") != last_par:
+            end_paragraph()
+            last_par = r.get("paragraph_id")
+        if r.get("text"):
+            para.append(str(r["text"]))
+    end_paragraph()
+    return ('<details id="full-text">\n<summary>\nFull text\n</summary>\n<div class="fold">\n'
+            + "\n".join(out) + "\n</div>\n</details>\n")
+
+
+def add_full_text(html, paper):
+    # the full text as the last folded block of the report's "More detail"
+    # section (before the two closing </div>s ahead of the footer); before the
+    # footer when the page is laid out differently. Once only.
+    block = full_text_html(paper)
+    if not block or 'id="full-text"' in html:
+        return html
+    new, n = re.subn(r"(</div>\s*</div>\s*<footer>)", lambda m: block + m.group(1), html, count=1)
+    if n == 0:
+        new, n = re.subn(r"(<footer>|</body>)", lambda m: block + m.group(1), html, count=1)
+    return new
+
+
+BACK_STYLE = ('<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);'
+              'border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;'
+              'text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}'
+              '.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}'
+              '@media print{.back-bar{display:none}}</style>')
+BACK_BAR = ('<p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">'
+            '← Back to the main page</a></p>')
+
+
+def add_way_back(html):
+    # a link to the site's main page above the report's title, and the
+    # Metacheck logo (the first logo in the header) as a link there too. Once only.
+    if 'id="back-to-main"' not in html:
+        html = re.sub(r"</head>", lambda m: BACK_STYLE + m.group(0), html, count=1)
+        html = re.sub(r"<body[^>]*>", lambda m: m.group(0) + BACK_BAR, html, count=1)
+    if 'class="logo-home"' not in html:
+        html = re.sub(r'(<div class="logos">\s*)(<img[^>]*>)',
+                      lambda m: m.group(1) + '<a class="logo-home" href="../" aria-label="Back to the main page">'
+                      + m.group(2) + "</a>", html, count=1)
+    return html
+
+
+# The checklist report called a yellow result "To improve"; "To check" says
+# better that it may well be fine (Daniel, 8 November 2026; metacheck says so
+# itself from version 0.4.3.20, scienceverse/metacheck#618). Only the label's
+# three places in the markup: the heading, each check's tag, and the count at
+# the top, so text quoted from a paper or its data is left as it is.
+OLD_LABEL = [
+    (re.compile(r'(<h[1-6] id="improve">)To improve'), r"\1To check"),
+    (re.compile(r'(<span class="tag improve">)To improve(</span>)'), r"\1To check\2"),
+    (re.compile(r'(<span class="count improve[^"]*"><b>\d+</b><span>)to improve(</span>)'), r"\1to check\2"),
+]
+
+
+def relabel(html):
+    for pattern, new in OLD_LABEL:
+        html = pattern.sub(new, html)
+    return html
+
+
+def has_old_label(html):
+    return any(pattern.search(html) for pattern, _ in OLD_LABEL)
+
+
+# A check shown as one line (for information, fine, not applicable) said only
+# what was found ("We found 1 preregistration."), while its details, such as
+# the preregistration's link, are folded under "More detail" by the same title
+# (Daniel, 5 December 2026). The line's title becomes a link to them, as
+# metacheck does itself once scienceverse/metacheck#762 is in its version.
+# Matched by title, as written in the page: a check whose folded details have
+# a title of their own keeps its line as it is.
+ROW_TITLE = re.compile(r'(<div class="t">\s*<p>)(.*?)(</p>)', re.S)
+FOLD_TITLE = re.compile(r"<details>(\s*<summary>\s*)(.*?)(\s*</summary>)", re.S)
+
+
+def same_title(s):
+    return " ".join(s.split())
+
+
+def link_details(html):
+    more = html.find('<div class="more">')
+    if more < 0 or 'href="#detail-' in html:
+        return html
+    folds, k = {}, 0
+    for m in FOLD_TITLE.finditer(html, more):
+        k += 1
+        while f'id="detail-{k}"' in html:
+            k += 1
+        folds.setdefault(same_title(m.group(2)), []).append((m, f"detail-{k}"))
+    used = []
+
+    def link(m):
+        waiting = folds.get(same_title(m.group(2)))
+        if not waiting:
+            return m.group(0)
+        fold, id_ = waiting.pop(0)
+        used.append((fold, id_))
+        return f'{m.group(1)}<a href="#{id_}">{m.group(2)}</a>{m.group(3)}'
+
+    top = ROW_TITLE.sub(link, html[:more])
+    rest = html[more:]
+    for fold, id_ in sorted(used, key=lambda u: u[0].start(), reverse=True):
+        at = fold.start() - more
+        rest = rest[:at] + f'<details id="{id_}">' + rest[at + len("<details>"):]
+    return top + rest
+
+
+def needs_detail_links(html):
+    return link_details(html) != html
+
+
+def decorate_page(html, paper):
+    # this site's changes to the server's report page
+    return link_details(relabel(add_way_back(add_full_text(drop_converter_note(html), paper))))
+
+
+def refresh_pages(site_dir, data_dir):
+    # gives every report page this site's changes it does not have yet (such
+    # as pages made before a change to this script); returns how many changed
+    changed = 0
+    for path in glob.glob(os.path.join(site_dir, "*_v*", "index.html")):
+        with open(path, encoding="utf-8", newline="") as f:
+            html = f.read()
+        if ('id="back-to-main"' in html and 'class="logo-home"' in html and 'id="full-text"' in html
+                and not has_old_label(html) and not needs_detail_links(html)):
+            continue
+        osf_id = os.path.basename(os.path.dirname(path))
+        paper = load_result(os.path.join(data_dir, "papers"), osf_id, {}).get("paper")
+        new = decorate_page(html, paper)
+        if new != html:
+            with open(path, "w", encoding="utf-8", newline="") as f:
+                f.write(new)
+            changed += 1
+    return changed
+
+
+def save_page(html, site_dir, osf_id, paper=None):
+    # the report page in <site_dir>/<osf_id>/index.html; a font or image it
+    # carries inside it is linked to the site's copy when the two are the same
+    # file, byte for byte, and kept inside the page otherwise
+    def link(m):
+        rel = SHARED_FILES.get(m.group(1))
+        if rel:
+            with open(os.path.join(site_dir, rel), "rb") as f:
+                if base64.b64decode(m.group(2)) == f.read():
+                    return "../" + rel
+        return m.group(0)
+    html = re.sub(r"data:(font/ttf|image/png);base64,([A-Za-z0-9+/=]+)", link, html)
+    html = decorate_page(html, paper)
+    folder = os.path.join(site_dir, osf_id)
+    os.makedirs(folder, exist_ok=True)
+    with open(os.path.join(folder, "index.html"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(html)
+
+
+def fail(state, osf_id, error, rerun=False):
+    # one more failed try; after MAX_TRIES the preprint is listed as failed,
+    # or, for a check again (rerun) that keeps the earlier result, under
+    # rerun_failed
+    state["tries"][osf_id] = state["tries"].get(osf_id, 0) + 1
+    print(f"{osf_id}: failed (try {state['tries'][osf_id]}): {error}", flush=True)
+    if state["tries"][osf_id] >= MAX_TRIES:
+        state["rerun_failed" if rerun else "failed"][osf_id] = error
+        del state["tries"][osf_id]
+    return "failed"
+
+
+def check_one(item, state, index, papers_dir, site_dir):
+    # returns "done", "skipped", "failed", or "busy" (the server became busy
+    # during the download; nothing changed)
+    if item["source"] == "rerun":
+        return recheck_one(item, state, index, papers_dir, site_dir)
+    osf_id = item["id"]
+    base, version = split_id(osf_id)
+    redo = item["source"] == "redo"         # --redo: this version, whatever else is there
+    try:
+        rec = page_details(base)
+    except urllib.error.HTTPError as e:
+        if e.code in (404, 410):
+            state["skipped"][osf_id] = "not on SportRxiv"
+            return "skipped"
+        raise
+    if not rec["files"]:
+        state["skipped"][osf_id] = "no file on its page"
+        return "skipped"
+    if (rec["version"] or 1) != version:
+        state["skipped"][osf_id] = "not the newest version"
+        # a newer version came out since it was listed: that one instead
+        newer = f"{base}_v{rec['version']}"
+        if not redo and not known(state, index, newer):
+            state["queue"].insert(0, {**item, "id": newer})
+        return "skipped"
+    if reported(index, osf_id) and not redo:
+        return "skipped"
+
+    # the first of its main files that is a PDF or Word (.docx) file, by
+    # its first bytes
+    data = ext = None
+    for url in rec["files"]:
+        data, name = download(url)
+        if data is None:
+            continue
+        ext = "pdf" if data[:5] == b"%PDF-" else "docx" if data[:4] == b"PK\x03\x04" and b"word/document.xml" in data else ""
+        if ext and len(data) <= MAX_BYTES:
+            break
+    if not ext or data is None or len(data) > MAX_BYTES:
+        state["skipped"][osf_id] = "no PDF or Word file of at most 50 MB"
+        return "skipped"
+    if not name or name.rsplit(".", 1)[-1].lower() != ext:
+        name = f"{osf_id}.{ext}"
+
+    # asked again just before sending, so the other site cannot have sent a job
+    # during the download; when it did, this preprint stays first in the queue
+    if not server_idle():
+        return "busy"
+    print(f"{osf_id}: sending {name} ({len(data) // 1024} KB)", flush=True)
+    result, error, kept = run_job(name, data, FILE_TYPES[ext])
+    if item["source"] == "older" and osf_id not in state["tries"]:
+        state["backfill_sent"] += 1
+    if error:
+        return fail(state, osf_id, error)
+    stored = None
+    if pcloud_on():
+        try:
+            stored = store_on_pcloud(osf_id, name, data, kept)
+            state.setdefault("not_stored", {}).pop(osf_id, None)
+            print(f"{osf_id}: stored on pCloud (files kept by the server: "
+                  f"{(kept or {}).get('status')})", flush=True)
+        except PcloudError as e:
+            state.setdefault("not_stored", {})[osf_id] = str(e)[:300]
+            print(f"{osf_id}: not stored on pCloud: {e}", flush=True)
+    state["tries"].pop(osf_id, None)
+    preprint = {
+        "id": base, "version": version, "osf_id": osf_id,
+        "url": PAGE.format(pk=base), "doi": rec["doi"], "article_doi": None,
+        "title": rec["title"], "authors": rec["authors"],
+        "published": item.get("published") or rec["date"], "file": name,
+    }
+    save_result(osf_id, result, preprint, stored, index, papers_dir, site_dir)
+    plan_again(state, osf_id, result.get("modules") or {})
+    return "done"
+
+
+def save_result(osf_id, result, preprint, stored, index, papers_dir, site_dir, extra=None):
+    # the server's result as <papers_dir>/<osf_id>.json.gz and the report page,
+    # with every key in them removed; the preprint's line in the index.
+    # extra: fields that go in the result file before the server's own
+    keys = {}
+    result = remove_keys(result, keys)
+    if keys:
+        print(f"{osf_id}: removed {sum(keys.values())} key(s) from the result: {keys}", flush=True)
+
+    # the report page goes in its own file; the server renders it as the
+    # metacheck site does, and leaves it empty when it could not render it
+    html = result.pop("report_html", "") or ""
+    if html:
+        save_page(html, site_dir, osf_id, result.get("paper"))
+    modules = result.get("modules", {})
+    now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    paper = {
+        "preprint": preprint,
+        "checked": now,
+        "metacheck_version": result.get("metacheck_version"),
+        "converter": result.get("converter"),
+        "run_code": True,
+        "modules_run": list(modules),
+        "errors": [{"module": k, "report": m.get("report")}
+                   for k, m in modules.items() if m.get("traffic_light") == "fail"],
+        "report_page": bool(html),
+        "keys_removed": keys,      # keys found in the result and replaced, by type
+        # where the preprint's file and the kept files are on pCloud (None: not stored)
+        "pcloud": stored,
+        "paper_info": result.get("paper_info"),
+        "modules": modules,
+    }
+    paper.update(extra or {})
+    # anything else the server returned is kept as well
+    paper.update({k: v for k, v in result.items() if k not in paper})
+    save_result_file(papers_dir, osf_id, paper)
+    index[osf_id] = {"id": osf_id, "base_id": preprint["id"], "version": preprint["version"],
+                     "title": preprint["title"], "authors": preprint["authors"],
+                     "published": preprint["published"], "url": preprint["url"],
+                     "checked": now, "report_page": bool(html),
+                     "lights": {k: m.get("traffic_light") for k, m in modules.items()}}
+    print(f"{osf_id}: saved", flush=True)
+
+
+def recheck_one(item, state, index, papers_dir, site_dir):
+    # a preprint checked before, checked again with the current metacheck
+    # (queue_reruns()): from the paper as converted that its result holds,
+    # so the file is neither downloaded nor converted again, and with the
+    # files its check downloaded (files.zip on pCloud), so the repositories
+    # are not asked for them again; files not in it are downloaded as usual.
+    # Nothing is asked of SportRxiv: the preprint's details are those saved. A
+    # check that fails leaves the saved result as it is. Returns "done",
+    # "skipped", "failed" or "busy", as check_one().
+    osf_id = item["id"]
+    old = load_result(papers_dir, osf_id)
+    if not old or osf_id not in index or is_current(old):
+        return "skipped"
+    if not isinstance(old.get("paper"), dict):
+        state["rerun_failed"][osf_id] = "its result does not hold the paper as converted"
+        return "skipped"
+    data = json.dumps(old["paper"], ensure_ascii=False).encode("utf-8")
+    if len(data) > MAX_BYTES:
+        state["rerun_failed"][osf_id] = "the paper as converted is larger than 50 MB"
+        return "skipped"
+    was = old.get("pcloud") or {}
+    downloaded = None
+    if pcloud_on() and was.get("folder") and was.get("files_zip"):
+        downloaded = pcloud_fetch(f"{was['folder']}/{was['files_zip']}", MAX_REQUEST - len(data))
+    # asked again just before sending, as in check_one()
+    if not server_idle():
+        return "busy"
+    print(f"{osf_id}: checking again (made with metacheck {old.get('metacheck_version')}), from the "
+          f"converted paper ({len(data) // 1024} KB)" + (f" and its earlier downloads "
+          f"({len(downloaded) // 1024} KB)" if downloaded else ""), flush=True)
+    result, error, kept = run_job(osf_id + ".json", data, "application/json", downloaded)
+    if error:
+        return fail(state, osf_id, error, rerun=True)
+    stored = was or None
+    if pcloud_on():
+        try:
+            # the preprint's file is on pCloud already when `was` names it;
+            # the new files.zip replaces the old one (pCloud keeps that as a
+            # revision), and when there is no new one the old one stays
+            stored = store_on_pcloud(osf_id, was.get("preprint_file"), None, kept)
+            if not stored["files_zip"] and was.get("files_zip"):
+                stored["files_zip"] = was["files_zip"]
+            state.setdefault("not_stored", {}).pop(osf_id, None)
+        except PcloudError as e:
+            state.setdefault("not_stored", {})[osf_id] = str(e)[:300]
+            print(f"{osf_id}: not stored on pCloud: {e}", flush=True)
+    state["tries"].pop(osf_id, None)
+    # the server says "converter": null for a paper sent as converted
+    if not result.get("converter"):
+        result["converter"] = old.get("converter")
+    save_result(osf_id, result, old["preprint"], stored, index, papers_dir, site_dir,
+                extra={"rerun_of": {"metacheck_version": old.get("metacheck_version"),
+                                    "checked": old.get("checked")}})
+    plan_again(state, osf_id, result.get("modules") or {})
+    return "done"
+
+
+# ── The page of examples per check (modules/index.html) ──────────────────────
+# The website does not have the full results (data/papers/, see pages.yml), so
+# for each check a small file in data/modules/ holds its findings in every
+# preprint. After a preprint is checked only its entry is renewed; the file is
+# made again from all results when it is missing or MODULE_FORMAT changed.
+MODULE_FORMAT = 2
+MAX_SENTENCE = 400      # characters; a longer sentence is shortened around the test
+
+# a sentence ends at . ! or ? followed by a capital, with or without a space
+# (the converter sometimes joins two paragraphs: "participants.In Experiment"),
+# but not after a single capital, as in "J. Smith"
+SENTENCE_END = re.compile(r"(?<![A-Z])(?<=[.!?])\s*(?=[A-Z])")
+
+
+def sentence_around(text, part):
+    # the sentence of text that holds part (the reported test)
+    text = re.sub(r"\s+", " ", text or "").strip()
+    i = text.find(part)
+    if i < 0:
+        return text[:MAX_SENTENCE]
+    start = 0
+    for m in SENTENCE_END.finditer(text, 0, i):
+        start = m.end()
+    m = SENTENCE_END.search(text, i + len(part))
+    s = text[start:m.start() if m else len(text)].strip()
+    if len(s) > MAX_SENTENCE:
+        j = s.find(part)
+        a = max(0, j - (MAX_SENTENCE - len(part)) // 2)
+        b = min(len(s), a + MAX_SENTENCE)
+        s = ("…" if a else "") + s[a:b].strip() + ("…" if b < len(s) else "")
+    return s
+
+
+# Each check's function returns what the page shows of one preprint (at least
+# "findings"), or None when there is nothing to show.
+
+def stat_check_findings(result):
+    # the p-values that differ from the p-value computed from the test
+    # statistic and its degrees of freedom; decision_error: the difference
+    # changes whether the result is significant
+    out = []
+    for r in (result.get("modules", {}).get("stat_check", {}).get("table") or []):
+        if not r.get("error") or not r.get("raw"):
+            continue
+        out.append({"test": r["raw"],
+                    "sentence": sentence_around(r.get("text"), r["raw"]),
+                    "reported_p": r.get("reported_p"), "p_comp": r.get("p_comp"),
+                    "computed_p": r.get("computed_p"),
+                    "decision_error": bool(r.get("decision_error")),
+                    "one_tailed_in_text": bool(r.get("one_tailed_in_txt")),
+                    "section": r.get("header")})
+    return {"findings": out} if out else None
+
+
+# The reproducibility check: the outcomes of a script that ran through, or that
+# another script ran (metacheck's .repro_error_message()); any other outcome is
+# a script that did not run through.
+RAN_THROUGH = {"ran_ok", "run_by_source", "run_by_import", "jags_model", "not_r_content",
+               "defines_functions", "not_analysis"}
+# the reason for an outcome, for results made before metacheck gave `reason`
+# for every outcome (metacheck's .repro_failure_reason())
+OUTCOME_REASON = {"timed_out": "time", "skipped_time_limit": "time", "needs_internet": "internet",
+                  "dependency_unavailable": "package", "not_parsed": "syntax", "python2": "syntax",
+                  "needs_a_person": "interactive", "out_of_memory": "environment",
+                  "docker_failed": "environment", "download_too_large": "download",
+                  "not_downloaded": "download", "skipped_missing_inputs": "file"}
+MAX_MESSAGE = 300       # characters, as metacheck's error_message
+OUTPUT_BLOCK = re.compile(r'::: \{\.callout-tip title="Output — (.*) \(([a-z_0-9]+)\)"')
+STDERR = re.compile(r"\*\*Messages / errors \(stderr\):\*\*\s*````\n(.*?)\n````", re.S)
+
+
+def shorten(s, n=MAX_MESSAGE):
+    s = re.sub(r"\s+", " ", s).strip()
+    return s if len(s) <= n else s[:n - 1] + "…"
+
+
+def error_line(stderr, python=False):
+    # the error line of a script's output, as metacheck's .repro_error_line():
+    # R: from the first line starting with "Error" to before "Calls:" and the
+    # like; Python: the last line naming an Error or Exception
+    lines = [l.strip() for l in (stderr or "").splitlines() if l.strip()]
+    if python:
+        hit = [l for l in lines if re.match(r"[A-Za-z_.]*(Error|Exception)\b", l)]
+        return shorten(hit[-1]) if hit else ""
+    start = next((i for i, l in enumerate(lines) if re.match(r"Error\b", l)), None)
+    if start is None:
+        return ""
+    end = next((i for i in range(start + 1, len(lines)) if re.match(
+        r"(Calls:|Backtrace:|In addition:|Execution halted|Run `rlang::last_trace|Warning message)",
+        lines[i])), min(len(lines), start + 6))
+    return shorten(" ".join(lines[start:end]))
+
+
+def report_messages(report):
+    # file name -> the error message of each script in the report text, for
+    # results made before metacheck kept it in its table (version 0.4.3.19)
+    out = {}
+    for block in report or []:
+        m = OUTPUT_BLOCK.search(block) if isinstance(block, str) else None
+        if not m or m.group(1) in out:
+            continue
+        err = STDERR.search(block)
+        err = err.group(1) if err else ""
+        line = error_line(err) or error_line(err, python=True)
+        if not line:
+            rest = [l.strip() for l in err.splitlines() if l.strip()
+                    and not re.match(r"(Execution halted|Calls:|Backtrace:)", l.strip())]
+            line = shorten(rest[-1]) if rest else ""
+        out[m.group(1)] = line or None
+    return out
+
+
+def reproducibility_findings(result):
+    # the scripts that did not run through, each with why
+    m = result.get("modules", {}).get("reproducibility_check", {})
+    rows = [r for r in (m.get("table") or []) if r.get("outcome")]
+    failed = [r for r in rows if r["outcome"] not in RAN_THROUGH]
+    if not failed:
+        return None
+    old = None
+    out = []
+    for r in failed:
+        reason = r.get("reason") or OUTCOME_REASON.get(r["outcome"], "other")
+        if "error_message" in r:
+            msg = r["error_message"]
+        elif reason == "time":
+            # metacheck gives the time limit here; the output of a script that
+            # was stopped ends anywhere ("Start sampling"), so nothing
+            msg = None
+        else:
+            if old is None:
+                old = report_messages(m.get("report"))
+            msg = old.get(r.get("file_name"))
+        out.append({"file": r.get("file_name"), "outcome": r["outcome"], "reason": reason,
+                    "message": msg or None,
+                    "missing_files": r.get("unresolved_inputs") or None})
+    return {"findings": out, "scripts": len(rows)}
+
+
+# The other checks: every preprint where the check gave red, yellow or "info",
+# with the check's own summary; for checks that flag sentences or cited
+# references, also those (each check's function below gives them).
+SHOWN_LIGHTS = ("red", "yellow", "info")
+POWER_PARTS = {"statistical_test": "the statistical test", "sample_size": "the sample size",
+               "alpha_level": "the alpha level", "power": "the power",
+               "effect_size": "the effect size", "effect_size_metric": "the effect size metric",
+               "software": "the software"}
+
+
+def true(x):
+    return x is True or str(x).lower() == "true"
+
+
+def table_of(result, module):
+    t = result.get("modules", {}).get(module, {}).get("table")
+    return t if isinstance(t, list) else []
+
+
+def p_exact_rows(result):
+    # p-values reported imprecisely ("p < .05") or as zero ("p = .000")
+    return [{"sentence": r.get("expanded") or r.get("text"), "mark": r.get("text"),
+             "note": "reported as zero" if true(r.get("zero")) else "imprecise"}
+            for r in table_of(result, "stat_p_exact") if true(r.get("imprecise")) or true(r.get("zero"))]
+
+
+def marginal_rows(result):
+    return [{"sentence": r.get("text")} for r in table_of(result, "marginal") if r.get("text")]
+
+
+def power_rows(result):
+    # power analyses that miss parts, with the parts missing
+    out = []
+    for r in table_of(result, "power"):
+        if true(r.get("complete")):
+            continue
+        missing = [name for k, name in POWER_PARTS.items() if r.get(k) in (None, "", "NA")]
+        out.append({"sentence": shorten(r.get("text") or "", 600) or None,
+                    "note": "Not found: " + ", ".join(missing) + "." if missing else None})
+    return out
+
+
+def effect_size_rows(result):
+    # tests without an effect size, or with one that does not fit the test
+    out = []
+    for r in table_of(result, "stat_effect_size"):
+        if r.get("es") in (None, ""):
+            note = "No effect size reported with this test."
+        elif "no_match" in (r.get("d_coherence"), r.get("eta_coherence")):
+            note = (f"The effect size {r['es']} does not fit the test. "
+                    + (r.get("d_coherence_note") or r.get("eta_coherence_note") or ""))
+        else:
+            continue
+        out.append({"sentence": r.get("text"), "mark": r.get("test_text"), "note": note.strip()})
+    return out
+
+
+def pubpeer_rows(result):
+    out = []
+    for r in table_of(result, "ref_pubpeer"):
+        n = r.get("total_comments")
+        out.append({"reference": r.get("text"), "link": r.get("url"),
+                    "note": f"{n} comment{'' if str(n) == '1' else 's'} on PubPeer"
+                            + (f" (by {r['users']})" if r.get("users") else "")})
+    return out
+
+
+def retraction_rows(result):
+    return [{"reference": r.get("text"), "note": f"In the RetractionWatch database: {r.get('retractionwatch')}"}
+            for r in table_of(result, "ref_retraction")]
+
+
+def replication_rows(result):
+    out = []
+    for r in table_of(result, "ref_replication"):
+        doi = r.get("replication_doi")
+        out.append({"reference": r.get("text"),
+                    "link": f"https://doi.org/{doi}" if doi else r.get("replication_url"),
+                    "note": f"{(r.get('replication_type') or 'replication').capitalize()}, "
+                            f"outcome: {r.get('replication_outcome') or 'not given'}. "
+                            f"{r.get('replication_ref') or ''}".strip()})
+    return out
+
+
+# The data check's problems per file and column: from its `findings` (one row
+# per problem; kept in the result since the SURF server's change of November
+# 2026), else from the "Issues Identified" table in its report text, which
+# holds the same as R code: structure(list(File = c(...), Column = c(...),
+# Issues = c(...)), ...), each issue "<span title='detail'>icon label — detail</span>".
+R_TOKEN = re.compile(r'\s*(?:"((?:[^"\\]|\\.)*)"|`([^`]*)`|([A-Za-z_.][A-Za-z0-9_.]*)|'
+                     r'(-?[0-9.]+L?)|([(),=]))', re.S)
+R_ESCAPES = {"n": "\n", "t": "\t", "r": "\r", '"': '"', "'": "'", "\\": "\\"}
+
+
+def r_string(s):
+    # an R string literal's content, as deparse() writes it
+    return re.sub(r"\\(u\{?([0-9A-Fa-f]{1,8})\}?|.)",
+                  lambda m: chr(int(m.group(2), 16)) if m.group(2) else R_ESCAPES.get(m.group(1), m.group(1)), s)
+
+
+def r_table(code):
+    # the columns of the data frame that deparse() wrote in code, as
+    # {name: [values]}; None when there is none
+    i = code.find("structure(list(")
+    if i < 0:
+        return None
+    toks, pos = [], i + len("structure(list(")
+    depth = 1
+    while depth and pos < len(code):
+        m = R_TOKEN.match(code, pos)
+        if not m:
+            return None
+        pos = m.end()
+        s, bq, name, num, p = m.groups()
+        if p == "(":
+            depth += 1
+        elif p == ")":
+            depth -= 1
+        toks.append(("s", r_string(s)) if s is not None else ("n", bq or name) if (bq or name)
+                    else ("v", num) if num else ("p", p))
+    cols, k = {}, 0
+    while k < len(toks) - 2:
+        if toks[k][0] in ("n", "s") and toks[k + 1] == ("p", "="):
+            name, k = toks[k][1], k + 2
+            if toks[k] == ("n", "c") and toks[k + 1] == ("p", "("):
+                vals, k = [], k + 2
+                while toks[k] != ("p", ")"):
+                    if toks[k][0] != "p":
+                        vals.append(None if toks[k] == ("n", "NA") else toks[k][1])
+                    k += 1
+            else:
+                vals = [None if toks[k] == ("n", "NA") else toks[k][1]]
+            cols[name] = vals
+        k += 1
+    return cols
+
+
+ISSUE_SPAN = re.compile(r"<span title='([^']*)'>(.*?)</span>", re.S)
+
+
+def report_data_issues(report):
+    out = []
+    blocks = [b for b in (report or []) if isinstance(b, str)]
+    for i, b in enumerate(blocks):
+        if not b.strip().startswith("#### Issues Identified"):
+            continue
+        code = next((x for x in blocks[i + 1:i + 4] if "structure(list(" in x), None)
+        cols = r_table(code) if code else None
+        if not cols or "Issues" not in cols:
+            continue
+        n = len(cols["Issues"])
+        files, columns = cols.get("File", [None] * n), cols.get("Column", [None] * n)
+        for f, c, cell in zip(files, columns, cols["Issues"]):
+            for detail, shown in ISSUE_SPAN.findall(cell or ""):
+                shown = html_unescape(re.sub(r"<[^>]+>", "", shown)).strip()
+                label = re.sub(r"^[^A-Za-z]+", "", shown.split(" — ")[0]).strip()
+                out.append({"file": f, "column": c, "label": label,
+                            "detail": html_unescape(detail).strip()})
+        break
+    return out
+
+
+def data_rows(result):
+    # each detail at most MAX_MESSAGE characters: some quote long text values
+    # from the data (one preprint's took 1 KB per problem)
+    m = result.get("modules", {}).get("data_check", {})
+    rows = m.get("findings")
+    if isinstance(rows, list):
+        rows = [{"file": r.get("source_file"), "column": r.get("column"),
+                 "label": r.get("label") or r.get("check"), "detail": r.get("detail") or ""} for r in rows]
+    else:
+        rows = report_data_issues(m.get("report"))
+    for r in rows:
+        r["detail"] = shorten(r["detail"])
+    return rows
+
+
+def summary_findings(module, rows=None):
+    # the function for one check: its traffic light and summary, and the rows
+    # rows() gives, for a preprint where the check gave red, yellow or "info"
+    def findings(result):
+        m = result.get("modules", {}).get(module, {})
+        if m.get("traffic_light") not in SHOWN_LIGHTS:
+            return None
+        return {"light": m.get("traffic_light"), "summary": (m.get("summary_text") or "").strip(),
+                "findings": rows(result) if rows else []}
+    return findings
+
+
+# every check, in the order of the report
+MODULE_FINDINGS = {
+    "ethics_check": summary_findings("ethics_check"),
+    "power": summary_findings("power", power_rows),
+    "prereg_check": summary_findings("prereg_check"),
+    "marginal": summary_findings("marginal", marginal_rows),
+    "stat_check": stat_check_findings,
+    "stat_p_exact": summary_findings("stat_p_exact", p_exact_rows),
+    "stat_p_nonsig": summary_findings("stat_p_nonsig"),
+    "stat_effect_size": summary_findings("stat_effect_size", effect_size_rows),
+    "codebook_check": summary_findings("codebook_check"),
+    "repo_check": summary_findings("repo_check"),
+    "code_check": summary_findings("code_check"),
+    "data_check": summary_findings("data_check", data_rows),
+    "reproducibility_check": reproducibility_findings,
+    "ref_pubpeer": summary_findings("ref_pubpeer", pubpeer_rows),
+    "ref_retraction": summary_findings("ref_retraction", retraction_rows),
+    "ref_replication": summary_findings("ref_replication", replication_rows),
+}
+
+
+def update_module_lists(data_dir, index, osf_ids=()):
+    # renews the entries of osf_ids in data/modules/<module>.json, and adds the
+    # preprints of the index the file has not looked at yet (such as those an
+    # older version of this script checked); makes the whole file again from
+    # all results when it is missing or out of date. "looked_at": every
+    # preprint looked at, also those without findings.
+    os.makedirs(os.path.join(data_dir, "modules"), exist_ok=True)
+    for module, findings in MODULE_FINDINGS.items():
+        path = os.path.join(data_dir, "modules", module + ".json")
+        old = load(path, None)
+        if old is None or old.get("format") != MODULE_FORMAT:
+            papers, todo = {}, list(index)
+        else:
+            seen = set(old.get("looked_at", []))
+            papers = {p["id"]: p for p in old["papers"]}
+            todo = list(dict.fromkeys(list(osf_ids) + [i for i in index if i not in seen]))
+        for osf_id in todo:
+            result = load_result(os.path.join(data_dir, "papers"), osf_id, None)
+            found = findings(result) if result and osf_id in index else None
+            if not found:
+                papers.pop(osf_id, None)
+                continue
+            line = index[osf_id]
+            papers[osf_id] = {"id": osf_id, "title": line["title"], "url": line["url"],
+                              "published": line["published"], "report_page": line["report_page"],
+                              **found}
+        papers = [p for p in papers.values() if p["id"] in index]
+        papers.sort(key=lambda p: p["published"] or "", reverse=True)
+        looked_at = sorted(index)
+        if (old is None or old.get("format") != MODULE_FORMAT or papers != old["papers"]
+                or looked_at != old.get("looked_at")):
+            save(path, {"format": MODULE_FORMAT, "module": module, "looked_at": looked_at,
+                        "papers": papers})
+
+
+def write_index_and_tally(data_dir, index, checked=()):
+    papers = sorted(index.values(), key=lambda p: p["published"] or "", reverse=True)
+    save(os.path.join(data_dir, "index.json"), {"papers": papers})
+    update_module_lists(data_dir, index, checked)
+    # the OAI list's size, from its first page (each preprint once)
+    xml = get(f"{OAI}?verb=ListIdentifiers&metadataPrefix=oai_dc", raw=True).decode("utf-8", "replace")
+    size = re.search(r'completeListSize="(\d+)"', xml)
+    total = int(size.group(1)) if size else xml.count("<header")
+    save(os.path.join(data_dir, "tally.json"), {
+        "preprints": total,       # every preprint counts once
+        "reports": len(index),    # every version checked counts once
+        "updated": dt.date.today().isoformat(),
+    })
+
+
+# --push (the workflow): each preprint's files are committed and pushed to
+# GitHub as soon as it is checked, so a preprint whose files GitHub refuses
+# costs only itself, and the reports already made are kept when a run fails.
+# Runs in the repository's top folder.
+def git(*args, check=True):
+    r = subprocess.run(["git", *args], capture_output=True, text=True)
+    if check and r.returncode:
+        raise NotStored(f"git {args[0]}: {(r.stderr or r.stdout).strip()[-500:]}")
+    return r
+
+
+def stage():
+    # True when there is something to commit
+    git("add", "-A", "data")
+    git("add", "-A", "--", "*_v*/index.html")
+    return git("diff", "--cached", "--quiet", check=False).returncode != 0
+
+
+def push():
+    # None when the commit is on GitHub; GitHub's message when it refused the
+    # files themselves: a key in them (push protection, GH009 or GH013) or a
+    # file over 100 MB (GH001). Raises NotStored otherwise.
+    msg = ""
+    for attempt in range(3):
+        r = git("pull", "--rebase", "--autostash", "origin", "main", check=False)
+        if r.returncode:
+            git("rebase", "--abort", check=False)
+            msg = (r.stderr or r.stdout).strip()
+        else:
+            r = git("push", "origin", "HEAD:main", check=False)
+            if r.returncode == 0:
+                return None
+            msg = r.stderr.strip()
+            if "GH001" in msg or ("secret" in msg.lower() and ("GH009" in msg or "GH013" in msg)):
+                return msg
+        time.sleep(30)
+    raise NotStored(msg[-500:])
+
+
+def store(osf_id, state, index, state_path, index_path):
+    # commits and pushes what the check of osf_id changed. When GitHub refuses
+    # the files, that commit is dropped (the files go back to how they were
+    # before this preprint, so state and index are read again) and the
+    # preprint is listed as failed, so it is not sent again.
+    if not stage():
+        return
+    git("commit", "-q", "-m", f"Add the report on {osf_id}")
+    refused = push()
+    if refused is None:
+        return
+    reason = ("a file over 100 MB" if "GH001" in refused
+              else "a key GitHub recognises (its push protection)")
+    print(f"{osf_id}: GitHub refused to store the result ({reason}); left out:\n{refused[-1500:]}", flush=True)
+    git("reset", "-q", "--hard", "HEAD~1")
+    state.clear()
+    state.update(load(state_path, {}))
+    index.clear()
+    index.update({p["id"]: p for p in load(index_path, {"papers": []})["papers"]})
+    state["queue"] = [q for q in state["queue"] if q["id"] != osf_id]
+    state["tries"].pop(osf_id, None)
+    state["failed"][osf_id] = f"GitHub refused to store the result: {reason}"
+    save(state_path, state)
+    if stage():
+        git("commit", "-q", "-m", f"{osf_id}: GitHub refused to store its result")
+        if push() is not None:
+            raise NotStored("GitHub refused the commit that lists the refused preprint")
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--minutes", type=float, default=50,
+                        help="start no new preprint after this many minutes")
+    parser.add_argument("--max", type=int, default=0, help="send at most this many (0: no limit)")
+    parser.add_argument("--data-dir", default="data")
+    parser.add_argument("--site-dir", default=".", help="where the report pages go (with fonts/ and images/)")
+    parser.add_argument("--redo", nargs="+", default=[], metavar="ID",
+                        help="check these preprint versions again, first, overwriting their files")
+    parser.add_argument("--push", action="store_true",
+                        help="commit and push each preprint's files as soon as it is checked "
+                             "(the workflow; run from the repository's top folder)")
+    args = parser.parse_args()
+
+    papers_dir = os.path.join(args.data_dir, "papers")
+    os.makedirs(papers_dir, exist_ok=True)
+    # results stored as plain JSON before 18 November 2026 (or by a run of the
+    # older script) are gzipped first, in a commit of their own
+    n = convert_results(papers_dir)
+    if n:
+        print(f"Gzipped {n} results that were stored as plain JSON.", flush=True)
+        if args.push and stage():
+            git("commit", "-q", "-m", f"Store {n} results gzipped (data/papers/<id>.json.gz)")
+            try:
+                if push() is not None:
+                    print("GitHub refused the gzipped results; they go with the next commit.", flush=True)
+            except NotStored as e:
+                print("The gzipped results could not be stored yet; they go with the next commit:", e, flush=True)
+    state_path = os.path.join(args.data_dir, "state.json")
+    state = load(state_path, {"newest": None, "backfill_day": None, "backfill_sent": 0,
+                              "queue": [], "tries": {}, "skipped": {}, "failed": {}})
+    index = {p["id"]: p for p in load(os.path.join(args.data_dir, "index.json"), {"papers": []})["papers"]}
+
+    stop_at = time.time() + args.minutes * 60
+    n = refresh_pages(args.site_dir, args.data_dir)
+    if n:
+        print(f"Brought {n} report pages up to date with this script's changes.")
+    global CURRENT_JOB
+    CURRENT_JOB = os.path.join(args.data_dir, "current_job.json")
+    sent = 0
+    listed_at = 0.0      # when SportRxiv's list was last read
+    changed = False
+    said = None          # the last waiting message printed, so it is printed once
+    # data/redo.txt: preprints to check again first, one identifier per line
+    # (lines starting with # are left out), as with --redo; for example the
+    # ones listed as failed, after a fix in metacheck. A run reads it once and
+    # removes it, and the removal is committed with the run's data/ (stage()).
+    # A run started by hand cannot carry them: the next run of the series,
+    # waiting in the same concurrency group, would take its place.
+    redo_file = os.path.join(args.data_dir, "redo.txt")
+    if os.path.exists(redo_file):
+        with open(redo_file, encoding="utf-8") as f:
+            extra = [l.strip() for l in f if l.strip() and not l.lstrip().startswith("#")]
+        args.redo = list(dict.fromkeys(list(args.redo) + extra))
+        os.remove(redo_file)
+        print(f"{len(extra)} preprints from data/redo.txt are checked again first.", flush=True)
+    # --redo: these go first; their index lines are set aside so they count as
+    # not yet checked, and come back if their new check does not succeed
+    held = {}
+    for osf_id in reversed(args.redo):
+        if osf_id in index:
+            held[osf_id] = index.pop(osf_id)
+        state["skipped"].pop(osf_id, None)
+        state["failed"].pop(osf_id, None)
+        state["queue"] = [q for q in state["queue"] if q["id"] != osf_id]
+        state["queue"].insert(0, {"id": osf_id, "published": None, "source": "redo"})
+    # the preprints whose result is not current, checked again (CURRENT_FROM)
+    state.setdefault("rerun_failed", {})
+    n = queue_reruns(state, {**held, **index}, papers_dir)
+    if n:
+        print(f"{n} preprints with an older result are waiting to be checked again.", flush=True)
+    # the preprints checked while a repository's platform did not answer
+    n = queue_again(state, {**held, **index}, papers_dir)
+    if n:
+        print(f"{n} preprints are checked again first: a repository's platform did not answer "
+              "when they were checked.", flush=True)
+    try:
+        while time.time() < stop_at and (args.max == 0 or sent < args.max):
+            try:
+                # SportRxiv's list at most every 2 minutes (the server is asked
+                # every POLL_SECONDS while it is busy)
+                if time.time() - listed_at >= 120 or not state["queue"]:
+                    list_new(state, index)
+                    listed_at = time.time()
+                older = (not state["queue"] and state["backfill_sent"] < BACKFILL_LIMIT
+                         and list_older_day(state, index))
+            except (urllib.error.URLError, TimeoutError, KeyError, ValueError) as e:
+                # SportRxiv did not answer as expected: try again in 5 minutes
+                print("SportRxiv could not be read; trying again in 5 minutes:", e, flush=True)
+                if not pause(stop_at, 300):
+                    break
+                continue
+            if older:
+                save(state_path, state)
+                continue
+            if not state["queue"]:
+                # nothing waiting: look for new preprints again in 10 minutes
+                # (a test run with --max stops here)
+                if args.max:
+                    print("Nothing waiting.")
+                    break
+                if said != "nothing":
+                    print("Nothing waiting; looking for new preprints every 10 minutes.", flush=True)
+                    said = "nothing"
+                if not pause(stop_at, 600):
+                    break
+                continue
+            # one preprint at a time, and only when the server has a place
+            # free (SERVER_PLACES) and nothing waiting, ours or anyone's
+            if not server_idle():
+                if said != "busy":
+                    print("The server is busy or cannot be reached; waiting until it is idle.", flush=True)
+                    said = "busy"
+                if not pause(stop_at, POLL_SECONDS):
+                    break
+                continue
+            said = None
+            item = state["queue"][0]
+            try:
+                outcome = check_one(item, state, index, papers_dir, args.site_dir)
+            except ServerDown:
+                raise
+            except (urllib.error.URLError, TimeoutError, KeyError, TypeError, ValueError) as e:
+                # a SportRxiv answer that could not be read: tried again later
+                outcome = fail(state, item["id"], f"{type(e).__name__}: {e}", rerun=item["source"] == "rerun")
+            if outcome == "busy":       # the server became busy during the download
+                continue
+            state["queue"].pop(0)
+            if outcome == "failed" and item["id"] in state["tries"]:
+                state["queue"].append(item)        # try again after the others
+            if outcome != "skipped":
+                sent += 1
+            if outcome == "done":
+                changed = True
+                # with the --redo lines not yet checked again, so none is lost
+                write_index_and_tally(args.data_dir, {**held, **index}, [item["id"]])
+            save(state_path, state)
+            if args.push and outcome != "skipped":
+                store(item["id"], state, index, state_path, os.path.join(args.data_dir, "index.json"))
+    except ServerDown as e:
+        print("The server could not be reached; stopping until the next run:", e)
+    except NotStored as e:
+        print("The results could not be stored on GitHub; stopping:", e)
+    for osf_id, line in held.items():       # --redo checks that did not succeed
+        index.setdefault(osf_id, line)
+    if held:
+        write_index_and_tally(args.data_dir, index)
+    save(state_path, state)
+    if not changed and not os.path.exists(os.path.join(args.data_dir, "tally.json")):
+        write_index_and_tally(args.data_dir, index)
+    print(f"Sent {sent}; {len(index)} reports; {len(state['queue'])} waiting.")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
