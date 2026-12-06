@@ -1,0 +1,1720 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Loss of mechanical and sensorimotor state
+variability as a possible early marker of chronic movement restriction:
+a testable hypothesis cascade</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Loss of mechanical and sensorimotor state variability as a possible
+early marker of chronic movement restriction: a testable hypothesis
+cascade
+</p>
+<p class="meta">
+2026-12-06 · Metacheck 0.5.2.3
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>15</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 1 reference with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(15)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a statement that there are no data), so we do not
+expect an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>This article is a theoretical synthesis, neither a systematic review
+nor an empirical test.</p>
+</blockquote>
+<blockquote>
+<p>This article is a theoretical synthesis by a single author, not an
+empirical test.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 34 references with DOIs. You cited 1 reference with
+comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Reference
+</th>
+<th style="text-align:right;">
+Comments
+</th>
+<th style="text-align:left;">
+Commenters
+</th>
+<th style="text-align:left;">
+PubPeer Link
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+Meier ML, Stämpfli P, Vrana A, Humphreys BK, Seifritz E,
+Hotz-Boendermaker S 2016 Neural correlates of fear of movement in
+patients with chronic low back pain vs. pain- free individuals.
+Frontiers in Human Neuroscience 10: 386. <a href="https://doi.org/10.3389/fnhum.2016.00386" class="uri">https://doi.org/10.3389/fnhum.2016.00386</a>
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:left;">
+Unregistered Submission
+</td>
+<td style="text-align:left;">
+<a href="https://pubpeer.com/publications/DBD9AFCDF7554F2F969F27B4CDA682" target="_blank">link</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 34 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 34 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Background. After acute tissue injury, movement restrictions often do not resolve fully, even when pain and clinically assessed range of motion have normalised. Narrowed movement variability, where present, does not by itself reveal whether the cause is neural, peripheralmechanical or both.</p>
+<p>Hypothesis. This theoretical synthesis proposes a cascade of six hypotheses (H1-H6) on the interplay of connective tissue and the nervous system. The central distinction is whether only the neural representation of an intact periphery narrows (map hypothesis) or the peripheral structure itself (territory hypothesis).</p>
+<p>Chronic monotonous loading could narrow the variety of mechanical states used before this becomes clinically apparent (H1); structural tissue specialisation may follow (H2). Further hypotheses concern the nervous system&#x27;s preference for predictable states (H3), the mutual reinforcement of map and territory (H4), their different time scales (H5) and, deliberately speculative, controlled variability as a counter-stimulus (H6).</p>
+<p>The two hypotheses should be distinguishable at three measurement levels: spontaneously used variability, variability achievable on request, and passively measured tissue parameters. Under the map hypothesis only the first two would be narrowed; under the territory hypothesis, all three.</p>
+<p>Conclusion. The cascade is not a proven model but a falsifiable framework graded by level of evidence. To the author&#x27;s knowledge, the map-territory distinction has not been formalised in this form in the musculoskeletal literature. The cited evidence, not systematically searched, comes from different tissues, species and patient groups. A prospective test of whether the narrowing precedes pain would be decisive.</p>
+<h3>1. Introduction</h3>
+<p>Persistent movement restrictions are common across a range of musculoskeletal conditions. In some cases, pain and clinically assessed range of motion have already normalised. Neither ongoing tissue damage nor ongoing pain explains what actually remains restricted in these cases. A central starting point of this article is movement variability -how variably a person moves across repeated attempts at a task. In disease, it can deviate from an optimal range in either direction: too little variability makes movement behaviour rigid, too much makes it unstable (Stergiou &amp; Decker 2011). Whether variability also carries information that pain and range of motion do not capture is a central hypothesis of this article, not a claim made in the cited review. This article moves the question one level deeper: not how variably a person moves as seen from the outside, but how large the mechanical state space is that remains available to the tissue itself -beneath observable movement, in muscles, tendons and the connective tissue between them. This internal state space, it is proposed, can shrink before this is reflected in pain, in clinically assessed range of motion or in externally visible movement variability. This very gap could explain why some restrictions persist despite normal standard findings. The central question is therefore not only why some people move less variably over the long term, but whether this reflects a narrowed neural representation, a genuinely reduced peripheral state space or a time-dependent coupling of both processes. Several levels are often conflated in the literature, so a brief clarification of terms is useful. Movement variability refers to the variability of externally observable movement behaviour. Its counterpart is clinically assessed mobility (range of motion), the upper limit of what can be moved at all. Below this lies the mechanical state space: the set of states that a tissue can mechanically adopt at all -for example in terms of deformation, stress distribution, relative tissue gliding or local recruitment of individual connective tissue fibres, often below what can be read from joint kinematics themselves. How much of this space is actually used is described by mechanical state variability -a large state space may nevertheless be rarely exploited. The same distinction between upper limit and actual use thus recurs at two levels: observable (range of motion vs. movement variability) and mechanical (state space vs. state variability). Sensorimotor state variability correspondingly denotes the variety of states that can be reached under the given sensory and neural control conditions. Finally, structural variability denotes the spatial and organisational diversity of the tissue structures themselves, such as fibre orientations: a possible, but not the only, basis of mechanical state variability. At the centre of this cascade are the mechanical state space and its variability; H2 formulates the more specific, structural hypothesis.</p>
+<p>Building on this, the article develops a coherent chain of six formal working hypotheses (H1-H6); for the mechanism of action of the last of these, three non-exclusive, crossdisciplinary explanations are additionally proposed. The aim is not to report an established fact but to put an empirically testable model up for discussion. The core of the work -to the author&#x27;s knowledge not previously formalised in this form in the musculoskeletal literatureis the distinction between a map hypothesis and a territory hypothesis developed in Section 4, which can be separated by a concrete prediction that tests the two against each other. Fig. 1 summarises the proposed cycle. Approach of the theoretical synthesis. This article is a theoretical synthesis, neither a systematic review nor an empirical test. It links work from connective tissue mechanobiology, movement science and motor control, pain research and the neuroscience of prediction; work that contradicts or limits individual building blocks is explicitly considered. Each statement is assigned to one of four levels: empirically supported (directly investigated), biologically plausible (compatible with known mechanisms but not directly shown), author&#x27;s synthesis (a link not made in this form in any of the cited works) and deliberately speculative (an Claims of novelty are subject to the limitations of this non-systematic search.</p>
+<h3>2. Two parallel starting systems</h3>
+<p>The cascade starts from two systems that change independently of each other, but not without consequences for each other.</p>
+<p>Connective tissue behaves as a mechanically adaptive system: cells sense the mechanical properties of their environment and adapt the matrix and their own behaviour accordingly, in a continuous feedback loop rather than a one-way relationship from load to tissue (Kjær 2004).</p>
+<p>The nervous system behaves as a sensorimotor control system whose central function is to continuously establish a working relationship between motor action and its sensory consequences, not to enforce a particular posture (see Wolpert &amp; Flanagan 2001). Classical models of motor control describe how this system deals with mechanical degrees of freedom; fundamental to these is Bernstein&#x27;s (1967) problem of redundant degrees of freedom. For the spine, Panjabi (1992) described the neutral zone, the range of motion around the neutral position in which the passive structures offer little resistance; it increases with injury and possibly with degeneration, which underlies his instability hypothesis, and decreases with increasing muscle strength. The cascade proposed here adds a further case: a state space that has shrunk in the tissue itself, i.e. peripherally. The neutral zone and the mechanical state space are not the same; the comparison is the author&#x27;s synthesis.</p>
+<p>That variability is to be understood as a resource rather than as noise is well established in movement science: the uncontrolled manifold concept (Scholz &amp; Schöner 1999) describes how healthy motor control deliberately allows variability where it does not endanger the outcome of an action, instead of minimising it everywhere (see Latash 2012 on the &#x27;bliss&#x27; of motor abundance). During skill acquisition, degrees of freedom are first restricted and then gradually released again as learning progresses (Vereijken et al 1992) -an indication that a temporary restriction of variability is not in itself a pathological sign; only the failure to regain it is. This is consistent with a small experiment in 16 healthy participants: when arm movements temporarily evoked back pain, only three of them did not return, within the same session, to the normal postural strategy of their abdominal muscles after the pain had stopped -precisely those in whom the pain had reduced the variability of this strategy; they were also characterised by their pain-related cognitions (Moseley &amp; Hodges 2006). The authors suggest that a persistently perceived threat to the back leads to tighter control of variability and consider it likely that the failure to normalise increases the risk of further back problems; they did not test this.</p>
+<p>That movement changes in pain, and that this change can be both a consequence and a cause of pain, has been described (Hodges &amp; Smeets 2015). The authors name habitual postures and movement patterns as possible precursors of pain and count invariable loading and decreased variation of movement among the unfavourable consequences of an adaptation.</p>
+<p>Among the reasons they give for an adaptation persisting beyond its usefulness are that its consequences for the tissue develop slowly and therefore give the nervous system no immediate reason to correct it, that perceived threat maintains it, and that secondary changes such as atrophy of the multifidus muscle can prevent a return to the original state. Two aspects of the cascade proposed here are new: the question of whether such narrowing is already evident below observable movement, in the variety of mechanical tissue states, and the formulation of neural and peripheral anchoring as competing hypotheses that can be distinguished by measurement (Sections 4 and 8).</p>
+<p>The two systems respond on different time scales -the nervous system within seconds to minutes, the tissue over hours to days (gene expression, cell phenotype) and days or longer (collagen remodelling) -without an empirically established sequence between these time scales to date.</p>
+<h3>3. First derivation from connective tissue -H1 and H2</h3>
+<p>H1 -Mechanical state variability as a possible early marker. Chronic monotonous loading could first reduce the variety of mechanical states actually used before this is reflected in pain or in clinically assessed range of motion. H1 is the core hypothesis of this article and is deliberately formulated as a testable rather than an established statement. Whether the narrowing precedes pain and measurable movement restriction in time can only be tested prospectively; a cross-sectional study can demonstrate it in people with normal range of motion but cannot establish its temporal priority.</p>
+<p>Monotonous loading does not refer to a particular unfavourable posture. Whether postures and other physical exposures cause low back pain has been studied extensively. For chronic low back pain, associations with moderate certainty have been reported for lifting and carrying loads and for non-neutral working postures, but only weak or no associations, with low to very low certainty, for sitting and standing (Jahn et al 2023). An umbrella review of 41 systematic reviews found conflicting results for most exposures and no consensus on causality; for prolonged or occupational sitting, the included reviews consistently found no or only limited evidence of an association (Swain et al 2020). For future reviews, the authors suggest, among other things, that biological intermediates between exposure and outcome should also be appraised. One candidate for such an intermediate would be the mechanical state variability of the tissue (H1; author&#x27;s synthesis).</p>
+<p>The cascade targets a different quantity, one that would be particularly relevant to forms of work with long periods in the same position: not how long or in which posture someone sits or stands, but how uniformly the same mechanical states are used over extended periods.</p>
+<p>Even a posture regarded as favourable would be monotonous in this sense if it hardly varies for hours, and sitting time alone says nothing about how uniformly a person sits. This yields a testable prediction (author&#x27;s synthesis): the variety of states adopted should predict later complaints over and above posture angles and sitting time. At the level of observable movement, the basic idea is not new: in sports science and occupational health, it has been hypothesised that low movement variability during repetitive work repeatedly loads the same tissues and thereby promotes complaints. Whether low variability is a cause or a consequence of pain, however, is considered open, and, to the review authors&#x27; knowledge, only one field study had shown that assembly workers who worked more variably had a lower risk of musculoskeletal disorders (Srinivasan &amp; Mathiassen 2012). The cascade transfers this idea to the mechanical state space of the tissue.</p>
+<p>A possible mechanism for H1, which this article calls the mechanical memory premise, is that a tissue&#x27;s response to a stimulus depends not only on its current state but also on its loading history. The term is borrowed from Balestrini et al (2012), who use it for a cellculture finding: lung myofibroblasts cultured for a prolonged period on a stiff substrate retain a measurable trace of this that shapes their later response. This has not yet been tested directly in musculoskeletal connective tissue; moreover, this prior history concerned the stiffness of the environment, not the variety of loading. The premise and H1 therefore have different evidence levels: the premise itself is regarded as empirically supported, although the cited evidence comes from cell culture, whereas H1&#x27;s transfer to chronic musculoskeletal loading remains the author&#x27;s synthesis (Table 1). If the premise is confirmed for musculoskeletal tissue, repeated similar loading would increasingly narrow the range of states used.</p>
+<h3>H2 -Structural adaptation.</h3>
+<p>If this reduced mechanical state variability persists, it may promote structural specialisation of the tissue. That connective tissue adapts structurally to mechanical loading is well documented as a general principle (Kjær 2004). Structural specialisation here means a change in the spatial and mechanical organisation of the matrix. It might be measurable, for example, as &#x27;fewer different fibre orientations&#x27; rather than &#x27;more collagen&#x27;, without being restricted to this one parameter; this operationalisation is the author&#x27;s synthesis and not part of the cited review. Specialisation alone is not pathological; only the loss of alternative states is -this is the author&#x27;s synthesis, based on the fact that adaptation to loading is primarily a physiological process (Kjær 2004), and by analogy with skill acquisition, in which only the failure to regain degrees of freedom is problematic (Section 2).</p>
+<p>H1 and H2 deliberately remain separate statements that can be tested individually: monotonous loading narrows use (H1); a longer-lasting narrowing may promote structural adaptations (H2); and only such adaptations can reduce the available state space itself, as described by the territory hypothesis in Section 4. None of these transitions is inevitable. The first stage therefore remains observable in principle even without the subsequent onesprecisely what would make H1 an early marker, not merely in name.</p>
+<p>There is now evidence for the direction of H2 from the affected tissue itself. In an animal model, eight weeks of movement restriction alone, without injury, reduced the shear strain of the thoracolumbar fascia by 28%, and movement restriction combined with a fascial injury reduced it by 52% compared with control animals; measurements were made post mortem, i.e. without any contribution from the nervous system (Bishop et al 2016). In people with chronic low back pain, the perimuscular connective tissue is about 25% thicker and more echogenic after adjustment for body mass index (Langevin et al 2009), and fascial shear strain during passive trunk flexion is about 20% lower than in healthy individuals (Langevin et al 2011). The limitations are clear: the animal data come from growing pigs after a short observation period, the effect reached significance at only one of the three vertebral levels examined, and movement restriction is not the same as monotonous loading. The human data are cross-sectional and leave open whether the change is a cause or a consequence of pain.</p>
+<p>The basic direction of H2 -less movement, altered tissue mechanics -is thus biologically plausible and directly shown in an animal model; that monotonous loading in humans produces structural specialisation in the sense intended here remains the author&#x27;s synthesis.</p>
+<h3>4. Second derivation and the fork -H3, map hypothesis vs. territory hypothesis H3 -Sensorimotor controllability.</h3>
+<p>Under uncertainty, the nervous system may prefer mechanical states whose sensory consequences are sufficiently predictable; a persistent movement restriction could thus be maintained partly as an active control strategy, not merely as a fear response (Friston 2010 and Edwards et al 2012 on active inference; earlier and more fundamentally, Wolpert &amp; Flanagan 2001 on forward models in motor prediction; for the fear-avoidance perspective, see Vlaeyen &amp; Linton 2000). The transfer of this principle to musculoskeletal protective behaviour is the author&#x27;s synthesis and not part of the cited original works. Moreover, Edwards et al (2012) developed the principle for functional neurological disorders; applying it here is therefore also a transfer from a different clinical condition. Within this framework, fear and avoidance are a possible influencing factor, not the mechanism itself: H3 describes a preference for predictable states that need not be tied to consciously experienced fear (author&#x27;s synthesis).</p>
+<p>In chronic non-specific low back pain, movement variability is altered, but the direction of the change is inconsistent across studies, with very low certainty of evidence (Alsubaie et al 2023). Stable subgroups with narrowed or increased variability have not yet been identified; results differ by task and study (Dijk et al 2021). The cascade therefore does not predict a general narrowing but a narrowing in those movements that correspond to the individual history of monotonous loading (author&#x27;s synthesis, derived from H1). This narrowing can be explained in two ways that are not necessarily mutually exclusive and that can be separated by distinct predictions.</p>
+<p>According to the map hypothesis, the mechanical state space actually available remains intact; only the nervous system&#x27;s internal representation of this space has become narrowerthe nervous system follows a distorted, overly conservative internal map, not a genuinely restricted periphery (for the originally reported cortical reorganisation in chronic back pain, see Flor et al 1997; for the opposing position, see below).</p>
+<p>According to the territory hypothesis, the map is accurate; the available state space itself has become smaller, for example through peripheral mechanical adaptation to a narrow loading pattern -not a perceptual error but a real compression (for evidence from the thoracolumbar fascia, see Section 3).</p>
+<p>The two hypotheses differ in a testable prediction (prediction P1, Section 8). Under the map hypothesis, an intervention that primarily addresses representation or sensorimotor control while keeping mechanical loading as constant as possible could achieve almost complete normalisation without any change in the peripheral substrate. Under the territory hypothesis, by contrast, only an improvement up to a ceiling followed by a plateau would be expected, and this ceiling could only be shifted by an actual change in the peripheral substrate. The two positions are not necessarily mutually exclusive but, as shown in the next section, become coupled over time.</p>
+<p>Clinically, this distinction could be illustrated by two hypothetical patients whose chronic non-specific low back pain has resolved and who show almost identical standard findings -pain and range of motion within normal limits, yet narrowed movement variability -but respond differently to the same intervention. According to the distinction proposed here, it is conceivable that in one of them mainly the map has become too narrow, whereas in the other it is actually the territory.</p>
+<p>Between the two lies a third possibility, which does not constitute a further hypothesis but must be tested as an alternative explanation: mechanical capacity is preserved, but its use is limited by altered peripheral feedback or local protective muscle guarding. Muscle guarding is a centrally generated motor pattern and, in the framework proposed here, belongs to the map (H3); altered peripheral afferent input, for example due to sensitisation, by contrast, is neither map nor territory. Section 8 describes how the two can be separated methodologically.</p>
+<p>A recent peer-reviewed study questions the replicability of the type of finding underlying the map hypothesis: using multivariate functional magnetic resonance imaging (fMRI) analysis in 45 patients with chronic low back pain and 41 healthy controls, it found no reorganisation of the somatotopic back map in the primary somatosensory cortex (Dörig et al 2026). The representation patterns were related neither to pain duration and pain intensity nor to the perception of one&#x27;s own back assessed by questionnaire, although the patients reported an altered perception of their back on this questionnaire. The map hypothesis is therefore not to be understood here as a shift in somatotopic maps, but at the level of body representation and prediction, which is also the level at which H3 argues: a distorted representation can exist while primary mapping remains intact (author&#x27;s synthesis).</p>
+<p>Evidence of such a distorted representation can be found at the level of perception. In chronic low back pain, tactile acuity is reduced in the painful area (Catley et al 2014), and in non-specific low back pain, lumbopelvic positions are reproduced less accurately in sitting (Korakakis et al 2021). In a small study of chronic back pain, all six patients examinedselected, among other criteria, for being unable to tilt their pelvis voluntarily while standingbut none of the ten controls showed a disrupted body image of the back; in five of these patients, tactile acuity was reduced precisely in this area (Moseley 2008). The evidential value is limited. The differences in tactile acuity are clear, but all studies on this have a high risk of bias. The differences in position sense lie within the range of measurement error, with low to very low certainty of evidence. The body image study includes only six selected patients.</p>
+<p>The prediction of how a movement will feel lies at the same level. In a small fMRI study, people with chronic low back pain reported more expected pain and more fear than healthy controls for back-straining exercises that they would subsequently have to perform themselves; when observing these exercises, networks associated with salience, social cognition and mentalising, including the anterior insula, responded more strongly in them (Ellingsen et al 2018). The greater the fear of movement, the stronger the activity of the anterior insula and the amygdala, among other regions, when viewing everyday movements with a flexed back; this was analysed across patients and healthy individuals together (Meier et al 2016). These, too, are correlational findings. The map can thus be conceived functionally rather than anatomically: as the set of movements whose consequences the nervous system judges to be predictable and safe. That such a prediction narrows the movement repertoire actually used is the author&#x27;s synthesis and has not yet been shown; it could also be tested without imaging, using movement-related expectation and fear ratings. This explanation is non-circular only if expectation is assessed independently of movement behaviour and if it is explained why the expectation is not updated: avoided movements provide no opportunity to disconfirm an unfavourable expectation (see Vlaeyen &amp; Linton 2000).</p>
+<h3>5. Coupling -H4</h3>
+<p>H4 -Coupling of mechanical and sensorimotor variability. As soon as loading history, mechanical organisation of the tissue, available mechanical state space, sensory consequences, sensorimotor adaptation and renewed load distribution are viewed as a continuous feedback loop rather than a linear chain, the fork becomes a cycle: structural and sensorimotor specialisation can reinforce each other. Map and territory explanations are then not alternatives but become coupled over time -a narrowing that is initially only perceived (map) can, if followed long enough, create its own real territory. Which side is affected first is likely to depend on the starting point. That adaptations can precede or follow pain has been described for movement by Hodges and Smeets (2015); for the connective tissue of the back, Langevin et al (2009) consider both directions. Transferred to map and territory (author&#x27;s synthesis): under experimental pain, postural control of the trunk changes within a single session (Moseley &amp; Hodges 2006); after an injury, the map would therefore be affected first, and the territory would follow only with persistently altered loading. With monotonous loading without injury, it could be the other way round: narrowed use (H1) first alters the tissue (H2), and only its altered feedback creates the uncertainty under which the nervous system prefers predictable states (H3). That the nervous system does not spontaneously correct such gradual tissue consequences fits one of the reasons Hodges and Smeets (2015) give for the persistence of unfavourable adaptations: the consequences of tissue loading develop too slowly to be anticipated. If this pathway applies, passively measured tissue parameters should already be altered in symptom-free people with a long history of monotonous loading, while markers of the map -tactile acuity, position sense, movementrelated expectations -are still normal. There is no empirically demonstrated causal pathway for this coupling; it is considered the author&#x27;s synthesis.</p>
+<h3>6. Consequences of the coupling -H5 and H6</h3>
+<p>H5 -Separation of time scales. Short-term sensorimotor effects and long-term structural effects are different phenomena: a rapid improvement in movement does not demonstrate structural reorganisation, but it can be a prerequisite for it if the altered movement repeatedly and over a longer period produces altered mechanical loading of the tissue. The hypothesis itself introduces no new empirical element but draws this consequence from the different time scales of the two systems described in Section 2. Short-term changes also occur in the tissue itself, however: after one minute of moving cupping on the calf, the stiffness of the deep fascia and of the superficial portion of the medial gastrocnemius, measured by shear wave elastography, decreased in 16 healthy adults without any change in muscle activity during passive ankle dorsiflexion (Maemichi et al 2026). Such changes concern the territory but are not structural adaptation in the sense of H2; whether they persist was not examined.</p>
+<p>H6 -Controlled variability as a counter-stimulus. Formulated as deliberately speculative: controlled mechanical modulation that varies in time and space could influence the cycle described above by providing the system with new, safely reachable states, without itself having an immediate structural effect. For the underlying mechanism of action, three candidate mechanisms from different scientific traditions can be named. They are not mutually exclusive, each is deliberately speculative, and they can be distinguished by their predictions and could be tested against each other in future. Their predictions follow from the individual mechanism, not from H6 itself:</p>
+<h3>A -Mechanical tension redistribution (tensegrity hypothesis).</h3>
+<p>Named after the theoretical tradition shaped by Levin and Myers: a molecular basis is provided by Ingber&#x27;s work on cellular mechanotransduction (Ingber 2003), and its transfer to connective tissue as biotensegrity is described in a monograph by Scarr (2018); empirically, however, the concept has hardly been tested for connective tissue to date -Bordoni and Myers (2020), themselves proponents of these models, also classify it as a theoretical perspective that requires further investigation. A continuous tension network shifts its equilibrium immediately when tension changes, without requiring a neural signal. Prediction: after a unilateral intervention, the untreated contralateral side should deteriorate because tension shifts to it. A mere advantage of bilateral treatment, by contrast, would not be specific, as it could also result from the higher total dose or from central effects.</p>
+<h3>B -Sensorimotor prediction error.</h3>
+<p>In line with the map hypothesis from Section 4, it is derived here from the principle of active inference (Friston 2010; Edwards et al 2012) that the effect of an intervention would depend more on the prediction error than on the strength of the stimulus, i.e. on the difference between the expected and the actually experienced sensory consequence; this derivation is not made in either of the two works. Novelty is only an indirect measure of this, because a novel stimulus also changes attention, salience and expectation. Prediction: improved proprioceptive precision independent of reported pain, the more pronounced the larger the measured prediction error.</p>
+<h3>C -Stochastic resonance.</h3>
+<p>In systems with a perception threshold, appropriately dosed noise can improve the detection of weak, subthreshold stimuli; for the sense of touch, this was shown at the fingertip of healthy young adults: with increasing noise, detection rose to a peak and then fell again (Collins et al 1996). The principle is used therapeutically, for example, in stochastic whole-body vibration (Rogan &amp; Taeymans 2023). Prediction: an optimal dose window (inverted U) rather than a simple dose-response relationship -the only point in this framework at which an inverted U is explicitly postulated. ). The first is the spontaneous performance of a task; it shows which states are actually used, both kinematically and directly in the tissue (H1). The second is performance when instructed to carry out the task as variably as possible; it shows the repertoire available under voluntary control (map). The third consists of tissue parameters such as gliding and stiffness, measured passively or during externally guided movement; they show the peripherally available state space (territory). For the thoracolumbar fascia, a method already exists: ultrasound-based measurement of its shear strain during passive, machine-guided trunk flexion (Langevin et al 2011). Under the map hypothesis, the first two levels would be narrowed and the third unremarkable; under the territory hypothesis, all three. Practice, by contrast, makes movements more uniform without reducing the available repertoire; uniformity due only to practice could be abandoned on request.</p>
+<h3>7. Overview: hypotheses and evidence levels</h3>
+<p>Confounders. Passive measurements reflect the tissue only if muscle guarding is ruled out; they should therefore be carried out under electromyographic control. How strongly muscle guarding can shape an apparently structural restriction is shown by a small case series on frozen shoulder: in all five patients scheduled for surgery because of clinically suspected capsular contracture, passive abduction increased by 53° to 111° under general anaesthesia (Hollmann et al 2018). Altered peripheral afferent input, for example due to sensitisation, should be assessed as a further confounder, for example with quantitative sensory testing.</p>
+<p>Weighting of the predictions. P1 tests the core of the cascade, the distinction between map and territory. P2 to P4, by contrast, test the deliberately speculative candidate mechanisms of H6 and are correspondingly exploratory: a negative result there would argue against the respective mechanism, not against H1 to H5. P1 (map vs. territory): After an intervention that primarily addresses representation or sensorimotor control while keeping mechanical loading as constant as possible over the intervention period (e.g. graded motor imagery, mirror therapy or sensory discrimination training), the clinical findings (pain, range of motion, movement variability) should normalise almost completely under the map hypothesis, while an independently measured peripheral tissue parameter (e.g. fascial shear strain on ultrasound, shear wave elastography or quantitative imaging of fibre orientation) would remain unchanged from baseline; under the territory hypothesis, by contrast, clinical improvement would be coupled to an accompanying change in this peripheral parameter and, without it, would remain limited to a plateau. A suitable design would include baseline measurements of both sides, a separate control group and blinded assessment; the contralateral side alone is not a reliable reference because it may be affected by altered loading. The peripheral endpoint should be specified in advance and confirmed by several independent parameters, and what counts as &#x27;almost complete normalisation&#x27; should be defined in advance using clinically relevant thresholds. P2 (tensegrity): With randomised allocation of a dose-matched manual or load-based intervention -same total duration and stimulus intensity -to either one side of the body or both sides, the untreated contralateral side should measurably deteriorate after unilateral treatment under the tensegrity hypothesis (e.g. in range of motion or movement variability). This deterioration is the decisive endpoint: central mechanisms would, if anything, lead one to expect a concomitant improvement on the contralateral side, and a purely local effect no change. If the deterioration did not occur, this would argue against a tension-based remote effect. P3 (prediction error/active inference): Two intervention variants with the same mechanical stimulus intensity but different predictability (e.g. predictable vs. spatially variable stimulus application) should differ in the improvement of proprioceptive precision (e.g. joint position sense or threshold for detection of movement), even if reported pain decreases comparably in both groups. The prediction error is captured not by the degree of novelty but by the difference between expected and experienced movement sensation, obtained by self-report before and after each application; attention and expectation should be recorded as covariates. The hypothesis would be supported if the improvement increases with the size of this difference and not merely with the novelty of the stimulus sequence.</p>
+<p>P4 (stochastic resonance): With at least three noise intensities of a randomly varying additional mechanical stimulus (e.g. vibration with a stochastic rather than periodic time course), the detection of a defined weak test signal, such as the threshold for perception of movement, should follow an inverted U as a function of noise intensity, with an optimum at medium intensity; a monotonically increasing or decreasing curve would argue against this mechanism. An intervention that varies in time and space is not in itself noise in the sense of stochastic resonance.</p>
+<h3>9. Falsifiability</h3>
+<p>The cascade claims testability in the negative sense as well: it names findings that would refute individual building blocks, rather than only those that support them. H1 would be refuted if the state variability measured directly in the tissue during active, self-performed movement (first measurement level, Section 8) remained consistently unchanged in people with narrowed movement variability and normalised pain and range of motion -that is, if the proposed early marker were not present at tissue level at all -or if, in prospective data, it changed only after pain or movement restriction had occurred. The load-specific narrowing derived from H1 would be contradicted if movement variability in tasks corresponding to the individual history of monotonous loading were not more narrowed than in other tasks. If this narrowing could be fully reversed on request, it would also be better explained by practice and habit than by a reduced state space. The variability measure should be specified in advance, because results differ by task and uniform measures are still lacking (Dijk et al 2021). The map-territory distinction (Section 4) would be refuted if prediction P1 could not be confirmed: if clinical improvement after a primarily representational or sensorimotor intervention with constant mechanical loading were consistently the same regardless of the peripheral findings, there would be no evidence of two distinguishable states; if, conversely, improvement could never be achieved without an accompanying peripheral change, the map hypothesis would be refuted. Likewise, the map hypothesis would lose its basis if, across the three measurement levels, no individuals were ever found whose passively measured state space is preserved while use and repertoire are narrowed; if no individuals with a narrowed passive state space were ever found, the same would apply to the territory hypothesis. H6 would be refuted if controlled mechanical variability showed no systematic relationship whatsoever with proprioceptive precision or movement variability across several dose levelsneither as an inverted U nor as a monotonic relationship. For all of these criteria, a non-significant difference is not yet counter-evidence. A building block is refuted only if a prespecified smallest relevant effect can be excluded with sufficient precision.</p>
+<h3>10. Limitations</h3>
+<p>This article is a theoretical synthesis by a single author, not an empirical test.</p>
+<p>The evidence for the individual building blocks comes from different tissues, species and patient populations and has not yet been tested in the context proposed here; the transfer to musculoskeletal protective behaviour in particular is explicitly the author&#x27;s synthesis at several points and not part of the cited original works. The proposed measurement levels (Section 8) have not been validated; whether passively measured tissue parameters adequately reflect the available state space is itself a question to be tested. The cascade deliberately refrains from discussing any specific clinical technique in order to keep the theoretical statements testable independently of any application; general clinical implications are summarised in Section 12. The tensegrity hypothesis (Section 6) goes back to a named theoretical tradition (Levin, Myers), for which citable sources on cellular mechanotransduction (Ingber 2003) and on the biotensegrity of connective tissue (Scarr 2018) are now available; its specific transfer to the prediction proposed here concerning the untreated contralateral side nevertheless remains the author&#x27;s synthesis, and the concept itself has hardly been tested empirically for connective tissue to date (Bordoni &amp; Myers 2020). It is therefore treated with caution.</p>
+<h3>11. Conclusion</h3>
+<p>The proposed cascade does not claim to be a proven model but a framework that is transparently graded by level of evidence and falsifiable at several points (Section 9). Its central contribution lies in the explicit prediction that discriminates between the map and territory hypotheses (prediction P1) -a distinction that, to the author&#x27;s knowledge, has not previously been formalised in this form in the musculoskeletal literature. Testing it requires objective measurement of the peripheral tissue state. Tissue changes before the onset of symptoms have hardly been studied in humans: the human tissue measurements cited here come from cross-sectional studies comparing people with existing pain with healthy individuals; the author is not aware of any prospective data. Such testing is demanding because validated measures are lacking and only some of those exposed later develop complaints; large groups would therefore have to be followed over long periods. A crosssectional study assessing the three measurement levels from Section 8 together is a suitable first step; the decisive step would be a prospective study showing whether the narrowing actually precedes pain.</p>
+<h3>12. Clinical Relevance</h3>
+<p>• Normal pain and range-of-motion findings do not rule out narrowed movement variability. Whether such narrowing affects the further course is unknown.</p>
+<p>• Asking a patient to perform a task as variably as possible is a low-effort addition to the assessment. If the patient can do so, this suggests, within the framework proposed here, habit or practice rather than narrowed motor control or altered tissue; this inference has not been validated.</p>
+<p>• Muscle guarding can mimic a structural restriction. Passive findings should therefore be interpreted as tissue findings only when the muscles are relaxed.</p>
+<p>• A rapid improvement within a session may reflect altered perception or motor control or short-term mechanical tissue changes; it does not demonstrate structural adaptation.</p>
+<p>According to current understanding, such adaptation requires repeatedly altered loading over longer periods, which explanations given to patients should take into account.</p>
+<p>Funding: This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.</p>
+<p>Könntgen N 2026 Loss of mechanical and sensorimotor state variability as a possible early marker of chronic movement restriction: a testable hypothesis cascade.</p>
+<h3>Data availability:</h3>
+<p>No data was used for the research described in the article.</p>
+<p>Declaration of competing interest: The author runs a private physiotherapy practice and has developed a manual treatment technique that he uses there and that is related to the principle of controlled mechanical variability described in H6. The technique is neither named nor investigated in this article. There are no other competing interests.</p>
+<h3>Declaration of generative AI and AI-assisted technologies in the manuscript preparation process</h3>
+<p>During the preparation of this work, the author used Claude (Anthropic) to check cited statements against their sources, to search for supporting and contradicting literature, to suggest structure and wording, to draft individual passages, to translate the manuscript from German into English and to draw Fig. 1. ChatGPT (OpenAI) and LeapSpace were used to critically review a draft. The hypotheses and conclusions are the author&#x27;s own. After using these tools, the author reviewed and edited the content as needed and takes full responsibility for the content of the published article.</p>
+<p>CRediT authorship contribution statement: Niels Könntgen: Conceptualization, Methodology, Investigation, Visualization, Writing -original draft, Writing -review &amp; editing.</p>
+<h3>References</h3>
+<p>Alsubaie AM, Mazaheri M, Martinez-Valdes E, Falla D 2023 Is movement variability altered in people with chronic non-specific low back pain? A systematic review. PLOS ONE 18: e0287029. https://doi.org/10.1371/journal.pone.0287029</p>
+<p>Balestrini JL, Chaudhry S, Sarrazy V, Koehler A, Hinz B 2012 The mechanical memory of lung myofibroblasts. Integrative Biology 4: 410-421. https://doi.org/10.1039/c2ib00149g</p>
+<p>Bernstein N 1967 The Co-ordination and Regulation of Movements. Pergamon Press, Oxford Bishop JH, Fox JR, Maple R, Loretan C, Badger GJ, Henry SM, Vizzard MA, Langevin HM 2016 Ultrasound evaluation of the combined effects of thoracolumbar fascia injury and movement restriction in a porcine model. PLOS ONE 11: e0147393. https://doi.org/10.1371/journal.pone.0147393</p>
+<p>Bordoni B, Myers T 2020 A review of the theoretical fascial models: biotensegrity, fascintegrity, and myofascial chains. Cureus 12: e7092. https://doi.org/10.7759/cureus.7092</p>
+<p>Catley MJ, O&#x27;Connell NE, Berryman C, Ayhan FF, Moseley GL 2014 Is tactile acuity altered in people with chronic pain? A systematic review and meta-analysis. The Journal of Pain 15: 985-1000. https://doi.org/10.1016/j.jpain.2014.06.009</p>
+<p>Collins JJ, Imhoff TT, Grigg P 1996 Noise-enhanced tactile sensation. Nature 383: 770. https://doi.org/10.1038/383770a0</p>
+<p>Dijk L, Leving MT, Reneman MF, Lamoth CJC 2021 Can we identify subgroups of patients with chronic low back pain based on motor variability? A systematic scoping review. Biomechanics 1: 358-370. https://doi.org/10.3390/biomechanics1030030</p>
+<p>Dörig M, Cole DM, Guekos A, Stämpfli P, Schütz P, Schibli L, Schweinhardt P, Meier ML 2026 Stable mechanoreceptive somatotopy in chronic low back pain: is cortical map reorganization a myth? Journal of Neuroscience 46: e2069252026. https://doi.org/10.1523/JNEUROSCI.2069-25.2026</p>
+<p>Edwards MJ, Adams RA, Brown H, Parées I, Friston KJ 2012 A Bayesian account of &#x27;hysteria&#x27;. Brain 135: 3495-3512. https://doi.org/10.1093/brain/aws129</p>
+<p>Ellingsen D-M, Napadow V, Protsenko E, Mawla I, Kowalski MH, Swensen D, O&#x27;Dwyer- Swensen D, Edwards RR, Kettner N, Loggia ML 2018 Brain mechanisms of anticipated painful movements and their modulation by manual therapy in chronic low back pain. The Journal of Pain 19: 1352-1365. https://doi.org/10.1016/j.jpain.2018.05.012</p>
+<p>Flor H, Braun C, Elbert T, Birbaumer N 1997 Extensive reorganization of primary somatosensory cortex in chronic back pain patients. Neuroscience Letters 224: 5-8. https://doi.org/10.1016/S0304-3940(97)13441-3</p>
+<p>Friston K 2010 The free-energy principle: a unified brain theory? Nature Reviews Neuroscience 11: 127-138. https://doi.org/10.1038/nrn2787</p>
+<p>Hodges PW, Smeets RJ 2015 Interaction between pain, movement, and physical activity: short-term benefits, long-term consequences, and targets for treatment. The Clinical Journal of Pain 31: 97-107. https://doi.org/10.1097/AJP.0000000000000098</p>
+<p>Hollmann L, Halaki M, Kamper SJ, Haber M, Ginn KA 2018 Does muscle guarding play a role in range of motion loss in patients with frozen shoulder? Musculoskeletal Science and Practice 37: 64-68. https://doi.org/10.1016/j.msksp.2018.07.001</p>
+<p>Ingber DE 2003 Tensegrity I. Cell structure and hierarchical systems biology. Journal of Cell Science 116: 1157-1173. https://doi.org/10.1242/jcs.00359</p>
+<p>Jahn A, Andersen JH, Christiansen DH, Seidler A, Dalbøge A 2023 Occupational mechanical exposures as risk factor for chronic low-back pain: a systematic review and meta- analysis. Scandinavian Journal of Work, Environment &amp; Health 49: 453-465. https://doi.org/10.5271/sjweh.4114</p>
+<p>Kjær M 2004 Role of extracellular matrix in adaptation of tendon and skeletal muscle to mechanical loading. Physiological Reviews 84: 649-698. https://doi.org/10.1152/physrev.00031.2003</p>
+<p>Korakakis V, O&#x27;Sullivan K, Kotsifaki A, Sotiralis Y, Giakas G 2021 Lumbo-pelvic proprioception in sitting is impaired in subgroups of low back pain-but the clinical utility of the differences is unclear. A systematic review and meta-analysis. PLOS ONE 16: e0250673. https://doi.org/10.1371/journal.pone.0250673</p>
+<p>Langevin HM, Stevens-Tuttle D, Fox JR, Badger GJ, Bouffard NA, Krag MH, Wu J, Henry SM 2009 Ultrasound evidence of altered lumbar connective tissue structure in human subjects with chronic low back pain. BMC Musculoskeletal Disorders 10: 151. https://doi.org/10.1186/1471-2474-10-151</p>
+<p>Langevin HM, Fox JR, Koptiuch C, Badger GJ, Greenan-Naumann AC, Bouffard NA, Konofagou EE, Lee W-N, Triano JJ, Henry SM 2011 Reduced thoracolumbar fascia shear strain in human chronic low back pain. BMC Musculoskeletal Disorders 12: 203. https://doi.org/10.1186/1471-2474-12-203</p>
+<p>Latash ML 2012 The bliss (not the problem) of motor abundance (not redundancy). Experimental Brain Research 217: 1-5. https://doi.org/10.1007/s00221-012-3000-4</p>
+<p>Maemichi T, Zou J, Yamaguchi R, Okunuki T, Kumai T 2026 Effects of lower leg cupping on ankle dorsiflexion range of motion and muscle-fascial stiffness. Journal of Sports Science and Medicine 25: 850-857. https://doi.org/10.52082/jssm.2026.850</p>
+<p>Meier ML, Stämpfli P, Vrana A, Humphreys BK, Seifritz E, Hotz-Boendermaker S 2016 Neural correlates of fear of movement in patients with chronic low back pain vs. pain- free individuals. Frontiers in Human Neuroscience 10: 386. https://doi.org/10.3389/fnhum.2016.00386</p>
+<p>Moseley GL 2008 I can&#x27;t find it! Distorted body image and tactile dysfunction in patients with chronic back pain. Pain 140: 239-243. https://doi.org/10.1016/j.pain.2008.08.001</p>
+<p>Moseley GL, Hodges PW 2006 Reduced variability of postural strategy prevents normalization of motor changes induced by back pain: a risk factor for chronic trouble? Behavioral Neuroscience 120: 474-476. https://doi.org/10.1037/0735-7044.120.2.474</p>
+<p>Panjabi MM 1992 The stabilizing system of the spine. Part II. Neutral zone and instability hypothesis. Journal of Spinal Disorders 5: 390-396. https://doi.org/10.1097/00002517-199212000-00002</p>
+<p>Rogan S, Taeymans J 2023 Effects of stochastic resonance whole-body vibration on sensorimotor function in elderly individuals-a systematic review. Frontiers in Sports and Active Living 5: 1083617. https://doi.org/10.3389/fspor.2023.1083617</p>
+<p>Scarr G 2018 Biotensegrity: The Structural Basis of Life, 2nd edn. Handspring Publishing, Pencaitland</p>
+<p>Scholz JP, Schöner G 1999 The uncontrolled manifold concept: identifying control variables for a functional task. Experimental Brain Research 126: 289-306. https://doi.org/10.1007/s002210050738</p>
+<p>Srinivasan D, Mathiassen SE 2012 Motor variability in occupational health and performance. Clinical Biomechanics 27: 979-993. https://doi.org/10.1016/j.clinbiomech.2012.08.007</p>
+<p>Stergiou N, Decker LM 2011 Human movement variability, nonlinear dynamics, and pathology: is there a connection? Human Movement Science 30: 869-888. https://doi.org/10.1016/j.humov.2011.06.002</p>
+<p>Swain CTV, Pan F, Owen PJ, Schmidt H, Belavy DL 2020 No consensus on causality of spine postures or physical exposure and low back pain: a systematic review of systematic reviews. Journal of Biomechanics 102: 109312. https://doi.org/10.1016/j.jbiomech.2019.08.006</p>
+<p>Vereijken B, van Emmerik REA, Whiting HTA, Newell KM 1992 Free(z)ing degrees of freedom in skill acquisition. Journal of Motor Behavior 24: 133-142. https://doi.org/10.1080/00222895.1992.9941608</p>
+<p>Vlaeyen JWS, Linton SJ 2000 Fear-avoidance and its consequences in chronic musculoskeletal pain: a state of the art. Pain 85: 317-332. https://doi.org/10.1016/S0304-3959(99)00242-0</p>
+<p>Wolpert DM, Flanagan JR 2001 Motor prediction. Current Biology 11: R729-R732. https://doi.org/10.1016/S0960-9822(01)00432-8</p>
+<p>Fig 1. Proposed hypothesis cascade and coupling of map and territory processes. Monotonous loading first reduces the variety of mechanical states used (H1). This narrowing may be anchored in the tissue (territory, H2) or in its sensorimotor representation (map, H3); both levels can reinforce each other (H4) and thus lead to reduced movement variability, which favours renewed monotonous loading. H6 (Section 6) asks whether controlled variability could counteract this. The diagram was drawn with the assistance of generative AI (Claude, Anthropic; see the declaration on the use of generative AI).</p>
+<p>Table 1. Overview of hypotheses H1-H6 and their evidence levels.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>

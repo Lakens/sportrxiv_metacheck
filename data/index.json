@@ -555,6 +555,37 @@
    }
   },
   {
+   "id": "1165_v1",
+   "base_id": "1165",
+   "version": 1,
+   "title": "Loss of mechanical and sensorimotor state variability as a possible early marker of chronic movement restriction: a testable hypothesis cascade.",
+   "authors": [
+    "Niels Könntgen"
+   ],
+   "published": "2026-11-19",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1165",
+   "checked": "2026-12-06T20:14:07+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1166_v1",
    "base_id": "1166",
    "version": 1,
