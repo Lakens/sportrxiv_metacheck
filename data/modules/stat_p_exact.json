@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_exact",
  "looked_at": [
+  "1202_v1",
   "1204_v1",
   "1206_v1"
  ],
@@ -23,6 +24,22 @@
     {
      "sentence": "Regarding changes between eras, the effect of total rebound percentage tended to be stronger in the SLB era (OR for the interaction = 1.55, p = .062), while no other interaction approached significance (p ≥ .069).",
      "mark": "p ≥ .069",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1202_v1",
+   "title": "Pre-use acceptability of a virtual coach embedded in a mixed-reality system for home-based fall prevention in older adults",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1202",
+   "published": "2026-12-04",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 8 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "- -------------------------------------------Insert Table 3 here- --------------------------------------------Exploratory moderation analyses examining interactions between UTAUT2 constructs and age, gender, and previous MR experience did not identify any statistically significant interaction effects (p>0.05).",
+     "mark": "p>0.05",
      "note": "imprecise"
     }
    ]

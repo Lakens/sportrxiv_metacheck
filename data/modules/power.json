@@ -2,8 +2,25 @@
  "format": 2,
  "module": "power",
  "looked_at": [
+  "1202_v1",
   "1204_v1",
   "1206_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "1202_v1",
+   "title": "Pre-use acceptability of a virtual coach embedded in a mixed-reality system for home-based fall prevention in older adults",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1202",
+   "published": "2026-12-04",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Calculation of the required sample size was made using G*Power for a linear multiple regression testing R² deviating from zero, using an effect size of 0.15, an alpha level of 0.05, a power of 90% and 10 predictors, the target sample size was estimated at 147.",
+     "note": "Not found: the effect size metric."
+    }
+   ]
+  }
+ ]
 }
