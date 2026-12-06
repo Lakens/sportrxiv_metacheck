@@ -2,7 +2,30 @@
  "format": 2,
  "module": "stat_p_exact",
  "looked_at": [
+  "1204_v1",
   "1206_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "1204_v1",
+   "title": "Game-related statistics discriminating winning and successful teams in British professional basketball: A comparison of the British Basketball League and Super League Basketball eras",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1204",
+   "published": "2026-12-04",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 8 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "The GEE model confirmed that all variables apart from three-point attempt rate were associated with winning (p ≤ .002).",
+     "mark": "p ≤ .002",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Regarding changes between eras, the effect of total rebound percentage tended to be stronger in the SLB era (OR for the interaction = 1.55, p = .062), while no other interaction approached significance (p ≥ .069).",
+     "mark": "p ≥ .069",
+     "note": "imprecise"
+    }
+   ]
+  }
+ ]
 }

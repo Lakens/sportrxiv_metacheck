@@ -1,7 +1,7 @@
 {
- "newest": "2026-12-06T17:19:19Z",
- "backfill_day": "2026-12-04",
- "backfill_sent": 0,
+ "newest": "2026-12-06T17:29:59Z",
+ "backfill_day": "2026-12-01",
+ "backfill_sent": 1,
  "queue": [],
  "tries": {},
  "skipped": {},
