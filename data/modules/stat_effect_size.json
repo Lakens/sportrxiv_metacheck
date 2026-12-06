@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_effect_size",
  "looked_at": [
+  "1181_v1",
   "1182_v1",
   "1184_v1",
   "1185_v1",
@@ -13,5 +14,22 @@
   "1204_v1",
   "1206_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "1181_v1",
+   "title": "Fat-Free Mass–Normalized Protein Intake, Ergogenic Supplements, and Muscle Quality Index in Adults: Analysis of NHANES 2011–2014 Data",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1181",
+   "published": "2026-11-20",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 t-test and/or F-test where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Interaction testing reached borderline significance for categorical protein (F(6,27) = 2.27; p = 0.066) but was non-significant in spline modeling (p = 0.27).",
+     "mark": "F(6,27) = 2.27",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  }
+ ]
 }
