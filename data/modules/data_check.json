@@ -2,6 +2,7 @@
  "format": 2,
  "module": "data_check",
  "looked_at": [
+  "1158_v1",
   "1163_v1",
   "1164_v1",
   "1165_v1",
@@ -24838,6 +24839,59 @@
      "column": null,
      "label": "CMJ_dom_t1_IK",
      "detail": "43 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "1158_v1",
+   "title": "The real effect of Federer's sneak attack return",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1158",
+   "published": "2026-11-05",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 51 files: 44 data, 2 code, 2 documentation, 2 materials, 1 output.\n-  We found 44 tabular data files and extracted 308 columns from 44 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 308 columns; 7 columns have at least one potential issue (5 columns with inconsistent category casing; 1 column with numeric values stored as text; 1 column whose name contains file-illegal characters or is excessively long).",
+   "findings": [
+    {
+     "file": "federer_return_points.csv",
+     "column": "notes",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Successful Federer challenge/Successful Federer Challenge; Failed Federer challenge/Failed Federer Challenge; New balls/new balls; New Racquet for Federer/New racquet for Federer; Come on!/COME ON!; Net cord winner/Net Cord winner"
+    },
+    {
+     "file": "charting-m-matches.csv",
+     "column": "Court",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1573 Arena/1573 arena; Show Court 1/Show court 1"
+    },
+    {
+     "file": "charting-m-matches.csv",
+     "column": "Final TB?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "charting-m-points-2010s.csv",
+     "column": "1st",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 6w/6W"
+    },
+    {
+     "file": "charting-m-points-2010s.csv",
+     "column": "Notes",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Unforced error?/Unforced Error?; De Minaur correct challenge/de Minaur correct challenge; Underarm serve/underarm serve; RECHECK/Recheck; Let on 6./let on 6.; FV CH 1st sv unsucc/FV CH 1st Sv unsucc; AM CH 1st sv unsucc/AM CH 1st Sv unsucc; FV CH 1st sv succ/FV CH…"
+    },
+    {
+     "file": "charting-m-points-2020s.csv",
+     "column": "1st",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 4d/4D; 4w/4W"
+    },
+    {
+     "file": "charting-m-points-2020s.csv",
+     "column": "Notes",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 4361 values cannot be parsed: \"At the change of ends Faria received a medical time out and had treatment on his left shoulder area.\", \"At the end of the point play was interrupted for a minute as Faria requested the sceens around the court have their brightness turned down…"
     }
    ]
   }

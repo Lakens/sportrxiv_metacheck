@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1158_v1",
   "1163_v1",
   "1164_v1",
   "1165_v1",
@@ -146,6 +147,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1158_v1",
+   "title": "The real effect of Federer's sneak attack return",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1158",
+   "published": "2026-11-05",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

@@ -2,6 +2,7 @@
  "format": 2,
  "module": "reproducibility_check",
  "looked_at": [
+  "1158_v1",
   "1163_v1",
   "1164_v1",
   "1165_v1",
@@ -248,6 +249,23 @@
     }
    ],
    "scripts": 8
+  },
+  {
+   "id": "1158_v1",
+   "title": "The real effect of Federer's sneak attack return",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1158",
+   "published": "2026-11-05",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "sabr_analysis.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'NA' does not exist in current working directory: '/sandbox'.",
+     "missing_files": null
+    }
+   ],
+   "scripts": 2
   }
  ]
 }
