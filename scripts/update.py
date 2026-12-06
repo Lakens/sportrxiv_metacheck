@@ -8,11 +8,10 @@
 #   python scripts/update.py --redo jc6rp_v1 qgef5_v2   (check these again; their
 #                     files are overwritten)
 #
-# Order: preprints published since the last run, newest first. Older
-# preprints are not checked (BACKFILL_LIMIT is 0; with a higher number, older
-# ones are checked one day at a time going back when no new one is waiting,
-# until that many have been sent to the server). A preprint is checked in the
-# version that is its newest when it is checked; the reports on its older
+# Order: preprints published since the last run, newest first. When no new one
+# is waiting, older preprints are checked one day at a time going back, until
+# BACKFILL_LIMIT (100) have been sent to the server. A preprint is checked in
+# the version that is its newest when it is checked; the reports on its older
 # versions stay.
 #
 # Each preprint, named by its SportRxiv number with its version (e.g. 1198_v1):
@@ -100,8 +99,8 @@ FILE_TYPES = {"pdf": "application/pdf",
 MAX_BYTES = 50 * 1024 ** 2      # the server refuses larger files (api.R MAX_UPLOAD_BYTES)
 JOB_WAIT_MINUTES = 85           # the server stops a job after 70 minutes (60, and 10 for its report)
 MAX_TRIES = 2                   # a preprint whose job fails is tried this often
-BACKFILL_LIMIT = 0              # older preprints sent to the server, at most (none:
-                                # only new preprints are checked; Daniel, 6 December 2026)
+BACKFILL_LIMIT = 100            # older preprints sent to the server, at most (Daniel,
+                                # 6 December 2026; it was 0 at first: only new ones)
 # A result is current when metacheck CURRENT_FROM or newer made it, after
 # CURRENT_SINCE: the moment that version was installed on the SURF server
 # (the server keeps repo_check's `ownership` and `table_not_checked` since
@@ -269,11 +268,17 @@ def get(url, raw=False, tries=4):
             time.sleep(10)
 
 
-def oai_records(since_day):
+def oai_records(since_day, until_day=None):
     # (preprint number, datestamp, deleted) of every record of the OAI list
-    # from the given day on, following its pages (resumptionToken)
+    # from the given day on (to the end of until_day, when given), following
+    # its pages (resumptionToken). The end is given with a time: EcoEvoRxiv
+    # reads a bare day as its first moment, so from=until=day gave nothing
+    # (6 December 2026); both lists take times (their granularity).
     out = []
     url = f"{OAI}?verb=ListRecords&metadataPrefix=oai_dc&from={since_day}"
+    if until_day:
+        url = (f"{OAI}?verb=ListRecords&metadataPrefix=oai_dc"
+               f"&from={since_day}T00:00:00Z&until={until_day}T23:59:59Z")
     while url:
         xml = get(url, raw=True).decode("utf-8", "replace")
         if 'code="noRecordsMatch"' in xml:
@@ -577,8 +582,36 @@ def list_new(state, index):
 
 
 def list_older_day(state, index):
-    # older preprints are not listed on this site (BACKFILL_LIMIT is 0)
-    return False
+    # the preprints of the next older day, newest first, after the preprints
+    # already waiting; False when there is no older day left. The day is the
+    # day of the OAI list's datestamp, the moment a record last changed, so a
+    # preprint changed recently comes up under that day.
+    # A preprint with a report on any version, or waiting, is left out: the
+    # older ones are for preprints not checked yet.
+    day = dt.date.fromisoformat(state["backfill_day"])
+    if day < FIRST_DAY:
+        return False
+    seen = {split_id(i)[0] for i in index} | {split_id(q["id"])[0] for q in state["queue"]}
+    older = []
+    for pk, stamp, deleted in sorted(oai_records(day.isoformat(), day.isoformat()),
+                                     key=lambda r: r[1], reverse=True):
+        if deleted or pk in seen:
+            continue
+        try:
+            version = page_details(pk)["version"]
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                continue
+            raise
+        osf_id = f"{pk}_v{version or 1}"
+        if not known(state, index, osf_id):
+            # no time: the date is the one on its page (the datestamp can be a
+            # later change)
+            older.append({"id": osf_id, "published": None, "source": "older"})
+            seen.add(pk)
+    state["queue"] += older
+    state["backfill_day"] = str(day - dt.timedelta(days=1))
+    return True
 
 
 def run_job(name, data, ctype, downloaded=None):
