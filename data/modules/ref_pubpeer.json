@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1166_v1",
+  "1168_v1",
   "1169_v1",
   "1170_v1",
   "1172_v1",
@@ -36,6 +37,22 @@
      "reference": "Hyong Jin Cho, Paulo Rossi Menezes, Matthew Hotopf, Dinesh Bhugra, Simon Wessely. (2009). Comparative epidemiology of chronic fatigue syndrome in Brazilian and British primary care: prevalence and recognition. British Journal of Psychiatry, 194(2), 117-122. https://doi.org/10.1192/bjp.bp.108.051813",
      "link": "https://pubpeer.com/publications/588DC2961DDA25E27DFCFE4D9A8F5B",
      "note": "2 comments on PubPeer (by Tom Kindlon PMC: Tom Kindlon)"
+    }
+   ]
+  },
+  {
+   "id": "1168_v1",
+   "title": "AI-powered exercise and health apps among physical education and sport science students: Protocol for a scoping review and a cross-sectional survey",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1168",
+   "published": "2026-11-30",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Zhou, T., Wu, X., Wang, Y., Wang, Y., & Zhang, S. (2024). Application of artificial intelligence in physical education: A systematic review. Education and Information Technologies, 29(7), 8203-8220. https://doi.org/10.1007/s10639-023-12128-2",
+     "link": "https://pubpeer.com/publications/2370D432EA41662C39D3D1965BBBDF",
+     "note": "3 comments on PubPeer (by Guillaume Cabanac, Rhipidura albiventris)"
     }
    ]
   },
