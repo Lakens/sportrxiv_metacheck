@@ -3,6 +3,7 @@
  "module": "stat_p_nonsig",
  "looked_at": [
   "1166_v1",
+  "1170_v1",
   "1172_v1",
   "1175_v2",
   "1178_v1",
@@ -109,6 +110,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1170_v1",
+   "title": "Assessing maladaptive involvement in physical exercise through the lens of compulsivity",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1170",
+   "published": "2026-11-15",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 13 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

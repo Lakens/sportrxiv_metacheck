@@ -1,0 +1,2776 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Assessing maladaptive involvement in physical
+exercise through compulsivity</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Assessing maladaptive involvement in physical exercise through
+compulsivity
+</p>
+<p class="meta">
+2026-12-06 · Metacheck 0.5.2.3
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<a class="count fix" href="#fix"><b>1</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>3</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by
+hand</span></span><a class="count fine" href="#fine"><b>2</b><span>fine</span></a><a class="count na" href="#na"><b>8</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="fix">To fix <span class="n">(1)</span></h2>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">Exact
+P-Values</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 2 imprecise <em>p</em> values out of 42 detected <em>p</em>
+values.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Reporting <em>p</em> values imprecisely (e.g., <em>p</em> &lt; .05)
+reduces transparency, reproducibility, and re-use (e.g., in <em>p</em>
+value meta-analyses). Best practice is to report exact p-values with
+three decimal places (e.g., <em>p</em> = .032) unless <em>p</em> values
+are smaller than 0.001, in which case you can use <em>p</em> &lt;
+.001.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (e.g., “decreased at the <em>p</em>
+&lt; .05 significance threshold”).</p>
+<table class="dt-static">
+<colgroup>
+<col style="width:10%" />
+<col style="width:90%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align:left;">
+P-Value
+</th>
+<th style="text-align:left;">
+Text
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+p &lt; .05
+</td>
+<td style="text-align:left;">
+With this sample size, correlations of |r| ≥ .055 are significant at p
+&lt; .05, |r| ≥ .072 at p &lt; .01, and |r| ≥ .092 at p &lt; .001
+(two-tailed); the only non-significant coefficient involving
+Preoccupation is the one with competence satisfaction (p = .237).
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p &lt; .01
+</td>
+<td style="text-align:left;">
+With this sample size, correlations of |r| ≥ .055 are significant at p
+&lt; .05, |r| ≥ .072 at p &lt; .01, and |r| ≥ .092 at p &lt; .001
+(two-tailed); the only non-significant coefficient involving
+Preoccupation is the one with competence satisfaction (p = .237).
+</td>
+</tr>
+</tbody>
+</table>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>The APA manual states: Report exact <em>p</em> values (e.g.,
+<em>p</em> = .031) to two or three decimal places. However, report
+<em>p</em> values less than .001 as <em>p</em> &lt; .001. However, 2
+decimals is too imprecise for many use-cases (e.g., a <em>p</em> value
+meta-analysis), so report <em>p</em> values with three digits.</p>
+<p>American Psychological Association (2020). <em>Publication manual of
+the American Psychological Association</em>, 7 edition. American
+Psychological Association.</p>
+</div>
+</div>
+</details>
+</div>
+<h2 id="improve">To check <span class="n">(3)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 13 non-significant p values that should be checked for
+appropriate interpretation.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Meta-scientific research has shown nonsignificant p values are
+commonly misinterpreted. It is incorrect to infer that there is ‘no
+effect’, ‘no difference’, or that groups are ‘the same’ after p &gt;
+0.05.</p>
+<p>It is possible that there is a true non-zero effect, but that the
+study did not detect it. Make sure your inference acknowledges that it
+is possible that there is a non-zero effect. It is correct to include
+the effect is ‘not significantly’ different, although this just restates
+that p &gt; 0.05.</p>
+<p>Metacheck does not yet analyze automatically whether sentences which
+include non-significant p-values are correct, but we recommend manually
+checking the sentences below for possible misinterpreted non-significant
+p values.</p>
+<div style="max-height:28em;overflow:auto;">
+<table class="dt-static">
+<colgroup>
+<col style="width:10%" />
+<col style="width:90%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align:left;">
+Text
+</th>
+<th style="text-align:left;">
+Sentence
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+p = .470
+</td>
+<td style="text-align:left;">
+M = 31.7, SD = 12.9; t(1288) = 0.72, p = .470, d = 0.04) or in the
+proportion of women (33.2% vs. 
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .680
+</td>
+<td style="text-align:left;">
+34.3%; χ²(1) = 0.17, p = .680).
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .554
+</td>
+<td style="text-align:left;">
+The model fitted the independent confirmatory subsample without
+modification, χ²(8) = 6.84, p = .554, CFI = 1.000, RMSEA = .000 [.000,
+.042], SRMR = .013.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .070
+</td>
+<td style="text-align:left;">
+3.00, p = .070; Perseveration: 2.17 vs. 
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .353
+</td>
+<td style="text-align:left;">
+2.23, p = .353).
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .237
+</td>
+<td style="text-align:left;">
+With this sample size, correlations of |r| ≥ .055 are significant at p
+&lt; .05, |r| ≥ .072 at p &lt; .01, and |r| ≥ .092 at p &lt; .001
+(two-tailed); the only non-significant coefficient involving
+Preoccupation is the one with competence satisfaction (p = .237).
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .790
+</td>
+<td style="text-align:left;">
+The constraint was rejected for the DASS-21 block, Δχ²(3) = 12.96, p =
+.005, a rejection carried by the stress path (Preoccupation β = .147, p
+= .001; depression p = .790, anxiety p = .242).
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .242
+</td>
+<td style="text-align:left;">
+The constraint was rejected for the DASS-21 block, Δχ²(3) = 12.96, p =
+.005, a rejection carried by the stress path (Preoccupation β = .147, p
+= .001; depression p = .790, anxiety p = .242).
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .172
+</td>
+<td style="text-align:left;">
+It was also rejected for need satisfaction, Δχ²(3) = 14.42, p = .002, a
+rejection carried by the competence satisfaction path (β = .143, p =
+.002), and it was not rejected for need frustration, Δχ²(3) = 5.00, p =
+.172.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .301
+</td>
+<td style="text-align:left;">
+0.47, p = .301) or need satisfaction (4.14 vs. 
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .782
+</td>
+<td style="text-align:left;">
+4.17, p = .782), although the two clusters differ by 1.64 points on
+Preoccupation.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .240
+</td>
+<td style="text-align:left;">
+The clusters were not associated with gender, χ²(3) = 4.21, p = .240.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .059
+</td>
+<td style="text-align:left;">
+Across them, Preoccupation does not differ significantly, F(10, 1073) =
+1.79, p = .059, η² = .016, whereas Perseveration does, F(10, 1073) =
+4.88, p &lt; .001, η² = .044.
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>For metascientific articles demonstrating the rate of
+misinterpretations of non-significant results is high, see:</p>
+<p>Aczel B, Palfi B, Szollosi A, Kovacs M, Szaszi B, Szecsi P, Zrubka M,
+Gronau Q, van den Bergh D, Wagenmakers E (2018). “Quantifying Support
+for the Null Hypothesis in Psychology: An Empirical Investigation.”
+<em>Advances in Methods and Practices in Psychological Science</em>,
+<b>1</b>(3), 357–366.
+<a href="https://doi.org/10.1177/2515245918773742">doi:10.1177/2515245918773742</a>.</p>
+<p>Murphy S, Merz R, Reimann L, Fernández A (2025). “Nonsignificance
+misinterpreted as an effect’s absence in psychology: Prevalence and
+temporal analyses.” <em>Royal Society Open Science</em>, <b>12</b>(3),
+242167.
+<a href="https://doi.org/10.1098/rsos.242167">doi:10.1098/rsos.242167</a>.</p>
+<p>For educational material on preventing the misinterpretation of p
+values, see <a href="https://lakens.github.io/statistical_inferences/01-pvalue.html#sec-misconception1">Improving
+Your Statistical Inferences</a>.</p>
+</div>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Effect Sizes in t-tests and F-tests</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 3 t-tests and/or F-tests where effect sizes are not
+reported. Check these tests in the table below, and consider adding
+effect sizes.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We recommend checking the sentences below, and add any missing effect
+sizes.</p>
+<p>For t-tests with a reported d, coherence checks yielded 1 match under
+assumptions.</p>
+<p>For F-tests with a reported eta-squared or R-squared effect size,
+coherence checks yielded 6 indeterminate cases.</p>
+<div style="max-height:8em;overflow:auto;">
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+A multivariate analysis of variance across the nine indices was
+significant (Wilks’ Λ = .842, F(27, 3733) = 8.41, p &lt; .001) and every
+univariate test remained significant at the Bonferroni-adjusted
+threshold (Table 12; Figure 1).
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+The cluster effect on the external indices does not depend on the
+demographic differences: entering age and gender as covariates, the
+cluster effect remains large for distress, F(3, 1280) = 44.22, p &lt;
+.001, and for need frustration, F(3, 1280) = 39.69, p &lt; .001.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+The cluster effect on the external indices does not depend on the
+demographic differences: entering age and gender as covariates, the
+cluster effect remains large for distress, F(3, 1280) = 44.22, p &lt;
+.001, and for need frustration, F(3, 1280) = 39.69, p &lt; .001.
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>For metascientific articles demonstrating that effect sizes are often
+not reported:</p>
+<ul>
+<li>Peng, C.-Y. J., Chen, L.-T., Chiang, H.-M., &amp; Chiang, Y.-C.
+(2013). The Impact of APA and AERA Guidelines on Effect Size Reporting.
+Educational Psychology Review, 25(2), 157–209. <a href="doi:%5B10.1007/s10648-013-9218-2" class="uri">doi:[10.1007/s10648-013-9218-2</a>](<a href="https://doi.org/10.1007/s10648-013-9218-2" class="uri">https://doi.org/10.1007/s10648-013-9218-2</a>).</li>
+</ul>
+<p>For educational material on reporting effect sizes:</p>
+<ul>
+<li><a href="https://matthewbjane.quarto.pub/guide-to-effect-sizes-and-confidence-intervals/">Guide
+to Effect Sizes and Confidence Intervals</a></li>
+</ul>
+</div>
+<div class="callout-tip" title="All detected and assessed stats" collapse="true">
+<div style="max-height:15em;overflow:auto;">
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Sentence
+</th>
+<th style="text-align:left;">
+Effect Size
+</th>
+<th style="text-align:left;">
+Reported Test
+</th>
+<th style="text-align:left;">
+Test Type
+</th>
+<th style="text-align:left;">
+d Coherence
+</th>
+<th style="text-align:left;">
+d Assumption
+</th>
+<th style="text-align:left;">
+d Coherence Note
+</th>
+<th style="text-align:left;">
+eta Coherence
+</th>
+<th style="text-align:left;">
+eta Assumption
+</th>
+<th style="text-align:left;">
+eta Coherence Note
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+M = 31.7, SD = 12.9; t(1288) = 0.72, p = .470, d = 0.04) or in the
+proportion of women (33.2% vs. 
+</td>
+<td style="text-align:left;">
+d = 0.04
+</td>
+<td style="text-align:left;">
+t(1288) = 0.72
+</td>
+<td style="text-align:left;">
+t-test
+</td>
+<td style="text-align:left;">
+match_under_assumptions
+</td>
+<td style="text-align:left;">
+independent_equal_n
+</td>
+<td style="text-align:left;">
+Match under independent-samples equal-n assumption (n1 = n2 = 645, N =
+1290).
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+The clusters differ on both clustering variables, Preoccupation F(3,
+1286) = 1,268.0, η² = .747; Perseveration F(3, 1286) = 1,176.9, η² =
+.733.
+</td>
+<td style="text-align:left;">
+η² = .747
+</td>
+<td style="text-align:left;">
+F(3, 1286) = 1268.0
+</td>
+<td style="text-align:left;">
+F-test
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+eta_squared
+</td>
+<td style="text-align:left;">
+Eta-squared reported; cannot be reconstructed from F and dfs in
+factorial or repeated-measures designs.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+The clusters differ on both clustering variables, Preoccupation F(3,
+1286) = 1,268.0, η² = .747; Perseveration F(3, 1286) = 1,176.9, η² =
+.733.
+</td>
+<td style="text-align:left;">
+η² = .733
+</td>
+<td style="text-align:left;">
+F(3, 1286) = 1176.9
+</td>
+<td style="text-align:left;">
+F-test
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+eta_squared
+</td>
+<td style="text-align:left;">
+Eta-squared reported; cannot be reconstructed from F and dfs in
+factorial or repeated-measures designs.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+A multivariate analysis of variance across the nine indices was
+significant (Wilks’ Λ = .842, F(27, 3733) = 8.41, p &lt; .001) and every
+univariate test remained significant at the Bonferroni-adjusted
+threshold (Table 12; Figure 1).
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+F(27, 3733) = 8.41
+</td>
+<td style="text-align:left;">
+F-test
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+none
+</td>
+<td style="text-align:left;">
+No parseable eta-squared effect size found.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+They differed in age (34.9, 31.0, 29.4, and 28.5 years for C1 to C4; η²
+= .040) and, to a small extent, in reported training volume (8.1, 9.2,
+9.4, and 10.7 hours per week, F(3, 1286) = 10.41, p &lt; .001, η² =
+.024; 3.8, 4.4, 4.2, and 4.7 days per week, F(3, 1286) = 19.95, p &lt;
+.001, η² = .044).
+</td>
+<td style="text-align:left;">
+η² = .040; η² = .024; η² = .044
+</td>
+<td style="text-align:left;">
+F(3, 1286) = 10.41
+</td>
+<td style="text-align:left;">
+F-test
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+eta_squared
+</td>
+<td style="text-align:left;">
+Eta-squared reported; cannot be reconstructed from F and dfs in
+factorial or repeated-measures designs.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+They differed in age (34.9, 31.0, 29.4, and 28.5 years for C1 to C4; η²
+= .040) and, to a small extent, in reported training volume (8.1, 9.2,
+9.4, and 10.7 hours per week, F(3, 1286) = 10.41, p &lt; .001, η² =
+.024; 3.8, 4.4, 4.2, and 4.7 days per week, F(3, 1286) = 19.95, p &lt;
+.001, η² = .044).
+</td>
+<td style="text-align:left;">
+η² = .040; η² = .024; η² = .044
+</td>
+<td style="text-align:left;">
+F(3, 1286) = 19.95
+</td>
+<td style="text-align:left;">
+F-test
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+eta_squared
+</td>
+<td style="text-align:left;">
+Eta-squared reported; cannot be reconstructed from F and dfs in
+factorial or repeated-measures designs.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+The cluster effect on the external indices does not depend on the
+demographic differences: entering age and gender as covariates, the
+cluster effect remains large for distress, F(3, 1280) = 44.22, p &lt;
+.001, and for need frustration, F(3, 1280) = 39.69, p &lt; .001.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+F(3, 1280) = 44.22
+</td>
+<td style="text-align:left;">
+F-test
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+none
+</td>
+<td style="text-align:left;">
+No parseable eta-squared effect size found.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+The cluster effect on the external indices does not depend on the
+demographic differences: entering age and gender as covariates, the
+cluster effect remains large for distress, F(3, 1280) = 44.22, p &lt;
+.001, and for need frustration, F(3, 1280) = 39.69, p &lt; .001.
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+F(3, 1280) = 39.69
+</td>
+<td style="text-align:left;">
+F-test
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+none
+</td>
+<td style="text-align:left;">
+No parseable eta-squared effect size found.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Across them, Preoccupation does not differ significantly, F(10, 1073) =
+1.79, p = .059, η² = .016, whereas Perseveration does, F(10, 1073) =
+4.88, p &lt; .001, η² = .044.
+</td>
+<td style="text-align:left;">
+η² = .016
+</td>
+<td style="text-align:left;">
+F(10, 1073) = 1.79
+</td>
+<td style="text-align:left;">
+F-test
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+eta_squared
+</td>
+<td style="text-align:left;">
+Eta-squared reported; cannot be reconstructed from F and dfs in
+factorial or repeated-measures designs.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Across them, Preoccupation does not differ significantly, F(10, 1073) =
+1.79, p = .059, η² = .016, whereas Perseveration does, F(10, 1073) =
+4.88, p &lt; .001, η² = .044.
+</td>
+<td style="text-align:left;">
+η² = .044
+</td>
+<td style="text-align:left;">
+F(10, 1073) = 4.88
+</td>
+<td style="text-align:left;">
+F-test
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+indeterminate
+</td>
+<td style="text-align:left;">
+eta_squared
+</td>
+<td style="text-align:left;">
+Eta-squared reported; cannot be reconstructed from F and dfs in
+factorial or repeated-measures designs.
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Repository Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found 2 empty repositories.</li>
+<li>We found 0 files in 2 repositories.</li>
+<li>We found 0 README files and 2 repositories without READMEs.</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Double-check permissions on repositories with no detectable
+files.</p>
+<h4 id="whose-deposits">Whose Deposits</h4>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Repository
+</th>
+<th style="text-align:left;">
+Cited in
+</th>
+<th style="text-align:left;">
+Whose
+</th>
+<th style="text-align:left;">
+Why
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+<a href="https://zenodo.org/records/24197887?token=[key removed]" target="_blank">zenodo.org/records/24197887?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjkyYjkwNzk5LTJiYTAtNDkwMC1iNzNlLThiOGQ3MjI5YTU0MSIsImRhdGEiOnt9LCJyYW5kb20iOiJhNWZmNGFmNWY5NWRhMzlkNzEwZTk1MDkyMzhkYmQ1OCJ9.anMMiBf711s7PoavG231cSczGJJM5hf8UHWD_nKVYXkyixyvIM2JMm0A_kRC4XuZ5VjyZbmRLdTNoQkOT_XcAg</a>
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+the authors’, for this paper
+</td>
+<td style="text-align:left;">
+the deposit names this paper (its DOI, its title, or a link to it)
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://zenodo.org/records/24197887" target="_blank">zenodo.org/records/24197887</a>
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+the authors’, for this paper
+</td>
+<td style="text-align:left;">
+the deposit names this paper (its DOI, its title, or a link to it)
+</td>
+</tr>
+</tbody>
+</table>
+<h4 id="repositories">Repositories</h4>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Repository
+</th>
+<th style="text-align:left;">
+Platform
+</th>
+<th style="text-align:right;">
+All Files
+</th>
+<th style="text-align:right;">
+Data Files
+</th>
+<th style="text-align:right;">
+Code Files
+</th>
+<th style="text-align:right;">
+READMEs
+</th>
+<th style="text-align:right;">
+Archives
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+<a href="https://zenodo.org/records/24197887?token=[key removed]" target="_blank">zenodo.org/records/24197887?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjkyYjkwNzk5LTJiYTAtNDkwMC1iNzNlLThiOGQ3MjI5YTU0MSIsImRhdGEiOnt9LCJyYW5kb20iOiJhNWZmNGFmNWY5NWRhMzlkNzEwZTk1MDkyMzhkYmQ1OCJ9.anMMiBf711s7PoavG231cSczGJJM5hf8UHWD_nKVYXkyixyvIM2JMm0A_kRC4XuZ5VjyZbmRLdTNoQkOT_XcAg</a>
+</td>
+<td style="text-align:left;">
+zenodo
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+<a href="https://zenodo.org/records/24197887" target="_blank">zenodo.org/records/24197887</a>
+</td>
+<td style="text-align:left;">
+zenodo
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+</tr>
+</tbody>
+</table>
+<h4 id="readme-files">README Files</h4>
+<p>README files are a way to document the contents and structure of a
+folder, helping users locate the information they need. You can use a
+README to document changes to a repository, and explain how files are
+named. Please consider adding a README to each repository or including
+‘README’ in the name of your overview document.</p>
+</div>
+</details>
+</div>
+<h2 id="info">For information <span class="n">(2)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-3">Preregistration Check</a></p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 1 reference with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="fine">Fine <span class="n">(2)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>All papers that appeared to report data about people or animals that
+need an ethics statement contained one.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>We detected no errors in t-tests or F-tests.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(8)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper appears to report data that the authors collected from
+people or animals, and it has an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>All participants provided informed consent before completing the
+survey.</p>
+</blockquote>
+<blockquote>
+<p>Participants were instructed to complete the GRACC-PE with reference
+to their current engagement in their primary type of sport or physical
+exercise.</p>
+</blockquote>
+<blockquote>
+<p>Participants were instructed to complete the DASS-21 by indicating,
+for each statement, the response that best reflected their experience
+over the past week, defined in the instructions as their life in
+general.</p>
+</blockquote>
+<p>Ethics statement:</p>
+<blockquote>
+<p>The study complies with the Declaration of Helsinki and received
+ethical approval from the Institutional Review Board of the
+Psychological Sciences Research Institute, UCLouvain (approval ID
+2023-24).</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-3">
+<summary>
+Preregistration Check
+</summary>
+<div class="fold">
+<p>No preregistration links were found.</p>
+<p>The article states that the study was not preregistered:</p>
+<blockquote>
+<p>The research questions and analyses reported here were not
+preregistered; both research questions were formulated before the
+analyses, and the person-centered analysis addressing the second was
+added after the two-factor structure had been identified, since it
+presupposes more than one dimension.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 82 references with DOIs. You cited 1 reference with
+comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Reference
+</th>
+<th style="text-align:right;">
+Comments
+</th>
+<th style="text-align:left;">
+Commenters
+</th>
+<th style="text-align:left;">
+PubPeer Link
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+Colquitt, J. A., Sabey, T. B., Rodell, J. B., &amp; Hill, E. T. (2019).
+Content validation guidelines: evaluation criteria for definitional
+correspondence and definitional distinctiveness. Journal of Applied
+Psychology, 104(10), 1243-1265. <a href="https://doi.org/10.1037/apl0000406" class="uri">https://doi.org/10.1037/apl0000406</a>
+</td>
+<td style="text-align:right;">
+1
+</td>
+<td style="text-align:left;">
+Bellevalia ciliata
+</td>
+<td style="text-align:left;">
+<a href="https://pubpeer.com/publications/ED0515712582869A11C2B1F660149B" target="_blank">link</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 82 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 82 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Physical exercise is widely recognized for its physiological and mental health benefits, yet in excess it can become detrimental. Such maladaptive engagement has often been conceptualized within an addiction framework by transposing diagnostic criteria developed for substance-related disorders, an approach that has been increasingly criticized. Compulsivity, defined as the end of a learning process at which consequences that would normally curb a behavior no longer do, provides an alternative account to conceptualize maladaptive engagement in physical exercise. However, no instrument currently assesses compulsivity in physical exercise. This study adapted the Granada Assessment for Cross-domain Compulsivity to physical exercise (GRACC-PE) and examined its internal structure and its associations with psychological functioning. A sample of 1,290 French-speaking exercisers completed the GRACC-PE and measures of exercise-related need satisfaction and frustration, as well as daily-life depression, anxiety, and stress. Neither a unidimensional nor a two-factor model of the 18 items fitted the data adequately. A six-item version, derived in one random half of the sample and confirmed in the other, comprised two three-item factors: cognitive preoccupation with exercise and perseveration despite consequences outweighing benefits. In latent models, perseveration was positively associated with depression, anxiety, stress, and need frustration, and negatively with need satisfaction. Cognitive preoccupation showed only weak associations, with stress and, a similarly positive one with competence satisfaction. Person-centered analyses identified four profiles differing on every index. These findings support compulsivity as a sound framework for assessing maladaptive involvement in physical exercise, while identifying perseveration despite acknowledged harm as its maladaptive core.</p>
+<p>Keywords: compulsivity, behavioral addiction, GRACC, criterion validity, physical exercise</p>
+<h3>Assessing maladaptive involvement in physical exercise through the lens of compulsivity</h3>
+<p>Damien Brevers1, Joël Billieux2,3, Loïs Fournier2, Mado Gautier2, Arthur Gobert1, Jolan Kegelaers4, Pierre Maurage1, Abel Nogueira-López5, Ismael Muela6*, José C. Perales6* * shared last authorship 1 Louvain Experimental Psychopathology Research Group, Psychological Sciences Research Institute, UCLouvain, Place Cardinal Mercier 10, 1348 Louvain-la-Neuve, Belgium 2 Institute of Psychology, University of Lausanne, Lausanne, Switzerland 3 Centre for Excessive Gambling, Addiction Medicine, Lausanne University Hospital, Lausanne, Switzerland 4 Faculty of Psychology and Educational Sciences, Vrije Universiteit Brussel, Brussels, Belgium 5 School of Health Sciences, University of Burgos, Burgos, Spain 6 Mind, Brain, and Behavior Research Center, Department of Experimental Psychology, University of Granada, Granada, Spain</p>
+<h3>Corresponding author</h3>
+<p>Damien Brevers, PhD, Louvain Experimental Psychopathology Research Group (LEP), Psychological Sciences Research Institute, UCLouvain, Louvain-la-Neuve, Belgium, e-mail: damien.brevers@uclouvain.be</p>
+<h3>INTRODUCTION</h3>
+<p>Physical exercise is widely recognized as beneficial to physical health, mental health, and psychological well-being (World Health Organization, 2024). For some individuals, however, it can be pursued in ways that undermine the outcomes it is supposed to promote, such as training through injury, prioritizing sessions over work and relationships, or persisting with a volume of practice described as excessive by the individuals themselves (Bamber et al., 2000, 2003; Lichtenstein et al., 2017; Szabo et al., 2015). Distinguishing these problematic patterns from intense but functional dedication to exercise is the central measurement issue of the field, and the one on which psychological evaluation, potential diagnosis, and intervention ultimately depend (Weinstein &amp; Szabo, 2023).</p>
+<p>The dominant approach to conceptualizing and assessing maladaptive involvement in physical exercise has been to transpose diagnostic criteria originally established for substance-related disorders, as codified in the Diagnostic and Statistical Manual of Mental Disorders (American Psychiatric Association, 1994, 2013) and the International Classification of Diseases (World Health Organization, 2019). This confirmatory approach (Billieux et al., 2015) has guided the development of the two most widely used instruments in the field: the revised 21-item Exercise Dependence Scale (EDS-R-21; Downs et al., 2004), which transposes the seven DSM-IV criteria for substance dependence, and the 6-item Exercise Addiction Inventory (EAI; Griffiths et al., 2005; Terry et al., 2004), which scores the six components of the addiction model proposed by Griffiths (2005), namely salience, mood modification, tolerance, withdrawal, conflict, and relapse. In both cases, the criteria are summed into a total score, assuming each is an equally valid marker of the disorder.</p>
+<p>This assumption has been questioned on three grounds. First, even for substance use disorders, proposals have been advanced to hierarchize criteria according to their clinical weight (Gauld et al., 2023). Second, when the components model is transposed to non-substance-related addictive behaviors such as gaming, social media use, or pornography use, salience and tolerance, although hallmark criteria of substance use disorders, load on a dimension showing little, no, or even a negative association with psychological distress (Billieux et al., 2019; Charlton &amp; Danforth, 2007). Conversely, conflict, withdrawal, relapse, and mood modification load on a dimension related to poorer mental health (Ciudad-Fernández et al., 2025; Fournier et al., 2023, 2024; Marengo et al., 2024; Vera Cruz et al., 2024). The allocation of individual criteria nonetheless varies across instruments and samples, as does the size of their associations with distress. Third, in physical exercise, several criteria are not merely unrelated to harm but positively related to healthy functioning. When the seven criteria of the EDS-R-21 are modeled separately, only withdrawal, continuance, and reduction in other activities are positively associated with frustration of basic psychological needs in relation to physical exercise or with daily-life psychological distress, whereas the time criterion is associated with engaged and health-promoting practice (Fournier et al., 2026). This pattern follows from the content of the criteria, several of which describe progressive overload, a principle of physical training (Brevers et al., 2022; Colledge et al., 2020; Griffiths et al., 2024). For most people, devoting substantial time to physical exercise and progressively increasing training load reflects skill mastery and performance improvement rather than tolerance. An instrument that sums such items with markers of rigid persistence captures adaptive and maladaptive facets of engagement at once and cannot separate high commitment from problematic involvement (Szabo, 2018; Weinstein &amp; Szabo, 2023).</p>
+<p>Successive revisions of the EAI have partly addressed these concerns. The revised version (EAI-R) altered the response format but not the criteria (Szabo et al., 2019), whereas the expanded version (EAI-3) added items covering guilt, exercising despite injury, and experienced harm, and distinguished a health relevance factor, capturing the commitment to and centrality of exercise in one’s life, from an addiction tendency factor associated with distress (Chhabra et al., 2025; Granziol et al., 2024). This refinement raises a conceptual question: if health relevance reflects engagement that is not necessarily dysfunctional, why should it contribute to an instrument intended to assess exercise addiction? These revisions were limited to the composition and scoring of the criteria, not the addiction framework from which they are derived.</p>
+<p>Another approach is to test the relevance of alternative models to account for maladaptive persistence and to distinguish it from high but healthy involvement. Compulsivity is one such candidate, defined as the end point of a learning process in which the control that negative consequences exert over a behavior has been eroded (Brevers &amp; Noël, 2015; Everitt &amp; Robbins, 2005; Perales et al., 2020). In animal models, this end state is operationalized as persistence in seeking or consuming despite aversive consequences, with resistance to punishment as the defining criterion of the compulsive phenotype (Deroche-Gamonet et al., 2004; Vanderschuren &amp; Everitt, 2004). In humans, a behavior initially pursued for its outcomes can come to persist even when the person acknowledges that these outcomes have become globally unfavorable (Luigjes et al., 2019).</p>
+<p>Compulsivity is also a construct for which cross-domain assessment has been recently developed. Capitalizing on a systematic review of compulsivity-sensitive items in non-substance-related addictive behaviors (Muela et al., 2022), Muela et al. (2023) assembled a pool of 90 items covering six content categories: persevering despite an unfavorable harm-to-benefit balance, cognitive hijacking, irresistible urges impairing control, automaticity, bingeing or extended episodes, and ritualized or inflexible patterns. Because the review concluded that mentioning negative consequences without the imbalance itself, or a strong desire without jeopardized control, is insufficient to reflect compulsivity, part of the pool was reworded accordingly. The 18 highest-loading items were retained as a brief cross-domain instrument (GRACC-18), worded identically across domains except for the target activity; the six categories were neither used as a selection criterion nor expected to form separable dimensions (Muela et al., 2023). In gambling and gaming behaviors, the GRACC-18 showed a unidimensional structure and substantial associations with psychological distress, negative affect, and reduced quality of life (Muela et al., 2023, 2025).</p>
+<p>Whether compulsivity offers a valid lens for assessing maladaptive involvement in physical exercise remains untested. Doing so requires adapting the GRACC to this domain, examining whether it yields the coherent construct observed in gambling and gaming, and relating that construct to indicators of functioning both within the practice and in daily life.</p>
+<p>To relate compulsivity to functioning, two complementary indices were used, deliberately anchored at different levels, one within the practice and one outside it. Within self-determination theory, functioning in a life domain is characterized by the satisfaction and the frustration of the needs for autonomy, competence, and relatedness, frustration being a distinct state rather than a low level of satisfaction, and the more consistent correlate of ill-being (Chen et al., 2015; Deci &amp; Ryan, 2000; Vansteenkiste &amp; Ryan, 2013). Assessed in relation to physical exercise, these needs indicate whether the practice is experienced as chosen, competent, and connecting, or as compelled, inadequate, and isolating; frustration in sport has been associated with burnout, depressive symptoms, and disturbed eating patterns (Bartholomew et al., 2011). Daily-life psychological distress is a standard criterion for instruments in this field (Billieux et al., 2015; Fournier et al., 2023; Kardefelt-Winther et al., 2017). Because the need measures share the exercise framing of the GRACC, whereas the distress measure refers to life in general, an association found with both cannot be explained by that shared framing.</p>
+<p>Accordingly, the present study addressed two research questions:</p>
+<p>Research question 1: Can the GRACC be adapted to physical exercise, and does it yield a coherent construct of compulsivity in this domain?</p>
+<p>Research question 2: How does compulsivity in physical exercise relate to the satisfaction and frustration of basic psychological needs in relation to exercise, and to daily-life psychological distress?</p>
+<h3>2. METHODS</h3>
+<p>2. METHODS</p>
+<h3>2.1. Transparency and openness</h3>
+<p>The present research article is based on one of several research projects supported by a large-scale, ongoing online survey on physical exercise in French-speaking individuals. Each project addresses different psychometric instruments and different research questions. The data reported here stem from the same survey as those reported by Fournier et al. (2026), which critically examines the internal structure and criterion validity of the revised 21-item Exercise Dependence Scale (EDS-R-21); the two articles draw on the same data collection but report different analyses and outcomes.</p>
+<p>The study complies with the Declaration of Helsinki and received ethical approval from the Institutional Review Board of the Psychological Sciences Research Institute, UCLouvain (approval ID 2023-24). All participants provided informed consent before completing the survey.</p>
+<p>The research questions and analyses reported here were not preregistered; both research questions were formulated before the analyses, and the person-centered analysis addressing the second was added after the two-factor structure had been identified, since it presupposes more than one dimension. Sample size was determined by the recruitment window of the survey rather than by an a priori power analysis. We report all data exclusions and all measures of interest in the present research article. Materials, data, and an annotated analysis script reproducing every reported result are stored and available on https://zenodo.org/records/24197887?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjkyYjkwNzk5LTJiYTAtNDkwMC1iNzNlLThiOGQ3MjI5YTU0MSIsImRhdGEiOnt9LCJyYW5kb20iOiJhNWZmNGFmNWY5NWRhMzlkNzEwZTk1MDkyMzhkYmQ1OCJ9.anMMiBf711s7PoavG231cSczGJJM5hf8UHWD_nKVYXkyixyvIM2JMm0A_kRC4XuZ5VjyZbmRLdTNoQkOT_XcAg.</p>
+<p>Analyses were conducted in R version 4.3.3 (R Core Team, 2024), using lavaan 0.6.17 (Rosseel, 2012), psych 2.4.1 (Revelle, 2024), and GPArotation 2024.2.1 (Bernaards &amp; Jennrich, 2005) for the factor analyses and structural equation models, and the base stats package for the cluster analyses.</p>
+<h3>2.2. Materials</h3>
+<p>Materials were deployed via REDCap (https://projectredcap.org/), a secure web application for building and managing online surveys and databases. Data used for the present study include sociodemographic information (e.g., age, gender identity, occupational status), engagement in physical exercise (e.g., primary type of physical exercise, time spent engaging in physical exercise, age at initiation, highest competitive level reached, injury history), and responses to multiple French-language versions of psychometric instruments, three of which were of interest in the present study: (1) the 18-item Granada Assessment for Cross-domain Compulsivity adapted to physical exercise (GRACC-PE; original version by Muela et al., 2023), (2) the 24-item Basic Psychological Need Satisfaction and Frustration Scale (BPNSFS-24; original English-language version by Chen et al., 2015; French-language version by Chevrier &amp; Lannegrand, 2021) in relation to physical exercise, and (3) the 21-item Depression, Anxiety, and Stress Scale (DASS-21; original English-language version by Lovibond &amp; Lovibond, 1995; French-language version by Martin, n.d.).</p>
+<h3>2.2.1. The 18-item Granada Assessment for Cross-domain Compulsivity adapted to physical exercise (GRACC-PE)</h3>
+<p>Following the GRACC-18 design principle, in which item wording is held identical across domains except for the name of the target behavior (Muela et al., 2023), the target behavior was set to physical exercise. Items were translated from English into French and then back-translated into English; the back-translation was compared with the original items, and the authors resolved discrepancies by consensus. Apart from the name of the target behavior, no modification of the item content was made. Participants were instructed to complete the GRACC-PE with reference to their current engagement in their primary type of sport or physical exercise. The 18 items are scored on a 5-point Likert-type scale (from 1 = “Not at all” to 5 = “Completely”), yielding arithmetic mean scores likewise ranging from 1 to 5. Example items are “I think about exercising when I should be paying attention to something else” and “I keep exercising even though I know that the harm it causes me is greater than the benefits”. The full item list, in French and in English paraphrase, is provided in Appendix A.</p>
+<h3>2.2.2. 24-item Basic Psychological Need Satisfaction and Frustration Scale (BPNSFS-24)</h3>
+<p>The BPNSFS-24 measures the satisfaction and the frustration of the needs for autonomy, relatedness, and competence posited by self-determination theory (Deci &amp; Ryan, 1985, 2000; Ryan &amp; Deci, 2000, 2017). To anchor the scale on physical exercise, the instructions read (translated from French): “Answer the following questions with reference to how you currently feel in relation to the practice of your main sport or physical exercise. There are no right or wrong answers; please answer what you really think.” Item wording was otherwise unchanged. The 24 items form six subscales: (1) autonomy satisfaction (e.g., “I feel a sense of choice and freedom in the things I undertake”), (2) autonomy frustration (e.g., “Most of the things I do feel like ‘I have to’”), (3) relatedness satisfaction (e.g., “I feel that the people I care about also care about me”), (4) relatedness frustration (e.g., “I feel excluded from the group I want to belong to”), (5) competence satisfaction (e.g., “I feel confident that I can do things well”) and (6) competence frustration (e.g., “I have serious doubts about whether I can do things well”). Each subscale comprises four items rated from 1 (“Not true at all”) to 5 (“Completely true”), and subscale scores are item means. In the present sample, internal consistencies ranged from α = .686 (autonomy frustration) to α = .858 (competence satisfaction).</p>
+<h3>2.2.3. 21-item Depression, Anxiety, and Stress Scale (DASS-21)</h3>
+<p>This scale is designed to assess stress, anxiety, and depression (Lovibond &amp; Lovibond, 1995). Participants were instructed to complete the DASS-21 by indicating, for each statement, the response that best reflected their experience over the past week, defined in the instructions as their life in general. The instrument comprises 21 items and 3 proposed factors, namely (1) stress (e.g., “I found it hard to wind down”), (2) anxiety (e.g., “I was aware of dryness of my mouth”), and (3) depression (e.g., “I couldn’t seem to experience any positive feeling at all”). The 3 proposed factors each comprise 7 items scored on a 4-point Likert-type scale (from 0 = “Did not apply to me at all” to 3 = “Applied to me very much, or most of the time”); responses were recorded from 1 to 4 in the survey and rescaled to this original metric for reporting. In the present sample, α = .866 (depression), .757 (anxiety), and .846 (stress).</p>
+<h3>2.3. Participants</h3>
+<p>Participants were recruited in the context of a large-scale, online survey on physical exercise in French-speaking individuals. Recruitment deliberately spanned the full range of involvement, from recreational practice to international-level competition, since establishing the internal structure and the criterion validity of a new instrument requires variation in the attribute it is intended to measure. To ensure broad representation of individuals engaging in physical exercise, we combined direct recruitment through training centers and sports clubs promotion, and indirect recruitment through word-of-mouth and social media promotion. The data inclusion criteria were as follows: (1) being fluent in French, (2) being 18 years of age or older, and (3) spending one hour or more per week engaging in physical exercise. The data exclusion criteria were as follows: (1) failing to complete the full online survey, and (2) failing at least one of the two attention checks implemented in the full online survey. We adopted a listwise deletion approach to data (non-)inclusion and exclusion. All in all, data from N = 1,290 recruited participants were retained in the present research article. There were no missing data on any of the variables analyzed.</p>
+<p>We set the one-hour-per-week threshold to define regular engagement rather than focus on high involvement, since screening participants by training volume would both restrict the range of involvement and presuppose that volume indicates problematic practice. In practice, the criterion did not produce a low-volume subgroup: reported volume was continuous and right-skewed, with quartiles of 5 and 12 hours per week (Table 1), 3.8% of participants reporting two hours or less, and 96.2% exceeding the 150 weekly minutes recommended by the World Health Organization (2024).</p>
+<p>The N = 1,290 recruited participants were between 18 and 82 years of age (M = 31.45, SD = 12.65, Mdn = 26). Of these, n = 851 participants (66.0%) identified as men, n = 435 (33.7%) as women, n = 3 (0.2%) preferred not to report their gender identity, and n = 1 (0.1%) reported another gender identity. Their occupational status was employed for n = 561 (43.5%), student for n = 407 (31.6%), self-employed for n = 131 (10.2%), unemployed for n = 32 (2.5%) and retired for n = 28 (2.2%), with the remaining n = 131 (10.2%) reporting a combination of these statuses (e.g., student and athlete) or another status. Sample characteristics are summarized in Table 1, and the primary type of physical exercise is described in Table 2.</p>
+<p>Table 1. Characteristics of the sample (N = 1,290).</p>
+<p>Table 2. Primary type of physical exercise (N = 1,290).</p>
+<p>Note. Thirty-six distinct primary types of physical exercise were reported. The eleven types with n ≥ 50 cover 1,084 of the 1,290 participants (84.0%).</p>
+<h3>2.4. Analytic approach</h3>
+<p>The unidimensional structure reported in gambling and gaming constituted the a priori hypothesis for Research question 1. It was therefore tested first, in the full sample and without any preceding exploratory step, by a confirmatory factor analysis of the 18 items treated as ordered categorical indicators and estimated by WLSMV. Fit was evaluated against CFI ≥ .95, RMSEA ≤ .06, and SRMR ≤ .08 (Hu &amp; Bentler, 1999), with particular attention to the RMSEA and its 90% confidence interval. Each subsequent step was undertaken only after the preceding model had failed to meet these benchmarks, and each is reported in the Results immediately after the result that led to it. The rejection of the unidimensional model left the structure of the instrument in this domain undetermined, making an exploratory step necessary. The sample was therefore randomly divided at that point into two halves (n = 645 each; the seed is fixed in the shared analysis script), with all exploratory analyses and all item selection confined to the first half, and every confirmatory test of a resulting model conducted exclusively in the second, untouched half. Exploratory factor analyses used maximum likelihood estimation with oblimin rotation; confirmatory models were estimated as above. For the retained solution, reliability was computed in the full sample as Cronbach’s α, McDonald’s ω, ordinal α from polychoric correlations, and average variance extracted, and discriminant validity was assessed by the Fornell-Larcker criterion. Measurement invariance was then tested to establish that the retained dimensions are measured in the same way across men and women, whose scores are compared, and across levels of involvement, since the sample deliberately spanned recreational to international-level practice. Thresholds and then loadings were constrained in the theta parameterization, which supports comparisons of latent means; across gender, residual variances were additionally constrained, since comparing observed scores requires strict invariance (Wu &amp; Estabrook, 2016). Changes in fit were evaluated with |ΔCFI| ≤ .010 (Cheung &amp; Rensvold, 2002).</p>
+<p>Research question 2 was addressed in the full sample, since it involved no further selection of items. Structural models were estimated by WLSMV, with all items treated as ordered categorical indicators. In every structural model, the GRACC-PE factors, the DASS-21 dimensions, and the BPNSFS-24 dimensions were modeled as latent variables with their own items as indicators, and no composite score was used. Whether Preoccupation contributed beyond Perseveration was tested in nested form by fixing its structural paths to the outcomes to zero and testing the constraint with the scaled chi-square difference test appropriate for WLSMV estimation.</p>
+<p>Research question 2 was also addressed at the level of persons. Because the retained structure comprised two dimensions, and because structural models estimate each dimension net of the other, a person-centered analysis examined how the two dimensions combine within individuals. Standardized Preoccupation and Perseveration scores were submitted to a two-step cluster analysis, using Ward’s linkage on squared Euclidean distances followed by k-means seeded with the hierarchical centroids (González-García et al., 2019; Martinent &amp; Ferrand, 2007), with stability assessed by agreement between the two methods and by split-half replication. Cluster differences on the three DASS-21 dimensions and the six BPNSFS-24 dimensions were tested by multivariate analysis of variance, followed by univariate analyses with Bonferroni adjustment and Tukey post hoc contrasts; age and gender are reported as sample characteristics rather than as validation evidence.</p>
+<h3>3. RESULTS</h3>
+<p>3. RESULTS 3.1.</p>
+<h3>3.1. Research question 1: Internal structure of the GRACC-PE</h3>
+<p>Research question 1: Internal structure of the GRACC-PE</p>
+<h3>3.1.1. Item-level descriptive statistics</h3>
+<p>Table 3 reports the descriptive statistics of the 18 GRACC-PE items. Means ranged from 1.44 to 3.39, and all items were within conventional limits of skewness and kurtosis except item 15, which was strongly floor-loaded (skew = 1.71).</p>
+<p>Table 3. Descriptive statistics of the 18 GRACC-PE items and loadings on the general factor.</p>
+<p>Note. Loadings are standardized loadings from the one-factor model reported in Section 3.1.2; all p &lt; .001.</p>
+<h3>3.1.2. Test of the unidimensional internal structure</h3>
+<p>The unidimensional structure was tested first by fitting a one-factor confirmatory model to the 18 GRACC-PE items in the full sample. All 18 items loaded significantly on a single general factor, with standardized loadings between .430 and .782, indicating substantial shared variance. The eigenvalue pattern is consistent with a dominant but not exclusive first dimension: the first two eigenvalues of the item correlation matrix were 7.59 and 1.56, with the third at 0.97. However, global fit was insufficient: χ²(135) = 2,646.57, p &lt; .001, CFI = .898, RMSEA = .120, 90% CI [.116, .124], p-close &lt; .001, SRMR = .074. The entire confidence interval for the RMSEA lies above the conventional threshold for acceptable approximate fit. Because a single dimension does not adequately reproduce the covariances among the 18 items, a multidimensional structure was tested next.</p>
+<h3>3.1.3. Test of the multidimensional structure</h3>
+<p>The sample was randomly split into two independent halves of n = 645 each; the halves did not differ significantly in age (M = 31.2, SD = 12.4 vs. M = 31.7, SD = 12.9; t(1288) = 0.72, p = .470, d = 0.04) or in the proportion of women (33.2% vs. 34.3%; χ²(1) = 0.17, p = .680). Exploratory factor analyses (maximum likelihood estimation, oblimin rotation, one- to four-factor solutions) and all item selection were performed in the first half.</p>
+<p>A two-factor solution yielded a substantially better fit than the one-factor one (RMSEA .065 [.058, .071] vs. .097 [.091, .103]; BIC −326.0 vs. 74.9), while three- and four-factor solutions produced only marginal further gains at the cost of interpretability. The two factors correlated at r = .603. Regarding content, one factor gathered items about intrusive thoughts, attentional capture, and the dominance of the urge to exercise, whereas the other gathered items about continuing to exercise despite explicitly acknowledged net harm. Two items were substantial cross-loaders (item 3: .510/.310; item 11: .452/.390) and one loaded weakly on both (item 13: .351/.106).</p>
+<p>This two-factor structure was then fitted to the full item pool in the second, untouched half, with nine items assigned to each factor according to their exploratory loadings, where its fit fell short of conventional benchmarks, χ²(134) = 1,031.33, CFI = .927, RMSEA = .102 [.096, .108], SRMR = .068. The exploratory advantage of two factors over one therefore does not translate into an acceptable confirmatory model: a two-factor representation of all 18 items is itself insufficient. Candidate 6-, 8-, 10-, and 12-item solutions were therefore constructed from the exploratory loadings by retaining the highest-loading items on each factor (three, four, and five per factor for the 6-, 8-, and 10-item solutions, and seven and five for the 12-item solution), and each was fitted by confirmatory factor analysis in the same untouched half (Table 4).</p>
+<p>The 10- and 12-item solutions showed higher RMSEA values in the independent subsample (.087 and .085) despite acceptable CFI values, attributable to the reintroduction of cross-loadings and weakly determined items. Both the 6- and 8-item solutions fitted well. The six-item solution was retained on the following grounds. The average variance extracted, which does not depend on model size, is higher for both factors in the six-item version (.633 and .683 against .609 and .586); the reliability of the second factor rises from α = .783 to .818; and the latent correlation between the two factors is unchanged (.611 against .606), so shortening does not merge them. The two items dropped are the weakest indicator of the second factor (item 15: loading .53, communality .21, with 66.0% of participants at the floor) and the most redundant indicator of the first (item 9, whose content overlaps with items 4 and 7). Scores from the two versions correlate at .971 and .981.</p>
+<p>Supplementary Section S1 reports the sensitivity of this selection to the specific set of items retained on the second factor, and Supplementary Section S2 reports the contribution of the twelve non-retained items. The stability of the retained model across levels of involvement is reported in Supplementary Section S3.</p>
+<p>Table 4. Split-sample comparison of candidate two-factor solutions. Exploratory indices come from the first subsample (n = 645); confirmatory indices from the independent second subsample (n = 645).</p>
+<p>Note. Exploratory indices are from maximum likelihood estimation; confirmatory indices are from WLSMV estimation with ordered indicators. All model χ² values are significant at p &lt; .001 except where indicated.</p>
+<h3>3.1.4. Reliability and discriminant validity of the retained solution</h3>
+<p>The retained solution comprises two three-item factors (Table 5). The first, Preoccupation, captures cognitive preoccupation with exercise (items 4, 7, 8): thinking about exercising when one should be attending to something else, anticipating the next session instead of focusing on the task at hand, and being dominated by the urge to exercise. The second, Perseveration, captures persistence despite net negative consequences (items 12, 16, 18): continuing to exercise while acknowledging that the harm outweighs the benefits, that the consequences make it not worth it, or that the disadvantages outweigh the advantages.</p>
+<p>The model fitted the independent confirmatory subsample without modification, χ²(8) = 6.84, p = .554, CFI = 1.000, RMSEA = .000 [.000, .042], SRMR = .013. Refitted in the full sample, its approximate fit was also very good, although the test of exact fit was significant: χ²(8) = 22.58, p = .004, CFI = .998, RMSEA = .038 [.020, .056], SRMR = .017.</p>
+<p>The latent correlation between the two factors was .611 (.610 in the structural models below). This is below the level of collinearity that a unidimensional reading would require. The Fornell-Larcker criterion for discriminant validity is satisfied, with √AVE of .796 for Preoccupation and .826 for Perseveration against a latent correlation of .611.</p>
+<p>Reliability was satisfactory for both three-item scales: Preoccupation, α = .795, ω = .797, ordinal α = .836, AVE = .633; Perseveration, α = .818, ω = .819, ordinal α = .865, AVE = .683. Item-rest correlations ranged from .596 to .696. Mean scores of Preoccupation was M = 3.07 (SD = 1.00) and Perseveration M = 2.19 (SD = 1.01), r = .469. Both subscales correlated negatively with age (Preoccupation: r = −.17; Perseveration: r = −.18) and positively but weakly with reported training volume (Preoccupation: r = .13 with hours per week, .21 with days per week; Perseveration: r = .17 and .17). The latter correlations are reported for completeness only; weekly volume is not comparable across the disciplines represented here, for the reasons set out in Section 4.6, and is not used as validation evidence anywhere in this article.</p>
+<p>Table 5. GRACC-PE: item descriptives, exploratory loadings and confirmatory loadings.</p>
+<p>Note. Exploratory loadings come from the two-factor solution in the first subsample; confirmatory loadings from the full-sample model. All confirmatory loadings p &lt; .001. Full item wording is provided in Appendix A.</p>
+<h3>3.1.5. Measurement invariance</h3>
+<p>The two-factor structure held across men and women (Table 6). Imposing equal thresholds, then equal loadings, and then equal residual variances did not degrade fit: every |ΔCFI| was ≤ .003, and the RMSEA improved as constraints were added. Strict invariance therefore holds, which supports the comparison of observed scores. Men and women did not differ significantly on either subscale (Preoccupation: 3.11 vs. 3.00, p = .070; Perseveration: 2.17 vs. 2.23, p = .353).</p>
+<p>The same sequence was applied across the highest competitive level reached (international, n = 322; national, n = 295; regional, n = 339; none, n = 267), across training volume (median split at eight hours per week, n = 576 and n = 714), and across endurance and other disciplines (n = 499 and n = 791). Constraining thresholds, and then loadings, produced no change in fit exceeding ΔCFI = .001 in any of these three comparisons. Fitted separately within each subgroup, the two-factor model showed CFI between .995 and .999, RMSEA between .034 and .061, and SRMR between .022 and .034, with standardized loadings between .69 and .92 and latent correlations between the two factors between .546 and .672. The correlation between the Perseveration composite and psychological distress ranged from .332 to .430 across these subgroups. Details are reported in Supplementary Section S3.</p>
+<p>Table 6. Measurement invariance of the GRACC-PE across gender (851 men, 435 women).</p>
+<p>Note. WLSMV with theta parameterization.</p>
+<h3>3.2. Research question 2: Criterion associations in full latent models</h3>
+<p>Table 7 reports the zero-order correlations among the composite scores of all study variables. Both subscales correlated positively with the three distress dimensions and with the three need-frustration dimensions, and negatively with the three need-satisfaction dimensions, the coefficients being larger for Perseveration than for Preoccupation. The structural models reported below estimate these associations at the latent level, with both dimensions entered simultaneously.</p>
+<p>Four structural equation models were estimated: the three DASS-21 dimensions; all six BPNSFS-24 dimensions jointly; the three satisfaction dimensions alone; and the three frustration dimensions alone. Outcome residuals were allowed to covary. All four structural models converged and fitted the data well (Table 8).</p>
+<p>Table 7. Zero-order correlations between composite scores (N = 1,290).</p>
+<p>Note. N = 1,290; Preoccupation (Preocc.) and Perseveration (Persev.) are the GRACC-PE mean scores. With this sample size, correlations of |r| ≥ .055 are significant at p &lt; .05, |r| ≥ .072 at p &lt; .01, and |r| ≥ .092 at p &lt; .001 (two-tailed); the only non-significant coefficient involving Preoccupation is the one with competence satisfaction (p = .237).</p>
+<p>Table 8. Fit of the four full latent structural equation models (N = 1,290; WLSMV).</p>
+<h3>3.2.1. Psychological distress</h3>
+<p>Perseveration predicted all three distress dimensions, with coefficients of similar magnitude (Table 9). Preoccupation predicted none of them, except for a small positive association with stress. This is a unique effect, estimated with Perseveration in the model: the zero-order correlations of the Preoccupation composite with depression, anxiety, and stress were .173, .209, and .270, so what looks like a modest association at the bivariate level is almost entirely carried by the variance Preoccupation shares with Perseveration. The coefficient on depression is essentially zero.</p>
+<p>Table 9. Standardized structural coefficients: GRACC-PE predicting the DASS-21 dimensions.</p>
+<h3>3.2.2. Basic psychological needs in relation to exercise</h3>
+<p>Perseveration was negatively associated with the satisfaction of all three needs and positively associated with the frustration of all three, with coefficients between |.27| and |.43|. Preoccupation was unrelated to four of the six dimensions, and its two remaining associations, positive with competence satisfaction and negative with competence frustration, went in the direction of healthier functioning (Table 10). The satisfaction-only and frustration-only models reproduced this pattern (satisfaction: Perseveration β = −.288, −.287, −.275, Preoccupation β = .143 for competence; frustration: Perseveration β = .355, .434, .344, Preoccupation β = −.092 for competence).</p>
+<p>Table 10. Standardized structural coefficients: GRACC-PE predicting the six BPNSFS-24 dimensions in one model.</p>
+<h3>3.2.3. Nested test of the Preoccupation paths</h3>
+<p>Whether Preoccupation contributes to the criterion associations beyond Perseveration was tested by fixing its structural paths to zero. The constraint was rejected for the DASS-21 block, Δχ²(3) = 12.96, p = .005, a rejection carried by the stress path (Preoccupation β = .147, p = .001; depression p = .790, anxiety p = .242). It was also rejected for need satisfaction, Δχ²(3) = 14.42, p = .002, a rejection carried by the competence satisfaction path (β = .143, p = .002), and it was not rejected for need frustration, Δχ²(3) = 5.00, p = .172. Fixing the Preoccupation paths to zero raised the Perseveration path to stress from .314 to .442.</p>
+<h3>3.3. Research question 2: Person-centered profiles</h3>
+<p>The structural models estimate each dimension net of the other and cannot show whether individuals high on Preoccupation and low on Perseveration exist and function well. The person-centered analysis addresses that question directly, as the person-level counterpart of the distinction between intense and harmful involvement. The procedure is described in Section 2.4.</p>
+<h3>3.3.1. Person-centered profiles of Preoccupation and Perseveration</h3>
+<p>A two-step cluster analysis of the standardized subscale scores gave a four-cluster solution. The agglomeration schedule showed its largest percentage increases at two clusters (123%) and at four (82%); the four-cluster solution was retained because it was the smallest one that separated the configurations of interest. The two-cluster solution only distinguished participants low on both dimensions from those high on both, and the three-cluster solution merged the cluster in which Perseveration predominates with the cluster high on both. Global indices did not single out four clusters (the Calinski-Harabasz index was highest for three clusters and the average silhouette width for two), so the choice rests on this substantive criterion and on the stability of the solution. The k-means step confirmed it, with 82.9% of participants assigned identically by the two methods. The solution was reproducible across subsamples: clustering each random half of the sample separately and assigning the other half to the nearest centroid, 96.7% of held-out participants received the same assignment from both solutions.</p>
+<p>Two of the four configurations are one-sided. C2 combines marked cognitive preoccupation with low perseveration and comprises nearly a third of the sample. C3 shows the reverse configuration in standardized terms, with high perseveration (z = +0.83) and below-average cognitive preoccupation (z = −0.25). No configuration combined marked perseveration with low cognitive preoccupation: across solutions from four to seven clusters, the Preoccupation mean of the most one-sided high-Perseveration cluster never falls below 2.81.</p>
+<p>Table 11. The four clusters (N = 1,290).</p>
+<p>Note. Preocc. = Preoccupation; Persev. = Perseveration. The clusters differ on both clustering variables, Preoccupation F(3, 1286) = 1,268.0, η² = .747; Perseveration F(3, 1286) = 1,176.9, η² = .733. Following convention, these tests are descriptive only, since the clusters were formed to maximize exactly these differences.</p>
+<p>External validation. The external indices were the three DASS-21 dimensions and the six BPNSFS-24 dimensions. A multivariate analysis of variance across the nine indices was significant (Wilks’ Λ = .842, F(27, 3733) = 8.41, p &lt; .001) and every univariate test remained significant at the Bonferroni-adjusted threshold (Table 12; Figure 1). Two contrasts within this pattern are considered below.</p>
+<p>C2 against C3. These two clusters occupy opposite one-sided positions: C2 is high on Preoccupation and low on Perseveration, C3 the reverse. If the two dimensions were interchangeable indicators of one construct, the cluster with the higher total elevation would be the more affected one; in fact C2 sits higher on Preoccupation than C3 by 0.78 points on the response scale, and yet differs from C3 on every external index in the direction of lower distress, lower need frustration and higher need satisfaction: depression (0.54 vs. 0.70, Tukey p = .008), anxiety (0.46 vs. 0.59, p = .004), stress (0.87 vs. 1.00, p = .040), distress overall (0.62 vs. 0.76, p = .003), need frustration (2.14 vs. 2.35, p &lt; .001) and need satisfaction (4.14 vs. 3.99, p &lt; .001).</p>
+<p>C2 against C1. C2, high on Preoccupation and low on Perseveration, does not differ from C1, low on both, on depression (0.54 vs. 0.47, p = .301) or need satisfaction (4.14 vs. 4.17, p = .782), although the two clusters differ by 1.64 points on Preoccupation. They do differ on anxiety (0.46 vs. 0.36, p = .007), stress (0.87 vs. 0.69, p &lt; .001), overall distress (0.62 vs. 0.51, p = .003), and need frustration (2.14 vs. 2.02, p = .005), so the difference is not uniform across indices.</p>
+<p>Sample characteristics of the clusters. The clusters were not associated with gender, χ²(3) = 4.21, p = .240. They differed in age (34.9, 31.0, 29.4, and 28.5 years for C1 to C4; η² = .040) and, to a small extent, in reported training volume (8.1, 9.2, 9.4, and 10.7 hours per week, F(3, 1286) = 10.41, p &lt; .001, η² = .024; 3.8, 4.4, 4.2, and 4.7 days per week, F(3, 1286) = 19.95, p &lt; .001, η² = .044). The cluster effect on the external indices does not depend on the demographic differences: entering age and gender as covariates, the cluster effect remains large for distress, F(3, 1280) = 44.22, p &lt; .001, and for need frustration, F(3, 1280) = 39.69, p &lt; .001.</p>
+<p>Table 12. Cluster differences on the external indices.</p>
+<p>Note. Cell entries are means with standard deviations in parentheses; DASS-21 scores are on the original 0 to 3 metric. All nine primary tests are significant at the Bonferroni-adjusted threshold p &lt; .005. The three composites are reported for readability and are not counted in the adjustment.</p>
+<p>Figure 1. Cluster analysis of the two GRACC-PE dimensions. Panel A places every participant in the Preoccupation × Perseveration plane; points are jittered and filled markers are cluster centroids. The straight boundaries are a property of k-means, not evidence of separation between subgroups. Panel B shows cluster means in standard-deviation units, on the clustering variables to the left of the dashed line and on the external indices to its right.</p>
+<h3>4. DISCUSSION</h3>
+<p>4. DISCUSSION</p>
+<h3>The present study examined to what extent compulsivity, as operationalized by the Granada Assessment for Cross-domain Compulsivity (GRACC), offers a sound conceptual model of maladaptive involvement in physical exercise.</h3>
+<h3>4.1. Main findings</h3>
+<p>In physical exercise, compulsivity as assessed by the GRACC was reflected not by a single construct but by two: cognitive preoccupation with exercise and perseveration despite acknowledged net harm. This structure, carried by six of the 18 items, was identified in one half of the sample, confirmed in the other, and invariant across gender and levels of involvement.</p>
+<p>The two constructs did not relate to functioning in the same way. Perseveration was associated with every indicator of maladaptive functioning. Preoccupation was also correlated with distress, but in the latent models each of these correlations decomposes into a path of its own and a part shared with Perseveration. The shared part accounts for the whole correlation with depression (.242, the own path being −.012), for most of the correlation with anxiety (.234 of .292), and for more than half of the correlation with stress (.191 of .339), the remainder being the small unique association with stress (β = .147). Aside from stress, Preoccupation was not associated with distress beyond what it shares with persistence despite harm, and its only associations with needs, involving competence, went in the direction of healthier functioning.</p>
+<p>The same dissociation emerged in the person-centered analysis. The cluster in which Perseveration exceeded Preoccupation reported poorer functioning on all nine indices than the cluster in which preoccupation dominated, despite scoring 0.78 points lower on Preoccupation. The latter cluster, nearly one third of the sample, differed only modestly from the least involved exercisers, with no difference in depression or need satisfaction.</p>
+<p>These results suggest that, in physical exercise, thinking about the activity is shared by committed and harmful practice alike, whereas continuing it against one’s own judgment of its balance is what marks maladaptive involvement. This reproduces, within compulsivity itself, the distinction between core and peripheral indicators documented among addiction criteria (Billieux et al., 2019; Charlton &amp; Danforth, 2007; Fournier et al., 2023).</p>
+<h3>4.2. Multidimensional structure of the GRACC when adapted to physical exercise</h3>
+<p>In gambling and gaming, items describing persistence despite net harm and states that may produce it, such as intrusive thoughts, attentional capture, and a dominating urge, load on a single factor (Muela et al., 2023, 2025). In the conceptual synthesis underlying the instrument, such states are among the routes through which control over a behavior is lost (Muela et al., 2022), and their coherence with persistence despite harm in those domains supports that reading. Physical exercise differs from these domains in a way that may loosen this link: it is normatively valued and pursued for instrumental ends such as performance, mastery, and health, so persistence in it may be sustained by motives that the urges and cognitive hijacking described by the construct do not capture (Brevers et al., 2022; Vallerand, 2010).</p>
+<p>Consistent with this, the two sets of contents formed separate dimensions, and Preoccupation added little to the associations of perseveration with distress and need frustration, apart from a small association with stress, and its association with competence satisfaction was positive. Persistence despite harm in this domain therefore seems to depend less on preoccupation than on such instrumental motives, including achievement, self-concept, and body-related goals, or on the sunk costs of a training program. Preoccupation nonetheless formed a coherent factor. Factorial coherence does not establish a common etiology, but it indicates that a recognizable form of preoccupation with exercise exists among exercisers, and that it is not what distinguishes harmful from committed practice. Whether this dissociation reflects a domain-specific organization of the construct or a limit of its operationalization could be tested by examining the invariance of the GRACC across domains or by tracking the two dimensions over time.</p>
+<h3>4.3. Convergence with the criterion-level evidence on exercise dependence</h3>
+<p>The present results converge with a growing body of work showing that the indicators used to assess harmful engagement in appetitive behaviors are not uniformly markers of harm, a pattern reproduced across behaviors, datasets, and instruments (Ciudad-Fernández et al., 2025; Fournier et al., 2023, 2024; Marengo et al., 2024; Vera Cruz et al., 2024). In physical exercise, only three of the seven DSM-derived criteria of the EDS-R-21 behave as markers of maladaptation, the time criterion being associated with need satisfaction (Fournier et al., 2026), and the expanded Exercise Addiction Inventory separates health relevance from addiction tendency (Chhabra et al., 2025; Granziol et al., 2024).</p>
+<p>The present results extend that pattern beyond criterion lists inherited from substance-related frameworks: the lesson is not that compulsivity is a better construct than dependence, but that the relevance of an indicator to maladaptive involvement cannot be assumed from its theoretical status alone. This boundary has to be established empirically, whatever the provenance of the instrument.</p>
+<h3>4.4. Factor content and item wording</h3>
+<p>None of the three Preoccupation items mention harm, whereas all three Perseveration items do, so the association between Perseveration and distress could partly reflect item wording rather than compulsivity itself, but three observations argue against a purely item-wording explanation.</p>
+<p>First, the reference to harm is constitutive of the construct rather than extraneous to it (Muela et al., 2022), and the asymmetry is stronger still. Specifically, an item stating that the person keeps exercising even though the balance is judged unfavorable instantiates the definition, so that endorsing it is sufficient to establish the defining feature. An item describing an urge, an intrusive thought, or an automatic routine is compatible with compulsivity but does not establish it, since the same experience also characterizes committed and well-regulated practice. The Perseveration items therefore maximize specificity, the property most needed in a field where intense engagement and impairment are readily conflated. They also meet the refinement criterion formulated by the authors of the item pool: an explicit mention of a disconnection between the behavior and the person’s declarative goals (Muela et al., 2022).</p>
+<p>Second, the association extends to the DASS-21, which was framed in general life rather than exercise and contains no reference to negative consequences. It was also of similar magnitude for distress and for need frustration despite different frames of reference. It is therefore unlikely to reflect only the exercise framing shared by the Perseveration items and the BPNSFS-24, or the reference to harm in the Perseveration items.</p>
+<p>Third, across the 18 items of the GRACC, the association with distress follows the depth of the appraisal each item requires rather than the cognitive versus behavioral contrast. The strongest correlates are the items requiring an explicit appraisal of costs and benefits: being aware that the consequences are not worth it (item 16, r = .332), that the harm outweighs the benefits (item 12, r = .322), and that the disadvantages outweigh the advantages (item 18, r = .312). The weakest are items describing a loss of control without asking respondents to weigh its consequences: exercising out of an involuntary habit (item 6, r = .141), an uncontrollable urge right after a session (item 2, r = .102), and being unable to stop once a session has started (item 13, r = .081). What the Perseveration items add is therefore not the mention of harm as such, but the recognition that the behavior has become harmful.</p>
+<p>An item-content effect cannot be ruled out. A direct test would cross cognitive versus behavioral content with the presence versus absence of references to negative consequences. Adding such references to items designed to capture cognitive preoccupation would blur a distinction that may be theoretically meaningful, preoccupation possibly representing a precursor of persistence rather than an interchangeable manifestation of it.</p>
+<p>The gradient also limits what the instrument can establish. A low association between an item and distress can mean that the experience it describes is unrelated to distress, or that respondents in that state do not recognize it as harmful (Goldstein et al., 2009; Moeller &amp; Goldstein, 2014; Raftery et al., 2020). Self-report cannot separate the two, because both appear as a low endorsement of harm. This limit is one of degree rather than of kind: even reporting that one’s practice has become automatic requires noticing it (Gardner &amp; Tang, 2014; Hagger et al., 2015). What varies across items is the depth of the appraisal demanded, and here it is the judgment of a net balance that carries the association with distress. Whether persistence that is not recognized as harmful represents an earlier stage of the same process, a form of compulsivity that self-report cannot reach, or a nonproblematic pattern of practice remains open (Luigjes et al., 2019; Perales et al., 2020).</p>
+<p>In short, the association between the Perseveration factor and measures of distress is not an artifact of its items mentioning harm; the subscale measures persistence that the person recognizes as harmful. This is what makes it specific, since endorsing it establishes the defining feature of compulsivity, and what bounds it, since persistence not yet recognized as harmful lies beyond the reach of self-report.</p>
+<h3>4.5. Implications for the conceptualization and assessment of maladaptive exercise involvement</h3>
+<p>Both dimensions should be retained when compulsivity is studied as a process, that is, when the questions concern the relation between Preoccupation and Persistence, their temporal ordering, or their differential response to intervention. In other domains, cognitive processes such as intrusive thoughts and craving precede and prospectively predict behavior (Brand et al., 2019; Kavanagh et al., 2005; Serre et al., 2015, 2025). Yet, interventions targeting them do not necessarily change behavioral outcomes (Cristea et al., 2016). The two should therefore not be assumed to be interchangeable.</p>
+<p>Nor does the fact that only one of them tracks maladaptive functioning make the other redundant for assessment purposes. Preoccupation is what identifies, at the level of persons, a large group of exercisers who are preoccupied with exercise without persisting despite harm, and who did not differ from the least involved in depression or need satisfaction. Distinguishing them from those whose involvement has become harmful is precisely what a measure of maladaptive involvement must do.</p>
+<p>The retained items are thus a selection of components rather than an abbreviation of the full instrument, and they do not cover the automatic, binge-like, or ritualized aspects sampled by the broader item pool. Requiring all six aspects wherever compulsivity is assessed would, however, reproduce the logic questioned here: transposing a fixed criterion list while assuming each element is an equally valid marker (Billieux et al., 2015; Kardefelt-Winther et al., 2017). The 18-item version also does not meet this requirement, as its items were selected based on their loadings, with a single item on automatic habit and none on rituals (Muela et al., 2023). Content validity depends on the definition of the targeted construct and the purpose of the assessment (Haynes et al., 1995), and what is required here is definitional correspondence (Colquitt et al., 2019). The Perseveration items provide it by referring explicitly to behavior maintained despite an acknowledged unfavorable balance. The two dimensions should accordingly be reported as separate subscale scores rather than as a total score.</p>
+<h3>4.6. Limitations and directions for future research</h3>
+<p>Several limitations should be acknowledged. First, our work cannot establish whether persistence despite harm contributes to distress and need frustration, or is maintained by them. Longitudinal panel designs or repeated within-person assessments could clarify whether Preoccupation precedes later Perseveration, and whether Perseveration precedes changes in functioning.</p>
+<p>Second, the criterion measures, the DASS-21 and the BPNSFS-24, were self-reported, as was the GRACC-PE. Self-report is inherent to the question addressed, but its use for the criteria may have inflated their associations through shared-method variance (Podsakoff et al., 2003, 2012). Two features of the results limit that concern: shared method should inflate the associations of both dimensions alike, whereas Preoccupation and Perseveration related to the criteria very differently, and the associations held for distress assessed outside the exercise context. Criteria obtained by other methods, such as case formulation, informant reports, or behavioral indicators, would nonetheless provide a stronger test.</p>
+<p>Third, the sample was heterogeneous in training volume and competitive level. This was intended, since restricting the range of involvement would have limited the ability to distinguish intense from harmful engagement. The retained model was also invariant across competitive level, training volume, and discipline type. The sample was nonetheless self-selected, French-speaking, and predominantly male, and it included no exercisers clinically identified for exercise-related problems, such as excessive exercise in the context of an eating disorder (Campbell et al., 2025; Meyer et al., 2011; Monell et al., 2018). Hence, the range covered here is one of involvement rather than of diagnosed impairment. The model held among participants reporting fifteen hours of practice per week or more (Supplementary Section S3), but the next step is to test it in samples selected for their risk of maladaptive involvement, such as athletes in high-volume or ultra-endurance disciplines or exercisers referred for exercise-related problems, against criteria of a different kind, such as functional impairment, injury, or treatment seeking. Whether a given score carries the same clinical meaning at low and high training volumes is a question of calibration rather than structure, and the present evidence is a prerequisite.</p>
+<p>Fourth, the study was not designed to compare primary types of exercise, which may differ in effort, goals, and social meaning as well as patterns of motivation and persistence. Because many participants practice several types of exercise, a pattern observed among those reporting a given primary type cannot be attributed to that type alone (Brevers et al., 2022; Deelen et al., 2018; Szabo, 2018). Future studies should compare exercise types using prespecified categories and a common measure of exposure or effort.</p>
+<p>Fifth, need satisfaction and frustration were assessed in relation to exercise rather than in general. This anchoring was deliberate, but it means that the findings speak to functioning within the practice and cannot identify a compensatory pattern in which needs are satisfied within exercise and frustrated outside it, as suggested by the finding that reduced need satisfaction in general, but not in sport, predicted higher exercise dependence scores in ultra-endurance athletes (Schüler et al., 2018). Perseveration was nonetheless also associated with distress in life in general. Assessing both frames of reference in the same participants would test this dissociation directly.</p>
+<p>Sixth, the retained items cover only some of the contents of the GRACC-18, and testing whether the others matter in exercise would require items written for that purpose. The three Perseveration items are also close in wording, which favors their homogeneity and may narrow the subscale relative to the attribute it is meant to capture (Boyle, 1991; Clark &amp; Watson, 2019). Sensitivity analyses bound the cost of that narrowing: triplets including a less homogeneous item correlated slightly more strongly with psychological distress (up to r = .404, against .376 for the retained triplet), but at the price of lower internal consistency (α of .70 or below, against .82).</p>
+<p>Seventh, the reliance on the acknowledgment of harm follows from the self-report format rather than from the construct. In animal models, compulsivity is inferred from behavior alone, as persistence of seeking or consumption despite punishment such as footshock or adulteration of the reinforcer (Deroche-Gamonet et al., 2004; Hopf &amp; Lesscher, 2014; Pelloux et al., 2007; Vanderschuren &amp; Everitt, 2004). In physical exercise, the closest analog is not acknowledging a net-negative balance but continuing effort through pain, a behavior that does not require exercisers to judge their own practice. Process-level indicators could capture such persistence without relying on the exerciser’s judgment of its consequences. Examples include the strategies used to cope with pain during training and competition, routinely assessed in endurance disciplines (Alschuler et al., 2019, 2020; Meyers et al., 1992; Paley et al., 2025), and the willingness to keep training with an injury (Bamber et al., 2000; Lichtenstein et al., 2017).</p>
+<h3>4.7. Conclusion</h3>
+<p>The present findings identify compulsivity as a relevant framework for assessing maladaptive involvement in physical exercise, provided that it is operationalized through the indicators that instantiate its definition: among the contents of the GRACC, it is persistence despite acknowledged net harm, rather than cognitive preoccupation with exercise, that marks maladaptive involvement in this domain.</p>
+<p>Author Contributions (CRediT) Damien Brevers: Conceptualization, Methodology, Software, Formal analysis, Investigation, Data curation, Visualization, Project administration, Writing (original draft), Writing (review and editing). Joël Billieux: Conceptualization, Methodology, Investigation, Writing (review and editing). Loïs Fournier: Conceptualization, Methodology, Formal analysis, Validation, Writing (review and editing). Mado Gautier: Writing (review and editing). Arthur Gobert: Writing (review and editing). Jolan Kegelaers: Writing (review and editing). Pierre Maurage: Conceptualization, Methodology, Investigation, Writing (review and editing). Abel Nogueira-López: Conceptualization, Methodology, Writing (review and editing). Ismael Muela: Conceptualization, Methodology, Investigation, Writing (review and editing). José C. Perales: Conceptualization, Methodology, Investigation, Writing (review and editing).</p>
+<h3>Declaration of Generative AI Use</h3>
+<p>The authors used an artificial intelligence (AI) assistant, Claude (Anthropic; Claude Opus models, 2026), during the preparation and revision of this manuscript. The AI was used to improve the language and readability of the text, and to assist in writing, running, and documenting R code for analyses specified by the authors, as well as in regenerating Figure 1 from that code. The study design, research questions, data collection, choice of analytic methods, and interpretation of the results are the authors’ own. All analyses were checked against the authors’ original scripts and outputs, and the complete annotated analysis script and its output are publicly available to allow independent reproduction of every reported result. The authors have verified all content produced with AI assistance, including every reported value and reference, and take full responsibility for the content of the entire manuscript.</p>
+<h3>Disclosure Statement</h3>
+<p>The authors declare having no financial conflicts of interest in relation to the content of the article.</p>
+<h3>Funding sources</h3>
+<p>This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.</p>
+<h3>Data Availability Statement</h3>
+<p>Materials, data, and an annotated analysis script reproducing every reported result are stored and available on https://zenodo.org/records/24197887?token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjkyYjkwNzk5LTJiYTAtNDkwMC1iNzNlLThiOGQ3MjI5YTU0MSIsImRhdGEiOnt9LCJyYW5kb20iOiJhNWZmNGFmNWY5NWRhMzlkNzEwZTk1MDkyMzhkYmQ1OCJ9.anMMiBf711s7PoavG231cSczGJJM5hf8UHWD_nKVYXkyixyvIM2JMm0A_kRC4XuZ5VjyZbmRLdTNoQkOT_XcAg.</p>
+<h3>Appendix A. GRACC-PE items</h3>
+<p>Items are rated on a five-point scale. Items retained in the GRACC-PE are marked in bold.</p>
+<p>1. J’ai l’impression que je ne suis pas capable de m’enlever de la tête les pensées liées au fait de faire du sport.</p>
+<p>I feel unable to get thoughts related to doing sport out of my mind.</p>
+<p>2. Je ressens une envie incontrôlable de faire du sport, même juste après avoir terminé une séance.</p>
+<p>I feel an uncontrollable urge to do sport, even right after finishing a session.</p>
+<p>3. Je ne peux pas arrêter de faire du sport, même si les conséquences négatives de ma pratique sportive sur ma vie surpassent clairement ses effets positifs.</p>
+<p>I cannot stop doing sport, even though the negative consequences of my practice on my life clearly outweigh its positive effects.</p>
+<p>4. [GRACC-PE, Preoccupation] Je pense à faire du sport même lorsque je n’en fais pas et que je devrais penser à autre chose.</p>
+<p>I think about doing sport even when I am not doing it and should be thinking about something else.</p>
+<p>5. Je fais souvent du sport car je ressens une envie irrépressible d’en faire lorsque je suis envahi.e par de fortes émotions.</p>
+<p>I often do sport because I feel an irrepressible urge to do so when I am overwhelmed by strong emotions.</p>
+<p>6. Passer beaucoup de temps à faire du sport est devenu une habitude presque involontaire ou machinale.</p>
+<p>Spending a lot of time doing sport has become an almost involuntary or automatic habit.</p>
+<p>7. [GRACC-PE, Preoccupation] Je me retrouve souvent à penser au moment où je vais recommencer à faire du sport, au lieu de me concentrer sur les choses que je devrais faire.</p>
+<p>I often find myself thinking about when I will start doing sport again instead of focusing on what I should be doing.</p>
+<p>8. [GRACC-PE, Preoccupation] Parfois, l’envie de faire du sport me domine.</p>
+<p>Sometimes, the urge to do sport dominates me.</p>
+<p>9. Tout ce qui est lié au sport attire immédiatement mon attention et interfère avec ce que je suis en train de faire.</p>
+<p>Everything related to sport immediately captures my attention and interferes with what I am doing.</p>
+<p>10. Souvent, j’ai tellement envie de faire du sport que je sens mon cœur battre plus vite.</p>
+<p>Often, I want to do sport so much that I feel my heart beating faster.</p>
+<p>11. Je continue à faire du sport même quand je me sens coupable du caractère irrationnel ou exagéré de ce comportement.</p>
+<p>I keep doing sport even when I feel guilty about how irrational or excessive this behavior is.</p>
+<p>12. [GRACC-PE, Perseveration] Je continue à faire du sport même si je suis conscient que le tort qu’il me fait est plus grand que les bénéfices qu’il m’apporte.</p>
+<p>I continue to do sport even though I am aware that the harm it causes me is greater than the benefits it brings.</p>
+<p>13. Une fois que j’ai commencé ma session de sport, je ne peux pas m’arrêter sauf si des éléments extérieurs m’y obligent.</p>
+<p>Once I have started my session, I cannot stop unless external circumstances force me to.</p>
+<p>14. Je ne peux pas contrôler l’envie de faire du sport lorsque je suis envahi par certaines sensations corporelles ou internes.</p>
+<p>I cannot control the urge to do sport when I am overwhelmed by certain bodily or internal sensations.</p>
+<p>15. Chaque fois que je fais du sport, j’ai l’impression d’être sur une mauvaise pente qu’il ne m’est pas possible de remonter.</p>
+<p>Every time I do sport, I feel I am on a slippery slope that I cannot climb back up.</p>
+<p>16. [GRACC-PE, Perseveration] Je continue de pratiquer du sport même si je suis pleinement conscient.e que cette pratique risque d’avoir des conséquences sur ma vie et que cela n’en vaut pas la peine.</p>
+<p>I continue to do sport even though I am fully aware that this practice may have consequences in my life that make it not worth it.</p>
+<p>17. Mes pensées tournent continuellement autour du sport, même lorsque je ne suis pas en train d’en faire.</p>
+<p>My thoughts revolve continuously around sport, even when I am not doing it.</p>
+<p>18. [GRACC-PE, Perseveration] Je ne cesse pas de faire du sport, même si cela m’apporte plus d’inconvénients que d’avantages.</p>
+<p>I do not stop doing sport, even if it brings me more disadvantages than advantages.</p>
+<h3>Appendix B. GRACC-PE subscale scores by discipline</h3>
+<p>Note. The eleven disciplines with n ≥ 50 cover 1,084 of the 1,290 participants. Across them, Preoccupation does not differ significantly, F(10, 1073) = 1.79, p = .059, η² = .016, whereas Perseveration does, F(10, 1073) = 4.88, p &lt; .001, η² = .044.</p>
+<h3>References</h3>
+<p>Alschuler, K. N., Krabak, B. J., Kratz, A. L., Jensen, M. P., Pomeranz, D., Burns, P., Bautz, J., Nordeen, C., Irwin, C., &amp; Lipman, G. S. (2020). Pain is inevitable but suffering is optional: relationship of pain coping strategies to performance in multistage ultramarathon runners. Wilderness &amp; Environmental Medicine, 31(1), 23-30. https://doi.org/10.1016/j.wem.2019.10.007</p>
+<p>Alschuler, K. N., Kratz, A. L., Lipman, G. S., Krabak, B. J., Pomeranz, D., Burns, P., Bautz, J., Nordeen, C., Irwin, C., &amp; Jensen, M. P. (2019). How variability in pain and pain coping relate to pain interference during multistage ultramarathons. Pain, 160(1), 257-262. https://doi.org/10.1097/j.pain.0000000000001397</p>
+<p>American Psychiatric Association. (1994). Diagnostic and statistical manual of mental disorders (4th ed.). American Psychiatric Association.</p>
+<p>American Psychiatric Association. (2013). Diagnostic and statistical manual of mental disorders (5th ed.). American Psychiatric Publishing. https://doi.org/10.1176/appi.books.9780890425596</p>
+<p>Bamber, D., Cockerill, I. M., Rodgers, S., &amp; Carroll, D. (2000). “It’s exercise or nothing”: a qualitative analysis of exercise dependence. British Journal of Sports Medicine, 34(6), 423-430. https://doi.org/10.1136/bjsm.34.6.423</p>
+<p>Bamber, D. J., Cockerill, I. M., Rodgers, S., &amp; Carroll, D. (2003). Diagnostic criteria for exercise dependence in women. British Journal of Sports Medicine, 37(5), 393-400. https://doi.org/10.1136/bjsm.37.5.393</p>
+<p>Bartholomew, K. J., Ntoumanis, N., Ryan, R. M., &amp; Thøgersen-Ntoumani, C. (2011). Psychological need thwarting in the sport context: assessing the darker side of athletic experience. Journal of Sport and Exercise Psychology, 33(1), 75-102. https://doi.org/10.1123/jsep.33.1.75</p>
+<p>Bernaards, C. A., &amp; Jennrich, R. I. (2005). Gradient projection algorithms and software for arbitrary rotation criteria in factor analysis. Educational and Psychological Measurement, 65(5), 676-696. https://doi.org/10.1177/0013164404272507</p>
+<p>Billieux, J., Flayelle, M., Rumpf, H.-J., &amp; Stein, D. J. (2019). High involvement versus pathological involvement in video games: a crucial distinction for ensuring the validity and utility of gaming disorder. Current Addiction Reports, 6(3), 323-330. https://doi.org/10.1007/s40429-019-00259-x</p>
+<p>Billieux, J., Schimmenti, A., Khazaal, Y., Maurage, P., &amp; Heeren, A. (2015). Are we overpathologizing everyday life? A tenable blueprint for behavioral addiction research. Journal of Behavioral Addictions, 4(3), 119-123. https://doi.org/10.1556/2006.4.2015.009</p>
+<p>Boyle, G. J. (1991). Does item homogeneity indicate internal consistency or item redundancy in psychometric scales? Personality and Individual Differences, 12(3), 291-294. https://doi.org/10.1016/0191-8869(91)90115-R</p>
+<p>Brand, M., Wegmann, E., Stark, R., Müller, A., Wölfling, K., Robbins, T. W., &amp; Potenza, M. N. (2019). The Interaction of Person-Affect-Cognition-Execution (I-PACE) model for addictive behaviors: update, generalization to addictive behaviors beyond internet-use disorders, and specification of the process character of addictive behaviors. Neuroscience and Biobehavioral Reviews, 104, 1-10. https://doi.org/10.1016/j.neubiorev.2019.06.032</p>
+<p>Brevers, D., Maurage, P., Kohut, T., Perales, J. C., &amp; Billieux, J. (2022). On the pitfalls of conceptualizing excessive physical exercise as an addictive disorder. Journal of Behavioral Addictions, 11(2), 234-239. https://doi.org/10.1556/2006.2022.00001</p>
+<p>Brevers, D., &amp; Noël, X. (2015). On functional and compulsive aspects of reinforcement pathologies. Journal of Behavioral Addictions, 4(3), 135-138. https://doi.org/10.1556/2006.4.2015.017</p>
+<p>Campbell, C., Greig, X., Griffiths, J., Hashman, D., Sottile, T., Isobe, M., Bahji, A., Dimitropoulos, G., &amp; Devoe, D. (2025). The prevalence of excessive exercise in eating disorders: a systematic review and meta-analysis. European Eating Disorders Review, 33(5), 1005-1016. https://doi.org/10.1002/erv.3194</p>
+<p>Charlton, J. P., &amp; Danforth, I. D. W. (2007). Distinguishing addiction and high engagement in the context of online game playing. Computers in Human Behavior, 23(3), 1531-1548. https://doi.org/10.1016/j.chb.2005.07.002</p>
+<p>Chen, B., Vansteenkiste, M., Beyers, W., Boone, L., Deci, E. L., Van der Kaap-Deeder, J., … Verstuyf, J. (2015). Basic psychological need satisfaction, need frustration, and need strength across four cultures. Motivation and Emotion, 39(2), 216-236. https://doi.org/10.1007/s11031-014-9450-1</p>
+<p>Cheung, G. W., &amp; Rensvold, R. B. (2002). Evaluating goodness-of-fit indexes for testing measurement invariance. Structural Equation Modeling, 9(2), 233-255. https://doi.org/10.1207/S15328007SEM0902_5</p>
+<p>Chevrier, B., &amp; Lannegrand, L. (2021). Basic Psychological Needs Satisfaction and Frustration Scale (BPNSFS-24): validation de l’adaptation française auprès d’étudiant·e·x·s de première année. Psychologie Française, 66(3), 289-301. https://doi.org/10.1016/j.psfr.2020.09.005</p>
+<p>Chhabra, B., Granziol, U., Griffiths, M. D., Zandonai, T., Landolfi, E., Solmi, M., … Szabo, A. (2025). Prevalence of the risk of exercise addiction based on a new classification: a cross-sectional study in 15 countries. International Journal of Mental Health and Addiction, 23(5), 3815-3836. https://doi.org/10.1007/s11469-024-01322-z</p>
+<p>Ciudad-Fernández, V., Fournier, L., Escrivá-Martínez, T., Baños, R., Zarco-Alpuente, A., &amp; Billieux, J. (2025). Salience and tolerance are not indicators of problematic social media use. Journal of Behavioral Addictions, 14(3), 1380-1393. https://doi.org/10.1556/2006.2025.00073</p>
+<p>Clark, L. A., &amp; Watson, D. (2019). Constructing validity: new developments in creating objective measuring instruments. Psychological Assessment, 31(12), 1412-1427. https://doi.org/10.1037/pas0000626</p>
+<p>Colledge, F., Cody, R., Buchner, U. G., Schmidt, A., Pühse, U., Gerber, M., Wiesbeck, G., Lang, U. E., &amp; Walter, M. (2020). Excessive exercise: a meta-review. Frontiers in Psychiatry, 11, 521572. https://doi.org/10.3389/fpsyt.2020.521572</p>
+<p>Colquitt, J. A., Sabey, T. B., Rodell, J. B., &amp; Hill, E. T. (2019). Content validation guidelines: evaluation criteria for definitional correspondence and definitional distinctiveness. Journal of Applied Psychology, 104(10), 1243-1265. https://doi.org/10.1037/apl0000406</p>
+<p>Cristea, I. A., Kok, R. N., &amp; Cuijpers, P. (2016). The effectiveness of cognitive bias modification interventions for substance addictions: a meta-analysis. PLOS ONE, 11(9), e0162226. https://doi.org/10.1371/journal.pone.0162226</p>
+<p>Deci, E. L., &amp; Ryan, R. M. (1985). Intrinsic motivation and self-determination in human behavior. Springer US. https://doi.org/10.1007/978-1-4899-2271-7</p>
+<p>Deci, E. L., &amp; Ryan, R. M. (2000). The “what” and “why” of goal pursuits: human needs and the self-determination of behavior. Psychological Inquiry, 11(4), 227-268. https://doi.org/10.1207/S15327965PLI1104_01</p>
+<p>Deelen, I., Ettema, D., &amp; Kamphuis, C. B. M. (2018). Sports participation in sport clubs, gyms, or public spaces: how users of different sports settings differ in their motivations, goals, and sports frequency. PLOS ONE, 13(10), e0205198. https://doi.org/10.1371/journal.pone.0205198</p>
+<p>Deroche-Gamonet, V., Belin, D., &amp; Piazza, P. V. (2004). Evidence for addiction-like behavior in the rat. Science, 305(5686), 1014-1017. https://doi.org/10.1126/science.1099020</p>
+<p>di Lodovico, L., Dubertret, C., &amp; Ameller, A. (2018). Vulnerability to physical exercise addiction, sociodemographic, behavioral, and psychological characteristics of runners at risk for eating disorders. Comprehensive Psychiatry, 81, 48-52. https://doi.org/10.1016/j.comppsych.2017.11.006</p>
+<p>Downs, D. S., Hausenblas, H. A., &amp; Nigg, C. R. (2004). Factorial validity and psychometric examination of the Exercise Dependence Scale-Revised. Measurement in Physical Education and Exercise Science, 8(4), 183-201. https://doi.org/10.1207/s15327841mpee0804_1</p>
+<p>Everitt, B. J., &amp; Robbins, T. W. (2005). Neural systems of reinforcement for drug addiction: from actions to habits to compulsion. Nature Neuroscience, 8(11), 1481-1489. https://doi.org/10.1038/nn1579</p>
+<p>Fournier, L., Schimmenti, A., Musetti, A., Boursier, V., Flayelle, M., Cataldo, I., Starčević, V., &amp; Billieux, J. (2023). Deconstructing the components model of addiction: an illustration through “addictive” use of social media. Addictive Behaviors, 143, 107694. https://doi.org/10.1016/j.addbeh.2023.107694</p>
+<p>Fournier, L., Schimmenti, A., Musetti, A., Boursier, V., Flayelle, M., Cataldo, I., Starčević, V., &amp; Billieux, J. (2024). Further evidence for the bidimensionality of the components model of addiction. Addictive Behaviors, 150, 107914. https://doi.org/10.1016/j.addbeh.2023.107914</p>
+<p>Fournier, L., Billieux, J., Martinent, G., Maurage, P., Muela, I., Nicolas, M., Nogueira-López, A., Perales, J. C., &amp; Brevers, D. (2026). Substance-related disorders criteria fail to distinguish maladaptive from adaptive physical exercise. [Manuscript under revision].</p>
+<p>Gardner, B., &amp; Tang, V. (2014). Reflecting on non-reflective action: an exploratory think-aloud study of self-report habit measures. British Journal of Health Psychology, 19(2), 258-273. https://doi.org/10.1111/bjhp.12060</p>
+<p>Gauld, C., Baillet, E., Micoulaud-Franchi, J.-A., Kervran, C., Serre, F., &amp; Auriacombe, M. (2023). The centrality of craving in network analysis of five substance use disorders. Drug and Alcohol Dependence, 245, 109828. https://doi.org/10.1016/j.drugalcdep.2023.109828</p>
+<p>Goldstein, R. Z., Craig, A. D., Bechara, A., Garavan, H., Childress, A. R., Paulus, M. P., &amp; Volkow, N. D. (2009). The neurocircuitry of impaired insight in drug addiction. Trends in Cognitive Sciences, 13(9), 372-380. https://doi.org/10.1016/j.tics.2009.06.004</p>
+<p>González-García, H., Martinent, G., &amp; Trinidad Morales, A. (2019). Perceived coach leadership profiles and relationship with burnout, coping, and emotions. Frontiers in Psychology, 10, 1785. https://doi.org/10.3389/fpsyg.2019.01785</p>
+<p>Granziol, U., Griffiths, M. D., Zou, L., Yang, P., Herschel, H. K., Junker, A., … Szabo, A. (2024). The expanded Exercise Addiction Inventory (EAI-3): towards reliable and international screening of exercise-related dysfunction. International Journal of Mental Health and Addiction, 22(6), 3559-3585. https://doi.org/10.1007/s11469-023-01066-2</p>
+<p>Griffiths, M. (2005). A ‘components’ model of addiction within a biopsychosocial framework. Journal of Substance Use, 10(4), 191-197. https://doi.org/10.1080/14659890500114359</p>
+<p>Griffiths, M. D., Landolfi, E., &amp; Szabo, A. (2024). Does exercise addiction exist among individuals engaged in team-based exercise? A position paper. International Journal of Mental Health and Addiction, 22(5), 3133-3148. https://doi.org/10.1007/s11469-023-01039-5</p>
+<p>Griffiths, M. D., Szabo, A., &amp; Terry, A. (2005). The Exercise Addiction Inventory: a quick and easy screening tool for health practitioners. British Journal of Sports Medicine, 39(6), e30. https://doi.org/10.1136/bjsm.2004.017020</p>
+<p>Hagger, M. S., Rebar, A. L., Mullan, B., Lipp, O. V., &amp; Chatzisarantis, N. L. D. (2015). The subjective experience of habit captured by self-report indexes may lead to inaccuracies in the measurement of habitual action. Health Psychology Review, 9(3), 296-302. https://doi.org/10.1080/17437199.2014.959728</p>
+<p>Haynes, S. N., Richard, D. C. S., &amp; Kubany, E. S. (1995). Content validity in psychological assessment: a functional approach to concepts and methods. Psychological Assessment, 7(3), 238-247. https://doi.org/10.1037/1040-3590.7.3.238</p>
+<p>Hopf, F. W., &amp; Lesscher, H. M. B. (2014). Rodent models for compulsive alcohol intake. Alcohol, 48(3), 253-264. https://doi.org/10.1016/j.alcohol.2014.03.001</p>
+<p>Hu, L., &amp; Bentler, P. M. (1999). Cutoff criteria for fit indexes in covariance structure analysis. Structural Equation Modeling, 6(1), 1-55. https://doi.org/10.1080/10705519909540118</p>
+<p>Kardefelt-Winther, D., Heeren, A., Schimmenti, A., van Rooij, A., Maurage, P., Carras, M., … Billieux, J. (2017). How can we conceptualize behavioural addiction without pathologizing common behaviours? Addiction, 112(10), 1709-1715. https://doi.org/10.1111/add.13763</p>
+<p>Kavanagh, D. J., Andrade, J., &amp; May, J. (2005). Imaginary relish and exquisite torture: the elaborated intrusion theory of desire. Psychological Review, 112(2), 446-467. https://doi.org/10.1037/0033-295X.112.2.446</p>
+<p>Lichtenstein, M. B., Hinze, C. J., Emborg, B., Thomsen, F., &amp; Hemmingsen, S. D. (2017). Compulsive exercise: links, risks, and challenges faced. Psychology Research and Behavior Management, 10, 85-95. https://doi.org/10.2147/PRBM.S113093</p>
+<p>Loevinger, J. (1954). The attenuation paradox in test theory. Psychological Bulletin, 51(5), 493-504. https://doi.org/10.1037/h0058543</p>
+<p>Lovibond, S. H., &amp; Lovibond, P. F. (1995). Manual for the Depression, Anxiety and Stress Scales (2nd ed.). Psychology Foundation of Australia.</p>
+<p>Luigjes, J., Lorenzetti, V., de Haan, S., Youssef, G. J., Murawski, C., Sjoerds, Z., van den Brink, W., Denys, D., Fontenelle, L. F., &amp; Yücel, M. (2019). Defining compulsive behavior. Neuropsychology Review, 29(1), 4-13. https://doi.org/10.1007/s11065-019-09404-9</p>
+<p>Marengo, D., Mignogna, A., Elhai, J. D., &amp; Settanni, M. (2024). Distinguishing high engagement from problematic symptoms in Instagram users: associations with big five personality, psychological distress, and motives in an Italian sample. Cyberpsychology: Journal of Psychosocial Research on Cyberspace, 18(5), Article 4. https://doi.org/10.5817/CP2024-5-4</p>
+<p>Marsh, H. W., Vallerand, R. J., Lafrenière, M.-A. K., Parker, P., Morin, A. J. S., Carbonneau, N., Jowett, S., Bureau, J. S., Fernet, C., Guay, F., Salah Abdljabbar, A., &amp; Paquet, Y. (2013). Passion: does one scale fit all? Construct validity of two-factor passion scale and psychometric invariance over different activities and languages. Psychological Assessment, 25(3), 796-809. https://doi.org/10.1037/a0032573</p>
+<p>Martin, D. (n.d.). [French translation of the Depression Anxiety Stress Scales (DASS-21)]. University of Ottawa. https://www2.psy.unsw.edu.au/dass/French/French.htm</p>
+<p>Martinent, G., &amp; Ferrand, C. (2007). A cluster analysis of precompetitive anxiety: relationship with perfectionism and trait anxiety. Personality and Individual Differences, 43(7), 1676-1686. https://doi.org/10.1016/j.paid.2007.05.005</p>
+<p>Meyer, C., Taranis, L., Goodwin, H., &amp; Haycraft, E. (2011). Compulsive exercise and eating disorders. European Eating Disorders Review, 19(3), 174-189. https://doi.org/10.1002/erv.1122</p>
+<p>Meyers, M. C., Bourgeois, A. E., Stewart, S., &amp; LeUnes, A. (1992). Predicting pain response in athletes: development and assessment of the Sports Inventory for Pain. Journal of Sport and Exercise Psychology, 14(3), 249-261. https://doi.org/10.1123/jsep.14.3.249</p>
+<p>Moeller, S. J., &amp; Goldstein, R. Z. (2014). Impaired self-awareness in human addiction: deficient attribution of personal relevance. Trends in Cognitive Sciences, 18(12), 635-641. https://doi.org/10.1016/j.tics.2014.09.003</p>
+<p>Monell, E., Levallius, J., Forsén Mantilla, E., &amp; Birgegård, A. (2018). Running on empty: a nationwide large-scale examination of compulsive exercise in eating disorders. Journal of Eating Disorders, 6, 11. https://doi.org/10.1186/s40337-018-0197-z</p>
+<p>Muela, I., Navas, J. F., Barrada, J. R., López-Guerrero, J., Rivero, F. J., Brevers, D., &amp; Perales, J. C. (2023). Operationalization and measurement of compulsivity across video gaming and gambling behavioral domains. BMC Psychology, 11, 407. https://doi.org/10.1186/s40359-023-01439-1</p>
+<p>Muela, I., Hernando, A., Barrada, J. R., Lozano-Ruiz, A., López-Guerrero, J., Rivero, F. J., Navas, J. F., &amp; Perales, J. C. (2025). Conceptualization and validity of the compulsivity construct in potentially addictive behaviors: a replication and extension study with the brief Granada Assessment for Cross-domain Compulsivity (GRACC18) in the gambling and video gaming domains [Preprint]. Research Square. https://doi.org/10.21203/rs.3.rs-6680509/v1</p>
+<p>Muela, I., Navas, J. F., Ventura-Lucena, J. M., &amp; Perales, J. C. (2022). How to pin a compulsive behavior down: a systematic review and conceptual synthesis of compulsivity-sensitive items in measures of behavioral addiction. Addictive Behaviors, 134, 107410. https://doi.org/10.1016/j.addbeh.2022.107410</p>
+<p>Paley, C. A., &amp; Johnson, M. I. (2025). Human resilience and pain coping strategies: a review of the literature giving insights from elite ultra-endurance athletes for sports science, medicine and society. Sports Medicine, 55, 2137-2146. https://doi.org/10.1007/s40279-025-02277-4</p>
+<p>Pelloux, Y., Everitt, B. J., &amp; Dickinson, A. (2007). Compulsive drug seeking by rats under punishment: effects of drug taking history. Psychopharmacology, 194(1), 127-137. https://doi.org/10.1007/s00213-007-0805-0</p>
+<p>Perales, J. C., King, D. L., Navas, J. F., Schimmenti, A., Sescousse, G., Starcevic, V., van Holst, R. J., &amp; Billieux, J. (2020). Learning to lose control: a process-based account of behavioral addiction. Neuroscience and Biobehavioral Reviews, 108, 771-780. https://doi.org/10.1016/j.neubiorev.2019.12.025</p>
+<p>Podsakoff, P. M., MacKenzie, S. B., Lee, J.-Y., &amp; Podsakoff, N. P. (2003). Common method biases in behavioral research: a critical review of the literature and recommended remedies. Journal of Applied Psychology, 88(5), 879-903. https://doi.org/10.1037/0021-9010.88.5.879</p>
+<p>Podsakoff, P. M., MacKenzie, S. B., &amp; Podsakoff, N. P. (2012). Sources of method bias in social science research and recommendations on how to control it. Annual Review of Psychology, 63, 539-569. https://doi.org/10.1146/annurev-psych-120710-100452</p>
+<p>R Core Team. (2024). R: a language and environment for statistical computing. R Foundation for Statistical Computing. https://www.R-project.org/</p>
+<p>Raftery, D., Kelly, P. J., Deane, F. P., Baker, A. L., Ingram, I., Goh, M. C. W., Lubman, D. I., Carter, G., Turner, A., Dean, O. M., Sinclair, B. L., &amp; McKetin, R. (2020). Insight in substance use disorder: a systematic review of the literature. Addictive Behaviors, 111, 106549. https://doi.org/10.1016/j.addbeh.2020.106549</p>
+<p>Revelle, W. (2024). psych: procedures for psychological, psychometric, and personality research [R package]. Northwestern University. https://CRAN.R-project.org/package=psych</p>
+<p>Rosseel, Y. (2012). lavaan: an R package for structural equation modeling. Journal of Statistical Software, 48(2), 1-36. https://doi.org/10.18637/jss.v048.i02</p>
+<p>Ryan, R. M., &amp; Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68-78. https://doi.org/10.1037//0003-066x.55.1.68</p>
+<p>Ryan, R. M., &amp; Deci, E. L. (2017). Self-determination theory: basic psychological needs in motivation, development, and wellness. Guilford Press.</p>
+<p>Schüler, J., Knechtle, B., &amp; Wegner, M. (2018). Antecedents of exercise dependence in ultra-endurance sports: reduced basic need satisfaction and avoidance-motivated self-control. Frontiers in Psychology, 9, 1275. https://doi.org/10.3389/fpsyg.2018.01275</p>
+<p>Serre, F., Fatseas, M., Swendsen, J., &amp; Auriacombe, M. (2015). Ecological momentary assessment in the investigation of craving and substance use in daily life: a systematic review. Drug and Alcohol Dependence, 148, 1-20. https://doi.org/10.1016/j.drugalcdep.2014.12.024</p>
+<p>Serre, F., Gauld, C., Lambert, L., Baillet, E., Beltran, V., Daulouède, J.-P., Micoulaud-Franchi, J.-A., &amp; Auriacombe, M. (2025). Predictors of substance use during treatment for addiction: a network analysis of ecological momentary assessment data. Addiction, 120(1), 48-58. https://doi.org/10.1111/add.16658</p>
+<p>Szabo, A. (2018). Addiction, passion, or confusion? New theoretical insights on exercise addiction research from the case study of a female bodybuilder. Europe’s Journal of Psychology, 14(2), 296-316. https://doi.org/10.5964/ejop.v14i2.1545</p>
+<p>Szabo, A. (2025). Chasing a phantom dysfunction: a position paper on current methods in exercise addiction research. International Journal of Mental Health and Addiction, 23(6), 4600-4611. https://doi.org/10.1007/s11469-024-01372-3</p>
+<p>Szabo, A., Griffiths, M. D., de la Vega Marcos, R., Mervó, B., &amp; Demetrovics, Z. (2015). Methodological and conceptual limitations in exercise addiction research. Yale Journal of Biology and Medicine, 88(3), 303-308.</p>
+<p>Szabo, A., Pinto, A., Griffiths, M. D., Kovácsik, R., &amp; Demetrovics, Z. (2019). The psychometric evaluation of the Revised Exercise Addiction Inventory: improved psychometric properties by changing item response rating. Journal of Behavioral Addictions, 8(1), 157-161. https://doi.org/10.1556/2006.8.2019.06</p>
+<p>Terry, A., Szabo, A., &amp; Griffiths, M. D. (2004). The Exercise Addiction Inventory: a new brief screening tool. Addiction Research &amp; Theory, 12(5), 489-499. https://doi.org/10.1080/16066350310001637363</p>
+<p>Vallerand, R. J. (2010). On passion for life activities. In Advances in Experimental Social Psychology (Vol. 42, pp. 97-193). Elsevier. https://doi.org/10.1016/S0065-2601(10)42003-1</p>
+<p>Vallerand, R. J., Blanchard, C., Mageau, G. A., Koestner, R., Ratelle, C., Léonard, M., Gagné, M., &amp; Marsolais, J. (2003). Les passions de l’âme: on obsessive and harmonious passion. Journal of Personality and Social Psychology, 85(4), 756-767. https://doi.org/10.1037/0022-3514.85.4.756</p>
+<p>Vanderschuren, L. J. M. J., &amp; Everitt, B. J. (2004). Drug seeking becomes compulsive after prolonged cocaine self-administration. Science, 305(5686), 1017-1019. https://doi.org/10.1126/science.1098975</p>
+<p>Vansteenkiste, M., &amp; Ryan, R. M. (2013). On psychological growth and vulnerability: basic psychological need satisfaction and need frustration as a unifying principle. Journal of Psychotherapy Integration, 23(3), 263-280. https://doi.org/10.1037/a0032359</p>
+<p>Vera Cruz, G., Aboujaoude, E., Liberacka-Dwojak, M., Wiłkość-Dębczyńska, M., Rochat, L., Khan, R., &amp; Khazaal, Y. (2024). How much online pornography is too much? Archives of Public Health, 82(1), 79. https://doi.org/10.1186/s13690-024-01294-5</p>
+<p>Weinstein, A., &amp; Szabo, A. (2023). Exercise addiction: a narrative overview of research issues. Dialogues in Clinical Neuroscience, 25(1), 1-13. https://doi.org/10.1080/19585969.2023.2164841</p>
+<p>World Health Organization. (2019). International classification of diseases for mortality and morbidity statistics (11th revision). World Health Organization.</p>
+<p>World Health Organization. (2024). Physical activity [Fact sheet]. https://www.who.int/news-room/fact-sheets/detail/physical-activity</p>
+<p>Wu, H., &amp; Estabrook, R. (2016). Identification of confirmatory factor analysis models of different levels of invariance for ordered categorical outcomes. Psychometrika, 81(4), 1014-1045. https://doi.org/10.1007/s11336-016-9506-0</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>

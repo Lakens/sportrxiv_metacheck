@@ -3,6 +3,7 @@
  "module": "repo_check",
  "looked_at": [
   "1166_v1",
+  "1170_v1",
   "1172_v1",
   "1175_v2",
   "1178_v1",
@@ -59,6 +60,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 5 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 1 file naming problem to fix.",
+   "findings": []
+  },
+  {
+   "id": "1170_v1",
+   "title": "Assessing maladaptive involvement in physical exercise through the lens of compulsivity",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1170",
+   "published": "2026-11-15",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 2 empty repositories.\n-  We found 0 files in 2 repositories.\n-  We found 0 README files and 2 repositories without READMEs.",
    "findings": []
   }
  ]

@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1166_v1",
+  "1170_v1",
   "1172_v1",
   "1175_v2",
   "1178_v1",
@@ -140,6 +141,22 @@
      "reference": "Vehtari A, Gelman A, Gabry J. Practical Bayesian model evaluation using leave-one-out cross- validation and WAIC. Statistics and Computing. 2017;27(5):1413-1432. doi:10.1007/s11222-016-9696-4",
      "link": "https://pubpeer.com/publications/7A547C33C337D7E0F921C0017BFB71",
      "note": "2 comments on PubPeer (by Pariana parvispica, Mycale laxissima)"
+    }
+   ]
+  },
+  {
+   "id": "1170_v1",
+   "title": "Assessing maladaptive involvement in physical exercise through the lens of compulsivity",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1170",
+   "published": "2026-11-15",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Colquitt, J. A., Sabey, T. B., Rodell, J. B., & Hill, E. T. (2019). Content validation guidelines: evaluation criteria for definitional correspondence and definitional distinctiveness. Journal of Applied Psychology, 104(10), 1243-1265. https://doi.org/10.1037/apl0000406",
+     "link": "https://pubpeer.com/publications/ED0515712582869A11C2B1F660149B",
+     "note": "1 comment on PubPeer (by Bellevalia ciliata)"
     }
    ]
   }

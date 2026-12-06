@@ -3,6 +3,7 @@
  "module": "stat_effect_size",
  "looked_at": [
   "1166_v1",
+  "1170_v1",
   "1172_v1",
   "1175_v2",
   "1178_v1",
@@ -85,6 +86,32 @@
     {
      "sentence": "Using their publicly shared data, we constructed a model with more appropriate random e ects and found that the Group x Task interaction was not significant (p = 0.85), and yielded an F-test statistic with much more modest degrees of freedom, F(2,44) = 0.16.",
      "mark": "F(2,44) = 0.16",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "1170_v1",
+   "title": "Assessing maladaptive involvement in physical exercise through the lens of compulsivity",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1170",
+   "published": "2026-11-15",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 3 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "A multivariate analysis of variance across the nine indices was significant (Wilks’ Λ = .842, F(27, 3733) = 8.41, p < .001) and every univariate test remained significant at the Bonferroni-adjusted threshold (Table 12; Figure 1).",
+     "mark": "F(27, 3733) = 8.41",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The cluster effect on the external indices does not depend on the demographic differences: entering age and gender as covariates, the cluster effect remains large for distress, F(3, 1280) = 44.22, p < .001, and for need frustration, F(3, 1280) = 39.69, p < .001.",
+     "mark": "F(3, 1280) = 44.22",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The cluster effect on the external indices does not depend on the demographic differences: entering age and gender as covariates, the cluster effect remains large for distress, F(3, 1280) = 44.22, p < .001, and for need frustration, F(3, 1280) = 39.69, p < .001.",
+     "mark": "F(3, 1280) = 39.69",
      "note": "No effect size reported with this test."
     }
    ]
