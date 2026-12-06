@@ -2,6 +2,7 @@
  "format": 2,
  "module": "marginal",
  "looked_at": [
+  "1180_v1",
   "1181_v1",
   "1182_v1",
   "1184_v1",
@@ -40,6 +41,20 @@
    "findings": [
     {
      "sentence": "Interaction testing reached borderline significance for categorical protein (F(6,27) = 2.27; p = 0.066) but was non-significant in spline modeling (p = 0.27)."
+    }
+   ]
+  },
+  {
+   "id": "1180_v1",
+   "title": "The Insurance Gap in Physical Therapy: Access, Use, and Out-of-Pocket Cost",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1180",
+   "published": "2026-11-19",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 1 effect with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "46.3%), a difference that was only borderline statistically significant, and that acceptance of private insurance was also higher in expansion states (96.7% vs 91.3%). 13 The median wait for a first appointment was 2 days in both groups, although the range was wider in expansion states. 13 The most common reason practices gave for not accepting Medicaid was having no contract with the program, and the authors of both audits suspected that low reimbursement underlies many such responses. 13, 31 Taken together, these findings suggest that expanding insurance coverage through Medicaid did not (on its own) close the gap in physical therapy access between publicly and privately insured patients, and that reimbursement rates, provider network participation, or other factors may be more direct drivers of access than coverage eligibility alone."
     }
    ]
   }
