@@ -1,0 +1,37 @@
+{
+ "papers": [
+  {
+   "id": "1206_v1",
+   "base_id": "1206",
+   "version": 1,
+   "title": "Higher and more stable, but not more precise: replicated crossover evidence on autoregulated resistance training dose delivery in professional soccer players",
+   "authors": [
+    "Antonio Dello Iacono",
+    "Ivan Jukic",
+    "Paul Swinton"
+   ],
+   "published": "2026-12-03T15:39:10Z",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1206",
+   "checked": "2026-12-06T14:06:00+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "green",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "format": 2,
+ "module": "reproducibility_check",
+ "looked_at": [
+  "1206_v1"
+ ],
+ "papers": [
+  {
+   "id": "1206_v1",
+   "title": "Higher and more stable, but not more precise: replicated crossover evidence on autoregulated resistance training dose delivery in professional soccer players",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1206",
+   "published": "2026-12-03T15:39:10Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "R script - Analysis.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    }
+   ],
+   "scripts": 1
+  }
+ ]
+}
