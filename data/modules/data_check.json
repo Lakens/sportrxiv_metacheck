@@ -3,6 +3,7 @@
  "module": "data_check",
  "looked_at": [
   "1166_v1",
+  "1169_v1",
   "1170_v1",
   "1172_v1",
   "1175_v2",
@@ -36,6 +37,323 @@
      "column": null,
      "label": "Spiro",
      "detail": "1 column is empty or has a blank header."
+    }
+   ]
+  },
+  {
+   "id": "1169_v1",
+   "title": "Limb-differential fatigue-associated changes in early-landing peak vertical ground-reaction force during unilateral jump landings: a preregistered estimation-first secondary analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1169",
+   "published": "2026-11-13",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 2273 files: 2269 data, 3 code, 1 documentation.\n-  We found 13 tabular data files and extracted 188 columns from 12 of them.\n-  We grouped the files into 1 study group (ex1).\n-  Repository 10.6084/m9.figshare.28890545 exceeds the 500 MB per-repository budget: fetched the smallest archive members up to the cap, 1772 members omitted. Raise `max_download_size` to include more.\n-  1 file read as a table but is not a usable rectangular dataset (IK_column_labels.xlsx: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: IK_column_labels.xlsx. We ran automated data-quality checks on 188 columns; 37 columns have at least one potential issue (31 columns with numeric values stored as text; 5 columns with no observed values (entirely empty); 2 columns whose name contains file-illegal characters or is excessively long; 1 column of free text that may contain personal detail). We detected demographic columns for Age, Gender. 3 of 13 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "ACL_questionnaires.xlsx [IKDC]",
+     "column": "Total score",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"Mean\", \"Standard deviation\""
+    },
+    {
+     "file": "ACL_questionnaires.xlsx [IKDC]",
+     "column": "...14",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "ACL_questionnaires.xlsx [IKDC]",
+     "column": "...15",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "ACL_questionnaires.xlsx [IKDC]",
+     "column": "...16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "ACL_questionnaires.xlsx [ACL-RSI]",
+     "column": "Total",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"Mean\", \"Standard deviation\""
+    },
+    {
+     "file": "ACL_questionnaires.xlsx [ACL-RSI]",
+     "column": "...16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "ACL_questionnaires.xlsx [Tampa]",
+     "column": "Item 11",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"Mean\", \"Standard deviation\""
+    },
+    {
+     "file": "ACL_questionnaires.xlsx [Tampa]",
+     "column": "...14",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "ACL_questionnaires.xlsx [Tampa]",
+     "column": "Questions",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 69 characters, 100% distinct, 91% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "group (ACLG=1 ; CG=2)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"group (ACLG=1 ; CG=2)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Gender (female=1; male=2)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Gender (female=1; male=2)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Age",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Age\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Height (m)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Height (m)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Weight (kg)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Weight (kg)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "BMI",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"BMI\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Leg length (cm)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Leg length (cm)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "50% of leg length",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"50% of leg length\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Jumping height pre fatigue (cm)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Jumping height pre fatigue (cm)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Jumping height post fatigue (cm)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Jumping height post fatigue (cm)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Criteria 20% below maximal jumping height",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Criteria 20% below maximal jumping height\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Criteria 10% below maximal jumping height and BORG CR11 >5",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Criteria 10% below maximal jumping height and BORG CR11 >5\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Criteria 10% below maximal jumping height and BORG CR11 >5",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "BORG CR10 pre fatigue",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"BORG CR10 pre fatigue\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "BORG CR10 post fatigue",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"BORG CR10 post fatigue\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Leg dominance (right=1, left=2)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Leg dominance (right=1, left=2)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Fatigued leg (1= right, 2= left)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Fatigued leg = ACL leg (right = 1 ; left =2)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Physical activity (day/week)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Physical activity (day/week)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Physical activity (day/week)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "Duration of session (minutes )",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Duration of session (minutes )\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "...21",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"ACL injury (right=1,left=2)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "...23",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"Reconstruction (Yes=1, No=2)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "...24",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 2 values cannot be parsed: \"Graft type (1= PT, 2=STG, 3=QT, NaN= conservative)\", \"NaN\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "...25",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"Meniscectomy (Yes=1, No=2)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "...26",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"Year of Injury\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "...27",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"Time from injury (years)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "...28",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"in months\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "...29",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"Level of activity regained (Yes=1, No=2)\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "...30",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"Rehab in months\""
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": "...31",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"Duration of physio sessions (minutes)\""
+    },
+    {
+     "file": "ACL_questionnaires.xlsx",
+     "column": null,
+     "label": "IKDC",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "ACL_questionnaires.xlsx",
+     "column": null,
+     "label": "IKDC",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "ACL_questionnaires.xlsx",
+     "column": null,
+     "label": "ACL-RSI",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "ACL_questionnaires.xlsx",
+     "column": null,
+     "label": "ACL-RSI",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "ACL_questionnaires.xlsx",
+     "column": null,
+     "label": "Tampa",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "ACL_questionnaires.xlsx",
+     "column": null,
+     "label": "Tampa",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 2; above it is a partial label row (Control group). Remove the row above the header so the first row of the sheet is the column header — otherwise the file reads with invented column names (…1, …4) and the data mis-types."
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": null,
+     "label": "Tabelle1",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "participant_log.xlsx",
+     "column": null,
+     "label": "Tabelle1",
+     "detail": "30 columns are empty or have a blank header."
+    },
+    {
+     "file": "IK_column_labels.xlsx",
+     "column": null,
+     "label": "Not a rectangular dataset",
+     "detail": "This file reads as a table but is not a usable dataset (100% of columns are free text, not variables). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
+    },
+    {
+     "file": "IK_column_labels.xlsx",
+     "column": null,
+     "label": "CMJ_dom_t1_IK",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "IK_column_labels.xlsx",
+     "column": null,
+     "label": "CMJ_dom_t1_IK",
+     "detail": "43 columns are empty or have a blank header."
     }
    ]
   }

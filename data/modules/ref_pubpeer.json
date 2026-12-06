@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1166_v1",
+  "1169_v1",
   "1170_v1",
   "1172_v1",
   "1175_v2",
@@ -157,6 +158,22 @@
      "reference": "Colquitt, J. A., Sabey, T. B., Rodell, J. B., & Hill, E. T. (2019). Content validation guidelines: evaluation criteria for definitional correspondence and definitional distinctiveness. Journal of Applied Psychology, 104(10), 1243-1265. https://doi.org/10.1037/apl0000406",
      "link": "https://pubpeer.com/publications/ED0515712582869A11C2B1F660149B",
      "note": "1 comment on PubPeer (by Bellevalia ciliata)"
+    }
+   ]
+  },
+  {
+   "id": "1169_v1",
+   "title": "Limb-differential fatigue-associated changes in early-landing peak vertical ground-reaction force during unilateral jump landings: a preregistered estimation-first secondary analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1169",
+   "published": "2026-11-13",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "B.A. Nosek, C.R. Ebersole, A.C. DeHaven, D.T. Mellor, The preregistration revolution, Proc. Natl. Acad. Sci. U. S. A. 115 (2018) 2600-2606. https://doi.org/10.1073/pnas.1708274114.",
+     "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
+     "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
     }
    ]
   }
