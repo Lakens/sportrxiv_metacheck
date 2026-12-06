@@ -424,6 +424,39 @@
    }
   },
   {
+   "id": "1172_v1",
+   "base_id": "1172",
+   "version": 1,
+   "title": "Improving the effectiveness of supervision for physiotherapists in the workplace: A mixed-methods systematic review",
+   "authors": [
+    "Laura Murphy-Shaw",
+    "Diarmuid Hurley",
+    "Maria Constantinou"
+   ],
+   "published": "2026-11-20",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1172",
+   "checked": "2026-12-06T19:23:16+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1180_v1",
    "base_id": "1180",
    "version": 1,
