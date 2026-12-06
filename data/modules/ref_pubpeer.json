@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "1157_v1",
   "1158_v1",
   "1163_v1",
   "1164_v1",
@@ -249,6 +250,22 @@
      "reference": "B.A. Nosek, C.R. Ebersole, A.C. DeHaven, D.T. Mellor, The preregistration revolution, Proc. Natl. Acad. Sci. U. S. A. 115 (2018) 2600-2606. https://doi.org/10.1073/pnas.1708274114.",
      "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
      "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
+    }
+   ]
+  },
+  {
+   "id": "1157_v1",
+   "title": "Sport Qualia: Toward a Structural Approach to Subjective Sport Experience",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1157",
+   "published": "2026-11-05",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Marey E-J (1895) Movement. D. Appleton and Company, New York McGinley MJ, David SV, McCormick DA (2015) Cortical membrane potential signature of optimal states for sensory signal detection. Neuron 87:179-192. https://doi.org/10.1016/j.neuron.2015.05.038",
+     "link": "https://pubpeer.com/publications/4F4759B6257D32B2E826F3AB809149",
+     "note": "1 comment on PubPeer (by Lydia M. Maniatis)"
     }
    ]
   }
