@@ -2,6 +2,7 @@
  "format": 2,
  "module": "repo_check",
  "looked_at": [
+  "1175_v2",
   "1178_v1",
   "1179_v1",
   "1180_v1",
@@ -46,6 +47,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 5 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 2 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "1175_v2",
+   "title": "Energy System Contributions During a Pad-Based Simulation of Full Contact Kickboxing in Highly Trained to World Class Athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1175",
+   "published": "2026-11-27",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 5 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 1 file naming problem to fix.",
    "findings": []
   }
  ]

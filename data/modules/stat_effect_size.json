@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_effect_size",
  "looked_at": [
+  "1175_v2",
   "1178_v1",
   "1179_v1",
   "1180_v1",
@@ -18,6 +19,37 @@
   "1206_v1"
  ],
  "papers": [
+  {
+   "id": "1175_v2",
+   "title": "Energy System Contributions During a Pad-Based Simulation of Full Contact Kickboxing in Highly Trained to World Class Athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1175",
+   "published": "2026-11-27",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "An LMM showed a significant main effect of round on peak V ̇O2 (F(2, 38) = 5.51, p = 0.008), with post-hoc comparisons revealing higher values in the third round compared to the first (Δ = 3.11, SE = 0.98, p = 0.009).",
+     "mark": "F(2, 38) = 5.51",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For peak HR, a significant main effect of round was observed (F(2, 38) = 115.93, p < 0.001).",
+     "mark": "F(2, 38) = 115.93",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "A significant main effect of round on RPE was found (F(2, 38) = 30.63, p < 0.001), with post-hoc comparisons showing higher values for round three than for round one (Δ = 3.00, SE = 0.39, p < 0.001) and round two (Δ = 1.58, SE = 0.39, p < 0.001), and for round two than for round one (Δ = 1.42, SE = 0.39, p < 0.001).",
+     "mark": "F(2, 38) = 30.63",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Analysis of blood lactate showed a significant main effect of round (F(2, 38) = 28.92, p < 0.001).",
+     "mark": "F(2, 38) = 28.92",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
   {
    "id": "1181_v1",
    "title": "Fat-Free Mass–Normalized Protein Intake, Ergogenic Supplements, and Muscle Quality Index in Adults: Analysis of NHANES 2011–2014 Data",

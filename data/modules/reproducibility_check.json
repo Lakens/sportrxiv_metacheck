@@ -2,6 +2,7 @@
  "format": 2,
  "module": "reproducibility_check",
  "looked_at": [
+  "1175_v2",
   "1178_v1",
   "1179_v1",
   "1180_v1",
@@ -134,6 +135,23 @@
      "outcome": "timed_out",
      "reason": "time",
      "message": "timed out after 300s",
+     "missing_files": null
+    }
+   ],
+   "scripts": 1
+  },
+  {
+   "id": "1175_v2",
+   "title": "Energy System Contributions During a Pad-Based Simulation of Full Contact Kickboxing in Highly Trained to World Class Athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1175",
+   "published": "2026-11-27",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Analyse.R",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "Error in h(simpleError(msg, call)) : error in evaluating the argument 'x' in selecting a method for function 'print': object 'fig_5' not found",
      "missing_files": null
     }
    ],
