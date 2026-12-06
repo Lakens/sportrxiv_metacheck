@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1178_v1",
   "1179_v1",
   "1180_v1",
   "1181_v1",
@@ -85,6 +86,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 16 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1178_v1",
+   "title": "Addressing Statistical Dependence in Motor Unit Studies with Mixed-Effects Models.",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1178",
+   "published": "2026-11-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

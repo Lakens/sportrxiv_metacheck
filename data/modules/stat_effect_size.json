@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_effect_size",
  "looked_at": [
+  "1178_v1",
   "1179_v1",
   "1180_v1",
   "1181_v1",
@@ -29,6 +30,27 @@
     {
      "sentence": "Interaction testing reached borderline significance for categorical protein (F(6,27) = 2.27; p = 0.066) but was non-significant in spline modeling (p = 0.27).",
      "mark": "F(6,27) = 2.27",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "1178_v1",
+   "title": "Addressing Statistical Dependence in Motor Unit Studies with Mixed-Effects Models.",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1178",
+   "published": "2026-11-19",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "For example, one study examined three groups of participants who completed two tasks and reported a significant Group x Task interaction (p < 0.0001) using an underspecified model, yielding an F-test statistic of F(2,6675) = 26.0.",
+     "mark": "F(2,6675) = 26.0",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Using their publicly shared data, we constructed a model with more appropriate random e ects and found that the Group x Task interaction was not significant (p = 0.85), and yielded an F-test statistic with much more modest degrees of freedom, F(2,44) = 0.16.",
+     "mark": "F(2,44) = 0.16",
      "note": "No effect size reported with this test."
     }
    ]

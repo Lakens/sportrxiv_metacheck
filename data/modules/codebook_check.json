@@ -2,6 +2,7 @@
  "format": 2,
  "module": "codebook_check",
  "looked_at": [
+  "1178_v1",
   "1179_v1",
   "1180_v1",
   "1181_v1",
@@ -55,6 +56,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 35 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "1178_v1",
+   "title": "Addressing Statistical Dependence in Motor Unit Studies with Mixed-Effects Models.",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1178",
+   "published": "2026-11-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 12 extracted data columns.",
    "findings": []
   }
  ]
