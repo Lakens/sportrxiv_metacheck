@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "1163_v1",
   "1164_v1",
   "1165_v1",
   "1166_v1",
@@ -40,6 +41,27 @@
      "reference": "Hyong Jin Cho, Paulo Rossi Menezes, Matthew Hotopf, Dinesh Bhugra, Simon Wessely. (2009). Comparative epidemiology of chronic fatigue syndrome in Brazilian and British primary care: prevalence and recognition. British Journal of Psychiatry, 194(2), 117-122. https://doi.org/10.1192/bjp.bp.108.051813",
      "link": "https://pubpeer.com/publications/588DC2961DDA25E27DFCFE4D9A8F5B",
      "note": "2 comments on PubPeer (by Tom Kindlon PMC: Tom Kindlon)"
+    }
+   ]
+  },
+  {
+   "id": "1163_v1",
+   "title": "Continuity by Design: Technical Description of a Language-Model-Based Training App Intended to Reduce Interruptions in Exercise",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1163",
+   "published": "2026-12-04",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "American College of Sports Medicine. (2009). American College of Sports Medicine position stand: Progression models in resistance training for healthy adults. Medicine & Science in Sports & Exercise, 41(3), 687-708. https://doi.org/10.1249/MSS.0b013e3181915670",
+     "link": "https://pubpeer.com/publications/8ED3FE64C595AF801A419D09449DC0",
+     "note": "1 comment on PubPeer (by Polyommatus dagestanicus)"
+    },
+    {
+     "reference": "Hoffmann, T. C., Glasziou, P. P., Boutron, I., Milne, R., Perera, R., Moher, D., Altman, D. G., Barbour, V., Macdonald, H., Johnston, M., Lamb, S. E., Dixon-Woods, M., McCulloch, P., Wyatt, J. C., Chan, A.-W., & Michie, S. (2014). Better reporting of interventions: Template for intervention description and replication (TIDieR) checklist and guide. BMJ, 348, Article g1687. https://doi.org/10.1136/bmj.g1687",
+     "link": "https://pubpeer.com/publications/8E1047223E9E5CAD3738C488D794D6",
+     "note": "2 comments on PubPeer (by Polistes nimpha PMC: Paul Glasziou)"
     }
    ]
   },
