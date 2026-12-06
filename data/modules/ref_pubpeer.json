@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "1166_v1",
   "1175_v2",
   "1178_v1",
   "1179_v1",
@@ -122,6 +123,22 @@
      "reference": "Aarts, E., Verhage, M., Veenvliet, J. V., Dolan, C. V., & van der Sluis, S. (2014). A solution to dependency: Using multilevel analysis to accommodate nested data. Nature Neuroscience, 17(4), 491-496. https://doi.org/10.1038/nn.3648",
      "link": "https://pubpeer.com/publications/9307846546E64226A7DC0EE4F6113B",
      "note": "1 comment on PubPeer (by Olavo B. Amaral)"
+    }
+   ]
+  },
+  {
+   "id": "1166_v1",
+   "title": "Protein intake and changes in whole-body lean/fat-free mass, measures of muscle size or mass, strength, and physical function in healthy adults: An updated systematic review and Bayesian model averaged dose-response meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1166",
+   "published": "2026-11-17",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Vehtari A, Gelman A, Gabry J. Practical Bayesian model evaluation using leave-one-out cross- validation and WAIC. Statistics and Computing. 2017;27(5):1413-1432. doi:10.1007/s11222-016-9696-4",
+     "link": "https://pubpeer.com/publications/7A547C33C337D7E0F921C0017BFB71",
+     "note": "2 comments on PubPeer (by Pariana parvispica, Mycale laxissima)"
     }
    ]
   }

@@ -2,6 +2,7 @@
  "format": 2,
  "module": "power",
  "looked_at": [
+  "1166_v1",
   "1175_v2",
   "1178_v1",
   "1179_v1",
@@ -33,6 +34,16 @@
      "note": "Not found: the effect size metric."
     }
    ]
+  },
+  {
+   "id": "1166_v1",
+   "title": "Protein intake and changes in whole-body lean/fat-free mass, measures of muscle size or mass, strength, and physical function in healthy adults: An updated systematic review and Bayesian model averaged dose-response meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1166",
+   "published": "2026-11-17",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "No power analyses were detected. 1 of 2 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
+   "findings": []
   }
  ]
 }
