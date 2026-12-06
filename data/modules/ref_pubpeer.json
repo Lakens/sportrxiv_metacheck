@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "1186_v1",
   "1187_v1",
   "1190_v2",
   "1198_v1",
@@ -23,6 +24,27 @@
      "reference": "Hyong Jin Cho, Paulo Rossi Menezes, Matthew Hotopf, Dinesh Bhugra, Simon Wessely. (2009). Comparative epidemiology of chronic fatigue syndrome in Brazilian and British primary care: prevalence and recognition. British Journal of Psychiatry, 194(2), 117-122. https://doi.org/10.1192/bjp.bp.108.051813",
      "link": "https://pubpeer.com/publications/588DC2961DDA25E27DFCFE4D9A8F5B",
      "note": "2 comments on PubPeer (by Tom Kindlon PMC: Tom Kindlon)"
+    }
+   ]
+  },
+  {
+   "id": "1186_v1",
+   "title": "Phases of the one-arm hardstyle kettlebell swing",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1186",
+   "published": "2026-11-26",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "T. K. Koo and M. Y. Li. \"A guideline of selecting and reporting intraclass correlation coefficients for reliability research\". In: Journal of Chiropractic Medicine 15 (2016), pp. 155-163. URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC4913118/",
+     "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
+     "note": "1 comment on PubPeer (by Adrian Barnett)"
+    },
+    {
+     "reference": "D. Lakens. \"Calculating and reporting effect sizes to facilitate cumulative science: a practical primer for t-tests and ANOVAs\". In: Frontiers in Psychology 4 (2013), p. 863. URL: https://pubmed.ncbi.nlm.nih.gov/24324449/",
+     "link": "https://pubpeer.com/publications/959075CB0244448DA48859A025357F",
+     "note": "4 comments on PubPeer (by Unregistered Submission, Peer 2)"
     }
    ]
   },

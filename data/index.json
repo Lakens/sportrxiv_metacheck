@@ -168,6 +168,37 @@
    }
   },
   {
+   "id": "1186_v1",
+   "base_id": "1186",
+   "version": 1,
+   "title": "Phases of the one-arm hardstyle kettlebell swing",
+   "authors": [
+    "Osvaldo Aponte Meléndez"
+   ],
+   "published": "2026-11-26",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1186",
+   "checked": "2026-12-06T17:47:29+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1187_v1",
    "base_id": "1187",
    "version": 1,
