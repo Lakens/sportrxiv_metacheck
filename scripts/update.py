@@ -1,6 +1,7 @@
 # The scheduled run: lists SportRxiv preprints with its OAI-PMH list and reads
-# each one's page on SportRxiv, sends its file to the SURF server for metacheck's
-# checks, and saves the results in data/. GitHub runs it every hour (.github/workflows/update.yml).
+# each one's page on SportRxiv, sends its file to the SURF server for
+# metacheck's checks, and saves the results in data/. GitHub runs it every hour
+# (.github/workflows/update.yml).
 # Uses only the Python standard library.
 #
 #   python scripts/update.py [--minutes 50] [--max 0] [--data-dir data] [--site-dir .]
@@ -1086,7 +1087,8 @@ def check_one(item, state, index, papers_dir, site_dir):
         "id": base, "version": version, "osf_id": osf_id,
         "url": PAGE.format(pk=base), "doi": rec["doi"], "article_doi": None,
         "title": rec["title"], "authors": rec["authors"],
-        "published": item.get("published") or rec["date"], "file": name,
+        "published": item.get("published") or (rec["date"] or "").replace("/", "-") or None,
+        "file": name,
     }
     save_result(osf_id, result, preprint, stored, index, papers_dir, site_dir)
     plan_again(state, osf_id, result.get("modules") or {})

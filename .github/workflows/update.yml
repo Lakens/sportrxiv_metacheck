@@ -19,8 +19,8 @@
 name: Update the reports
 
 on:
-#  schedule:
-#    - cron: "17 * * * *"
+  schedule:
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       max:
