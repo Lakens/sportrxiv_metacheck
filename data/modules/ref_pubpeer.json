@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "1179_v1",
   "1180_v1",
   "1181_v1",
   "1182_v1",
@@ -87,6 +88,22 @@
      "reference": "Körding KP, Wolpert DM. Bayesian integration in sensorimotor learning. Nature. 2004;427(6971):244-7. doi:10.1038/nature02169.",
      "link": "https://pubpeer.com/publications/3C83D2B582ED1DA248624B135AD77E",
      "note": "2 comments on PubPeer (by Lydia M. Maniatis)"
+    }
+   ]
+  },
+  {
+   "id": "1179_v1",
+   "title": "The Integrated Performance Responses During a 32-km Open-Water Ultramarathon: A Longitudinal Case Study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1179",
+   "published": "2026-11-20",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Scherr J, Wolfarth B, Christle JW, Pressler A, Wagenpfeil S, Halle M. Associations between Borg's rating of perceived exertion and physiological measures of exercise intensity. Eur J Appl Physiol. 2013;113(1):147-155. doi:10.1007/s00421-012-2421-x",
+     "link": "https://pubpeer.com/publications/B0993DECB52DEAC0A6606BEA483BB2",
+     "note": "1 comment on PubPeer (by Crassostrea rhizophorae)"
     }
    ]
   }
