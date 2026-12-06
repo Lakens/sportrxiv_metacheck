@@ -2,10 +2,28 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "1190_v2",
   "1198_v1",
   "1202_v1",
   "1204_v1",
   "1206_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "1190_v2",
+   "title": "Self-reported fatigue in French adults: associations with age, gender, socioeconomic characteristics, and leisure-time physical activity in a web-based survey",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1190",
+   "published": "2026-12-04",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Hyong Jin Cho, Paulo Rossi Menezes, Matthew Hotopf, Dinesh Bhugra, Simon Wessely. (2009). Comparative epidemiology of chronic fatigue syndrome in Brazilian and British primary care: prevalence and recognition. British Journal of Psychiatry, 194(2), 117-122. https://doi.org/10.1192/bjp.bp.108.051813",
+     "link": "https://pubpeer.com/publications/588DC2961DDA25E27DFCFE4D9A8F5B",
+     "note": "2 comments on PubPeer (by Tom Kindlon PMC: Tom Kindlon)"
+    }
+   ]
+  }
+ ]
 }

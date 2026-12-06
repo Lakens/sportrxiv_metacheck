@@ -2,6 +2,7 @@
  "format": 2,
  "module": "code_check",
  "looked_at": [
+  "1190_v2",
   "1198_v1",
   "1202_v1",
   "1204_v1",
@@ -26,6 +27,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 11 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  8 code files (fetch.py, baseline.py, default_side.py, paper_assets.py, paper_audit.py, shift_audit.py, shift_comparison.py, video_sample.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "1190_v2",
+   "title": "Self-reported fatigue in French adults: associations with age, gender, socioeconomic characteristics, and leisure-time physical activity in a web-based survey",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1190",
+   "published": "2026-12-04",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   },
   {

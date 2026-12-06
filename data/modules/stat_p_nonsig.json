@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1190_v2",
   "1198_v1",
   "1202_v1",
   "1204_v1",
@@ -26,6 +27,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1190_v2",
+   "title": "Self-reported fatigue in French adults: associations with age, gender, socioeconomic characteristics, and leisure-time physical activity in a web-based survey",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1190",
+   "published": "2026-12-04",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
