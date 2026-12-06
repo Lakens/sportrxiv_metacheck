@@ -101,6 +101,10 @@ JOB_WAIT_MINUTES = 85           # the server stops a job after 70 minutes (60, a
 MAX_TRIES = 2                   # a preprint whose job fails is tried this often
 BACKFILL_LIMIT = 100            # older preprints sent to the server, at most (Daniel,
                                 # 6 December 2026; it was 0 at first: only new ones)
+OLDER_GAP_MINUTES = 60          # an older preprint is sent at most once in this time
+                                # (Daniel, 6 December 2026: the SURF server's OSF key
+                                # reached the OSF's limit while five sites sent older
+                                # ones); new preprints and checks again do not wait
 # A result is current when metacheck CURRENT_FROM or newer made it, after
 # CURRENT_SINCE: the moment that version was installed on the SURF server
 # (the server keeps repo_check's `ownership` and `table_not_checked` since
@@ -824,6 +828,16 @@ def server_idle():
             and not health.get("jobs_waiting"))
 
 
+def older_wait(state):
+    # seconds until the next older preprint may be sent (OLDER_GAP_MINUTES
+    # after the last, data/state.json's `older_sent_at`); 0 when it may
+    last = state.get("older_sent_at")
+    if not last:
+        return 0
+    passed = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(last)).total_seconds()
+    return max(0, int(OLDER_GAP_MINUTES * 60 - passed))
+
+
 def pause(stop_at, seconds):
     # waits `seconds`, but not past stop_at; False when the run's time is up
     left = stop_at - time.time()
@@ -1111,8 +1125,10 @@ def check_one(item, state, index, papers_dir, site_dir):
         return "busy"
     print(f"{osf_id}: sending {name} ({len(data) // 1024} KB)", flush=True)
     result, error, kept = run_job(name, data, FILE_TYPES[ext])
-    if item["source"] == "older" and osf_id not in state["tries"]:
-        state["backfill_sent"] += 1
+    if item["source"] == "older":
+        state["older_sent_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+        if osf_id not in state["tries"]:
+            state["backfill_sent"] += 1
     if error:
         return fail(state, osf_id, error)
     stored = None
@@ -1811,6 +1827,21 @@ def main():
                     print("Nothing waiting; looking for new preprints every 10 minutes.", flush=True)
                     said = "nothing"
                 if not pause(stop_at, 600):
+                    break
+                continue
+            # an older preprint waits until OLDER_GAP_MINUTES have passed since
+            # the last one; a preprint of another kind behind it goes first
+            wait = older_wait(state)
+            if state["queue"][0]["source"] == "older" and wait > 0:
+                other = next((i for i, q in enumerate(state["queue"]) if q["source"] != "older"), None)
+                if other is not None:
+                    state["queue"].insert(0, state["queue"].pop(other))
+                    continue
+                if said != "older":
+                    print(f"Older preprints wait: the next one in about {wait // 60 + 1} min "
+                          f"(one per {OLDER_GAP_MINUTES} minutes).", flush=True)
+                    said = "older"
+                if not pause(stop_at, min(wait, 120)):
                     break
                 continue
             # one preprint at a time, and only when the server has a place
