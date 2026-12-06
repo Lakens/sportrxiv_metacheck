@@ -2,6 +2,7 @@
  "format": 2,
  "module": "reproducibility_check",
  "looked_at": [
+  "1164_v1",
   "1165_v1",
   "1166_v1",
   "1167_v1",
@@ -180,6 +181,72 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "1164_v1",
+   "title": "Braid Complexity and Peloton Phase Dynamics",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1164",
+   "published": "2026-11-17",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "7_Figures8_10_Mahalanobis_Oct2026.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : Input CSV not found. Check path: F:\\____BRAID PATTERNS in Pelotons\\_Journal Cycling Sci\\May 5 2026_Revised Code and datasets\\Update 2.0 June 23 2026\\Supplementary Materials\\PELT and subphase R code\\PELT_Subphase_NoVol_OCT2026\\csv\\PELT_subphase_master_per_tick_NO_VOLA…",
+     "missing_files": null
+    },
+    {
+     "file": "3_Table5_generator_Oct2026.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : Input CSV not found. Check the path: F:\\____BRAID PATTERNS in Pelotons\\_Journal Cycling Sci\\May 5 2026_Revised Code and datasets\\Update 2.0 June 23 2026\\Supplementary Materials\\PELT and subphase R code\\PELT_Subphase_NoVol_OCT2026\\csv\\PELT_subphase_master_per_tick_NO_…",
+     "missing_files": null
+    },
+    {
+     "file": "1_PELT_master_builder_Oct2026.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : Some expected workbooks were not found: empirical_points, empirical_scratch, points_14_0pct, points_14_2pct, points_25_0pct, points_25_2pct, points_50_0pct, points_50_2pct, points_100_0pct, points_100_2pct, scratch_12_0pct, scratch_12_2pct, scratch_25_0pct, scratch_2…",
+     "missing_files": null
+    },
+    {
+     "file": "4_Figure4_panels_Oct2026.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : Input CSV not found. Check the path: F:\\____BRAID PATTERNS in Pelotons\\_Journal Cycling Sci\\May 5 2026_Revised Code and datasets\\Update 2.0 June 23 2026\\Supplementary Materials\\PELT and subphase R code\\PELT_Subphase_NoVol_OCT2026\\csv\\PELT_subphase_master_per_tick_NO_…",
+     "missing_files": null
+    },
+    {
+     "file": "6_Figure7_generator_Oct2026.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : Input CSV not found. Check the path: F:\\____BRAID PATTERNS in Pelotons\\_Journal Cycling Sci\\May 5 2026_Revised Code and datasets\\Update 2.0 June 23 2026\\Supplementary Materials\\PELT and subphase R code\\PELT_Subphase_NoVol_OCT2026\\csv\\PELT_subphase_master_per_tick_NO_…",
+     "missing_files": null
+    },
+    {
+     "file": "2_Braid_Complexity_tables_Oct2026.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'F:\\____BRAID PATTERNS in Pelotons\\_Journal Cycling Sci\\May 5 2026_Revised Code and datasets\\Update 2.0 June 23 2026\\Supplementary Materials\\PELT and subphase R code\\PELT_Subphase_NoVol_OCT2026\\csv\\PELT_subphase_master_per_tick_NO_VOLATILITY.csv' does not exist.",
+     "missing_files": null
+    },
+    {
+     "file": "5_Figure5_6_generator_Oct2026.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : Input CSV not found. Check the path: F:\\____BRAID PATTERNS in Pelotons\\_Journal Cycling Sci\\May 5 2026_Revised Code and datasets\\Update 2.0 June 23 2026\\Supplementary Materials\\PELT and subphase R code\\PELT_Subphase_NoVol_OCT2026\\csv\\PELT_subphase_master_per_tick_NO_…",
+     "missing_files": null
+    },
+    {
+     "file": "8_Figure12_Markov_map_Oct2026.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'F:\\____BRAID PATTERNS in Pelotons\\_Journal Cycling Sci\\May 5 2026_Revised Code and datasets\\Update 2.0 June 23 2026\\Supplementary Materials\\PELT and subphase R code\\PELT_Subphase_NoVol_OCT2026\\Manuscript_tables_Oct2026\\Table14_Points_Markov.csv' does not exist.",
+     "missing_files": null
+    }
+   ],
+   "scripts": 8
   }
  ]
 }
