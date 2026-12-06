@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "1187_v1",
   "1190_v2",
   "1198_v1",
   "1202_v1",
@@ -22,6 +23,27 @@
      "reference": "Hyong Jin Cho, Paulo Rossi Menezes, Matthew Hotopf, Dinesh Bhugra, Simon Wessely. (2009). Comparative epidemiology of chronic fatigue syndrome in Brazilian and British primary care: prevalence and recognition. British Journal of Psychiatry, 194(2), 117-122. https://doi.org/10.1192/bjp.bp.108.051813",
      "link": "https://pubpeer.com/publications/588DC2961DDA25E27DFCFE4D9A8F5B",
      "note": "2 comments on PubPeer (by Tom Kindlon PMC: Tom Kindlon)"
+    }
+   ]
+  },
+  {
+   "id": "1187_v1",
+   "title": "High-Intensity Active Rest Training (HIART): Introducing a Recovery-Centred Conditioning Framework and Its Distinctions From Established Training Approaches",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1187",
+   "published": "2026-11-23",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Dominski FH, Tibana RA, Andrade A. \"Functional fitness training\", CrossFit, HIMT, or HIFT: what is the preferable terminology? Front Sports Act Living. 2022;4:882195. https://doi.org/10.3389/fspor.2022.882195 (correction published 2026: https://doi.org/10.3389/fspor.2026.1888508)",
+     "link": "https://pubpeer.com/publications/EEDCF4144303D07FD8F00EAF5FBF0E",
+     "note": "1 comment on PubPeer (by Arthrobacter citreus)"
+    },
+    {
+     "reference": "Hoffmann TC, Glasziou PP, Boutron I, et al. Better reporting of interventions: template for intervention description and replication (TIDieR) checklist and guide. BMJ. 2014;348:g1687. https://doi.org/10.1136/bmj.g1687",
+     "link": "https://pubpeer.com/publications/8E1047223E9E5CAD3738C488D794D6",
+     "note": "2 comments on PubPeer (by Polistes nimpha PMC: Paul Glasziou)"
     }
    ]
   }
