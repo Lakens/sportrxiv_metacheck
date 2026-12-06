@@ -2,11 +2,99 @@
  "format": 2,
  "module": "reproducibility_check",
  "looked_at": [
+  "1198_v1",
   "1202_v1",
   "1204_v1",
   "1206_v1"
  ],
  "papers": [
+  {
+   "id": "1198_v1",
+   "title": "Faceoff Spot Choice and Quick Shots After Icing in the NHL",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1198",
+   "published": "2026-12-04",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "fetch.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'curl'",
+     "missing_files": null
+    },
+    {
+     "file": "policy.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "baseline.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'curl'",
+     "missing_files": null
+    },
+    {
+     "file": "default_side.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'curl'",
+     "missing_files": null
+    },
+    {
+     "file": "full_feed_audit.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/paper/restarts.parquet'",
+     "missing_files": null
+    },
+    {
+     "file": "paper_analysis.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'curl'",
+     "missing_files": null
+    },
+    {
+     "file": "paper_assets.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/paper/estimates.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "paper_audit.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/paper/restarts.parquet'",
+     "missing_files": null
+    },
+    {
+     "file": "shift_audit.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'curl'",
+     "missing_files": null
+    },
+    {
+     "file": "shift_comparison.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'curl'",
+     "missing_files": null
+    },
+    {
+     "file": "video_sample.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/pbp/pbp-2018.parquet'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 11
+  },
   {
    "id": "1206_v1",
    "title": "Higher and more stable, but not more precise: replicated crossover evidence on autoregulated resistance training dose delivery in professional soccer players",
