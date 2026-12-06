@@ -1,14 +1,12 @@
 {
- "newest": "2026-12-06T13:59:57Z",
+ "newest": "2026-12-06T14:47:44Z",
  "backfill_day": "2026-12-04",
  "backfill_sent": 0,
  "queue": [],
  "tries": {},
  "skipped": {},
  "failed": {},
- "listed": {
-  "1206": "2026-12-03T15:39:10Z"
- },
+ "listed": {},
  "rerun_failed": {},
  "again": {}
 }
