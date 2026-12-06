@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1184_v1",
   "1185_v1",
   "1186_v1",
   "1187_v1",
@@ -60,6 +61,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1184_v1",
+   "title": "Goalkeeper coaches' decision-making in back-pass situations: comparing 2D, video, and immersive virtual reality perspectives",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1184",
+   "published": "2026-11-20",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

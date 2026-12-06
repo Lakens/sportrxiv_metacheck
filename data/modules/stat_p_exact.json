@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_exact",
  "looked_at": [
+  "1184_v1",
   "1185_v1",
   "1186_v1",
   "1187_v1",
@@ -87,6 +88,32 @@
     {
      "sentence": "By year, the margin-based statistic is significant (one-sided p < 0.05) in every period except 2024 (Z = 0.43) and the partial year 2026 (Z = -0.76); both estimates are within two standard errors of the pooled value.",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1184_v1",
+   "title": "Goalkeeper coaches' decision-making in back-pass situations: comparing 2D, video, and immersive virtual reality perspectives",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1184",
+   "published": "2026-11-20",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 16 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Non-overlapping confidence intervals were interpreted as indicating significant differences (p<0.05, two-tailed).",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Pairwise modality comparison confirmed no significant between-condition differences (all p>0.05 with Bonferroni correction).",
+     "mark": "p>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Wilcoxon signed-rank tests with Bonferroni correction revealed no significant differences in weighted mean p_pass between visualization conditions for either MP or AP decisions (all p > .26).",
+     "mark": "p > .26",
      "note": "imprecise"
     }
    ]
