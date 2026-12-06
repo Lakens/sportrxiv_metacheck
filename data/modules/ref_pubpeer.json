@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "1182_v1",
   "1184_v1",
   "1185_v1",
   "1186_v1",
@@ -68,6 +69,22 @@
      "reference": "Hoffmann TC, Glasziou PP, Boutron I, et al. Better reporting of interventions: template for intervention description and replication (TIDieR) checklist and guide. BMJ. 2014;348:g1687. https://doi.org/10.1136/bmj.g1687",
      "link": "https://pubpeer.com/publications/8E1047223E9E5CAD3738C488D794D6",
      "note": "2 comments on PubPeer (by Polistes nimpha PMC: Paul Glasziou)"
+    }
+   ]
+  },
+  {
+   "id": "1182_v1",
+   "title": "Predictive Movement Recovery: A sensorimotor conceptual framework for investigating functional recovery through assisted movement and active participation",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1182",
+   "published": "2026-11-20",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Körding KP, Wolpert DM. Bayesian integration in sensorimotor learning. Nature. 2004;427(6971):244-7. doi:10.1038/nature02169.",
+     "link": "https://pubpeer.com/publications/3C83D2B582ED1DA248624B135AD77E",
+     "note": "2 comments on PubPeer (by Lydia M. Maniatis)"
     }
    ]
   }
