@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1166_v1",
+  "1167_v1",
   "1168_v1",
   "1169_v1",
   "1170_v1",
@@ -175,6 +176,22 @@
      "reference": "Colquitt, J. A., Sabey, T. B., Rodell, J. B., & Hill, E. T. (2019). Content validation guidelines: evaluation criteria for definitional correspondence and definitional distinctiveness. Journal of Applied Psychology, 104(10), 1243-1265. https://doi.org/10.1037/apl0000406",
      "link": "https://pubpeer.com/publications/ED0515712582869A11C2B1F660149B",
      "note": "1 comment on PubPeer (by Bellevalia ciliata)"
+    }
+   ]
+  },
+  {
+   "id": "1167_v1",
+   "title": "The play that never happened: validating a counterfactual football simulator without ground truth",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1167",
+   "published": "2026-11-14",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C. and Mellor, D. T. (2018). The preregistration revolution. Proceedings of the National Academy of Sciences, 115(11), 2600-2606. https://doi.org/10.1073/pnas.1708274114",
+     "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
+     "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
     }
    ]
   },
