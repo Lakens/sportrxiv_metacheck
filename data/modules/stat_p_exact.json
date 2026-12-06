@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_exact",
  "looked_at": [
+  "1185_v1",
   "1186_v1",
   "1187_v1",
   "1190_v2",
@@ -70,6 +71,22 @@
     {
      "sentence": "Fatigue did not differ significantly by urban area population size (p>0.05) (Figure 3B).",
      "mark": "p>0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1185_v1",
+   "title": "Momentum or table ends? Exact permutation tests for game-to-game dependence in 172,864 table tennis matches",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1185",
+   "published": "2026-11-27",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 8 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "By year, the margin-based statistic is significant (one-sided p < 0.05) in every period except 2024 (Z = 0.43) and the partial year 2026 (Z = -0.76); both estimates are within two standard errors of the pooled value.",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]

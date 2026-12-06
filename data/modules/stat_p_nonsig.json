@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1185_v1",
   "1186_v1",
   "1187_v1",
   "1190_v2",
@@ -39,6 +40,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1185_v1",
+   "title": "Momentum or table ends? Exact permutation tests for game-to-game dependence in 172,864 table tennis matches",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1185",
+   "published": "2026-11-27",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
