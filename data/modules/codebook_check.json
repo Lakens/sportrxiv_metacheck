@@ -3,6 +3,7 @@
  "module": "codebook_check",
  "looked_at": [
   "1129_v2",
+  "1131_v1",
   "1132_v1",
   "1133_v1",
   "1134_v1",
@@ -176,6 +177,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 12 variable definitions from codebook/README files.\n-  0 of 97 data columns (0%) are documented in a codebook; 97 are not.\n-  A codebook was found and parsed (12 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 0% of columns matched). For example, the codebook documents ``player`, `team`, `date``, ``daily_load``, ``weekly_load`` while the data has `player`, `episode_id`, `onset`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
+   "findings": []
+  },
+  {
+   "id": "1131_v1",
+   "title": "What can be measured from the broadcast? Validity of single-camera video for football-kick kinematics and swing-leg joint loads",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1131",
+   "published": "2026-10-26",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 674 extracted data columns.",
    "findings": []
   },
   {

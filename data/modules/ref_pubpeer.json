@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1129_v2",
+  "1131_v1",
   "1132_v1",
   "1133_v1",
   "1134_v1",
@@ -316,6 +317,22 @@
      "reference": "Egozcue, J. J., Pawlowsky-Glahn, V., Mateu-Figueras, G., & Barceló-Vidal, C. (2003). Isometric logratio transformations for compositional data analysis. Mathematical Geology, 35(3), 279-300. https://doi.org/10.1023/A:1023818214614",
      "link": "https://pubpeer.com/publications/04D956FB61AC6214134160AA2689E9",
      "note": "2 comments on PubPeer (by Gerhardtia pseudosaponacea)"
+    }
+   ]
+  },
+  {
+   "id": "1131_v1",
+   "title": "What can be measured from the broadcast? Validity of single-camera video for football-kick kinematics and swing-leg joint loads",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1131",
+   "published": "2026-10-26",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Koo, Terry K., and Mae Y. Li. 2016. \"A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research.\" Journal of Chiropractic Medicine 15 (2): 155-63. https://doi.org/10.1016/j.jcm.2016.02.012.",
+     "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
+     "note": "1 comment on PubPeer (by Adrian Barnett)"
     }
    ]
   }

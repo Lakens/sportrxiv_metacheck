@@ -3,6 +3,7 @@
  "module": "reproducibility_check",
  "looked_at": [
   "1129_v2",
+  "1131_v1",
   "1132_v1",
   "1133_v1",
   "1134_v1",
@@ -375,6 +376,191 @@
     }
    ],
    "scripts": 2
+  },
+  {
+   "id": "1131_v1",
+   "title": "What can be measured from the broadcast? Validity of single-camera video for football-kick kinematics and swing-leg joint loads",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1131",
+   "published": "2026-10-26",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "aceptabilidad.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/resultados/sensibilidad.csv'",
+     "missing_files": "sensibilidad.csv"
+    },
+    {
+     "file": "ajustar_elevador.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "analisis_carga.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/resultados/ensayos.csv'",
+     "missing_files": "ensayos.csv, sensibilidad.csv"
+    },
+    {
+     "file": "campo_videos.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: unknown url type: '/sandbox/modelos/yolox/20230928/yolox_onnx/yolox_m_8xb8-300e_humanart-c2c7a14a/end2end.onnx'",
+     "missing_files": null
+    },
+    {
+     "file": "comparar_contacto_cmu.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "KeyError: \"None of [Index(['ensayo', 'lado', 'contacto_tobillo', 'contacto_balon', 'diferencia_ms', 'velocidad_balon_ms'], dtype='object')] are in the [columns]\"",
+     "missing_files": null
+    },
+    {
+     "file": "crear_zip.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "OSError: [Errno 30] Read-only file system: '/proyecto_golpeo_laliga_2026-12-07.zip'",
+     "missing_files": null
+    },
+    {
+     "file": "descargar_movi.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "python descargar_movi.py video todos → las dos cámaras fijas de todos (~45 GB)",
+     "missing_files": null
+    },
+    {
+     "file": "descargar_recursos.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+     "missing_files": null
+    },
+    {
+     "file": "evaluar_ajuste.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/modelos/ajustado/fold0.pth.tr'",
+     "missing_files": null
+    },
+    {
+     "file": "experimento_sensibilidad.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'model'",
+     "missing_files": null
+    },
+    {
+     "file": "figuras_articulo.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "OSError: The c3d file could not be opened, please verify the path: iostream error",
+     "missing_files": "sensibilidad.csv"
+    },
+    {
+     "file": "figuras_campo.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: zero-size array to reduction operation maximum which has no identity",
+     "missing_files": null
+    },
+    {
+     "file": "figuras_visuales.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "OSError: The c3d file could not be opened, please verify the path: iostream error",
+     "missing_files": null
+    },
+    {
+     "file": "gemelo_movi.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'model'",
+     "missing_files": "video_movi.csv, video_movi_2d.csv"
+    },
+    {
+     "file": "generar_documentos.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "install pypandoc wheels with included pandoc.",
+     "missing_files": null
+    },
+    {
+     "file": "informe_sensibilidad.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "pandas.errors.EmptyDataError: No columns to parse from file",
+     "missing_files": "ensayos.csv, sensibilidad.csv"
+    },
+    {
+     "file": "medir_error_2d.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: unknown url type: '/sandbox/modelos/rtmw/end2end.onnx'",
+     "missing_files": null
+    },
+    {
+     "file": "ondas_movi.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'model'",
+     "missing_files": null
+    },
+    {
+     "file": "validar_video_movi.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'model'",
+     "missing_files": null
+    },
+    {
+     "file": "videos.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "OSError: The c3d file could not be opened, please verify the path: iostream error",
+     "missing_files": null
+    },
+    {
+     "file": "convderover/convderover-broadcast-kick-biomechanics-6fc7889/analisis_carga.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/convderover/convderover-broadcast-kick-biomechanics-6fc7889/resultados/ensayos.csv'",
+     "missing_files": "ensayos.csv, sensibilidad.csv"
+    },
+    {
+     "file": "convderover/convderover-broadcast-kick-biomechanics-6fc7889/figuras_articulo.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "OSError: The c3d file could not be opened, please verify the path: iostream error",
+     "missing_files": "sensibilidad.csv"
+    },
+    {
+     "file": "convderover/convderover-broadcast-kick-biomechanics-6fc7889/generar_documentos.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "install pypandoc wheels with included pandoc.",
+     "missing_files": null
+    },
+    {
+     "file": "convderover/convderover-broadcast-kick-biomechanics-6fc7889/informe_sensibilidad.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "OSError: The c3d file could not be opened, please verify the path: iostream error",
+     "missing_files": "ensayos.csv, sensibilidad.csv"
+    },
+    {
+     "file": "convderover/convderover-broadcast-kick-biomechanics-6fc7889/videos.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "OSError: The c3d file could not be opened, please verify the path: iostream error",
+     "missing_files": null
+    }
+   ],
+   "scripts": 61
   },
   {
    "id": "1136_v1",

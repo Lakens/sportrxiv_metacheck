@@ -3,6 +3,7 @@
  "module": "stat_p_exact",
  "looked_at": [
   "1129_v2",
+  "1131_v1",
   "1132_v1",
   "1133_v1",
   "1134_v1",
@@ -273,6 +274,22 @@
     {
      "sentence": "Meta-regression with the addition of the moderator “age” to the subgroup analysis for “motor skills” did not substantially change the results (SMD 0.392; 95% CI 0.165 to 0.619; p < 0.006; I² = 66.492%; τ² = 0.076).",
      "mark": "p < 0.006",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1131_v1",
+   "title": "What can be measured from the broadcast? Validity of single-camera video for football-kick kinematics and swing-leg joint loads",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1131",
+   "published": "2026-10-26",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 5 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Figure 4. What the broadcast camera sees and what is reconstructed. (a) A real ball kick (CMU 10_01) at five instants around contact: motion capture (top row); the 2D input of a lateral broadcast camera with the player 80 px tall, 25 fps and real broadcast 2D residuals (second row); and the 3D reconstructed from a lateral and from a frontal camera (blue) superimposed on the truth (grey, kicking leg orange), aligned at the pelvis. (b) Kicking-knee and kicking-hip flexion around contact, laboratory versus reconstruction from a single camera in the same condition: mean ± SD over the 83 MoVi participants; time 0 is the contact taken from the laboratory skeleton; red bands: intervals where the curves differ (non-parametric SPM, p < 0.05).",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]
