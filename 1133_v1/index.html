@@ -1,0 +1,2671 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: What Transcranial Magnetic Stimulation Reveals
+About Human Walking: A Scoping Review</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+What Transcranial Magnetic Stimulation Reveals About Human Walking: A
+Scoping Review
+</p>
+<p class="meta">
+2026-12-07 · Metacheck 0.5.2.3
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>15</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-3">Preregistration Check</a></p>
+</div>
+<div class="d">
+<p>We found 1 preregistration.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(15)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-10">Repository Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We found 0 files in 0 repositories.</li>
+<li>We did not check 1 linked preregistration or protocol as a deposit
+of data and code: OSF.IO/4VZT8.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a review or meta-analysis named in the title or
+abstract; a literature search; coding of published papers), so we do not
+expect an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>This scoping review aims to provide a clearer picture of what TMS
+studies during walking in healthy adults currently reveal about the
+supraspinal control of gait and to identify important gaps in the
+existing literature.</p>
+</blockquote>
+<blockquote>
+<p>Methods: This scoping review was reported in accordance with the
+Preferred Reporting Items for Systematic Reviews and Meta-Analyses
+extension for Scoping Reviews (PRISMA-ScR).</p>
+</blockquote>
+<blockquote>
+<p>In this scoping review, we will synthesize evidence from TMS studies
+during walking to clarify what this body of literature reveals about
+cortical contributions to human gait in healthy adults.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-3">
+<summary>
+Preregistration Check
+</summary>
+<div class="fold">
+<p>We found 1 preregistration.</p>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+id
+</th>
+<th style="text-align:left;">
+title
+</th>
+<th style="text-align:left;">
+template
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+<a href="https://osf.io/4vzt8" target="_blank">4vzt8</a>
+</td>
+<td style="text-align:left;">
+Transcranial Magnetic Stimulation During Walking in Healthy Adults: a
+scoping review
+</td>
+<td style="text-align:left;">
+Generalized Systematic Review Registration
+</td>
+</tr>
+</tbody>
+</table>
+<p>Meta-scientific research has shown that deviations from
+preregistrations are often not reported or checked, and that the most
+common deviations concern the sample size. We recommend manually
+checking the full preregistration at the link above, and have provided
+the preregistered sample size.</p>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+id
+</th>
+<th style="text-align:left;">
+sample_<wbr>size
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+4vzt8
+</td>
+<td style="text-align:left;">
+All included sources will be retained (no sampling). No power/sample
+size analysis is planned because this is a descriptive scoping review.
+If few studies are included, findings will be reported cautiously and
+framed as evidence gaps.
+</td>
+</tr>
+</tbody>
+</table>
+<div class="callout-tip" title="Full Preregistration" collapse="true">
+<div style="max-height:15em;overflow:auto;">
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Field
+</th>
+<th style="text-align:left;">
+Preregistration 1
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+template_name
+</td>
+<td style="text-align:left;">
+Generalized Systematic Review Registration
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+title
+</td>
+<td style="text-align:left;">
+Transcranial Magnetic Stimulation During Walking in Healthy Adults: a
+scoping review
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+id
+</td>
+<td style="text-align:left;">
+4vzt8
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+link
+</td>
+<td style="text-align:left;">
+<a href="https://osf.io/4vzt8" class="uri">https://osf.io/4vzt8</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+date_created
+</td>
+<td style="text-align:left;">
+2026-02-11T11:55:48.373848
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+date_modified
+</td>
+<td style="text-align:left;">
+2026-02-18T21:27:34.700663
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+date_registered
+</td>
+<td style="text-align:left;">
+2026-02-11T11:55:48.346407
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+embargo_end_date
+</td>
+<td style="text-align:left;">
+2026-06-01T00:00:00Z
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+ia_url
+</td>
+<td style="text-align:left;">
+<a href="https://archive.org/details/osf-registrations-4vzt8-v1" class="uri">https://archive.org/details/osf-registrations-4vzt8-v1</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+type_of_review
+</td>
+<td style="text-align:left;">
+This study is a scoping review. The protocol was developed in accordance
+with the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews
+and Meta-Analyses extension for Scoping Reviews) guidelines.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+review_stages
+</td>
+<td style="text-align:left;">
+The review will proceed through the following stages: Preparation,
+Search, Pilot Screening (100–200 records), Preregistration Update (if
+needed), Full Screening (two reviewers), Pilot Extraction (5–10
+studies), Preregistration Update (if needed), Full Extraction,
+Synthesis, and Reporting according t…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+current_review_stage
+</td>
+<td style="text-align:left;">
+At the time of this registration, the search has been completed and
+pilot screening of the first 100–200 records has been initiated. Full
+screening, data extraction, and synthesis have not yet started. This
+registration therefore represents a preregistration prior to completion
+of the screening stag…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+start_date
+</td>
+<td style="text-align:left;">
+01.11.2025
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+end_date
+</td>
+<td style="text-align:left;">
+01.06.2026
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+description
+</td>
+<td style="text-align:left;">
+A comprehensive synthesis of studies applying TMS during active walking
+in healthy adults is likely to reveal a distinct and methodologically
+diverse body of literature. Critically, mapping this evidence can help
+overcome the limitations of interpreting isolated studies by clarifying
+how stimulation…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+research_questions
+</td>
+<td style="text-align:left;">
+How has transcranial magnetic stimulation (TMS) been applied during
+active walking in healthy adults? We do not specify formal hypotheses
+because this is a scoping review. We expect to find a heterogeneous
+literature on TMS during walking in healthy adults, with large
+variability in gait tasks, stim…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+secondary_research_question_s
+</td>
+<td style="text-align:left;">
+What does the literature reveal about phase- and context-dependent
+corticospinal modulation across different walking conditions?
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+dependent_variable_s_outcome_s_main_variables
+</td>
+<td style="text-align:left;">
+TMS methodology: coil position/orientation, stimulation
+intensity/calibration, timing of stimulation.<br><br>Gait context: gait
+phase targeted and how phase was detected/defined.<br><br>Walking setup:
+treadmill vs overground, speed, stabilization, and any task
+manipulations<br><br>Recording/state control: EMG muscles…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+independent_variable_s_intervention_s_treatment_s
+</td>
+<td style="text-align:left;">
+Not applicable. This scoping review does not test causal associations or
+intervention effects. Any task manipulations will be documented
+descriptively as contextual comparators.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+additional_variable_s_covariate_s
+</td>
+<td style="text-align:left;">
+Additional variables will include sample size, muscles targeted and/or
+recorded, study design characteristics, and basic participant
+descriptors, where reported.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+software
+</td>
+<td style="text-align:left;">
+Search results will be managed in Zotero (vXX) and screened in Rayyan
+(web-based). Data extraction and synthesis will be conducted in
+Microsoft Excel , and all decisions and protocol updates will be
+documented on OSF.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+funding
+</td>
+<td style="text-align:left;">
+This work is conducted as part of a PhD project led by the doctoral
+candidate, who is supported by the YLSY scholarship. The review is not
+supported by additional specific external research funding.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+conflicts_of_interest
+</td>
+<td style="text-align:left;">
+The authors declare no conflicts of interest. The conduct and reporting
+of this review are not influenced by any financial or personal
+relationships that could be perceived as potential conflicts of interest
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+overlapping_authorships
+</td>
+<td style="text-align:left;">
+It is possible that one or more authors involved in this review may have
+authored studies that meet the inclusion criteria. To minimize potential
+bias, any such study will be screened, extracted, and verified by an
+independent reviewer who is not involved in that study. Decisions
+regarding inclusion…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+databases
+</td>
+<td style="text-align:left;">
+The following databases will be searched: Scopus, Web of Science Core
+Collection, MEDLINE, Embase, SPORTDiscus, and CINAHL.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+interfaces
+</td>
+<td style="text-align:left;">
+MEDLINE (via PubMed)<br>Embase (via Ovid)<br>CINAHL (via EBSCOhost)
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+grey_literature
+</td>
+<td style="text-align:left;">
+No grey literature will be included in this review. Preprints,
+dissertations, theses, conference abstracts, and other non-peer-reviewed
+sources will be excluded. Only published, peer-reviewed research
+articles will be considered eligible for inclusion.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+data_exclusion_criteria
+</td>
+<td style="text-align:left;">
+Inclusion Criteria <br>(i) participants were healthy human adults with
+no known neurological, musculoskeletal, or metabolic disorders;
+<br><br>(ii) TMS was applied during active walking, including
+steady-state walking, treadmill walking, overground walking, or walking
+under altered stability conditions; <br><br>(i…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+query_strings
+</td>
+<td style="text-align:left;">
+exp Transcranial Magnetic Stimulation/ or (“Transcranial Magnetic
+Stimulation<em>” or TMS or “paired-puls</em>” or “double-puls<em>” or
+“single-puls</em>” or rTMS or “repetitive transcranial magnetic
+stimulation<em>” or “theta burst</em>” or iTBS or cTBS or PAS or “paired
+associative stimulation*”).ti,ab,kf. <br><br> <br><br>Walkin…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+search_validation_procedure
+</td>
+<td style="text-align:left;">
+Search validation will include pilot screening (100–200 records) and
+verification that known key studies are retrieved. If necessary, the
+strategy will be refined in consultation with a research librarian and
+documented transparently.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+other_search_strategies
+</td>
+<td style="text-align:left;">
+Backward (reference list) and forward citation tracking (via Scopus/Web
+of Science) will be performed for included studies to identify
+additional relevant records.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+procedures_to_contact_authors
+</td>
+<td style="text-align:left;">
+Authors will not be routinely contacted. If essential methodological
+information is missing, authors may be contacted via email with one
+follow-up reminder. Correspondence will not be publicly shared.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+results_of_contacting_authors
+</td>
+<td style="text-align:left;">
+We do not plan routine author contact. If contact occurs, we will report
+the number of authors contacted and responses received, without sharing
+personal correspondence.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+search_expiration_and_repetition
+</td>
+<td style="text-align:left;">
+This is not a living review. The search will not be routinely repeated,
+but may be updated prior to submission if necessary.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+search_strategy_justification
+</td>
+<td style="text-align:left;">
+The search strategy was designed to balance comprehensiveness and
+feasibility. Multiple major bibliographic databases relevant to
+neurophysiology, rehabilitation, and movement sciences (e.g., MEDLINE,
+Embase, Scopus, Web of Science, SPORTDiscus, CINAHL, PEDro) were
+selected to ensure broad disciplin…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+miscellaneous_search_strategy_details
+</td>
+<td style="text-align:left;">
+No date restrictions will be applied. Duplicate records will be removed
+prior to screening, and all search dates will be documented.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+screening_stages
+</td>
+<td style="text-align:left;">
+Screening will be conducted in two stages. In the first stage, titles
+and abstracts will be screened independently by two human reviewers
+using Rayyan. In the second stage, full texts of potentially eligible
+studies will be assessed independently by two reviewers. Discrepancies
+at both stages will b…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+screened_fields_blinding
+</td>
+<td style="text-align:left;">
+Titles and abstracts will be visible during screening. No bibliographic
+fields will be blinded.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+used_exclusion_criteria
+</td>
+<td style="text-align:left;">
+Studies not involving healthy adult participants<br><br>Studies
+involving clinical populations only (e.g., stroke, Parkinson’s disease,
+spinal cord injury)<br><br>Studies not applying transcranial magnetic
+stimulation during walking<br><br>Studies conducted during static
+standing or seated tasks only<br><br>Animal studies<br>…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+screener_instructions
+</td>
+<td style="text-align:left;">
+Screeners will follow predefined eligibility criteria as outlined in the
+protocol document . During title/abstract screening, studies will be
+included if they potentially meet all inclusion criteria and excluded as
+soon as any exclusion criterion is met. In cases of uncertainty, records
+will be reta…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+screening_reliability
+</td>
+<td style="text-align:left;">
+Screening will be conducted independently by two reviewers.
+Discrepancies will be resolved through discussion. Agreement will be
+evaluated during the pilot phase to ensure consistency.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+screening_reconciliation_procedure
+</td>
+<td style="text-align:left;">
+Disagreements between reviewers will be resolved through discussion, and
+if necessary, by consultation with a third reviewer.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+sample_size
+</td>
+<td style="text-align:left;">
+All included sources will be retained (no sampling). No power/sample
+size analysis is planned because this is a descriptive scoping review.
+If few studies are included, findings will be reported cautiously and
+framed as evidence gaps.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+screening_procedure_justification
+</td>
+<td style="text-align:left;">
+The screening procedure was designed to balance methodological rigor
+with feasibility. A two-stage screening process (title/abstract followed
+by full-text screening) was selected to efficiently manage the expected
+volume of records while ensuring accurate eligibility
+assessment.<br><br>Independent dual sc…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+data_management_and_sharing
+</td>
+<td style="text-align:left;">
+Materials will remain private during the review process and will be made
+publicly available on OSF upon publication. Extracted data will be
+shared in XLSX and CSV formats via OSF upon submission or publication. A
+codebook will be provided to enhance transparency and reusability. Data
+will remain pri…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+miscellaneous_screening_details
+</td>
+<td style="text-align:left;">
+Reasons for full-text exclusion will be recorded and reported. Screening
+decisions will be archived, and any protocol deviations will be
+documented transparently.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+entities_to_extract
+</td>
+<td style="text-align:left;">
+Study metadata: author, year<br><br>Sample size<br><br>Muscles
+targeted/recorded<br><br>Walking modality/context: treadmill vs
+overground; speed/condition<br><br>Coil/stimulation positioning details:
+coil position (target area/muscle hotspot), coil
+orientation<br><br>Stimulation timing: gait phase / event-based timing
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+extraction_stages
+</td>
+<td style="text-align:left;">
+Extraction will be performed by humans. The charting form will be
+piloted (5–10 studies), then one reviewer will extract all studies and a
+second reviewer will verify the extracted data; disagreements will be
+resolved by discussion. No AI will be used.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+extractor_instructions
+</td>
+<td style="text-align:left;">
+Data extraction will follow a predefined charting form. Variables will
+be recorded as reported, and unclear/missing data will be coded as “not
+reported.” Ambiguities will be resolved through discussion.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+extractor_masking
+</td>
+<td style="text-align:left;">
+Extractors will not be blinded to the research questions. A structured
+extraction form will be used to ensure standardized data collection.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+extraction_reliability
+</td>
+<td style="text-align:left;">
+One reviewer will extract the data, and a second reviewer will verify
+the extracted entries. Discrepancies will be resolved through
+discussion. No formal inter-rater reliability statistics will be
+calculated.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+extraction_reconciliation_procedure
+</td>
+<td style="text-align:left;">
+Discrepancies in extracted data will be resolved through discussion and
+consensus, with involvement of a third reviewer if necessary.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+extraction_procedure_justification
+</td>
+<td style="text-align:left;">
+. Only variables directly relevant to the review’s objective namely
+methodological and contextual characteristics of TMS application during
+walking are extracted to ensure focus and consistency.<br><br>A pilot
+extraction phase is implemented to refine the charting form and enhance
+clarity before full extr…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+miscellaneous_extraction_details
+</td>
+<td style="text-align:left;">
+No additional extraction details are planned beyond what is described
+above.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+transformations
+</td>
+<td style="text-align:left;">
+No effect size conversions or statistical transformations are planned.
+Extracted variables may be recategorized into predefined context-based
+domains to support descriptive synthesis.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+missing_data_handling
+</td>
+<td style="text-align:left;">
+Missing information will be coded as “not reported.” No imputation will
+be performed. If necessary, authors may be contacted; otherwise, missing
+data will be documented transparently.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+data_validation
+</td>
+<td style="text-align:left;">
+Data will be verified against the original articles and checked by a
+second reviewer. Retracted studies will be excluded. No statistical
+validity checks (e.g., outlier detection) are planned. Unclear
+information will be coded as “not reported.”
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+quality_assessment
+</td>
+<td style="text-align:left;">
+No formal quality or risk-of-bias assessment will be performed, as this
+is a descriptive scoping review. Methodological reporting
+characteristics will be documented descriptively.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+synthesis_plan
+</td>
+<td style="text-align:left;">
+Data will be synthesized descriptively. Extracted variables will be
+organized into structured tables summarizing methodological
+characteristics (e.g., coil positioning, stimulation timing, walking
+modality, and muscles targeted).<br><br>Studies will be categorized into
+predefined context-based domains (ph…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+criteria_for_conclusions_inference_criteria
+</td>
+<td style="text-align:left;">
+As this is a scoping review, no statistical significance thresholds or
+minimal effect sizes are predefined. Conclusions will be based on
+descriptive patterns, consistency of methodological reporting, and
+identified evidence gaps rather than on effect magnitude or statistical
+inference.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+synthesist_blinding
+</td>
+<td style="text-align:left;">
+No blinding will be applied during synthesis.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+synthesis_reliability
+</td>
+<td style="text-align:left;">
+One reviewer will conduct the synthesis, with consultation from a second
+reviewer to ensure consistency.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+synthesis_reconciliation_procedure
+</td>
+<td style="text-align:left;">
+In cases of disagreement regarding study categorization or
+interpretation, decisions will be resolved through discussion and
+consensus. If necessary, a third reviewer will be consulted.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+publication_bias_analyses
+</td>
+<td style="text-align:left;">
+No publication bias analyses are planned, as this scoping review does
+not include quantitative effect-size synthesis (i.e., no meta-analysis).
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+sensitivity_analyses_robustness_checks
+</td>
+<td style="text-align:left;">
+No formal sensitivity analyses are planned. As a robustness check, key
+categorizations (e.g., context-based domain classification) will be
+reviewed by a second reviewer, and findings will be summarized
+descriptively without relying on single-study results.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+synthesis_procedure_justification
+</td>
+<td style="text-align:left;">
+Procedures were chosen to balance rigor and feasibility for a
+descriptive scoping review. No effect-size conversions or quantitative
+transformations are planned; only a predefined context-based
+recategorization (e.g., phase-dependent fundamentals, cognitive load,
+physical load) will be applied, whic…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+synthesis_data_management_and_sharing
+</td>
+<td style="text-align:left;">
+No formal analysis scripts are planned. Synthesis tables and notes
+(XLSX/CSV/PDF) will be shared via OSF upon submission or publication.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+miscellaneous_synthesis_details
+</td>
+<td style="text-align:left;">
+No additional extraction details are planned beyond what is described
+above.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+paper_id
+</td>
+<td style="text-align:left;">
+TMS+Manusc+Trial
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+</div>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>For metascientific articles demonstrating the rate of deviations from
+preregistrations, see:</p>
+<p>van den Akker O, Bakker M, van Assen M, Pennington C, Verweij L,
+Elsherif M, Claesen A, Gaillard S, Yeung S, Frankenberger J, Krautter K,
+Cockcroft J, Kreuer K, Evans T, Heppel F, Schoch S, Korbmacher M, Yamada
+Y, Albayrak-Aydemir N, Wicherts J (2024). “The potential of
+preregistration in psychology: Assessing preregistration producibility
+and preregistration-study consistency.” <em>Psychological Methods</em>.
+<a href="https://doi.org/10.1037/met0000687">doi:10.1037/met0000687</a>.</p>
+<p>For educational material on how to report deviations from
+preregistrations, see:</p>
+<p>Lakens, Daniël (2024). “When and How to Deviate From a
+Preregistration.” <em>Collabra: Psychology</em>, <b>10</b>(1), 117094.
+<a href="https://doi.org/10.1525/collabra.117094">doi:10.1525/collabra.117094</a>.</p>
+</div>
+</div>
+</details>
+<details id="detail-10">
+<summary>
+Repository Check
+</summary>
+<div class="fold">
+<h4 id="preregistrations-and-protocols">Preregistrations and
+protocols</h4>
+<p>The paper links these pages as a preregistration or a study protocol,
+and no data or code file was reached through them, so we did not check
+them as the paper’s repository (the table Whose Deposits gives the
+reason for each). The preregistration check reads preregistrations.</p>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Link
+</th>
+<th style="text-align:left;">
+Why
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+<a href="OSF.IO/4VZT8" target="_blank">OSF.IO/4VZT8</a>
+</td>
+<td style="text-align:left;">
+a preregistration (its OSF template says so), through which no data or
+code file was reached
+</td>
+</tr>
+</tbody>
+</table>
+<h4 id="whose-deposits">Whose Deposits</h4>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Repository
+</th>
+<th style="text-align:left;">
+Cited in
+</th>
+<th style="text-align:left;">
+Whose
+</th>
+<th style="text-align:left;">
+Why
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+<a href="OSF.IO/4VZT8" target="_blank">OSF.IO/4VZT8</a>
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+a preregistration or protocol, not a deposit
+</td>
+<td style="text-align:left;">
+a preregistration (its OSF template says so), through which no data or
+code file was reached
+</td>
+</tr>
+</tbody>
+</table>
+<p>README files were found in all repositories.</p>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 80 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 80 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 80 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Introduction: Transcranial magnetic stimulation (TMS) is widely used as a non-invasive probe to investigate corticospinal function and cortical contributions to human movement. Although TMS has the potential to provide unique insights into the supraspinal control of gait, its application during walking presents substantial methodological challenges. Consequently, current evidence remains fragmented, and a comprehensive understanding of corticospinal involvement in walking has yet to be established. This scoping review aims to provide a clearer picture of what TMS studies during walking in healthy adults currently reveal about the supraspinal control of gait and to identify important gaps in the existing literature.</p>
+<p>Methods: This scoping review was reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR). A literature search was performed in Medline, Embase, CINAHL, Web of Science Core Collection, and SPORTDiscus up to February 19, 2026, in collaboration with a medical information specialist. The review protocol was prospectively registered in the Open Science Framework on February 11, 2026 (DOI: 10.17605/OSF.IO/4VZT8).</p>
+<p>Results: We included 35 studies in this review. Through narrative synthesis, we identified five thematic domains: gait phase-dependent cortical control, physical load, cognitive load, corticospinal plasticity and adaptation, and methodological innovation. Across these domains, we examined a range of neurophysiological outcomes during walking, including motor evoked potentials and interactions between TMS and spinal or cutaneous reflex pathways.</p>
+<p>Discussion: The findings across studies indicate that corticospinal involvement in walking is gait-phase- and task-dependent rather than a fixed descending drive. However, methodological heterogeneity and the contribution of spinal mechanisms to motor evoked potential modulation limit the extent to which these changes can be attributed specifically to cortical mechanisms. Future studies combining standardized TMS protocols with spinal excitability measures and broader muscle sampling are needed to clarify how, rather than simply when, this contribution is dynamically modulated during walking.</p>
+<p>Keywords: Transcranial magnetic stimulation, Human walking, Corticospinal excitability 1.</p>
+<p>Introduction</p>
+<p>Human walking is a highly complex behavior governed by the intricate interplay of spinal central pattern generators, sensory integration, descending control and reflex pathways (1–8). While the basic rhythmic patterns (9) are coordinated at the spinal level, accumulating evidence suggests that effective gait under variable environmental conditions requires cortical involvement (10–12). Such supraspinal contributions are thought to support dynamic stability through a dual influence: direct corticospinal drive that can shape muscle activation, and top-down modulation of spinal circuitry and reflex gains (13, 14). These supraspinal influences may become more prominent when walking demands greater precision, rapid corrections, or adaptation to environmental constraints (12, 15). More broadly, corticospinal contributions to walking are dynamically organized according to both the phase of the gait cycle and the specific demands of walking (15–18). Understanding these supraspinal contributions is critical for characterizing the neural control of walking in healthy adults and how this control adapts to different task demands.</p>
+<p>Transcranial magnetic stimulation (TMS) has been used as a non-invasive tool to probe corticospinal function and consequently better understand cortical involvement during human walking. When stimulating the primary motor cortex (M1) using brief pulses, TMS elicits a muscle contraction which can be measured using electromyography (EMG). This muscle response, known as a motor evoked potential (MEP), is a measure of corticospinal excitability at the time of stimulation, provided that key determinants of MEP amplitude (stimulus intensity and background EMG) are carefully controlled (19–21). Unlike methods like magnetic resonance imaging, which restrict movement, MEPs can be used to probe supraspinal contributions during actual walking where corticospinal output is dynamically modulated by gait phase and task demands. In addition to cortical excitability, MEPs are modulated by spinal and peripheral variables, including spinal motoneuron excitability and background muscle activation, underscoring the need for careful experimental design, analysis, and detailed methodological reporting (21, 22).</p>
+<p>The use of TMS during walking has been accompanied by substantial methodological diversity across the literature, as outlined in a recent review by Mate (2022) (23). Studies differ widely in terms of coil position and stabilization, stimulation timing relative to gait events, and stimulation intensity definition (24–27). Some studies used MEPs elicited by single pulse TMS as the outcome measure, while others combined TMS with various forms of peripheral electrical or sensory stimulation (16, 28, 29). Finally, TMS has been applied under contexts involving increased cognitive demands or added mechanical challenges (13, 15).</p>
+<p>In this scoping review, we will synthesize evidence from TMS studies during walking to clarify what this body of literature reveals about cortical contributions to human gait in healthy adults. We aim to examine what these studies collectively tell us about the role of corticospinal inputs in shaping human walking across the gait cycle and across different walking contexts. Through this synthesis, we seek to identify the circumstances under which cortical involvement appears to be amplified, such as when walking requires greater precision, adaptive control, or rapid responses to changing environmental demands. In parallel, we will map key methodological features of the included studies, including stimulation delivery, gait-event timing, intensity calibration, and outcome reporting. By doing so, we aim to support interpretation of the findings and highlight factors that may constrain cross-study comparability. By integrating both conceptual and methodological patterns, this review aims to provide a clearer picture of what TMS studies during walking currently reveal about the cortical control of walking, and where important gaps remain.</p>
+<p>Ali Ilez1,2,3, Jeroen Turkstra1, Ellen Maas4, Sjoerd M. Bruijn1,2,3, Tulika Nandi1,2,3 1Department of Human Movement Sciences, Faculty of Behavioral and Movement Sciences, Vrije Universiteit Amsterdam, Amsterdam, The Netherlands 2Amsterdam Movement Sciences, Program Rehabilitation and Development, Amsterdam, The Netherlands 3Institute for Brain and Behavior Amsterdam, Vrije Universiteit Amsterdam, Amsterdam, The Netherlands 4Medical Library, Vrije Universiteit Amsterdam, Amsterdam, The Netherlands</p>
+<p>Corresponding Author: Ali Ilez, 1Department of Human Movement Sciences, Faculty of Behavioral and Movement Sciences, Vrije Universiteit Amsterdam, Amsterdam, The Netherlands, MSc, PT, PhD Candidate, De Boelelaan 1105, 1081 HV Amsterdam, aliilez156@gmail.com, ali.ilez@posta.pau.edu.tr , a.ilez@vu.nl, +310630817287</p>
+<p>Please cite as: Ilez, A., Turkstra, J., Maas, E., Bruijn, S. M., &amp; Nandi, T. (2026). What Transcranial Magnetic Stimulation Reveals About Human Walking: A Scoping Review. SportRxiv.</p>
+<h3>2. Methods</h3>
+<p>This scoping review was reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) Statement (see Supplementary File 1) (30).</p>
+<h3>2.1. Search strategy</h3>
+<p>A comprehensive search was performed in the bibliographic databases Medline (Ovid), Embase.com, CINAHL (EBSCO), Web of Science Core Collection and SportDiscus (EBSCO) from inception to February 19, 2026, in collaboration with one of the authors (EM), who is a medical information specialist. Search terms included index terms as well as free-text terms. The terms &quot;Transcranial Magnetic Stimulation&quot; and &quot;Walking&quot; were used (including synonyms and closely related words) as index terms or free-text terms (see Supplementary File 1).</p>
+<p>The search was performed without date or language restrictions. Duplicate articles were first excluded by an information specialist using the online tool DedupEndNote(31) followed by manual deduplication in Endnote 21.5 (Clarivatetm). The full search strategies for all databases can be found in the Supplementary File 1.</p>
+<h3>2.2. Selection of sources of evidence</h3>
+<p>Two reviewers (AI and JT) independently screened all potentially relevant titles and abstracts for eligibility using Rayyan (32). Discrepancies were resolved through discussion and consensus. Where agreement could not be achieved, additional reviewers (SMB and TN) were consulted to reach a final decision. The same approach was employed during full-text assessment. Studies meeting all eligibility criteria were included in the final review. The screening and selection process is illustrated in Figure 1.</p>
+<p>Studies were included if they met the following criteria: (i) participants were healthy human adults; (ii) TMS was applied during walking, including treadmill walking and overground walking; (iii) the study involved single-pulse, paired-pulse, or repetitive transcranial magnetic stimulation (rTMS) protocols and assessed corticospinal excitability, motor thresholds, MEP characteristics, or other neurophysiological outcomes; (iv) the study reported primary empirical data, including experimental or quasi-experimental designs. Studies were excluded if they (i) did not report primary research (e.g., narrative reviews, editorials, letters, commentaries, theoretical papers); (ii) were not peer reviewed; (iii) applied TMS at rest, during standing, or during isolated motor tasks rather than during walking. If necessary, the full text article was checked for eligibility criteria.</p>
+<h3>2.3. Data extraction</h3>
+<p>Two reviewers (AI and JT) independently extracted relevant data using a predefined data extraction form developed in Microsoft Excel (Microsoft Corporation, Redmond, WA, USA). Prior to full data extraction, the form was piloted on a subset of included studies, and any discrepancies were discussed to ensure consistent data extraction. Following this calibration process, the same reviewers independently extracted data from all included studies.</p>
+<p>The following information was extracted: – Descriptive study characteristics (author, year of publication), – Study design and sample size, – Muscles from which EMG and MEP responses were recorded, – Walking condition(s), – TMS methodology, including stimulation site, stimulation intensity, coil type and coil positioning, – Neurophysiological outcome measures and their associated neural pathways, – Main findings relevant to the review objectives.</p>
+<p>Any disagreements during data extraction were resolved through discussion and consensus. Where consensus could not be reached, additional reviewers (SMB and TN) were consulted to support the final decision.</p>
+<h3>2.4. Synthesis of results</h3>
+<p>A narrative synthesis approach was adopted to summarize and interpret the findings of the included studies. Following data extraction, studies were iteratively grouped into thematic domains according to their primary research focus and the application of TMS during walking. This classification was developed by the review team during the data extraction and synthesis process to facilitate comparison across studies and identify major research trends within the field.</p>
+<p>Five thematic domains were identified: (1) gait phase-dependent cortical control, (2) physical load, (3) cognitive load, (4) corticospinal plasticity and adaptation, and (5) methodological innovation. Studies were assigned to the domain that best reflected their primary objective and outcome measures. For studies categorized within the gait phase-dependent cortical control domain, additional information regarding the timing of TMS delivery within the gait cycle and the direction of the reported neurophysiological responses was extracted to facilitate graphical synthesis and cross-study comparison. In addition, MEP amplitudes reported under control walking conditions were digitally extracted from published figures of all included studies that presented MEPs across the gait cycle, using WebPlotDigitizer (https://automeris.io/WebPlotDigitizer/). Because MEP normalization differed across studies, extracted values were min–max normalized within each study and muscle, and are presented descriptively; no pooling or statistical comparison was performed.</p>
+<h3>3. Results</h3>
+<p>3. Results</p>
+<h3>3.1. Selection of sources of evidence</h3>
+<p>The literature search identified a total of 7903 records, including 1950 from MEDLINE, 2117 from Embase, 647 from CINAHL, 2626 from Web of Science Core Collection, and 563 from SPORTDiscus. After the removal of duplicate records, 3927 unique references remained for title and abstract screening. Following this screening stage, 88 articles were selected for full-text assessment. Of these, 53 articles were excluded because they did not meet the eligibility criteria. Consequently, 35 studies were included in the final review. The flowchart of the search and selection process is presented in Figure 1 (33).</p>
+<h3>3.2. Characteristics of Included Studies</h3>
+<p>The characteristics of the 35 included studies are presented in Table 1. Across the included studies, corticospinal excitability was primarily assessed using MEPs elicited using single pulse TMS. Some studies used alternative terminology, such as evoked motor responses (10) or potentials (34). For clarity and consistency, all such measures are called MEPs in this review. In total, MEPs were recorded from 21 different muscles (Figure 2). The tibialis anterior (TA) was the most frequently investigated muscle, reported in 28 of 35 studies, followed by the soleus in 22 studies. This distribution reflects a predominant focus on muscles which are involved in dorsiflexion and plantarflexion and are critical for foot clearance and postural control during walking. In addition, the frequent use of the TA may also reflect methodological considerations, as reliable MEPs can generally be elicited more consistently from TA compared to soleus.</p>
+<p>Figure 2. Muscles targeted for EMG/MEP recordings in TMS studies during walking in healthy adults. Numbers in parentheses correspond to the reference numbers.</p>
+<p>Besides the variation in examined muscles, the included studies also differed with respect to the timing of the TMS delivery within the gait cycle, the experimental manipulations used during walking, and the specific neural mechanisms investigated using TMS-based approaches. While some studies focused on phase-dependent modulation during the gait cycle (17, 26, 35, 36), others examined the effects of cognitive demands (14, 15), altered physical constraints (13, 37, 38), or adaptive neuroplastic changes (39, 40). Given this heterogeneity, a study-by-study presentation would offer limited interpretative value. Therefore, the studies were organized into five main thematic domains: (1) gait phase-dependent TMS outcomes, (2) the effect of physical load on TMS outcomes, (3) the effect of cognitive load on TMS outcomes, (4) effects of corticospinal plasticity and adaptation on TMS outcomes, and (5) methodological innovation (Table 1). This grouping was intended to capture the key ways in which TMS outcomes have been used to understand cortical control of walking across the literature.</p>
+<h3>&lt;&lt; Table 1. Here &gt;&gt;</h3>
+<p>&lt;&lt; Table 1. Here &gt;&gt;</p>
+<h3>3.3. Gait phase-dependent cortical control</h3>
+<p>Studies within this group investigated gait phase-dependent corticospinal excitability using TMS applied during specific phases within the gait cycle or during gait initiation. During steady-state walking, stimulation was often time-locked to biomechanical events such as heel contact or to predefined phases of stance and swing (10, 16, 27, 36, 41, 42) ; one study examined gait initiation (43). Several studies combined TMS with other neurophysiological approaches to simultaneously assess spinal contributions to gait. These included Hoffman reflex (H-reflex) measurements (16, 17, 26), with one study using deep peroneal nerve stimulation to condition the soleus H-reflex and assess reciprocal Ia inhibition (17), reflex-response assessment (28), sural nerve stimulation (35, 44) and assessment of heteronymous spinal excitation mediated by group I and II afferents from ankle dorsiflexors to knee extensor motoneurons (dubbed CPQ reflex by the authors) (27). The distribution of TMS delivery across the gait cycle and the direction of the reported outcomes are summarized in Figure 3.</p>
+<p>To visualize temporal patterns of corticospinal excitability across the gait cycle, MEP amplitudes recorded during normal walking were extracted from published figures or tables whenever available. Usable data could be extracted from six studies (10, 13, 24, 25, 35, 45), covering eight muscles (TA, SOL, MG, BF, AM, GM, LG, RF). Although some of these studies were classified under the physical load domain (13, 24, 25), their control-walking data were included here to illustrate phase-dependent MEP modulation. Data from more than one study were available only for TA (n = 5), SOL (n = 3), MG (n = 3), and BF (n = 2), whereas the remaining muscles were represented by a single study (see Figure 4). Because MEP normalization differed across studies, each curve was min–max normalized within study and muscle.</p>
+<p>The reviewed studies demonstrate that the cortex actively contributes to muscle control during gait and the results consistently show that MEP amplitude during gait differs (higher or lower depending on muscle and gait phase – see figure 3 for details) from that in sitting or supine with matched muscle activation (10, 36). One caveat is that at least one study did not account for possible changes in MEP threshold between weight-bearing and non-weight-bearing conditions (46) and may have therefore overestimated the difference between supine and gait. Nevertheless, further evidence that the cortex actively contributes to muscle control during gait is provided using other TMS methods. Firstly, subthreshold TMS suppresses ongoing muscle activity (soleus during stance and TA during swing) during gait (42), likely by activating inhibitory neurons in a manner similar to paired pulse protocols like short-interval intracortical inhibition. These inhibitory neurons could transsynaptically inhibit active pyramidal neurons, explaining the observed decrease in ongoing muscle activity. Such inhibition was not observed with transcranial electrical stimulation, which does not have transsynaptic effects like TMS, supporting a cortical rather than spinal origin for the observed inhibition. Note that this study only measured from TA during swing and soleus during stance and therefore, we cannot make any inferences about TA during stance or soleus during swing. Similar inhibition of ongoing muscle activity was also demonstrated in the posterior deltoid, suggesting that the cortex is also involved in controlling arm muscle activity during gait (47). Secondly, compared to standing and sitting with matched muscle activity, TMS causes greater facilitation of the early H-reflex and greater inhibition of the later H-reflex, during the stance phase of gait (16), suggesting that cortical inputs modulate the gain of spinal reflexes during gait. Therefore, the overall evidence suggests that the cortex actively contributes to muscle activity during normal gait and adjusts reflex gains, likely for increasing the efficiency of responses to unexpected obstacles or perturbations.</p>
+<p>Figure 3. Summary of phase-specific TMS findings across the gait cycle. Outcomes reported in studies classified within the Gait Phase Dependent domain are plotted according to the approximate timing of TMS application within the normalized gait cycle (0–100%). Green symbols indicate an increase, red symbols indicate a decrease, and grey symbols indicate no significant change in the reported outcome relative to the comparator specified for each study. Stance (0–60%) and swing (60–100%) phases are shown for reference. The position of each outcome represents the approximate gait phase at which stimulation was delivered, based on gait events, percentages of the gait cycle, or temporal information reported in the original articles. When multiple outcomes were assessed at the same stimulation time point, these are displayed on separate rows to improve readability. Comparator definitions used for each outcome are provided in the right-hand column. AD, anterior deltoid; BF, biceps femoris; cGL, contralateral lateral gastrocnemius muscle; CPQ, common peroneal-to-quadriceps reflex pathway (heteronymous excitation from ankle dorsiflexor afferents to quadriceps motoneurons); CUT, cutaneous reflex response; DPN, deep peroneal nerve; EMG, electromyography; GC, gastrocnemius; GI, gait initiation; H-reflex, Hoffmann reflex; LLI, long-latency inhibition; MEP, motor evoked potential; MG, medial gastrocnemius; PD, posterior deltoid; RI, reciprocal inhibition; RNI, recurrent inhibition; SICI, short-interval intracortical inhibition; SLCR, conditioned group I/II short-latency crossed reflex; SLF, short-latency facilitation; SOL, soleus; SR, stretch reflex; subTMS, subthreshold transcranial magnetic stimulation; TA, tibialis anterior; TMS, transcranial magnetic stimulation; VL, vastus lateralis</p>
+<p>TMS studies also demonstrate that cortical contributions vary depending on the demands of each gait phase. Phase-dependent modulation of lower-limb muscle MEP amplitudes has been reported across the gait cycle (10, 45), with TA responses generally increasing around the stance-to-swing transition and during late swing, whereas gastrocnemius responses were more prominent during stance. This modulation could not be explained solely by changes in background EMG activity (10). Capaday et al. (1999) (36) showed that compared to sitting (with matched muscle activity), TA MEP amplitude is higher during mid-stance but not during swing phase or transition from stance to swing. Conversely, compared to sitting, soleus MEP amplitude is lower during the stance phase of gait. This is particularly interesting because the TA is more active during swing compared to mid-stance, and it is possible that TA activity is more cortically driven during stance compared to swing. Alternatively, the higher corticospinal excitability in stance may indicate a cortical ‘readiness to intervene’ in the stance phase when there may be a sudden need to activate the TA to lift the foot off the ground in case of perturbations or obstacles. The soleus, on the other hand, seems to be more subcortically controlled during gait compared to sitting(36). Note that Schubert et al. (1997) (10) found an increase in TA MEP amplitude during transition phases and not during mid-stance. However, since they used a more complex method to estimate the MEP amplitude, we cannot directly compare their findings to more recent studies using the peak-to-peak amplitude.</p>
+<p>Further evidence for gait phase-dependent modulation of corticospinal control is provided by studies combining TMS with cutaneous reflexes. Specifically, the MEP is facilitated by a simultaneously elicited cutaneous reflex in TA (elicited by stimulating the sural nerve) during the swing phase and early stance (35, 44). Notably, the response to TMS + sural nerve stimulation was larger than the algebraic sum of the responses to each stimulus individually, indicating that the facilitation is not simply due to the summed activity of the motor units activated by each stimulus. This enhanced interaction reflects an increased cortical modulation of cutaneous reflexes during the swing phase. Another line of evidence for gait phase-dependent modulation of cortical inputs comes from a study combining TMS with spinal reflexes (17). Specifically, TMS causes greater facilitation of the soleus H-reflex during mid-stance compared to later stance, despite higher soleus activity during late stance suggesting greater cortically mediated soleus reflex gain in mid-stance. Another study combining TMS with crossed reflex measurements at 80% of the gait cycle (late swing) demonstrated that supra-threshold TMS facilitates the short latency component of the crossed response in the gastrocnemius, while subthreshold TMS suppresses the long-latency component (48). Together, these findings indicate that in addition to modulating the gain of cutaneous reflexes and H-reflexes, corticospinal inputs can also modulate crossed responses that are important for inter-limb coordination during gait.</p>
+<p>Evidence for gait phase-dependent modulation of corticospinal excitability is not limited to steady-state walking. Hiraoka and Abe (2007) (43) investigated gait initiation and reported that TA MEP increased approximately 100 ms before the onset of the muscle activity, suggesting enhanced corticospinal involvement during motor preparation. In contrast, soleus MEPs exhibited a biphasic pattern, showing suppression 90-60 ms before ankle dorsiflexion onset and facilitation immediately before and during gait initiation. Soleus H-reflexes were consistently suppressed throughout the gait initiation. These findings indicate that cortical and spinal pathways are differentially modulated during the preparatory stages of walking, extending phase-dependent modulation beyond the gait cycle itself. H-reflex measurements were limited to the soleus, making it difficult to determine whether the observed increase in TA corticospinal excitability originated from cortical mechanisms, spinal mechanisms, or a combination of both.</p>
+<p>In summary, corticospinal excitability shows clear gait phase-dependent modulation across the gait cycle, with the available evidence indicating muscle-specific temporal patterns (Figure 4). These changes do not necessarily relate directly to ongoing muscle activity. Instead, cortical inputs appear to modulate the excitability of the motoneuron pool and the gain of cutaneous and stretch reflexes in a gait-phase-dependent manner. The data are still limited, and not all measurements have been made across all phases of the gait cycle. The currently available data suggest that cortical modulation of cutaneous reflexes is increased during swing phase (35, 44), whereas stretch reflex responses are larger during stance, although cortical interactions with stretch responses have been demonstrated in both stance and swing (28). We speculate that this is because unexpected perturbations are more likely to cause a stretch while the limb is in stance phase and more likely to contact an obstacle in the swing phase.</p>
+<p>These findings also highlight an important methodological consideration; the timing of TMS delivery within the gait cycle may influence how gait phase-dependent corticospinal modulation is quantified and interpreted (10, 36). Converging electroencephalography (EEG) evidence also indicates that supraspinal activity varies systematically across the gait cycle and with phase specific demands for gait stability (49, 50). Gait phase should therefore be considered a fundamental experimental factor when assessing corticospinal excitability during walking, particularly when interpreting changes attributed to cognitive or mechanical task demands.</p>
+<p>Figure 4. Gait phase-dependent modulation of MEP amplitude during control walking (without experimental manipulation), including studies from all thematic groups. MEP amplitudes were digitized from published figures using WebPlotDigitizer and min–max normalized (0–1) separately for each study and muscle, so that only the shape of the modulation, not absolute amplitude or between-study differences, can be compared. Background EMG normalization, where applied, followed the original studies and was not harmonized across studies. Time-based data (Lorentzen et al., 2018) were converted to percentage of the gait cycle with 0% and 100% denoting heel strike. Each panel shows one muscle and each line one study; only data that could be reliably extracted are shown. AM, adductor magnus; BF, biceps femoris; GM, gluteus medius; LG, lateral gastrocnemius; MG, medial gastrocnemius; RF, rectus femoris; SOL, soleus; TA, tibialis anterior.</p>
+<h3>3.4. Effects of physical load on corticospinal excitability during walking</h3>
+<p>Several studies investigated the effects of altered physical load on corticospinal excitability during walking. The defining feature across these studies was the alteration of walking conditions through externally imposed mechanical constraints. Across studies, a range of manipulations were used, including altered body weight support (25, 51), passive stepping (52), altered walking patterns such as toe walking (24), voluntarily controlled walking in a suit which resisted leg extension (38), knee joint perturbations (53), force-field and resistance-based walking (12, 37) and laterally destabilized gait (13).</p>
+<p>Knikou et al. (2013) (25) found that during stepping without body weight support, TA MEPs increased around heel contact and throughout swing relative to the stance phase, whereas soleus MEPs progressively increased during stance and decreased during swing. This pattern was consistent with the phase-dependent modulation of TA and soleus corticospinal excitability described in the previous section (Figure 3). Importantly, these patterns were preserved with 25% body weight support, suggesting that moderate unloading does not substantially alter the gait phase-dependent modulation of corticospinal excitability during stepping. However, findings under greater unloading conditions suggest a different response. Kamibayashi et al. (2009) (52) investigated the contribution of load-related afferent input to corticospinal excitability during robot assisted passive stepping under relatively greater unloading. Participants performed robot assisted passive stepping under two unloading conditions: ground stepping with 40% body weight support and fully unloaded air stepping. Tibialis anterior MEPs were significantly larger during ground compared to air stepping, particularly during early stance as well as early and late swing phases. Similarly, soleus MEPs were larger during late stance in ground stepping. Importantly, background EMG activity did not differ significantly between ground and air stepping, suggesting that the observed differences in MEP amplitudes might be associated with load-related afferent input rather than differences in ongoing muscle activity. These findings indicate that although moderate reductions in body loading may preserve overall corticospinal modulation patterns, more complete unloading and removal of ground-contact related sensory input can alter corticospinal excitability at specific phases of gait cycle. Along the same lines, Kitamura et al. (2023) (51) examined upper limb corticospinal excitability during robot assisted stepping under voluntary and passive conditions with 40% body weight support. During voluntary stepping, flexor carpi radialis MEPs showed phase-dependent increases, particularly during mid-stance and terminal swing, whereas no substantial modulation was observed during passive stepping. These findings suggest that voluntary motor commands associated with stepping, potentially interacting with locomotor-related afferent input, may contribute to the gait phase-dependent modulation of upper limb corticospinal excitability.</p>
+<p>Lorentzen et al. (2018) (24) further explored the contribution of load-related sensory input during toe walking. Unlike normal heel-strike walking, toe walking requires continuous stabilization of the ankle joint while maintaining a plantar-flexed posture throughout stance. Soleus MEPs elicited immediately after ground contact were increased during toe walking, with a greater relative increase than that observed for the soleus H-reflex. Soleus EMG activity also began before ground contact and was greater during early stance in toe walking than during normal heel-strike walking. Although background EMG was monitored and MEPs were normalized to maximum M-wave amplitude, the authors acknowledged that increased spinal motoneuronal excitability associated with greater background EMG could partly explain the larger MEPs. Importantly, this early-stance activity remained unchanged following ischemic blockade of large-diameter sensory afferents and during the first 100 ms after ground contact when the supporting platform was unexpectedly lowered by 8 cm. Ankle stabilization during toe walking therefore appears to rely predominantly on feedforward control, with corticospinal pathways contributing to this control rather than reflex-driven sensory feedback mechanisms. In line with this, Barthelemy et al. (2012) (12) showed that when resistive ankle torques were applied during the swing phase of walking, TA corticospinal excitability increased. However, when assistive ankle torques were applied, corticospinal excitability decreased. Using a similar ankle resistance adaptation paradigm, Choi et al. (2015) (37) investigated whether locomotor adaptation can be altered by changing corticospinal excitability via rTMS. They found that rTMS applied over the primary motor cortex during adaptation reduced the size of ankle dorsiflexion after-effects following force removal. In contrast, stimulation over the sensory or premotor cortex did not alter adaptation. These findings suggest that corticospinal mechanisms contribute to the early learning processes underlying locomotor adaptation.</p>
+<p>Studies involving destabilizing gait environments or unexpected mechanical perturbations report increased corticospinal involvement in proximal upper leg muscles (13, 38, 53). For instance, following a knee extension perturbation, increased corticospinal excitability in the contralateral biceps femoris was found, suggesting a cortically mediated interlimb reflex in the upper leg muscles (53). Moreover, Bonnard et al. (2002) (38) demonstrated increased corticospinal excitability in the rectus femoris and biceps femoris during treadmill walking performed with a suit which resisted leg extension. Huiberts et al. (2025) (13) reported increased corticospinal excitability only in upper leg muscles during mediolaterally destabilized treadmill walking induced by continuous pseudorandom lateral oscillations of the treadmill surface.</p>
+<p>The effects of mechanical load on corticospinal excitability appear to depend on how the imposed constraint changes the requirements for locomotor control rather than on loading alone. This is evident in body-weight-support studies, where moderate unloading preserved the overall phase-dependent organization of corticospinal excitability (25), whereas more extensive unloading was associated with reduced MEP amplitudes (52). Because unloading simultaneously changes mechanical demands, sensory input, muscle activation, and voluntary engagement, these differences cannot be attributed to body loading alone. Body-weight support should therefore be considered a multidimensional task manipulation rather than a simple manipulation of mechanical load. This interpretation is consistent with evidence showing that gait kinematics can remain relatively stable during partial unloading despite changes in muscle activation, temporal gait parameters and gait kinetics (54, 55).</p>
+<p>Beyond loading, the available evidence indicates a greater corticospinal involvement when mechanical challenges require corrective or anticipatory control. Increased soleus MEPs without a comparable increase in the H-reflex during toe walking (24) and the bidirectional modulation of TA excitability during resistive and assistive torques (12, 37), support this interpretation. This is consistent with postural-control studies showing that corticospinal excitability can be preset according to the anticipated direction and magnitude of an upcoming perturbation (56–58). However, it remains unclear whether these responses are localized to task-relevant muscles since most studies examined only a small number of muscles selected a priori. Combining TMS with multichannel EMG may help determine whether these responses are localized or distributed across the lower limb, particularly given the overlapping cortical representations of lower-limb muscles (13, 22, 59) and recent developments in high-density surface EMG (60).</p>
+<h3>3.5. Effects of cognitive load on corticospinal excitability during walking</h3>
+<p>We found five studies that examined the effects of cognitive load on corticospinal excitability during walking (see table 1). These studies used visually guided precision stepping (14, 34), a task involving cognitive preparation during walking (15, 61) or a dual motor task paradigm requiring simultaneous upper and lower limb coordination during walking (62). Overall, the results of these studies suggest that increased cognitive load during walking increases corticospinal excitability, with task-specific nuances discussed in the next few paragraphs.</p>
+<p>Two studies examined corticospinal excitability during visually guided precision walking. Schubert et al. (1999) (34) showed phase-dependent changes in TA and gastrocnemius MEP responses during precision stepping compared to normal walking. Tibialis anterior corticospinal excitability increased during early stance and before swing onset but decreased during late swing, whereas gastrocnemius corticospinal excitability was facilitated during early stance and swing. Dambreville et al. (2022) (14) similarly reported increased TA corticospinal excitability during precision walking and further manipulated step length by presenting targets at 80%, 100% or 120% of each participant’s preferred step length. MEP amplitude did not differ across step lengths, but increased corticospinal excitability during precision walking was associated with lower overall task performance, measured by the percentage of successfully hit targets. According to the authors, this inverse relationship may reflect greater task difficulty or ongoing motor learning in less successful participants, although stress associated with missed targets may also contribute.</p>
+<p>The role of cognitive preparation in corticospinal excitability during walking was investigated in two studies using TMS both as a perturbation and as a probe for corticospinal excitability. Camus et al. (2004) (15) instructed participants to either resist or not intervene in response to TMS-evoked movements. Preparing to resist selectively increased corticospinal excitability in the muscle required to counteract the expected perturbation (rectus femoris or biceps femoris), regardless of the phase of stimulation. Camus et al. (2006) (61) extended this paradigm by making the timing and therefore the direction, of the perturbation unpredictable. Although participants were less successful in compensating for unpredictable perturbations, successful trials were again associated with increased corticospinal excitability in the muscle required to oppose the perturbation. Cognitive preparation and task expectations can therefore modulate corticospinal excitability during walking, in addition to gait phase-dependent mechanisms.</p>
+<p>While the aforementioned studies primarily examined how visual guidance and task expectations influence corticospinal excitability, Uehara et al. (2011) (62) investigated whether simultaneous upper- and lower-limb motor coordination modulates corticospinal output during walking. Participants performed a dual motor task combining treadmill walking at different speeds with a visually guided finger prehension task. Upper-limb MEP amplitudes showed task-dependent modulation, with reduced first dorsal interosseous responses at 50% of maximum walking speed during low-force prehension and reduced first dorsal interosseous and extensor carpi radialis responses during synchronized compared to desynchronized movements. Overall, upper-limb corticospinal excitability during walking appears sensitive to both walking speed and the temporal coordination of concurrent motor tasks.</p>
+<p>Cognitive demands appear to shape corticospinal excitability according to the behavioral processes required during walking, including visuomotor integration, anticipatory motor preparation, and complex interlimb coordination, rather than simply increasing excitability as the task becomes more difficult. The selective increase in corticospinal excitability in muscles involved in counteracting an anticipated perturbation (15, 61) resembles preparatory modulation observed during goal directed upper-limb movements (63–65). This interpretation is also consistent with EEG and dual-task studies showing greater cortical engagement when walking requires additional cognitive control or adaptation (66–68). However, because MEP amplitude reflects excitability across the entire corticospinal pathway (8, 69, 70), the relative cortical and spinal contributions to these changes remain unclear. Future studies combining TMS with measures of spinal excitability may help distinguish these contributions.</p>
+<h3>3.6. Corticospinal Plasticity and Adaptation During Walking</h3>
+<p>To study corticospinal plasticity during walking, most studies employed paired associative stimulation (PAS), a neuromodulation paradigm that promotes spike-timing dependent plasticity and consequently modulates connectivity in the sensorimotor pathways by combining peripheral nerve stimulation with TMS (29, 40, 71) while one study (Ung et al. 2005) (39) used a repeated backward walking training.</p>
+<p>Stinear and Hornby (2005) (29) investigated whether PAS applied during treadmill walking could induce lasting, PAS protocol-dependent modulation of corticospinal excitability. In their paradigm, common peroneal nerve stimulation was paired with TMS over the motor cortex during the swing phase of walking, and the effects of PAS were assessed using TA MEPs. PAS produced bidirectional modulation of corticospinal excitability, with increased responses observed when TMS was delivered after the estimated arrival of the afferent volley of the peroneal nerve stimulation, and decreased responses observed when stimulation preceded the afferent volley. This is consistent with the long-term potentiation- and long-term depression- like changes expected based on the chosen PAS inter-stimulus intervals. Building on these findings, Prior and Stinear (2006) (71) demonstrated that the facilitatory PAS protocol, in which TMS was delivered after the estimated arrival of the afferent volley, increased TA corticospinal excitability when applied during late swing but decreased it during mid-swing, demonstrating strong state dependence similar to the hand (72). Nevertheless, Jayaram et al. (2007) (40) found that PAS applied at rest also increased TA corticospinal excitability during walking. Comparable increases were observed when PAS was applied during walking, indicating that PAS-induced modulation of corticospinal excitability can persist during walking even when the stimulation is delivered at rest (40). As such, while brain-state dependence is well documented for PAS, some effects may still transfer between states.</p>
+<p>Ung et al. (2005) (39) investigated whether corticospinal tract activity contributed to the unusually large soleus H-reflex during mid-swing of backward walking and to its adaptation with repeated training. With training, the soleus H-reflex was progressively reduced and shifted toward the onset of soleus EMG activity, whereas the amplitude and phase-dependent modulation of soleus and TA MEPs remained unchanged. Moreover, no soleus MEP could be elicited during mid-swing despite the presence of a large H-reflex and conditioning TMS over the motor cortex did not facilitate H-reflex during this phase. Thus, the adaptation of the soleus H-reflex during backward-walking training occurred without detectable changes in corticospinal excitability.</p>
+<p>PAS studies demonstrate that lasting changes in lower-limb corticospinal excitability can be experimentally induced, with their direction depending on the sensorimotor state during stimulation. The same PAS protocol produced facilitation during late swing but suppression during mid-swing (71), consistent with state-dependent effects reported in upper-limb motor systems (72–74). However, this dependence on the state during stimulation does not mean that the effects are limited to that same state. PAS applied at rest can also produce changes in corticospinal excitability during subsequent walking (40), as has been shown in other motor tasks (75–77). In contrast, backward-walking training produced progressive adaptation of the soleus H-reflex without detectable changes in soleus or TA MEPs (39), making a major corticospinal contribution to this adaptation unlikely and pointing instead toward changes in spinal reflex control. Thus, while lasting changes in corticospinal excitability can be experimentally induced, they do not appear to be necessary for all forms of locomotor adaptation.</p>
+<h3>3.7. Methodological Innovation: Wearable TMS during walking</h3>
+<p>Qi et al. (2025) (78) developed the first ever battery-powered wearable rTMS device capable of delivering suprathreshold stimulation during free walking. The system combined a lightweight figure-of-eight coil and portable stimulator with total weight of 3 kg, enabling TMS application outside conventional laboratory settings. In addition to demonstrating technical feasibility, using this device, the authors demonstrated stable motor cortex stimulation during unconstrained walking and showed that free walking was associated with increased hand motor cortex excitability, reflected by increased abductor pollicis brevis MEP amplitudes compared with a stationary condition. This approach may facilitate future investigations of corticospinal function during more natural and ecologically valid locomotor behaviors, overcoming some of the constraints imposed by conventional laboratory-based TMS systems.</p>
+<h3>4. Discussion</h3>
+<p>We synthesized the available evidence from TMS studies during human walking to provide an overview of cortical contributions to walking. To facilitate interpretation of this heterogeneous literature, the included studies were organized into five thematic domains. Across the 35 included studies, TMS was primarily used to elicit MEPs as a measure of corticospinal excitability. However, in many studies this approach was combined with other neurophysiological approaches, such as H-reflex measurements, cutaneous and crossed reflex assessments, peripheral nerve stimulation, or used to induce neuroplastic changes using PAS.</p>
+<p>Despite addressing diverse research questions, the included studies converged on a common view that cortical contributions to walking are dynamic and context dependent. Across the literature, corticospinal excitability varied with gait phase, cognitive and physical demands. Rather than providing a continuous descending drive during walking, the motor cortex seems to flexibly adjust its contribution according to the functional demands of the task.</p>
+<h3>4.1. TMS reveals that cortical contributions to walking are dynamic and context-dependent</h3>
+<p>A long-standing question in human locomotion research concerns the extent to which the motor cortex directly drives walking or instead modulates locomotor behavior generated by subcortical and spinal networks. Classical models propose that the basic locomotor rhythm is generated primarily by spinal central pattern generators under the influence of brainstem locomotor centers (4, 79, 80), whereas cortical involvement becomes increasingly important when walking requires voluntary adjustments, precision, or adaptation (25, 45, 61, 81). Overall, the available TMS evidence is broadly consistent with these classical models. Corticospinal excitability varies with gait phase and task demands rather than reflecting a uniform descending drive, while spinal mechanisms also contribute to overall corticospinal excitability changes.</p>
+<p>More than two decades ago, Nielsen (2002) (69) proposed that changes in corticospinal excitability during walking should not be interpreted as direct evidence that the motor cortex continuously drives muscle activity during walking. Instead, increases in MEP amplitude were suggested to reflect a state of cortical readiness, enabling the corticospinal system to contribute when greater precision or flexibility is required rather than providing a continuous descending drive throughout the gait cycle. The observation that MEP amplitude does not always scale with background EMG activity during walking is consistent with this interpretation, as increased corticospinal excitability does not necessarily reflect a proportional increase in ongoing muscle activation. However, cortical readiness remains a theoretical explanation for the observed changes in MEP amplitude, rather than directly measured mechanism. Moreover, because MEP amplitude reflects excitability across the entire corticospinal pathway, these changes cannot be attributed exclusively to cortical mechanisms. While early TMS studies relied on MEP amplitude alone to infer cortical involvement (10, 34, 36), subsequent work has progressively expanded the neurophysiological framework by combining TMS with complementary paradigms (17, 45, 48). Consequently, the question has shifted from whether the motor cortex contributes to walking to how, when, and under which conditions this contribution emerges.</p>
+<h3>4.2. Methodological considerations and future directions</h3>
+<p>Although TMS has provided important insights into the cortical contribution of walking, our review also highlights several methodological limitations that currently constrain the interpretation and comparison of findings across studies. First, most studies have focused on distal lower-limb muscles, particularly the TA and soleus (16, 24, 28, 36, 37, 42, 43). Consequently, evidence regarding supraspinal contributions to other muscles involved in walking, especially the upper-limb, proximal lower-limb, and trunk muscles, remains scarce. Expanding investigations beyond these commonly studied muscles may provide a more comprehensive understanding of the neural control of walking. Second, substantial methodological heterogeneity exists across studies with respect to MEP acquisitions and normalization procedures (10, 13, 48), motor threshold determination (rMT, aMT, or MT) (18, 45, 52) and coil type (18, 27, 47), all of which reduce cross-study comparability (For an in-depth overview of methodological choices and technical considerations in TMS during walking, see (Mate,2022) (23)). A clear illustration of how methodological choices can shape conflicting conclusions is provided by the contrasting accounts of corticospinal involvement at the stance-to-swing transition. Schubert et al. (1997) (10) reported facilitation of TA MEPs immediately before and during the swing phase after normalizing MEP amplitude to background EMG recorded at each gait phase. Their experiments were performed using a round, non-focal stimulation coil. In contrast, Capaday et al. (1999) (36) used a focal stimulation coil and measured complete input-output recruitment curves during walking. They also examined TA MEPs around the stance-to-swing transition but found no comparable peak in facilitation at this phase. Capaday et al. (1999) (36) discussed several potential methodological explanations for these discrepancies, particularly differences in coil design, stimulation protocols and MEP normalization. In particular, they proposed that ratio-based normalization of MEP amplitude to background EMG may distort the underlying linear relationship between these variables, thereby artificially inflating MEP responses during periods of low background muscle activity. Taken together, these contrasting findings highlight how methodological factors, including coil design, stimulation protocol, and MEP normalization procedures, can substantially influence the interpretation of phase-dependent corticospinal facilitation and should therefore be carefully considered when comparing findings across studies.</p>
+<p>Another important methodological challenge is maintaining accurate coil positioning during walking. To minimize movement-related displacement, studies have employed a range of stabilization strategies, including customized helmets (13, 38, 47), harness systems (35, 53), and manual coil holding by the investigator (14, 36). While these approaches enable TMS delivery during walking, none eliminate movement related errors, and their accuracy, reproducibility and practicality varies considerably across studies. Consequently, inconsistencies in coil positioning may contribute to between-study variability and reduce the comparability of corticospinal measurements. Moreover, although many studies emphasize the importance of maintaining stable coil positioning, and some have used neuronavigation (12, 14, 18) or quantified coil-head displacement (13, 18), relatively few have reported these measurements systematically (13, 14). Importantly, coil movement alone is unlikely to explain the observed patterns in corticospinal responses. Muscle-specific differences in gait phase-dependent modulation of MEPs suggest that the reported effects reflect physiological rather than purely experimental factors, and studies that have quantified coil-head displacement have generally reported relatively small positional errors (13, 14). Emerging technological developments may help address this challenge. For example, a recently developed wearable rTMS system (78) demonstrated stable motor cortex stimulation during unconstrained walking, highlighting the feasibility of body-mounted stimulation devices that move with the participant rather than relying on external coil fixation. Although developed for repetitive stimulation, this approach may also inform future coil stabilization strategies for single pulse TMS during walking. Overall, greater methodological standardization, together with continued technological innovation, will be essential to improve the comparability of future studies and advance our understanding of cortical contributions to human walking.</p>
+<h3>4.3. Limitations</h3>
+<p>Several limitations should be considered when interpreting this review. First, the methodological heterogeneity outlined above precluded quantitative synthesis and limited direct comparison across studies. Accordingly, the thematic organization used in this review provides a qualitative synthesis of the available evidence rather than an estimate of the magnitude of corticospinal modulation across conditions. Second, the evidence base was restricted to healthy adults and was strongly concentrated on a small number of lower-limb muscles, particularly the TA and soleus, limiting generalizability to other muscles and clinical populations. Finally, consistent with the scoping-review design, the methodological quality of individual studies was not formally assessed. The present synthesis therefore maps the scope and patterns of the available evidence rather than weighting conclusions according to study quality.</p>
+<h3>5. Conclusion</h3>
+<p>TMS studies during walking demonstrate that corticospinal excitability is dynamically adjusted according to gait phase and the cognitive and mechanical demands of walking. Rather than reflecting a uniform descending drive, corticospinal involvement appears to vary with the functional context in which walking occurs. At the same time, the available evidence highlights that MEP modulation cannot be attributed to cortical mechanisms alone, as cortical and spinal processes interact throughout the gait cycle. TMS therefore provides a valuable window into the state-dependent organization of human locomotor control, but its interpretation depends critically on when, where, and how the corticospinal system is probed. Future studies combining standardized TMS approaches with broader muscle sampling and complementary measures of cortical and spinal excitability will be important for developing a more nuanced understanding of supraspinal control during human walking.</p>
+<h3>CRediT Authorship Contribution Statement</h3>
+<p>Conceptualization: AI, SMB, TN</p>
+<p>Methodology: AI, EM, SMB, TN</p>
+<p>Investigation: AI, JT, EM</p>
+<p>Data curation: AI, JT</p>
+<p>Formal analysis: AI, JT, SMB, TN</p>
+<p>Supervision: SMB, TN</p>
+<p>Writing – original draft: AI</p>
+<p>Writing – review &amp; editing: AI, JT, EM, SMB, TN</p>
+<h3>Acknowledgments</h3>
+<p>BioRender.com was used to create illustrations included in the manuscript.</p>
+<h3>Funding Information</h3>
+<p>Ali Ilez (AI) is supported by the Republic of Türkiye Ministry of National Education through the YLSY scholarship program.</p>
+<h3>Data and Supplementary Material Accessibility</h3>
+<p>This scoping review was based on previously published studies, and no new participant-level data were collected. The full search strategies and PRISMA-ScR checklist (Supplementary Material S1) are provided as supplementary materials accompanying this manuscript. The review protocol was prospectively registered on the Open Science Framework (OSF; DOI: 10.17605/OSF.IO/4VZT8).</p>
+<h3>Disclosure</h3>
+<p>The authors declare no financial or non-financial conflicts of interest.</p>
+<h3>AI Statement</h3>
+<p>ChatGPT (OpenAI, GPT-5.6) was used to assist with English-language editing and improving the clarity and flow of the manuscript. No scientific data or results were generated, and no data analyses were performed using AI. All scientific content was reviewed and verified by the authors, who approved the final manuscript and take full responsibility for its content.</p>
+<h3>References</h3>
+<p>Table 1. Descriptive characteristics and methodological details of the studies included in this review.</p>
+<p>Publication Sample Size Muscle Study Design Walking Condition Stimulation Site and Intensity Coil Type and Positioning Category</p>
+<p>1. Schubert, 1997(10) 13 Tibialis Anterior Gastrocnemius Abductor digiti minimi Experimental, within-subject Treadmill walking preferred speed 4.0–4.5 km/h Primary motor cortex; 95% x MT Round coil; Halo vest system + cyclist helmet screwed to frame + adjustable clamp + bite bar Gait phase–dependent cortical control</p>
+<p>2. Pijnappels, 1998(35) 4 Tibialis Anterior Biceps Femoris Experimental, within-subject Treadmill walking 4 km/h. Motor cortex; MT for TA Double cone coil; Head harness with adjustable clamp Gait phase–dependent cortical control</p>
+<p>3. Petersen, 1998(16) 17 Tibialis Anterior Soleus Experimental, within-subject Treadmill walking 4.0 km/h Motor cortex ; 95% × MEP threshold Figure-of-eight coil; Harness and scalp grid markings Gait phase–dependent cortical control</p>
+<p>4. Capaday, 1999(36) 20 Tibialis Anterior Soleus Experimental, within-subject Treadmill walking preferred speed 4.8–5.7 km/h 0.5–1.0 cm lateral to midline, AP aligned to Cz; %MSO (2% increments) to obtain full I-O recruitment curves Double D-shaped; Held manually and stabilized during treadmill walking. Gait phase–dependent cortical control</p>
+<p>5. Christensen, 1999(44) 17 Tibialis Anterior Soleus Experimental, within-subject Treadmill walking 4 km/h. Motor cortex; 120% x MT Figure of eight; Harness + scalp grid markings Gait phase–dependent cortical control</p>
+<p>6. Petersen, 2001(42) 19 Tibialis Anterior Soleus Experimental, within-subject 4 km/h (walking mode not explicitly specified) Slightly lateral to the vertex; Range tested (60%–90% x MT) Figure of eight coil; Head harness Gait phase–dependent cortical control</p>
+<p>7. Christensen, 2001(28) 17 Tibialis Anterior Soleus Experimental, within-subject Treadmill walking preferred speed 3.5–4.0 km/h 1-2 cm lateral to vertex; 120-130%× MEP threshold Figure of eight coil; custom harness strap Gait phase–dependent cortical control</p>
+<p>8. Hiraoka, 2007(43) 7 Tibialis Anterior Soleus Experimental, within-subject Gait Initiation M1; aMT Double cone coil; Elastic band Gait phase–dependent cortical control</p>
+<p>Publication Table 1 (continued) Table 1 (continued) Sample Size Muscle Study Design Walking Condition Stimulation Site and Intensity Coil Type and Positioning Category</p>
+<p>9. Iglesias, 2008(27) 17 Tibialis Anterior Vastus Lateralis Experimental, within-subject Treadmill walking preferred speed (3–4 km/h) Primary motor cortex; 95% x MEP threshold (for conditioning) 20% Mmax (for testing) Double cone coil; custom prosthesis + band straps Gait phase–dependent cortical control</p>
+<p>10. Lamy, 2008(26) 14 Tibialis Anterior Soleus Vastus Lateralis Experimental, within-subject Treadmill walking preferred speed (3–4 km/h) Primary motor cortex M1; 15–25% Mmax in TA 5–15% Mmax in Sol Double cone coil; custom prosthesis + band straps + elastic restraint Gait phase–dependent cortical control</p>
+<p>11. Barthelemy, 2010(47) 35 (Exp 1: 7, Exp 2: 14. Exp 3: 25) Anterior Deltoid Posterior Deltoid Biceps Triceps F. C. Radialis E. C. Radialis Experimental, within-subject Treadmill walking 3.4 km/h Motor cortex, 120% MEP threshold Figure of eight coil; Harness or custom-made helmet Gait phase–dependent cortical control</p>
+<p>12. Iglesias, 2012 (41) 13 (Exp 1: 9, Exp 2: 6. Exp 3: 6) Tibialis Anterior Soleus Vastus Lateralis Experimental, within-subject Treadmill walking preferred speed (3–4 km/h) 0–5 cm behind Cz, and sometime with a rotation of 5–300; Exp 1: 90%–95% × aMT Exp 2: 90% x aMT (Cond.) + 10% Mmax (Test) Exp 3: 90%–95% x aMT Double cone coil; custom prosthesis + elastic restraint Gait phase–dependent cortical control</p>
+<p>13. Hanna-Boutros, 2015(17) 15 Tibialis Anterior Soleus Experimental, within-subject Treadmill walking preferred speed 2.8–4.2 km/h (avg ~3.6 km/h) M1; 95% × aMT Double cone coil; Custom helmet with chin strap Gait phase–dependent cortical control</p>
+<p>14. Mrachacz-Kersting, 2018(48) 15 (Exp 1: 9, Exp 2: 6. Exp 3: 5) Gastrocnemius Medialis Soleus Experimental, within-subject Treadmill walking preferred speed Motor cortex; Exp 1: 46-57 MSO% Exp 2: 90% aMT Figure of eight double cone coil; custom made brace Gait phase–dependent cortical control</p>
+<p>15. Pulverenti, 2019(45) 10 Tibialis Anterior Soleus Vastus Lateralis Vastus Medialis Medial Hamstring Gastrocnemius Medialis Experimental, within-subject Treadmill walking preferred speed 4.02- 4.82 km/h Left primary motor cortex: 123% x rMT Double-cone coil; chin strap + elastic Velcro band Gait phase–dependent cortical control</p>
+<p>Publication Table 1 (continued) Table 1 (continued) Sample Size Muscle Study Design Walking Condition Stimulation Site and Intensity Coil Type and Positioning Category</p>
+<p>16. Bourgeois, 2025(18) 10 Tibialis Anterior Soleus Experimental, within-subject Treadmill walking 1.5 km/h Primary motor cortex 120% x aMT Custom batwing coil; Cyclist’s helmet + neuronavigation Gait phase–dependent cortical control</p>
+<p>17. Bonnard, 2002(38) 10 Rectus Femoris Biceps Femoris Experimental, within-subject Treadmill walking preferred speed 4.35 km/h Motor cortex; % MSO Double-cone focal coil; Modified hockey helmet + bands and bite bar Physical Load</p>
+<p>18.Kamibayashi,2009(52) 13 Tibialis Anterior Soleus Rectus Femoris Biceps Femoris Experimental, within-subject Robot-assisted passive stepping 1.5 km/h Motor cortex; 41–62% MSO Double-cone focal coil; Chin band + Velcro tape Physical Load</p>
+<p>19.Barthelemy, 2012(12) 10 Tibialis Anterior Soleus Experimental, within-subject Treadmill walking 3.5–4 km/h Motor cortex; 120% MT Figure of eight coil Harness + neuronavigation Physical Load</p>
+<p>20. Knikou , 2013(25) 7 Tibialis Anterior Soleus Experimental, within-subject Treadmill walking 0.98 m/s Primary motor cortex; 120% × MEP resting threshold Double-cone coil; Chin strap + Velcro Physical Load</p>
+<p>21. Stevenson, 2013(53) 17 (Exp 1: 10 Exp 2: 9 Exp 3: 3) Tibialis Anterior Soleus Biceps Femoris Rectus Femoris Vastus Lateralis Experimental, within-subject Treadmill walking 0.9 m/s Motor cortex; 110%–150% × MEP threshold Figure of eight coil; Harness Physical Load</p>
+<p>22. Choi, 2015(37) 38 (Exp 1: 9-14, Exp 2: 14) Tibialis Anterior Soleus Experimental, crossover, within-subject Treadmill walking preferred speed 3.2 km/h Primary motor cortex; Lowest single pulse intensity causing TA EMG suppression with minimal/no &lt;40 ms facilitation; rTMS applied at this intensity Figure of eight coil; Harness Physical Load</p>
+<p>Publication Table 1 (continued) Table 1 (continued) Sample Size Muscle Study Design Walking Condition Stimulation Site and Intensity Coil Type and Positioning Category</p>
+<p>23. Lorentzen, 2018(24) 15 (8) Tibialis Anterior Soleus Experimental, within-subject Treadmill walking 3.0 km/h Motor cortex; 120 × active Sol MEP threshold Figure of eight coil; Harness Physical Load</p>
+<p>24. Kitamura, 2023(51) 14 (Exp 1: 9, Exp 2: 9, Exp 3: 9) Tibialis Anterior Soleus Flexor Carpi Radialis Extensor Carpi Radialis Rectus Femoris Biceps Femoris Experimental, within-subject Treadmill walking 2 km/h Left primary motor cortex; 110% x rMT Figure of eight coil; held manually by experimenter + Custom made coil navigation system Physical Load</p>
+<p>25. Huiberts, 2025(13) 15 Tibialis Anterior Adductor Magnus Biceps Femoris Gluteus Medius Rectus Femoris Gastrocnemius Medialis Gastrocnmeius Lateralis Experimental, within-subject Treadmill walking 4 km/h M1; 110% MT Custom bent batwing coil; Custom-designed helmet + spring balancers Physical Load</p>
+<p>26. Schubert, 1999(34) 11 Tibialis Anterior Gastrocnemius Abductor digiti minimi Experimental, within-subject Treadmill walking preferred 3.6–4.32 km/h 3 cm anterior to the vertex and over the midline; 90% × MT Round coil; Scalp-marked coil position, no dedicated mechanical stabilization reported Cognitive Load</p>
+<p>27. Camus, 2004(15) 8 Rectus Femoris Biceps Femoris Experimental, within-subject Treadmill walking preferred speed 4.12 km/h Motor cortex; 51 ± 5 % MSO Custom made double-cone coil; Special helmet+ elastic cord Cognitive Load</p>
+<p>28. Camus, 2006(61) 8 Rectus Femoris Biceps Femoris Experimental, within-subject Treadmill walking preferred speed 4.12 km/h Motor cortex; 51 ± 5 % MSO Custom made double-cone coil; Special helmet+ elastic cord Cognitive Load</p>
+<p>Publication Sample Size Muscle Study Design Walking Condition Stimulation Site and Intensity Coil Type and Positioning Category</p>
+<p>29. Uehara, 2011(62) 20 (Exp 1: 12, Exp 2:8) First Dorsal Interosseous Thenar Muscle Extensor Carpi Radialis Experimental, within-subject Treadmill walking Exp 1: 30%, 50%, 80% max walking speed Exp 2: optimal walking speed M1; 110% - 120% rMT Figure of eight coil; Not reported Cognitive Load</p>
+<p>30.Dambreville, 2022(14) 16 Tibialis Anterior Experimental, within-subject Treadmill walking 1.0 m/s Motor cortex hotspot; 110% rMT Figure of eight shaped bat-wing coil; Manual stabilization and neuronavigation Cognitive Load</p>
+<p>31. Ung, 2005(39) 10 Tibialis Anterior Soleus Experimental, within-subject Backward treadmill walking preferred speed 3.2 km/h  1 cm lateral of vertex; 100% - 120% aMT Double cone coil; held manually by experimenter Corticospinal plasticity and adaptation</p>
+<p>32. Stinear and Hornby, 2005 (29) 14 Tibialis Anterior Soleus Experimental, within-subject Treadmill walking 4.0 km/h Motor cortex; 1.0–1.5 mV TA MEPs Double cone coil;- cap + chin strap + foam pads + overhead gantry Corticospinal plasticity and adaptation</p>
+<p>33. Prior and Stinear, 2006 (71) 15 (Exp 1: 10, Exp 2: 5) Tibialis Anterior Soleus Vastus Lateralis Semimembranosus Experimental, within-subject Treadmill walking 4 km/h Motor cortex; Each cycle phase to evoke 1.0 mV peak-to-peak MEPs 35–58% MSO Double cone coil; cap + chin strap + foam pads Corticospinal plasticity and adaptation</p>
+<p>34. Jayaram, 2007(40) 13 Tibialis Anterior Experimental, within-subject Treadmill walking 4.0 km/h Motor cortex; 120% aMT Double cone coil; cap + chin strap + foam pads Corticospinal plasticity and adaptation</p>
+<p>35. Qi, 2025 (78) 15 Abductor Pollicis Brevis Experimental, within-subject Free Overground Walking M1; 120% rMT Custom wearable T2-Bent-D63 figure-8 magnetic core coil; Elastic band around chin + foam padding + wearable fixation system. Methodological innovation (wearable TMS)</p>
+<p>Abbreviations: aMT, active motor threshold; AP, anteroposterior; Cond., conditioning stimulus; Cz, vertex position in the international 10–20 EEG system; EMG, electromyography; Exp., experiment; I–O, input–output; M1, primary motor cortex; MEP, motor evoked potential; Mmax, maximum M-wave amplitude; MSO, maximum stimulator output; MT, motor threshold; rMT, resting motor threshold; rTMS, repetitive transcranial magnetic stimulation; SOL, soleus; TA, tibialis anterior; Test, test stimulus; TMS, transcranial magnetic stimulation.</p>
+<p>Pierre A. Guertin. (2013). Central Pattern Generator for Locomotion: Anatomical, Physiological, and Pathophysiological Considerations. Frontiers in Neurology, 3. https://doi.org/10.3389/fneur.2012.00183</p>
+<p>Sten Grillner. (1981). Control of Locomotion in Bipeds, Tetrapods, and Fish. Comprehensive Physiology, 1179-1236. https://doi.org/10.1002/cphy.cp010226</p>
+<p>Ole Kiehn. (2006). LOCOMOTOR CIRCUITS IN THE MAMMALIAN SPINAL CORD. Annual Review of Neuroscience, 29(1), 279-306. https://doi.org/10.1146/annurev.neuro.29.051605.112910</p>
+<p>Jacques Duysens, Henry W.A.A Van De Crommert. (1998). Neural control of locomotion; Part 1: The central pattern generator from cats to humans. Gait &amp; Posture, 7(2), 131-141. https://doi.org/10.1016/S0966-6362(97)00042-8</p>
+<p>Keir G. Pearson. (2004). Generating the walking gait: role of sensory feedback. Progress in Brain Research, 143, 123-129. https://doi.org/10.1016/S0079-6123(03)43012-4</p>
+<p>Elodie Varraine, Mireille Bonnard, Jean Pailhous. (2002). Interaction between different sensory cues in the control of human gait. Experimental Brain Research, 142(3), 374-384. https://doi.org/10.1007/s00221-001-0934-3</p>
+<p>E.Paul Zehr, Richard B. Stein. (1999). What functions do reflexes serve during human locomotion?. Progress in Neurobiology, 58(2), 185-205. https://doi.org/10.1016/S0301-0082(98)00081-1</p>
+<p>Dorothy Barthélemy, Michael J. Grey, Jens Bo Nielsen, Laurent Bouyer. (2011). Involvement of the corticospinal tract in the control of human gait. Progress in Brain Research, 192, 181-197. https://doi.org/10.1016/B978-0-444-53355-5.00012-9</p>
+<p>Nadia Dominici, Yuri P. Ivanenko, Germana Cappellini, Andrea Avella, Vito Mondì, Marika Cicchese, Adele Fabiano, Tiziana Silei, Ambrogio Di Paolo, Carlo Giannini, Richard E. Poppele, Francesco Lacquaniti. (2011). Locomotor Primitives in Newborn Babies and Their Development. Science, 334(6058), 997-999. https://doi.org/10.1126/science.1210617</p>
+<p>M. Schubert, A. Curt, L. Jensen, V. Dietz. (1997). Corticospinal input in human gait: modulation of magnetically evoked motor responses:. Experimental Brain Research, 115(2), 234-246. https://doi.org/10.1007/PL00005693</p>
+<p>T. H. Petersen, M. Willerslev‐Olsen, B. A. Conway, J. B. Nielsen. (2012). The motor cortex drives the muscles during walking in human subjects. The Journal of Physiology, 590(10), 2443-2452. https://doi.org/10.1113/jphysiol.2012.227397</p>
+<p>D. Barthélemy, S. Alain, M. J. Grey, J. B. Nielsen, L. J. Bouyer. (2012). Rapid changes in corticospinal excitability during force field adaptation of human walking. Experimental Brain Research, 217(1), 99-115. https://doi.org/10.1007/s00221-011-2977-4</p>
+<p>Raven O. Huiberts, Sjoerd M. Bruijn, Jennifer L. Davies. (2025). Changes in corticospinal excitability in response to mediolateral gait instability. Experimental Physiology, EP093199. https://doi.org/10.1113/EP093199</p>
+<p>Charline Dambreville, Cécilia Neige, Catherine Mercier, Andreanne K. Blanchette, Laurent J. Bouyer. (2022). Corticospinal Excitability Quantification During a Visually-Guided Precision Walking Task in Humans: Potential for Neurorehabilitation. Neurorehabilitation and Neural Repair, 36(10-11), 689-700. https://doi.org/10.1177/15459683221124909</p>
+<p>Mickael Camus, Jean Pailhous, Mireille Bonnard. (2004). Cognitive tuning of corticospinal excitability during human gait: adaptation to the phase. European Journal of Neuroscience, 20(4), 1101-1107. https://doi.org/10.1111/j.1460-9568.2004.03537.x</p>
+<p>Nicolas Petersen, Lars O. D. Christensen, Jens Nielsen. (1998). The effect of transcranial magnetic stimulation on the soleus H reflex during human walking. The Journal of Physiology, 513(2), 599-610. https://doi.org/10.1111/j.1469-7793.1998.599bb.x</p>
+<p>Berthe Hanna-Boutros, Sina Sangari, Louis-Solal Giboin, Mohamed-Mounir El Mendili, Alexandra Lackmy-Vallée, Véronique Marchand-Pauvert, Maria Knikou. (2015). Corticospinal and reciprocal inhibition actions on human soleus motoneuron activity during standing and walking. Physiological Reports, 3(2), e12276. https://doi.org/10.14814/phy2.12276</p>
+<p>Héloïse Bourgeois, Rose Guay-Hottin, El-Mehdi Meftah, Marina Martinez, Marco Bonizzato, Dorothy Barthélemy. (2025). Modulation of leg trajectory by transcranial magnetic stimulation during walking. Scientific Reports, 15(1), 21362. https://doi.org/10.1038/s41598-025-05741-3</p>
+<p>Vincenzo Di Lazzaro, John C. Rothwell. (2014). Corticospinal activity evoked and modulated by non‐invasive stimulation of the intact human motor cortex. The Journal of Physiology, 592(19), 4115-4128. https://doi.org/10.1113/jphysiol.2014.274316</p>
+<p>A.T. Barker, R. Jalinous, I.L. Freeston. (1985). NON-INVASIVE MAGNETIC STIMULATION OF HUMAN MOTOR CORTEX. The Lancet, 325(8437), 1106-1107. https://doi.org/10.1016/S0140-6736(85)92413-4</p>
+<p>Danny Adrian Spampinato, Jaime Ibanez, Lorenzo Rocchi, John Rothwell. (2023). Motor potentials evoked by transcranial magnetic stimulation: interpreting a simple measure of a complex system. The Journal of Physiology, 601(14), 2827-2851. https://doi.org/10.1113/JP281885</p>
+<p>Trisha M. Kesar, James W. Stinear, Steven L. Wolf. (2018). The use of transcranial magnetic stimulation to evaluate cortical excitability of lower limb musculature: Challenges and opportunities. Restorative Neurology and Neuroscience, 36(3), 333-348. https://doi.org/10.3233/RNN-170801</p>
+<p>Kedar K. V. Mate. (2022). Transcranial Magnetic Stimulation during Gait: A Review of Methodological and Technological Challenges. Neurology India, 70(4), 1448-1453. https://doi.org/10.4103/0028-3886.355114</p>
+<p>Jakob Lorentzen, Maria Willerslev‐Olsen, Helle Hüche Larsen, Christian Svane, Christian Forman, Rasmus Frisk, Simon Francis Farmer, Uwe Kersting, Jens Bo Nielsen. (2018). Feedforward neural control of toe walking in humans. The Journal of Physiology, 596(11), 2159-2172. https://doi.org/10.1113/JP275539</p>
+<p>Maria Knikou, Nupur Hajela, Chaithanya K. Mummidisetty. (2013). Corticospinal excitability during walking in humans with absent and partial body weight support. Clinical Neurophysiology, 124(12), 2431-2438. https://doi.org/10.1016/j.clinph.2013.06.004</p>
+<p>Jean‐Charles Lamy, Caroline Iglesias, Alexandra Lackmy, Jens Bo Nielsen, Rose Katz, Véronique Marchand‐Pauvert. (2008). Modulation of recurrent inhibition from knee extensors to ankle motoneurones during human walking. The Journal of Physiology, 586(24), 5931-5946. https://doi.org/10.1113/jphysiol.2008.160630</p>
+<p>Caroline Iglesias, Jens Bo Nielsen, Véronique Marchand‐Pauvert. (2008). Corticospinal inhibition of transmission in propriospinal‐like neurones during human walking. European Journal of Neuroscience, 28(7), 1351-1361. https://doi.org/10.1111/j.1460-9568.2008.06414.x</p>
+<p>Lars O. D. Christensen, Jacob Buus Andersen, Thomas Sinkjær, Jens Nielsen. (2001). Transcranial magnetic stimulation and stretch reflexes in the tibialis anterior muscle during human walking. The Journal of Physiology, 531(2), 545-557. https://doi.org/10.1111/j.1469-7793.2001.0545i.x</p>
+<p>James W. Stinear, T. George Hornby. (2005). Stimulation‐induced changes in lower limb corticomotor excitability during treadmill walking in humans. The Journal of Physiology, 567(2), 701-711. https://doi.org/10.1113/jphysiol.2005.090654</p>
+<p>Andrea C. Tricco, Erin Lillie, Wasifa Zarin, Kelly K. O&#x27;Brien, Heather Colquhoun, Danielle Levac, David Moher, Micah D.J. Peters, Tanya Horsley, Laura Weeks, Susanne Hempel, Elie A. Akl, Christine Chang, Jessie McGowan, Lesley Stewart, Lisa Hartling, Adrian Aldcroft, Michael G. Wilson, Chantelle Garritty, Simon Lewin, Christina M. Godfrey, Marilyn T. Macdonald, Etienne V. Langlois, Karla Soares-Weiser, Jo Moriarty, Tammy Clifford, Özge Tunçalp, Sharon E. Straus. (2018). PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. Annals of Internal Medicine, 169(7), 467-473. https://doi.org/10.7326/M18-0850</p>
+<p>G Lobbestael. DedupEndNote</p>
+<p>Mourad Ouzzani, Hossam Hammady, Zbys Fedorowicz, Ahmed Elmagarmid. (2016). Rayyan—a web and mobile app for systematic reviews. Systematic Reviews, 5(1), 210. https://doi.org/10.1186/s13643-016-0384-4</p>
+<p>Matthew J Page, Joanne E McKenzie, Patrick M Bossuyt, Isabelle Boutron, Tammy C Hoffmann, Cynthia D Mulrow, Larissa Shamseer, Jennifer M Tetzlaff, Elie A Akl, Sue E Brennan, Roger Chou, Julie Glanville, Jeremy M Grimshaw, Asbjørn Hróbjartsson, Manoj M Lalu, Tianjing Li, Elizabeth W Loder, Evan Mayo-Wilson, Steve McDonald, Luke A McGuinness, Lesley A Stewart, James Thomas, Andrea C Tricco, Vivian A Welch, Penny Whiting, David Moher. (2021). The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ, n71. https://doi.org/10.1136/bmj.n71</p>
+<p>M. Schubert, A. Curt, G. Colombo, W. Berger, V. Dietz. (1999). Voluntary control of human gait: conditioning of magnetically evoked motor responses in a precision stepping task. Experimental Brain Research, 126(4), 583-588. https://doi.org/10.1007/s002210050767</p>
+<p>M Pijnappels, B.M.H Van Wezel, G Colombo, V Dietz, J Duysens. (1998). Cortical facilitation of cutaneous reflexes in leg muscles during human gait. Brain Research, 787(1), 149-153. https://doi.org/10.1016/S0006-8993(97)01557-6</p>
+<p>Charles Capaday, Brigitte A. Lavoie, Hugues Barbeau, Cyril Schneider, Mireille Bonnard. (1999). Studies on the Corticospinal Control of Human Walking. I. Responses to Focal Transcranial Magnetic Stimulation of the Motor Cortex. Journal of Neurophysiology, 81(1), 129-139. https://doi.org/10.1152/jn.1999.81.1.129</p>
+<p>J. T. Choi, L. J. Bouyer, J. B. Nielsen. (2015). Disruption of Locomotor Adaptation with Repetitive Transcranial Magnetic Stimulation Over the Motor Cortex. Cerebral Cortex, 25(7), 1981-1986. https://doi.org/10.1093/cercor/bhu015</p>
+<p>Mireille Bonnard, Mickaël Camus, Thelma Coyle, Jean Pailhous. (2002). Task‐induced modulation of motor evoked potentials in upper‐leg muscles during human gait: a TMS study. European Journal of Neuroscience, 16(11), 2225-2230. https://doi.org/10.1046/j.1460-9568.2002.02295.x</p>
+<p>Roth-Visal Ung, Marie-Andrée Imbeault, Christian Ethier, Laurent Brizzi, Charles Capaday. (2005). On the Potential Role of the Corticospinal Tract in the Control and Progressive Adaptation of the Soleus H-Reflex During Backward Walking. Journal of Neurophysiology, 94(2), 1133-1142. https://doi.org/10.1152/jn.00181.2005</p>
+<p>Gowri Jayaram, Lynette Santos, James W. Stinear. (2007). Spike-timing-dependent plasticity induced in resting lower limb cortex persists during subsequent walking. Brain Research, 1153, 92-97. https://doi.org/10.1016/j.brainres.2007.03.062</p>
+<p>Caroline Iglesias, George Lourenco, Véronique Marchand-pauvert. (2012). Weak motor cortex contribution to the quadriceps activity during human walking. Gait &amp; Posture, 35(3), 360-366. https://doi.org/10.1016/j.gaitpost.2011.10.006</p>
+<p>Nicolas T. Petersen, Jane E. Butler, Veronique Marchand‐Pauvert, Rebecca Fisher, Annick Ledebt, Henrik S. Pyndt, Naja L. Hansen, Jens B. Nielsen. (2001). Suppression of EMG activity by transcranial magnetic stimulation in human subjects during walking. The Journal of Physiology, 537(2), 651-656. https://doi.org/10.1111/j.1469-7793.2001.00651.x</p>
+<p>Koichi Hiraoka, Kazuo Abe. (2007). Cortical and spinal control of ankle joint muscles before and during gait initiation. Somatosensory &amp; Motor Research, 24(3), 127-133. https://doi.org/10.1080/10425170701550615</p>
+<p>L. O. D. Christensen, H. Morita, N. Petersen, J. Nielsen. (1999). Evidence suggesting that a transcortical reflex pathway contributes to cutaneous reflexes in the tibialis anterior muscle during walking in man. Experimental Brain Research, 124(1), 59-68. https://doi.org/10.1007/s002210050600</p>
+<p>Timothy S. Pulverenti, Md. Anamul Islam, Ola Alsalman, Lynda M. Murray, Noam Y. Harel, Maria Knikou. (2019). Transspinal stimulation decreases corticospinal excitability and alters the function of spinal locomotor networks. Journal of Neurophysiology, 122(6), 2331-2343. https://doi.org/10.1152/jn.00554.2019</p>
+<p>C. D. Tokuno, W. Taube, A. G. Cresswell. (2009). An enhanced level of motor cortical excitability during the control of human standing. Acta Physiologica, 195(3), 385-395. https://doi.org/10.1111/j.1748-1716.2008.01898.x</p>
+<p>Dorothy Barthelemy, Jens Bo Nielsen. (2010). Corticospinal contribution to arm muscle activity during human walking: Cortical involvement in rhythmic arm movement. The Journal of Physiology, 588(6), 967-979. https://doi.org/10.1113/jphysiol.2009.185520</p>
+<p>Natalie Mrachacz-Kersting, Sabata Gervasio, Veronique Marchand-Pauvert. (2018). Evidence for a Supraspinal Contribution to the Human Crossed Reflex Response During Human Walking. Frontiers in Human Neuroscience, 12, 260. https://doi.org/10.3389/fnhum.2018.00260</p>
+<p>Sjoerd M. Bruijn, Jaap H. Van Dieën, Andreas Daffertshofer. (2015). Beta activity in the premotor cortex is increased during stabilized as compared to normal walking. Frontiers in Human Neuroscience, 9. https://doi.org/10.3389/fnhum.2015.00593</p>
+<p>Joseph T. Gwin, Klaus Gramann, Scott Makeig, Daniel P. Ferris. (2011). Electrocortical activity is coupled to gait cycle phase during treadmill walking. NeuroImage, 54(2), 1289-1296. https://doi.org/10.1016/j.neuroimage.2010.08.066</p>
+<p>Taku Kitamura, Yohei Masugi, Shin-ichiroh Yamamoto, Toru Ogata, Noritaka Kawashima, Kimitaka Nakazawa. (2023). Modulation of corticospinal excitability related to the forearm muscle during robot-assisted stepping in humans. Experimental Brain Research, 241(4), 1089-1100. https://doi.org/10.1007/s00221-023-06565-1</p>
+<p>Kiyotaka Kamibayashi, Tsuyoshi Nakajima, Makoto Takahashi, Masami Akai, Kimitaka Nakazawa. (2009). Facilitation of corticospinal excitability in the tibialis anterior muscle during robot‐assisted passive stepping in humans. European Journal of Neuroscience, 30(1), 100-109. https://doi.org/10.1111/j.1460-9568.2009.06795.x</p>
+<p>Andrew J. T. Stevenson, Svend S. Geertsen, Jacob B. Andersen, Thomas Sinkjær, Jens B. Nielsen, Natalie Mrachacz‐Kersting. (2013). Interlimb communication to the knee flexors during walking in humans. The Journal of Physiology, 591(19), 4921-4935. https://doi.org/10.1113/jphysiol.2013.257949</p>
+<p>L. Awai, M. Franz, C. S. Easthope, H. Vallery, A. Curt, M. Bolliger. (2017). Preserved gait kinematics during controlled body unloading. Journal of NeuroEngineering and Rehabilitation, 14(1), 25. https://doi.org/10.1186/s12984-017-0239-9</p>
+<p>Salil Apte, Michiel Plooij, Heike Vallery. (2018). Influence of body weight unloading on human gait characteristics: a systematic review. Journal of NeuroEngineering and Rehabilitation, 15(1), 53. https://doi.org/10.1186/s12984-018-0380-0</p>
+<p>Michael Wälchli, Craig D. Tokuno, Jan Ruffieux, Martin Keller, Wolfgang Taube. (2017). Preparatory cortical and spinal settings to counteract anticipated and non-anticipated perturbations. Neuroscience, 365, 12-22. https://doi.org/10.1016/j.neuroscience.2017.09.032</p>
+<p>Kimiya Fujio, Hiroki Obata, Taku Kitamura, Noritaka Kawashima, Kimitaka Nakazawa. (2018). Corticospinal Excitability Is Modulated as a Function of Postural Perturbation Predictability. Frontiers in Human Neuroscience, 12, 68. https://doi.org/10.3389/fnhum.2018.00068</p>
+<p>Kimiya Fujio, Hiroki Obata, Noritaka Kawashima, Kimitaka Nakazawa. (2019). Presetting of the Corticospinal Excitability in the Tibialis Anterior Muscle in Relation to Prediction of the Magnitude and Direction of Postural Perturbations. Frontiers in Human Neuroscience, 13, 4. https://doi.org/10.3389/fnhum.2019.00004</p>
+<p>Jennifer L. Davies. (2020). Using transcranial magnetic stimulation to map the cortical representation of lower-limb muscles. Clinical Neurophysiology Practice, 5, 87-99. https://doi.org/10.1016/j.cnp.2020.04.001</p>
+<p>Jakob Škarabot, Claudia Ammann, Thomas G. Balshaw, Matjaž Divjak, Filip Urh, Nina Murks, Guglielmo Foffani, Aleš Holobar. (2023). Decoding firings of a large population of human motor units from high‐density surface electromyogram in response to transcranial magnetic stimulation. The Journal of Physiology, 601(10), 1719-1744. https://doi.org/10.1113/JP284043</p>
+<p>Mickaël Camus, Jean Pailhous, Mireille Bonnard. (2006). On-line flexibility of the cognitive tuning of corticospinal excitability: A TMS study in human gait. Brain Research, 1076(1), 144-149. https://doi.org/10.1016/j.brainres.2005.12.001</p>
+<p>Kazumasa Uehara, Toshio Higashi, Shigeo Tanabe, Kenichi Sugawara. (2011). Alterations in human motor cortex during dual motor task by transcranial magnetic stimulation study. Experimental Brain Research, 208(2), 277-286. https://doi.org/10.1007/s00221-010-2478-x</p>
+<p>Thomas E. Augenstein, Seonga Oh, Trevor A. Norris, Joshua Mekler, Amit Sethi, Chandramouli Krishnan. (2024). Corticospinal excitability during motor preparation of upper extremity reaches reflects flexor muscle synergies: A novel principal component-based motor evoked potential analyses. Restorative Neurology and Neuroscience, 42(2), 121-138. https://doi.org/10.3233/RNN-231367</p>
+<p>J Ibáñez, R Hannah, L Rocchi, J C Rothwell. (2020). Premovement Suppression of Corticospinal Excitability may be a Necessary Part of Movement Preparation. Cerebral Cortex, 30(5), 2910-2923. https://doi.org/10.1093/cercor/bhz283</p>
+<p>Robert Chen, Mark Hallett. (1999). The Time Course of Changes in Motor Cortex Excitability Associated with Voluntary Movement. Canadian Journal of Neurological Sciences / Journal Canadien des Sciences Neurologiques, 26(3), 163-169. https://doi.org/10.1017/S0317167100000196</p>
+<p>Naotsugu Kaneko, Hikaru Yokoyama, Yohei Masugi, Katsumi Watanabe, Kimitaka Nakazawa. (2021). Phase dependent modulation of cortical activity during action observation and motor imagery of walking: An EEG study. NeuroImage, 225, 117486. https://doi.org/10.1016/j.neuroimage.2020.117486</p>
+<p>Brenda R. Malcolm, John J. Foxe, John S. Butler, Sophie Molholm, Pierfilippo De Sanctis. (2018). Cognitive load reduces the effects of optic flow on gait and electrocortical dynamics during treadmill walking. Journal of Neurophysiology, 120(5), 2246-2259. https://doi.org/10.1152/jn.00079.2018</p>
+<p>Rainer Beurskens, Fabian Steinberg, Franziska Antoniewicz, Wanja Wolff, Urs Granacher. (2016). Neural Correlates of Dual-Task Walking: Effects of Cognitive versus Motor Interference in Young Adults. Neural Plasticity, 2016, 1-9. https://doi.org/10.1155/2016/8032180</p>
+<p>Jens Bo Nielsen. (2002). Motoneuronal drive during human walking. Brain Research Reviews, 40(1-3), 192-201. https://doi.org/10.1016/S0165-0173(02)00201-1</p>
+<p>Cyril Schneider, Brigitte A. Lavoie, Hugues Barbeau, Charles Capaday. (2004). Timing of cortical excitability changes during the reaction time of movements superimposed on tonic motor activity. Journal of Applied Physiology, 97(6), 2220-2227. https://doi.org/10.1152/japplphysiol.00542.2004</p>
+<p>Michelle M. Prior, James W. Stinear. (2006). Phasic spike-timing-dependent plasticity of human motor cortex during walking. Brain Research, 1110(1), 150-158. https://doi.org/10.1016/j.brainres.2006.06.057</p>
+<p>Marco Davare, Karli Montague, Etienne Olivier, John C. Rothwell, Roger N. Lemon. (2009). Ventral premotor to primary motor cortical interactions during object-driven grasp in humans. Cortex, 45(9), 1050-1057. https://doi.org/10.1016/j.cortex.2009.02.011</p>
+<p>Vladislav Royter, Alireza Gharabaghi. (2016). Brain State-Dependent Closed-Loop Modulation of Paired Associative Stimulation Controlled by Sensorimotor Desynchronization. Frontiers in Cellular Neuroscience, 10. https://doi.org/10.3389/fncel.2016.00115</p>
+<p>Dominic Kraus, Georgios Naros, Robert Bauer, Fatemeh Khademi, Maria Teresa Leão, Ulf Ziemann, Alireza Gharabaghi. (2016). Brain State-Dependent Transcranial Magnetic Closed-Loop Stimulation Controlled by Sensorimotor Desynchronization Induces Robust Increase of Corticospinal Excitability. Brain Stimulation, 9(3), 415-424. https://doi.org/10.1016/j.brs.2016.02.007</p>
+<p>Alexander Wolters, Friedhelm Sandbrink, Antje Schlottmann, Erwin Kunesch, Katja Stefan, Leonardo G. Cohen, Reiner Benecke, Joseph Classen. (2003). A Temporally Asymmetric Hebbian Rule Governing Plasticity in the Human Motor Cortex. Journal of Neurophysiology, 89(5), 2339-2345. https://doi.org/10.1152/jn.00900.2002</p>
+<p>Kayoko Kujirai, Takashi Kujirai, Thomas Sinkjaer, John C. Rothwell. (2006). Associative Plasticity in Human Motor Cortex During Voluntary Muscle Contraction. Journal of Neurophysiology, 96(3), 1337-1346. https://doi.org/10.1152/jn.01140.2005</p>
+<p>Katja Stefan, Erwin Kunesch, Reiner Benecke, Leonardo G. Cohen, Joseph Classen. (2002). Mechanisms of enhancement of human motor cortex excitability induced by interventional paired associative stimulation. The Journal of Physiology, 543(2), 699-708. https://doi.org/10.1113/jphysiol.2002.023317</p>
+<p>Zihui Qi, Hao Liu, Fang Jin, Yihang Wang, Xuefeng Lu, Ling Liu, Zhengyi Yang, Lingzhong Fan, Ming Song, Nianming Zuo, Tianzi Jiang. (2025). A wearable repetitive transcranial magnetic stimulation device. Nature Communications, 16(1), 2731. https://doi.org/10.1038/s41467-025-58095-9</p>
+<p>Kaoru Takakusaki. (2013). Neurophysiology of gait: From the spinal cord to the frontal lobe. Movement Disorders, 28(11), 1483-1491. https://doi.org/10.1002/mds.25669</p>
+<p>Sten Grillner, Abdeljabbar El Manira. (2020). Current Principles of Motor Control, with Special Reference to Vertebrate Locomotion. Physiological Reviews, 100(1), 271-320. https://doi.org/10.1152/physrev.00015.2019</p>
+<p>Trevor Drew, Daniel S Marigold. (2015). Taking the next step: cortical contributions to the control of locomotion. Current Opinion in Neurobiology, 33, 25-33. https://doi.org/10.1016/j.conb.2015.01.011</p>
+<p>Figure 2. Muscles targeted for EMG/MEP recordings in TMS studies during walking in healthy adults. Numbers in parentheses correspond to the reference numbers.</p>
+<p>Figure 3. Summary of phase-specific TMS findings across the gait cycle. Outcomes reported in studies classified within the Gait Phase Dependent domain are plotted according to the approximate timing of TMS application within the normalized gait cycle (0–100%). Green symbols indicate an increase, red symbols indicate a decrease, and grey symbols indicate no significant change in the reported outcome relative to the comparator specified for each study. Stance (0–60%) and swing (60–100%) phases are shown for reference. The position of each outcome represents the approximate gait phase at which stimulation was delivered, based on gait events, percentages of the gait cycle, or temporal information reported in the original articles. When multiple outcomes were assessed at the same stimulation time point, these are displayed on separate rows to improve readability. Comparator definitions used for each outcome are provided in the right-hand column. AD, anterior deltoid; BF, biceps femoris; cGL, contralateral lateral gastrocnemius muscle; CPQ, common peroneal-to-quadriceps reflex pathway (heteronymous excitation from ankle dorsiflexor afferents to quadriceps motoneurons); CUT, cutaneous reflex response; DPN, deep peroneal nerve; EMG, electromyography; GC, gastrocnemius; GI, gait initiation; H-reflex, Hoffmann reflex; LLI, long-latency inhibition; MEP, motor evoked potential; MG, medial gastrocnemius; PD, posterior deltoid; RI, reciprocal inhibition; RNI, recurrent inhibition; SICI, short-interval intracortical inhibition; SLCR, conditioned group I/II short-latency crossed reflex; SLF, short-latency facilitation; SOL, soleus; SR, stretch reflex; subTMS, subthreshold transcranial magnetic stimulation; TA, tibialis anterior; TMS, transcranial magnetic stimulation; VL, vastus lateralis</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
