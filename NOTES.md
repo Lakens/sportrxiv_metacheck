@@ -26,3 +26,5 @@ This site sends its jobs to the same SURF server as psyarxiv_metacheck, medrxiv_
 ## Keys
 
 API keys are in `OneDrive\Documents\.Renviron`. Do not put keys in this repository.
+
+The OSF key: each check carries the sites' own OSF key (`key_osf`, from the GitHub secret `OSF_PAT`, an OSF account of its own; Daniel, 7 December 2026), so the checks' OSF requests count against that account and not against the SURF server's key, which stays for the website's visitors. The server's key had reached the OSF's limit (10,000 requests a day per account) on 6 and 7 December.
