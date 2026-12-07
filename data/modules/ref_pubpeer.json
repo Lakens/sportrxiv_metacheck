@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "1146_v1",
   "1147_v1",
   "1148_v1",
   "1150_v1",
@@ -273,6 +274,22 @@
      "reference": "Marey E-J (1895) Movement. D. Appleton and Company, New York McGinley MJ, David SV, McCormick DA (2015) Cortical membrane potential signature of optimal states for sensory signal detection. Neuron 87:179-192. https://doi.org/10.1016/j.neuron.2015.05.038",
      "link": "https://pubpeer.com/publications/4F4759B6257D32B2E826F3AB809149",
      "note": "1 comment on PubPeer (by Lydia M. Maniatis)"
+    }
+   ]
+  },
+  {
+   "id": "1146_v1",
+   "title": "Sleep Regularity and Game Density during a Domestic T20 Cricket Competition in Cricket Umpires: A tournament-long observational study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1146",
+   "published": "2026-11-03",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Fischer, D., Klerman, E. B., & Phillips, A. J. K. (2021). Measuring sleep regularity: theoretical properties and practical usage of existing metrics. Sleep, 44(10), zsab103. https://doi.org/10.1093/sleep/zsab103",
+     "link": "https://pubpeer.com/publications/3E13FA7551BA39B0FBA24FE2A46983",
+     "note": "2 comments on PubPeer (by Elizabeth B Klerman, Saga rammei)"
     }
    ]
   },

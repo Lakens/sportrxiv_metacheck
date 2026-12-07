@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_exact",
  "looked_at": [
+  "1146_v1",
   "1147_v1",
   "1148_v1",
   "1150_v1",
@@ -159,6 +160,37 @@
     {
      "sentence": "With this sample size, correlations of |r| ≥ .055 are significant at p < .05, |r| ≥ .072 at p < .01, and |r| ≥ .092 at p < .001 (two-tailed); the only non-significant coefficient involving Preoccupation is the one with competence satisfaction (p = .237).",
      "mark": "p < .01",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1146_v1",
+   "title": "Sleep Regularity and Game Density during a Domestic T20 Cricket Competition in Cricket Umpires: A tournament-long observational study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1146",
+   "published": "2026-11-03",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 imprecise *p* values out of 11 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "SRI was not associated with mean TST (r = -0.14, p > 0.05), whereas higher night-to-night TST variability was associated with lower SRI (r = -0.77, p < 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "SRI was not associated with mean TST (r = -0.14, p > 0.05), whereas higher night-to-night TST variability was associated with lower SRI (r = -0.77, p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Within umpires, each additional game relative to an umpire's own mean weekly game count was associated with a 3.03-point lower SRI (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The betweenumpire association was not significant (p > 0.05).",
+     "mark": "p > 0.05",
      "note": "imprecise"
     }
    ]

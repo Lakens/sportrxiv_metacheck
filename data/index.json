@@ -1021,6 +1021,39 @@
    }
   },
   {
+   "id": "1146_v1",
+   "base_id": "1146",
+   "version": 1,
+   "title": "Sleep Regularity and Game Density during a Domestic T20 Cricket Competition in Cricket Umpires: A tournament-long observational study",
+   "authors": [
+    "Manel Kerkeni",
+    "Haresh Suppiah",
+    "Matthew Driller"
+   ],
+   "published": "2026-11-03",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1146",
+   "checked": "2026-12-07T07:36:23+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1150_v1",
    "base_id": "1150",
    "version": 1,
