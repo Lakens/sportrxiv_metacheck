@@ -1018,6 +1018,43 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "1148_v1",
+   "base_id": "1148",
+   "version": 1,
+   "title": "Neuromuscular Responses to Dorsiflexors and Plantarflexors Fatigue During Backward Leaning",
+   "authors": [
+    "Lucas Michaud",
+    "Michael Choinière",
+    "Mohamad Haidar",
+    "Mikaela Iturregui",
+    "Javier Porras-Gil",
+    "Guillaume Vincelette-Barrette",
+    "Martin Bilodeau"
+   ],
+   "published": "2026-10-30",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1148",
+   "checked": "2026-12-07T05:35:15+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
