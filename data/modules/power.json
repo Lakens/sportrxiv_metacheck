@@ -85,8 +85,17 @@
    "published": "2026-11-17",
    "report_page": true,
    "light": "yellow",
-   "summary": "No power analyses were detected. 1 of 2 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
-   "findings": []
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "This review both inherits strengths from the previous review of Nunes et al. 15 and adds several new strengths in comparison with that and other previous evidence syntheses. The evidence base was expanded to include studies published since the previous review, and data extraction and modelling were expanded to include more data than previously used from the included studies; compared with the previous review, the updated dataset contained approximately five times as many whole-body lean/fat free mass or measures of muscle measures of muscle size or mass, and strength among the primary RT esti…",
+     "note": "Not found: the sample size, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "This review both inherits strengths from the previous review of Nunes et al. 15 and adds several new strengths in comparison with that and other previous evidence syntheses. The evidence base was expanded to include studies published since the previous review, and data extraction and modelling were expanded to include more data than previously used from the included studies; compared with the previous review, the updated dataset contained approximately five times as many whole-body lean/fat free mass or measures of muscle measures of muscle size or mass, and strength among the primary RT esti…",
+     "note": "Not found: the effect size, the effect size metric, the software."
+    }
+   ]
   },
   {
    "id": "1132_v1",
