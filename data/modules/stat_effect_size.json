@@ -3,6 +3,7 @@
  "module": "stat_effect_size",
  "looked_at": [
   "1133_v1",
+  "1143_v1",
   "1145_v1",
   "1146_v1",
   "1147_v1",
@@ -130,6 +131,32 @@
     {
      "sentence": "The cluster effect on the external indices does not depend on the demographic differences: entering age and gender as covariates, the cluster effect remains large for distress, F(3, 1280) = 44.22, p < .001, and for need frustration, F(3, 1280) = 39.69, p < .001.",
      "mark": "F(3, 1280) = 39.69",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "1143_v1",
+   "title": "Applying and refining the 11 for Health fidelity checklist: treatment delivery of the 11 for Health programme in a US after- school setting",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1143",
+   "published": "2026-10-27",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "At session level the difference was not statistically significant (football M = 86.61, SD = 16.31, n = 7; health education M = 79.72, SD = 5.91, n = 6; Welch t(7.76) = 1.04, p = .33).",
+     "mark": "t(7.76) = 1.04",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The supplementary item-level comparison gave the same conclusion, t(169.86) = 1.50, p = .14.",
+     "mark": "t(169.86) = 1.50",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "In the six weeks in which both session types were delivered, football fidelity was higher in every week, by a mean of 12.64 points (SD 5.70), range 4.17 to 19.59; paired t(5) = 5.43, p = .003 (Figure 1).",
+     "mark": "t(5) = 5.43",
      "note": "No effect size reported with this test."
     }
    ]

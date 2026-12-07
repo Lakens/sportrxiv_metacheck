@@ -3,6 +3,7 @@
  "module": "stat_p_nonsig",
  "looked_at": [
   "1133_v1",
+  "1143_v1",
   "1145_v1",
   "1146_v1",
   "1147_v1",
@@ -198,6 +199,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1143_v1",
+   "title": "Applying and refining the 11 for Health fidelity checklist: treatment delivery of the 11 for Health programme in a US after- school setting",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1143",
+   "published": "2026-10-27",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
