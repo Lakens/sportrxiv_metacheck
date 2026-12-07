@@ -4,6 +4,7 @@
  "looked_at": [
   "1129_v2",
   "1133_v1",
+  "1136_v1",
   "1140_v1",
   "1141_v3",
   "1143_v1",
@@ -298,6 +299,23 @@
     }
    ],
    "scripts": 2
+  },
+  {
+   "id": "1136_v1",
+   "title": "The Positional Currency Index (PCI): A Position-Normalized Framework for Evaluating Football Player Performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1136",
+   "published": "2026-10-23",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "example_usage.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "KeyError: 'DM-Destroyer'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 3
   }
  ]
 }

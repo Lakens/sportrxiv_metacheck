@@ -4,6 +4,7 @@
  "looked_at": [
   "1129_v2",
   "1133_v1",
+  "1136_v1",
   "1140_v1",
   "1141_v3",
   "1143_v1",
@@ -162,6 +163,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 12 variable definitions from codebook/README files.\n-  0 of 97 data columns (0%) are documented in a codebook; 97 are not.\n-  A codebook was found and parsed (12 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 0% of columns matched). For example, the codebook documents ``player`, `team`, `date``, ``daily_load``, ``weekly_load`` while the data has `player`, `episode_id`, `onset`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
+   "findings": []
+  },
+  {
+   "id": "1136_v1",
+   "title": "The Positional Currency Index (PCI): A Position-Normalized Framework for Evaluating Football Player Performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1136",
+   "published": "2026-10-23",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 27 variable definitions from codebook/README files.\n-  29 of 29 data columns (100%) are documented in a codebook; 0 are not.\n-  8 matched columns have a conflicting or ambiguous label that needs resolution.",
    "findings": []
   }
  ]
