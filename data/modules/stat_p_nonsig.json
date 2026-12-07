@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1154_v2",
   "1155_v1",
   "1157_v1",
   "1158_v1",
@@ -159,6 +160,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1154_v2",
+   "title": "Relationship between player substitution and team performance in complex and dynamic behavior through movement complexity analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1154",
+   "published": "2026-11-05",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
