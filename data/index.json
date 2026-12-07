@@ -1034,7 +1034,7 @@
    ],
    "published": "2026-11-04",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/1129",
-   "checked": "2026-12-07T12:54:06+00:00",
+   "checked": "2026-12-07T18:47:43+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "green",
@@ -1363,37 +1363,6 @@
    }
   },
   {
-   "id": "1136_v1",
-   "base_id": "1136",
-   "version": 1,
-   "title": "The Positional Currency Index (PCI): A Position-Normalized Framework for Evaluating Football Player Performance",
-   "authors": [
-    "Dony Sinanda Putra"
-   ],
-   "published": "2026-10-23",
-   "url": "https://sportrxiv.org/index.php/server/preprint/view/1136",
-   "checked": "2026-12-07T15:01:06+00:00",
-   "report_page": true,
-   "lights": {
-    "ethics_check": "yellow",
-    "power": "na",
-    "prereg_check": "na",
-    "marginal": "na",
-    "stat_check": "na",
-    "stat_p_exact": "na",
-    "stat_p_nonsig": "na",
-    "stat_effect_size": "na",
-    "codebook_check": "yellow",
-    "repo_check": "green",
-    "code_check": "green",
-    "data_check": "green",
-    "reproducibility_check": "red",
-    "ref_pubpeer": "na",
-    "ref_retraction": "na",
-    "ref_replication": "na"
-   }
-  },
-  {
    "id": "1137_v1",
    "base_id": "1137",
    "version": 1,
@@ -1420,6 +1389,37 @@
     "code_check": "na",
     "data_check": "na",
     "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
+   "id": "1136_v1",
+   "base_id": "1136",
+   "version": 1,
+   "title": "The Positional Currency Index (PCI): A Position-Normalized Framework for Evaluating Football Player Performance",
+   "authors": [
+    "Dony Sinanda Putra"
+   ],
+   "published": "2026-10-23",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1136",
+   "checked": "2026-12-07T15:01:06+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "green",
+    "data_check": "green",
+    "reproducibility_check": "red",
     "ref_pubpeer": "na",
     "ref_retraction": "na",
     "ref_replication": "na"
