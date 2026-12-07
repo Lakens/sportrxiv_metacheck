@@ -1,4 +1,46 @@
 # All preprints checked before this site kept its downloaded files on pCloud
 # (7 December 2026): checked again, so their files are kept and get an RO-Crate
 # for the Scienceverse Database.
-
+1129_v2
+1133_v1
+1134_v1
+1136_v1
+1137_v1
+1140_v1
+1141_v3
+1143_v1
+1145_v1
+1146_v1
+1147_v1
+1148_v1
+1150_v1
+1152_v1
+1153_v1
+1154_v2
+1155_v1
+1157_v1
+1158_v1
+1163_v1
+1164_v1
+1165_v1
+1166_v1
+1167_v1
+1168_v1
+1169_v1
+1170_v1
+1172_v1
+1175_v2
+1178_v1
+1179_v1
+1180_v1
+1181_v1
+1182_v1
+1184_v1
+1185_v1
+1186_v1
+1187_v1
+1190_v2
+1198_v1
+1202_v1
+1204_v1
+1206_v1
