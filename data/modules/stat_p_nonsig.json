@@ -4,6 +4,7 @@
  "looked_at": [
   "1129_v2",
   "1133_v1",
+  "1140_v1",
   "1141_v3",
   "1143_v1",
   "1145_v1",
@@ -221,6 +222,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1140_v1",
+   "title": "Many Alerts, Few Injuries: Alert Burden and Yield of Common Training-Load and Wellness Rules in Elite Women's Football",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1140",
+   "published": "2026-10-26",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

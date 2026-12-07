@@ -4,6 +4,7 @@
  "looked_at": [
   "1129_v2",
   "1133_v1",
+  "1140_v1",
   "1141_v3",
   "1143_v1",
   "1145_v1",
@@ -141,6 +142,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 2 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  setwd() calls were found.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "1140_v1",
+   "title": "Many Alerts, Few Injuries: Alert Burden and Yield of Common Training-Load and Wellness Rules in Elite Women's Football",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1140",
+   "published": "2026-10-26",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 9 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  5 code files (figstyle.py, p2_core.py, p2_permutation.py, p2_yield.py, paper2_reproduce.ipynb) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (requirements.txt).",
    "findings": []
   }
  ]
