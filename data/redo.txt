@@ -1,0 +1,4 @@
+# All preprints checked before this site kept its downloaded files on pCloud
+# (7 December 2026): checked again, so their files are kept and get an RO-Crate
+# for the Scienceverse Database.
+
