@@ -989,6 +989,42 @@
    }
   },
   {
+   "id": "1129_v2",
+   "base_id": "1129",
+   "version": 2,
+   "title": "Pacing Strategies and Variability During Time- vs Distance- Based Trials for Estimating Maximal Aerobic Speed in Academy Soccer Players",
+   "authors": [
+    "Kieran Smith",
+    "Tzlil Shushan",
+    "Matthew Wright",
+    "Paul Chesterton",
+    "Alastair Hamilton",
+    "Jonathan Taylor"
+   ],
+   "published": "2026-11-04",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1129",
+   "checked": "2026-12-07T12:54:06+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1153_v1",
    "base_id": "1153",
    "version": 1,
