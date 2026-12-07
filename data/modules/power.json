@@ -2,6 +2,7 @@
  "format": 2,
  "module": "power",
  "looked_at": [
+  "1150_v1",
   "1152_v1",
   "1153_v1",
   "1154_v2",
@@ -73,6 +74,21 @@
    "light": "yellow",
    "summary": "No power analyses were detected. 1 of 2 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
    "findings": []
+  },
+  {
+   "id": "1150_v1",
+   "title": "The Effects of a Continuous Cognitive Task on Postural Control Under Virtual Height-Induced Threat",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1150",
+   "published": "2026-10-30",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Twenty-three young adults (mean age = 20.70 ± 1.22 years; mean height = 170.96 ± 11.21 cm; mean weight = 70.23 ± 16.65 kg; 14 females, 9 males) with no history of musculoskeletal, cognitive, visual, or vestibular impairments were recruited for the study. The exclusion criteria included individuals outside the ages of 17 to 35 years, those having consumed alcohol or cannabis within the last 24 hours, and participants with recent lower extremity injuries (within the last 6 months). The sample size was determined based on a previous power analysis reported by Chik et al. (2025), which estimated …",
+     "note": "Not found: the effect size, the effect size metric, the software."
+    }
+   ]
   }
  ]
 }

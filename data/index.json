@@ -985,6 +985,39 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "1150_v1",
+   "base_id": "1150",
+   "version": 1,
+   "title": "The Effects of a Continuous Cognitive Task on Postural Control Under Virtual Height-Induced Threat",
+   "authors": [
+    "Lucas Michaud",
+    "Karen Abraham",
+    "Yves Lajoie"
+   ],
+   "published": "2026-10-30",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1150",
+   "checked": "2026-12-07T04:34:27+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "green",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
