@@ -3,6 +3,7 @@
  "module": "stat_p_nonsig",
  "looked_at": [
   "1129_v2",
+  "1132_v1",
   "1133_v1",
   "1134_v1",
   "1136_v1",
@@ -165,6 +166,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1132_v1",
+   "title": "When the Clock Is Wrong: Event–Tracking Timing Errors and Their Effect on Event-Level External Load Monitoring in Elite Football",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1132",
+   "published": "2026-11-10",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {

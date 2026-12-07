@@ -3,6 +3,7 @@
  "module": "repo_check",
  "looked_at": [
   "1129_v2",
+  "1132_v1",
   "1133_v1",
   "1134_v1",
   "1136_v1",
@@ -115,6 +116,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 2273 files in 1 repository.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: osf.io/7EZT4.\n-  We found 0 README files and 1 repository without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "1132_v1",
+   "title": "When the Clock Is Wrong: Event–Tracking Timing Errors and Their Effect on Event-Level External Load Monitoring in Elite Football",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1132",
+   "published": "2026-11-10",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 50 files in 2 repositories.\n-  We did not check 1 linked deposit that is not this paper's own: https://springernature.figshare.com/articles/dataset/An_integrated_dataset_of_spatiotemporal_and_event_data_in_elite_soccer/28196177 (others' code).\n-  We found 2 README files and 0 repositories without READMEs.\n-  We left out 1 file of editor settings (1). Keep it only if you mean to share it.",
    "findings": []
   },
   {

@@ -3,6 +3,7 @@
  "module": "power",
  "looked_at": [
   "1129_v2",
+  "1132_v1",
   "1133_v1",
   "1134_v1",
   "1136_v1",
@@ -86,6 +87,21 @@
    "light": "yellow",
    "summary": "No power analyses were detected. 1 of 2 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
    "findings": []
+  },
+  {
+   "id": "1132_v1",
+   "title": "When the Clock Is Wrong: Event–Tracking Timing Errors and Their Effect on Event-Level External Load Monitoring in Elite Football",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1132",
+   "published": "2026-11-10",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Following Ditroilo et al. (2025), a sensitivity analysis was conducted instead. For the primary outcome (the proportion of true flags missed, compared between paired conditions with an exact McNemar test at the Bonferroni-adjusted α of 0.0042 and 80% power), the minimum detectable difference was estimated with the normal approximation for paired proportions (Connor, 1987), assuming that up to 1% of true flags could be missed by the comparison condition but not by the raw feed. With 238 true sprint flags, 808 high-speed-running flags, 952 sustained-acceleration (2.5 m s -2 ) flags and 603 sust…",
+     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+    }
+   ]
   },
   {
    "id": "1129_v2",

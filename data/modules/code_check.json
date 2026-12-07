@@ -3,6 +3,7 @@
  "module": "code_check",
  "looked_at": [
   "1129_v2",
+  "1132_v1",
   "1133_v1",
   "1134_v1",
   "1136_v1",
@@ -125,6 +126,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 1 MATLAB, and 0 JASP code file. Repository 10.6084/m9.figshare.28890545 exceeds the 500 MB per-repository budget: fetched the smallest archive members up to the cap, 1772 members omitted. Raise `max_download_size` to include more.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.",
+   "findings": []
+  },
+  {
+   "id": "1132_v1",
+   "title": "When the Clock Is Wrong: Event–Tracking Timing Errors and Their Effect on Event-Level External Load Monitoring in Elite Football",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1132",
+   "published": "2026-11-10",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 29 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  4 code files (main.py, __init__.py, figstyle.py, make_graphical_abstract_525.py) had no comments.\n-  Libraries/imports were loaded in multiple places in benchmark.py, cand_sweep.py, coeff_sweep.py, evaluate.py, score_sweep.py, make_fig2.py, paper1_reproduce.ipynb.\n-  A list of Python packages was found (requirements.txt, requirements.txt).",
    "findings": []
   },
   {
