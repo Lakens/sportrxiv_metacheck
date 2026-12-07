@@ -5,6 +5,7 @@
   "1129_v2",
   "1133_v1",
   "1136_v1",
+  "1137_v1",
   "1140_v1",
   "1141_v3",
   "1143_v1",
@@ -135,6 +136,21 @@
     {
      "sentence": "Following Ditroilo et al. (2025), a sensitivity analysis was conducted instead. With a one-sided exact binomial test at α = 0.025 and 80% power, and treating new alerts as independent, the smallest PPV that could be distinguished from the baseline was about 2.5% for ACWR (450 new alerts; RR about 2.9), 1.6% for the weekly-load rule (2,033; RR 1.8), 2.6% for the wellness rule (436; RR 3.1), 2.5% for monotony (500; RR 2.7) and 1.6% for any rule (2,256; RR 1.7). Because alerts from the same player are not independent, these values are optimistic. The study could therefore detect only a strong in…",
      "note": "Not found: the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "1137_v1",
+   "title": "The Transient Window: Constraints, complexity, and the case for a time-limited opportunity in Performance Therapy",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1137",
+   "published": "2026-10-23",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Table A3 Behm et al. 2013 Soleus H/M ratio after tapotement with or without stretch Behm DG, Peach A, Maddigan M, Aboodarda SJ, DiSanto MC, Button DC, et al. Massage and stretching reduce spinal reflex excitability without affecting twitch contractile properties. Journal of Electromyography and Kinesiology. 2013;23(5):1215-1221. https://doi.org/10.1016/j.jelekin.2013.05.002 Methods Findings Timing and recovery Caveats Authors' interpretation (reported, not endorsed) Participants/design. 17 healthy recreationally active students (13 women, 22.2 ± 0.8 years; four men, 31 ± 8.4 years). Randomize…",
+     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
     }
    ]
   }

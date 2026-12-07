@@ -5,6 +5,7 @@
   "1129_v2",
   "1133_v1",
   "1136_v1",
+  "1137_v1",
   "1140_v1",
   "1141_v3",
   "1143_v1",
@@ -44,5 +45,25 @@
   "1204_v1",
   "1206_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "1137_v1",
+   "title": "The Transient Window: Constraints, complexity, and the case for a time-limited opportunity in Performance Therapy",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1137",
+   "published": "2026-10-23",
+   "report_page": true,
+   "findings": [
+    {
+     "test": "F(3,30) = 4.25, p < .01",
+     "sentence": "Time × session interactions: MVC F(3,30) = 5.95, p < .01; V-wave F(3,30) = 4.25, p < .01 (abstract p = .01).",
+     "reported_p": 0.01,
+     "p_comp": "<",
+     "computed_p": 0.012889976394325,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "Thrust and mobilization affected excitability differently."
+    }
+   ]
+  }
+ ]
 }

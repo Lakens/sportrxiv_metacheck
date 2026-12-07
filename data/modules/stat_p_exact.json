@@ -5,6 +5,7 @@
   "1129_v2",
   "1133_v1",
   "1136_v1",
+  "1137_v1",
   "1140_v1",
   "1141_v3",
   "1143_v1",
@@ -270,6 +271,177 @@
     {
      "sentence": "Meta-regression with the addition of the moderator “age” to the subgroup analysis for “motor skills” did not substantially change the results (SMD 0.392; 95% CI 0.165 to 0.619; p < 0.006; I² = 66.492%; τ² = 0.076).",
      "mark": "p < 0.006",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1137_v1",
+   "title": "The Transient Window: Constraints, complexity, and the case for a time-limited opportunity in Performance Therapy",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1137",
+   "published": "2026-10-23",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 32 imprecise *p* values out of 84 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Repeated-measures ANOVA: F(4,32) = 32.26 in text, 31.812 in Table 1; p < .01.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "M-response stable (0.17 to 0.18 mV; F(4,32) = 0.375, p > .01).",
+     "mark": "p > .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Text reports both below MTJ conditions at 15 s (p < .003) and 30 s (p < .006), and stretchtapotement below control at post-2 min (p = .03).",
+     "mark": "p < .003",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Text reports both below MTJ conditions at 15 s (p < .003) and 30 s (p < .006), and stretchtapotement below control at post-2 min (p = .03).",
+     "mark": "p < .006",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "At 10 s, HVLA produced greater attenuation than both controls in both populations (procedure × time F(12,630) = 4.66, p < .05; partial η² = .15 at 10 s).",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Inhibitory events at 10 s: HVLA 70% of participants, controls 32% and 41% (χ²(2) = 11.77, p < .05).",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Manipulation MEPs exceeded baseline at 20, 40 and 60 s (F(8,88) = 3.62, p < .05), approximately 445 to 650-720 µV (Figure 1A).",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 3), exceeding baseline (F(6,414) = 8.49, p < .05) and both controls (F(2,69) = 3.69, p < .05).",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 3), exceeding baseline (F(6,414) = 8.49, p < .05) and both controls (F(2,69) = 3.69, p < .05).",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Interaction F(12,414) = 2.28, p < .05; partial η² = .110.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Time × session interactions: MVC F(3,30) = 5.95, p < .01; V-wave F(3,30) = 4.25, p < .01 (abstract p = .01).",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Time × session interactions: MVC F(3,30) = 5.95, p < .01; V-wave F(3,30) = 4.25, p < .01 (abstract p = .01).",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Immediate/30 / 60-min changes, manipulation versus control: force +7.58 / +3.52 / +1.59% versus -3.51 / -10.16 / -8.15% (betweensession p < .01/< .01 / .07); V-wave +33.72 / +40.57 / +46.20% versus -11.73 / -21.34 / -21.97% (p = .03/< .01/< .01).",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Manipulation force vs own baseline: last significant sample immediately (p < .01); first nonsignificant 30 min (reported p < .3; 60 min p < .6).",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Manipulation force vs own baseline: last significant sample immediately (p < .01); first nonsignificant 30 min (reported p < .3; 60 min p < .6).",
+     "mark": "p < .3",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Manipulation force vs own baseline: last significant sample immediately (p < .01); first nonsignificant 30 min (reported p < .3; 60 min p < .6).",
+     "mark": "p < .6",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Control force fell at 30 and 60 min (p < .01, < .02), contributing to the 30-min betweensession difference.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Manipulation V-wave exceeded baseline at all samples (p < .02 to .03); control fell at 30 / 60 min (p < .04/< .02).",
+     "mark": "p < .02",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Manipulation V-wave exceeded baseline at all samples (p < .02 to .03); control fell at 30 / 60 min (p < .04/< .02).",
+     "mark": "p < .04",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "3-T functional MRI: blood-oxygen-level-dependent (BOLD) response to 20-s back-straining versus neutral exercise videos; whole-brain cluster correction Z > 2.3, p < .05.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Pain fell after all three treatments, including light touch: 3.88 points overall (95% CI 0.98 to 6.77, p < .01), without group difference (p = .50); PPT unchanged.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Active groups exceeded baseline at every posttest (p < .001) and placebo (HVLA p ≤ .001; WB-MWM p < .05); active groups did not differ.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure outcomes: Group 1 manipulation and Group 2 pooled procedures. Group 1 (repeated-measures ANOVA, a priori contrasts vs baseline): below baseline at 10 s (F(1,9) = 23.51, p < .01) and 20 s (F(1,9) = 5.71, p < .05), not 30 s (F(1,9) = 4.04, reported p < .08). Approximate means: 0.61 baseline, 0.44 at 10 s, 0.50 at 20 s (read from Figure 1). Group 2 (2 × 7 ANOVA): time F(6,36) = 10.92, p < .01; no condition effect or interaction. Pooled contrasts: 10 s F(1,6) = 23.78, p < .01; 20 to 50 s p < .01, .02, .03, .05; 60 s reported p < .06. M-waves stable. Sampling. Returned prone immediately; repositioning time unreported. Reflexes every 10 s from 0 to 100 s after the procedure; figures and analyses report 10 to 60 s. Ten reflexes at 5, 10, 15 and 20 min. Group 2 repeated this schedule after each procedure.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure outcomes: Group 1 manipulation and Group 2 pooled procedures. Group 1 (repeated-measures ANOVA, a priori contrasts vs baseline): below baseline at 10 s (F(1,9) = 23.51, p < .01) and 20 s (F(1,9) = 5.71, p < .05), not 30 s (F(1,9) = 4.04, reported p < .08). Approximate means: 0.61 baseline, 0.44 at 10 s, 0.50 at 20 s (read from Figure 1). Group 2 (2 × 7 ANOVA): time F(6,36) = 10.92, p < .01; no condition effect or interaction. Pooled contrasts: 10 s F(1,6) = 23.78, p < .01; 20 to 50 s p < .01, .02, .03, .05; 60 s reported p < .06. M-waves stable. Sampling. Returned prone immediately; repositioning time unreported. Reflexes every 10 s from 0 to 100 s after the procedure; figures and analyses report 10 to 60 s. Ten reflexes at 5, 10, 15 and 20 min. Group 2 repeated this schedule after each procedure.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure outcomes: Group 1 manipulation and Group 2 pooled procedures. Group 1 (repeated-measures ANOVA, a priori contrasts vs baseline): below baseline at 10 s (F(1,9) = 23.51, p < .01) and 20 s (F(1,9) = 5.71, p < .05), not 30 s (F(1,9) = 4.04, reported p < .08). Approximate means: 0.61 baseline, 0.44 at 10 s, 0.50 at 20 s (read from Figure 1). Group 2 (2 × 7 ANOVA): time F(6,36) = 10.92, p < .01; no condition effect or interaction. Pooled contrasts: 10 s F(1,6) = 23.78, p < .01; 20 to 50 s p < .01, .02, .03, .05; 60 s reported p < .06. M-waves stable. Sampling. Returned prone immediately; repositioning time unreported. Reflexes every 10 s from 0 to 100 s after the procedure; figures and analyses report 10 to 60 s. Ten reflexes at 5, 10, 15 and 20 min. Group 2 repeated this schedule after each procedure.",
+     "mark": "p < .08",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure outcomes: Group 1 manipulation and Group 2 pooled procedures. Group 1 (repeated-measures ANOVA, a priori contrasts vs baseline): below baseline at 10 s (F(1,9) = 23.51, p < .01) and 20 s (F(1,9) = 5.71, p < .05), not 30 s (F(1,9) = 4.04, reported p < .08). Approximate means: 0.61 baseline, 0.44 at 10 s, 0.50 at 20 s (read from Figure 1). Group 2 (2 × 7 ANOVA): time F(6,36) = 10.92, p < .01; no condition effect or interaction. Pooled contrasts: 10 s F(1,6) = 23.78, p < .01; 20 to 50 s p < .01, .02, .03, .05; 60 s reported p < .06. M-waves stable. Sampling. Returned prone immediately; repositioning time unreported. Reflexes every 10 s from 0 to 100 s after the procedure; figures and analyses report 10 to 60 s. Ten reflexes at 5, 10, 15 and 20 min. Group 2 repeated this schedule after each procedure.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure outcomes: Group 1 manipulation and Group 2 pooled procedures. Group 1 (repeated-measures ANOVA, a priori contrasts vs baseline): below baseline at 10 s (F(1,9) = 23.51, p < .01) and 20 s (F(1,9) = 5.71, p < .05), not 30 s (F(1,9) = 4.04, reported p < .08). Approximate means: 0.61 baseline, 0.44 at 10 s, 0.50 at 20 s (read from Figure 1). Group 2 (2 × 7 ANOVA): time F(6,36) = 10.92, p < .01; no condition effect or interaction. Pooled contrasts: 10 s F(1,6) = 23.78, p < .01; 20 to 50 s p < .01, .02, .03, .05; 60 s reported p < .06. M-waves stable. Sampling. Returned prone immediately; repositioning time unreported. Reflexes every 10 s from 0 to 100 s after the procedure; figures and analyses report 10 to 60 s. Ten reflexes at 5, 10, 15 and 20 min. Group 2 repeated this schedule after each procedure.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure outcomes: Group 1 manipulation and Group 2 pooled procedures. Group 1 (repeated-measures ANOVA, a priori contrasts vs baseline): below baseline at 10 s (F(1,9) = 23.51, p < .01) and 20 s (F(1,9) = 5.71, p < .05), not 30 s (F(1,9) = 4.04, reported p < .08). Approximate means: 0.61 baseline, 0.44 at 10 s, 0.50 at 20 s (read from Figure 1). Group 2 (2 × 7 ANOVA): time F(6,36) = 10.92, p < .01; no condition effect or interaction. Pooled contrasts: 10 s F(1,6) = 23.78, p < .01; 20 to 50 s p < .01, .02, .03, .05; 60 s reported p < .06. M-waves stable. Sampling. Returned prone immediately; repositioning time unreported. Reflexes every 10 s from 0 to 100 s after the procedure; figures and analyses report 10 to 60 s. Ten reflexes at 5, 10, 15 and 20 min. Group 2 repeated this schedule after each procedure.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure outcomes: Group 1 manipulation and Group 2 pooled procedures. Group 1 (repeated-measures ANOVA, a priori contrasts vs baseline): below baseline at 10 s (F(1,9) = 23.51, p < .01) and 20 s (F(1,9) = 5.71, p < .05), not 30 s (F(1,9) = 4.04, reported p < .08). Approximate means: 0.61 baseline, 0.44 at 10 s, 0.50 at 20 s (read from Figure 1). Group 2 (2 × 7 ANOVA): time F(6,36) = 10.92, p < .01; no condition effect or interaction. Pooled contrasts: 10 s F(1,6) = 23.78, p < .01; 20 to 50 s p < .01, .02, .03, .05; 60 s reported p < .06. M-waves stable. Sampling. Returned prone immediately; repositioning time unreported. Reflexes every 10 s from 0 to 100 s after the procedure; figures and analyses report 10 to 60 s. Ten reflexes at 5, 10, 15 and 20 min. Group 2 repeated this schedule after each procedure.",
+     "mark": "p < .06",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Pooled 20 - 120-s mean exceeded baseline and later means (F(3,33) = 4.44), and control (F(1,21) = 9.83); p < .05. Group × time F(7,154) = 2.59 and F(2,44) = 4.54, p < .05. Control unchanged.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Pooled 20 - 120-s mean exceeded baseline and later means (F(3,33) = 4.44), and control (F(1,21) = 9.83); p < .05. Group × time F(7,154) = 2.59 and F(2,44) = 4.54, p < .05. Control unchanged.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure outcome: three technique-dependent connections. Technique × time effects p < .01; mean changes, manipulation/mobilization/touch: right SI-right anterior insula +0.28 / -0.04 / -0.14; right SI-right PAG +0.04 / +0.19 / -0.17; right anterior insula-left PCC +0.21 / +0.05 / -0.06. Exact p values, group SDs and within-group tests unreported.",
+     "mark": "p < .01",
      "note": "imprecise"
     }
    ]

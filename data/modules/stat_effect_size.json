@@ -5,6 +5,7 @@
   "1129_v2",
   "1133_v1",
   "1136_v1",
+  "1137_v1",
   "1140_v1",
   "1141_v3",
   "1143_v1",
@@ -182,6 +183,162 @@
     {
      "sentence": "In the six weeks in which both session types were delivered, football fidelity was higher in every week, by a mean of 12.64 points (SD 5.70), range 4.17 to 19.59; paired t(5) = 5.43, p = .003 (Figure 1).",
      "mark": "t(5) = 5.43",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "1137_v1",
+   "title": "The Transient Window: Constraints, complexity, and the case for a time-limited opportunity in Performance Therapy",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1137",
+   "published": "2026-10-23",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 27 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Isometric, one-sample t tests vs baseline: firing increased at all pressures (t(13) = 3.24, 3.08, 3.97; p = .0064, .0086, .0016) and fell below baseline in both releases (t(13) = -3.19, -4.03; p = .007, .0014).",
+     "mark": "t(13) = 3.24",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Isometric, one-sample t tests vs baseline: firing increased at all pressures (t(13) = 3.24, 3.08, 3.97; p = .0064, .0086, .0016) and fell below baseline in both releases (t(13) = -3.19, -4.03; p = .007, .0014).",
+     "mark": "t(13) = -3.19",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Second release lower than first (t(13) = 2.27, p = .04); pressure effect F(2,26) = 7.4, p = .003.",
+     "mark": "t(13) = 2.27",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Second release lower than first (t(13) = 2.27, p = .04); pressure effect F(2,26) = 7.4, p = .003.",
+     "mark": "F(2,26) = 7.4",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Repeated-measures ANOVA: F(4,32) = 32.26 in text, 31.812 in Table 1; p < .01.",
+     "mark": "F(4,32) = 32.26",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "M-response stable (0.17 to 0.18 mV; F(4,32) = 0.375, p > .01).",
+     "mark": "F(4,32) = 0.375",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "At 10 s, HVLA produced greater attenuation than both controls in both populations (procedure × time F(12,630) = 4.66, p < .05; partial η² = .15 at 10 s).",
+     "mark": "F(12,630) = 4.66",
+     "note": "The effect size partial η² = .15 does not fit the test. No match under partial eta-squared formula from F and dfs. Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
+    },
+    {
+     "sentence": "Manipulation MEPs exceeded baseline at 20, 40 and 60 s (F(8,88) = 3.62, p < .05), approximately 445 to 650-720 µV (Figure 1A).",
+     "mark": "F(8,88) = 3.62",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Figure 3), exceeding baseline (F(6,414) = 8.49, p < .05) and both controls (F(2,69) = 3.69, p < .05).",
+     "mark": "F(6,414) = 8.49",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Figure 3), exceeding baseline (F(6,414) = 8.49, p < .05) and both controls (F(2,69) = 3.69, p < .05).",
+     "mark": "F(2,69) = 3.69",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Interaction F(12,414) = 2.28, p < .05; partial η² = .110.",
+     "mark": "F(12,414) = 2.28",
+     "note": "The effect size partial η² = .110 does not fit the test. No match under partial eta-squared formula from F and dfs. Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
+    },
+    {
+     "sentence": "Outcomes: slope, maximal MEP, cortical silent period (CSP), dorsiflexion and Star Excursion Balance Test (SEBT) Resting tibialis anterior slope: thrust 22.40 to 46.31 (p = .040), mobilization 38.24 to 24.86 (p = .013), control 24.42 to 21.08 (nonsignificant); interaction F(2,24) = 8.070, p = .002.",
+     "mark": "F(2,24) = 8.070",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Time × session interactions: MVC F(3,30) = 5.95, p < .01; V-wave F(3,30) = 4.25, p < .01 (abstract p = .01).",
+     "mark": "F(3,30) = 5.95",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Time × session interactions: MVC F(3,30) = 5.95, p < .01; V-wave F(3,30) = 4.25, p < .01 (abstract p = .01).",
+     "mark": "F(3,30) = 4.25",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "H-reflex threshold: no between-session difference (F(3,30) = 0.331).",
+     "mark": "F(3,30) = 0.331",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "CSP intervention effect F(2,33) = 4.5, p = .018.",
+     "mark": "F(2,33) = 4.5",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Manipulation means ± SD: baseline 194.2 ± 26.2 ms; 0 to 10 min 179.5 ± 24.8 (F(1,12) = 12.380, p = .004); 10 to 20 min 171.8 ± 37.7 (F(1,12) = 6.278, p = .028); 20 to 30 min 184.3 ± 35.5, nonsignificant.",
+     "mark": "F(1,12) = 12.380",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Manipulation means ± SD: baseline 194.2 ± 26.2 ms; 0 to 10 min 179.5 ± 24.8 (F(1,12) = 12.380, p = .004); 10 to 20 min 171.8 ± 37.7 (F(1,12) = 6.278, p = .028); 20 to 30 min 184.3 ± 35.5, nonsignificant.",
+     "mark": "F(1,12) = 6.278",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Time × group F(8,192) = 6.34, p < .001; time F(4,192) = 20.65, p < .001.",
+     "mark": "F(8,192) = 6.34",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Time × group F(8,192) = 6.34, p < .001; time F(4,192) = 20.65, p < .001.",
+     "mark": "F(4,192) = 20.65",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Figure outcomes: Group 1 manipulation and Group 2 pooled procedures. Group 1 (repeated-measures ANOVA, a priori contrasts vs baseline): below baseline at 10 s (F(1,9) = 23.51, p < .01) and 20 s (F(1,9) = 5.71, p < .05), not 30 s (F(1,9) = 4.04, reported p < .08). Approximate means: 0.61 baseline, 0.44 at 10 s, 0.50 at 20 s (read from Figure 1). Group 2 (2 × 7 ANOVA): time F(6,36) = 10.92, p < .01; no condition effect or interaction. Pooled contrasts: 10 s F(1,6) = 23.78, p < .01; 20 to 50 s p < .01, .02, .03, .05; 60 s reported p < .06. M-waves stable. Sampling. Returned prone immediately; repositioning time unreported. Reflexes every 10 s from 0 to 100 s after the procedure; figures and analyses report 10 to 60 s. Ten reflexes at 5, 10, 15 and 20 min. Group 2 repeated this schedule after each procedure.",
+     "mark": "F(1,9) = 23.51",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Figure outcomes: Group 1 manipulation and Group 2 pooled procedures. Group 1 (repeated-measures ANOVA, a priori contrasts vs baseline): below baseline at 10 s (F(1,9) = 23.51, p < .01) and 20 s (F(1,9) = 5.71, p < .05), not 30 s (F(1,9) = 4.04, reported p < .08). Approximate means: 0.61 baseline, 0.44 at 10 s, 0.50 at 20 s (read from Figure 1). Group 2 (2 × 7 ANOVA): time F(6,36) = 10.92, p < .01; no condition effect or interaction. Pooled contrasts: 10 s F(1,6) = 23.78, p < .01; 20 to 50 s p < .01, .02, .03, .05; 60 s reported p < .06. M-waves stable. Sampling. Returned prone immediately; repositioning time unreported. Reflexes every 10 s from 0 to 100 s after the procedure; figures and analyses report 10 to 60 s. Ten reflexes at 5, 10, 15 and 20 min. Group 2 repeated this schedule after each procedure.",
+     "mark": "F(1,9) = 5.71",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Figure outcomes: Group 1 manipulation and Group 2 pooled procedures. Group 1 (repeated-measures ANOVA, a priori contrasts vs baseline): below baseline at 10 s (F(1,9) = 23.51, p < .01) and 20 s (F(1,9) = 5.71, p < .05), not 30 s (F(1,9) = 4.04, reported p < .08). Approximate means: 0.61 baseline, 0.44 at 10 s, 0.50 at 20 s (read from Figure 1). Group 2 (2 × 7 ANOVA): time F(6,36) = 10.92, p < .01; no condition effect or interaction. Pooled contrasts: 10 s F(1,6) = 23.78, p < .01; 20 to 50 s p < .01, .02, .03, .05; 60 s reported p < .06. M-waves stable. Sampling. Returned prone immediately; repositioning time unreported. Reflexes every 10 s from 0 to 100 s after the procedure; figures and analyses report 10 to 60 s. Ten reflexes at 5, 10, 15 and 20 min. Group 2 repeated this schedule after each procedure.",
+     "mark": "F(1,9) = 4.04",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Figure outcomes: Group 1 manipulation and Group 2 pooled procedures. Group 1 (repeated-measures ANOVA, a priori contrasts vs baseline): below baseline at 10 s (F(1,9) = 23.51, p < .01) and 20 s (F(1,9) = 5.71, p < .05), not 30 s (F(1,9) = 4.04, reported p < .08). Approximate means: 0.61 baseline, 0.44 at 10 s, 0.50 at 20 s (read from Figure 1). Group 2 (2 × 7 ANOVA): time F(6,36) = 10.92, p < .01; no condition effect or interaction. Pooled contrasts: 10 s F(1,6) = 23.78, p < .01; 20 to 50 s p < .01, .02, .03, .05; 60 s reported p < .06. M-waves stable. Sampling. Returned prone immediately; repositioning time unreported. Reflexes every 10 s from 0 to 100 s after the procedure; figures and analyses report 10 to 60 s. Ten reflexes at 5, 10, 15 and 20 min. Group 2 repeated this schedule after each procedure.",
+     "mark": "F(6,36) = 10.92",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Figure outcomes: Group 1 manipulation and Group 2 pooled procedures. Group 1 (repeated-measures ANOVA, a priori contrasts vs baseline): below baseline at 10 s (F(1,9) = 23.51, p < .01) and 20 s (F(1,9) = 5.71, p < .05), not 30 s (F(1,9) = 4.04, reported p < .08). Approximate means: 0.61 baseline, 0.44 at 10 s, 0.50 at 20 s (read from Figure 1). Group 2 (2 × 7 ANOVA): time F(6,36) = 10.92, p < .01; no condition effect or interaction. Pooled contrasts: 10 s F(1,6) = 23.78, p < .01; 20 to 50 s p < .01, .02, .03, .05; 60 s reported p < .06. M-waves stable. Sampling. Returned prone immediately; repositioning time unreported. Reflexes every 10 s from 0 to 100 s after the procedure; figures and analyses report 10 to 60 s. Ten reflexes at 5, 10, 15 and 20 min. Group 2 repeated this schedule after each procedure.",
+     "mark": "F(1,6) = 23.78",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Pooled 20 - 120-s mean exceeded baseline and later means (F(3,33) = 4.44), and control (F(1,21) = 9.83); p < .05. Group × time F(7,154) = 2.59 and F(2,44) = 4.54, p < .05. Control unchanged.",
+     "mark": "F(3,33) = 4.44",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Pooled 20 - 120-s mean exceeded baseline and later means (F(3,33) = 4.44), and control (F(1,21) = 9.83); p < .05. Group × time F(7,154) = 2.59 and F(2,44) = 4.54, p < .05. Control unchanged.",
+     "mark": "F(1,21) = 9.83",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Pooled 20 - 120-s mean exceeded baseline and later means (F(3,33) = 4.44), and control (F(1,21) = 9.83); p < .05. Group × time F(7,154) = 2.59 and F(2,44) = 4.54, p < .05. Control unchanged.",
+     "mark": "F(7,154) = 2.59",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Pooled 20 - 120-s mean exceeded baseline and later means (F(3,33) = 4.44), and control (F(1,21) = 9.83); p < .05. Group × time F(7,154) = 2.59 and F(2,44) = 4.54, p < .05. Control unchanged.",
+     "mark": "F(2,44) = 4.54",
      "note": "No effect size reported with this test."
     }
    ]
