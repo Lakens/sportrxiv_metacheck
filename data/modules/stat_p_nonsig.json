@@ -3,6 +3,7 @@
  "module": "stat_p_nonsig",
  "looked_at": [
   "1133_v1",
+  "1141_v3",
   "1143_v1",
   "1145_v1",
   "1146_v1",
@@ -199,6 +200,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1141_v3",
+   "title": "Integration of Mobile Technologies into Physical Education A Systematic Review of Digital Learning Approaches (2014–2025)",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1141",
+   "published": "2026-10-29",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 10 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {

@@ -3,6 +3,7 @@
  "module": "repo_check",
  "looked_at": [
   "1133_v1",
+  "1141_v3",
   "1143_v1",
   "1145_v1",
   "1146_v1",
@@ -119,6 +120,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We found 51 files in 1 repository.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 34 files with a naming suggestion.\n-  We left out 1 file that does not belong in a repository: operating system (1). Remove it from the repository.",
+   "findings": []
+  },
+  {
+   "id": "1141_v3",
+   "title": "Integration of Mobile Technologies into Physical Education A Systematic Review of Digital Learning Approaches (2014–2025)",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1141",
+   "published": "2026-10-29",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 file in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 1 file naming problem to fix.",
    "findings": []
   }
  ]

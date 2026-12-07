@@ -3,6 +3,7 @@
  "module": "stat_p_exact",
  "looked_at": [
   "1133_v1",
+  "1141_v3",
   "1143_v1",
   "1145_v1",
   "1146_v1",
@@ -210,6 +211,62 @@
     {
      "sentence": "Following significant main effects or interactions (p < 0.05), post hoc comparisons of estimated marginal means were performed using the emmeans package (Lenth & Piaskowski, 2025) with a multivariate t adjustment for multiple comparisons.",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1141_v3",
+   "title": "Integration of Mobile Technologies into Physical Education A Systematic Review of Digital Learning Approaches (2014–2025)",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1141",
+   "published": "2026-10-29",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 9 imprecise *p* values out of 25 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Substantial variance of true effects was recorded (SMD 0.507; 95% CI 0.168 to 0.846, p < 0.007, I² = 90.284%, τ² = 0.420) (Suppl.",
+     "mark": "p < 0.007",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "After the sensitivity analyses, the primary meta-analysis indicated a positive effect of mobile technologies on learning outcomes in PE (SMD 0.368; 95% CI 0.148 to 0.588, p < 0.005; I² = 68.660%; τ² = 0.090) (Fig 3).",
+     "mark": "p < 0.005",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Publication bias was therefore not detected, and the primary effect is considered stable, which is also supported by the symmetry of the funnel plot and the non-significant results of Egger’s test (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Twelve planned subgroup analyses were conducted, five of which were statistically significant, namely: online learning format (SMD 0.345; 95% CI 0.031 to 0.658; p < 0.037; I² = 72.372%; τ² = 0.110); motor skills + theoretical knowledge (SMD 0.408; 95% CI 0.166 to 0.649; p < 0.006; I² = 66.894%; τ² = 0.081); motor skills + motivation (SMD 0.347; 95% CI 0.120 to 0.574; p < 0.008; I² = 71.798%; τ² = 0.104); skills (motor skills + physical fitness) (SMD 0.390; 95% CI 0.124 to 0.656; p < 0.011; I² = 71.253%; τ² = 0.097); and learning with the use of mobile technologies (versus the use of learning platforms) (SMD 0.348; 95% CI 0.044 to 0.651; p < 0.032; I² = 58.890%; τ² = 0.060).",
+     "mark": "p < 0.037",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Twelve planned subgroup analyses were conducted, five of which were statistically significant, namely: online learning format (SMD 0.345; 95% CI 0.031 to 0.658; p < 0.037; I² = 72.372%; τ² = 0.110); motor skills + theoretical knowledge (SMD 0.408; 95% CI 0.166 to 0.649; p < 0.006; I² = 66.894%; τ² = 0.081); motor skills + motivation (SMD 0.347; 95% CI 0.120 to 0.574; p < 0.008; I² = 71.798%; τ² = 0.104); skills (motor skills + physical fitness) (SMD 0.390; 95% CI 0.124 to 0.656; p < 0.011; I² = 71.253%; τ² = 0.097); and learning with the use of mobile technologies (versus the use of learning platforms) (SMD 0.348; 95% CI 0.044 to 0.651; p < 0.032; I² = 58.890%; τ² = 0.060).",
+     "mark": "p < 0.006",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Twelve planned subgroup analyses were conducted, five of which were statistically significant, namely: online learning format (SMD 0.345; 95% CI 0.031 to 0.658; p < 0.037; I² = 72.372%; τ² = 0.110); motor skills + theoretical knowledge (SMD 0.408; 95% CI 0.166 to 0.649; p < 0.006; I² = 66.894%; τ² = 0.081); motor skills + motivation (SMD 0.347; 95% CI 0.120 to 0.574; p < 0.008; I² = 71.798%; τ² = 0.104); skills (motor skills + physical fitness) (SMD 0.390; 95% CI 0.124 to 0.656; p < 0.011; I² = 71.253%; τ² = 0.097); and learning with the use of mobile technologies (versus the use of learning platforms) (SMD 0.348; 95% CI 0.044 to 0.651; p < 0.032; I² = 58.890%; τ² = 0.060).",
+     "mark": "p < 0.008",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Twelve planned subgroup analyses were conducted, five of which were statistically significant, namely: online learning format (SMD 0.345; 95% CI 0.031 to 0.658; p < 0.037; I² = 72.372%; τ² = 0.110); motor skills + theoretical knowledge (SMD 0.408; 95% CI 0.166 to 0.649; p < 0.006; I² = 66.894%; τ² = 0.081); motor skills + motivation (SMD 0.347; 95% CI 0.120 to 0.574; p < 0.008; I² = 71.798%; τ² = 0.104); skills (motor skills + physical fitness) (SMD 0.390; 95% CI 0.124 to 0.656; p < 0.011; I² = 71.253%; τ² = 0.097); and learning with the use of mobile technologies (versus the use of learning platforms) (SMD 0.348; 95% CI 0.044 to 0.651; p < 0.032; I² = 58.890%; τ² = 0.060).",
+     "mark": "p < 0.011",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Twelve planned subgroup analyses were conducted, five of which were statistically significant, namely: online learning format (SMD 0.345; 95% CI 0.031 to 0.658; p < 0.037; I² = 72.372%; τ² = 0.110); motor skills + theoretical knowledge (SMD 0.408; 95% CI 0.166 to 0.649; p < 0.006; I² = 66.894%; τ² = 0.081); motor skills + motivation (SMD 0.347; 95% CI 0.120 to 0.574; p < 0.008; I² = 71.798%; τ² = 0.104); skills (motor skills + physical fitness) (SMD 0.390; 95% CI 0.124 to 0.656; p < 0.011; I² = 71.253%; τ² = 0.097); and learning with the use of mobile technologies (versus the use of learning platforms) (SMD 0.348; 95% CI 0.044 to 0.651; p < 0.032; I² = 58.890%; τ² = 0.060).",
+     "mark": "p < 0.032",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Meta-regression with the addition of the moderator “age” to the subgroup analysis for “motor skills” did not substantially change the results (SMD 0.392; 95% CI 0.165 to 0.619; p < 0.006; I² = 66.492%; τ² = 0.076).",
+     "mark": "p < 0.006",
      "note": "imprecise"
     }
    ]

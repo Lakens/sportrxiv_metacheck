@@ -3,6 +3,7 @@
  "module": "stat_effect_size",
  "looked_at": [
   "1133_v1",
+  "1141_v3",
   "1143_v1",
   "1145_v1",
   "1146_v1",
@@ -131,6 +132,27 @@
     {
      "sentence": "The cluster effect on the external indices does not depend on the demographic differences: entering age and gender as covariates, the cluster effect remains large for distress, F(3, 1280) = 44.22, p < .001, and for need frustration, F(3, 1280) = 39.69, p < .001.",
      "mark": "F(3, 1280) = 39.69",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "1141_v3",
+   "title": "Integration of Mobile Technologies into Physical Education A Systematic Review of Digital Learning Approaches (2014–2025)",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1141",
+   "published": "2026-10-29",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "The weighted regression test also did not yield a statistically significant result (t = 1.735; df = 19; p = 0.099).",
+     "mark": "t = 1.735",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The meta-regression test of funnel plot asymmetry in the primary meta-analysis, performed after the sensitivity analyses, did not reveal statistically significant asymmetry (z = 0.250, p = 0.013), nor did the weighted regression test (t = 1.034; df = 14; p = 0.319) or the rank correlation test (τ = 0.213, p = 0.258) (Fig 4).",
+     "mark": "t = 1.034",
      "note": "No effect size reported with this test."
     }
    ]
