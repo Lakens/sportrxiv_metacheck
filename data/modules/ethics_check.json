@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ethics_check",
  "looked_at": [
+  "1152_v1",
   "1153_v1",
   "1154_v2",
   "1155_v1",
@@ -48,6 +49,16 @@
    "title": "Predictive Movement Recovery: A sensorimotor conceptual framework for investigating functional recovery through assisted movement and active participation",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/1182",
    "published": "2026-11-20",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "1152_v1",
+   "title": "Rethinking fundamental motor skills as higher-order networks: the roles of hypergraphs, simplicial complexes, triadic interactions and multilayer networks",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1152",
+   "published": "2026-11-05",
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",

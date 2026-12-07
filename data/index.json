@@ -891,6 +891,39 @@
    }
   },
   {
+   "id": "1152_v1",
+   "base_id": "1152",
+   "version": 1,
+   "title": "Rethinking fundamental motor skills as higher-order networks: the roles of hypergraphs, simplicial complexes, triadic interactions and multilayer networks",
+   "authors": [
+    "Paulo Bandeira",
+    "Caterina Pesce",
+    "Clarice Martins"
+   ],
+   "published": "2026-11-05",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1152",
+   "checked": "2026-12-07T03:33:38+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1155_v1",
    "base_id": "1155",
    "version": 1,
