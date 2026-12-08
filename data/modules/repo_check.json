@@ -3,6 +3,7 @@
  "module": "repo_check",
  "looked_at": [
   "1122_v1",
+  "1125_v1",
   "1126_v1",
   "1127_v1",
   "1128_v1",
@@ -171,6 +172,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 374 files in 2 repositories.\n-  We found 5 README files and 0 repositories without READMEs.\n-  We found 1 archive file.\n-  We found 152 files with a naming suggestion.",
+   "findings": []
+  },
+  {
+   "id": "1125_v1",
+   "title": "No Evidence Supporting Post-Activation Performance Enhancement in Countermovement Jump Height after Heavy Back Squats in Trained Athletes. A Multicentre, Randomised Replicated Crossover, Conceptual Replication Trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1125",
+   "published": "2026-10-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 6 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 3 file naming problems to fix.",
    "findings": []
   },
   {

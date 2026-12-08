@@ -3,6 +3,7 @@
  "module": "stat_p_nonsig",
  "looked_at": [
   "1122_v1",
+  "1125_v1",
   "1126_v1",
   "1127_v1",
   "1128_v1",
@@ -271,6 +272,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 14 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1125_v1",
+   "title": "No Evidence Supporting Post-Activation Performance Enhancement in Countermovement Jump Height after Heavy Back Squats in Trained Athletes. A Multicentre, Randomised Replicated Crossover, Conceptual Replication Trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1125",
+   "published": "2026-10-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
    "findings": []
   },
   {

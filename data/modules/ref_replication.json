@@ -3,6 +3,7 @@
  "module": "ref_replication",
  "looked_at": [
   "1122_v1",
+  "1125_v1",
   "1126_v1",
   "1127_v1",
   "1128_v1",
@@ -52,5 +53,22 @@
   "1204_v1",
   "1206_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "1125_v1",
+   "title": "No Evidence Supporting Post-Activation Performance Enhancement in Countermovement Jump Height after Heavy Back Squats in Trained Athletes. A Multicentre, Randomised Replicated Crossover, Conceptual Replication Trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1125",
+   "published": "2026-10-21",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Colin F. Camerer, Anna Dreber, Felix Holzmeister, Teck-Hua Ho, Jürgen Huber, Magnus Johannesson, Michael Kirchler, Gideon Nave, Brian A. Nosek, Thomas Pfeiffer, Adam Altmejd, Nick Buttrick, Taizan Chan, Yiling Chen, Eskil Forsell, Anup Gampa, Emma Heikensten, Lily Hummer, Taisuke Imai, Siri Isaksson, Dylan Manfredi, Julia Rose, Eric-Jan Wagenmakers, Hang Wu. (2018). Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015. Nature Human Behaviour, 2(9), 637-644. https://doi.org/10.1038/s41562-018-0399-z",
+     "link": "https://doi.org/10.1073/pnas.2103313118",
+     "note": "Replication, outcome: failed. O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., … Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44)."
+    }
+   ]
+  }
+ ]
 }

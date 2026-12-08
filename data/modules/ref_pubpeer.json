@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1122_v1",
+  "1125_v1",
   "1126_v1",
   "1127_v1",
   "1128_v1",
@@ -337,6 +338,37 @@
      "reference": "Koo, Terry K., and Mae Y. Li. 2016. \"A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research.\" Journal of Chiropractic Medicine 15 (2): 155-63. https://doi.org/10.1016/j.jcm.2016.02.012.",
      "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
      "note": "1 comment on PubPeer (by Adrian Barnett)"
+    }
+   ]
+  },
+  {
+   "id": "1125_v1",
+   "title": "No Evidence Supporting Post-Activation Performance Enhancement in Countermovement Jump Height after Heavy Back Squats in Trained Athletes. A Multicentre, Randomised Replicated Crossover, Conceptual Replication Trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1125",
+   "published": "2026-10-21",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 4 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Andrew Gelman, John Carlin. (2014). Beyond Power Calculations: Assessing Type S (Sign) and Type M (Magnitude) Errors. Perspectives on Psychological Science: A Journal of the Association for Psychological Science, 9(6), 641-651. https://doi.org/10.1177/1745691614551642",
+     "link": "https://pubpeer.com/publications/27CD0B0867576D04BC90D81F5C1E3E",
+     "note": "1 comment on PubPeer (by Kleber Neves)"
+    },
+    {
+     "reference": "Colin F. Camerer, Anna Dreber, Felix Holzmeister, Teck-Hua Ho, Jürgen Huber, Magnus Johannesson, Michael Kirchler, Gideon Nave, Brian A. Nosek, Thomas Pfeiffer, Adam Altmejd, Nick Buttrick, Taizan Chan, Yiling Chen, Eskil Forsell, Anup Gampa, Emma Heikensten, Lily Hummer, Taisuke Imai, Siri Isaksson, Dylan Manfredi, Julia Rose, Eric-Jan Wagenmakers, Hang Wu. (2018). Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015. Nature Human Behaviour, 2(9), 637-644. https://doi.org/10.1038/s41562-018-0399-z",
+     "link": "https://pubpeer.com/publications/897A318DA219E2FBB083E2CEF9B334",
+     "note": "2 comments on PubPeer (by Clarissa F. D. Carneiro, Lydia M. Maniatis)"
+    },
+    {
+     "reference": "Brian A. Nosek, Timothy M. Errington. What is replication?. PLOS Biology, 18(3), e3000691. https://doi.org/10.1371/journal.pbio.3000691",
+     "link": "https://pubpeer.com/publications/E2DFDA0621664BA2517561DE65E71D",
+     "note": "5 comments on PubPeer (by Megalopsallus humeralis, Alex O. Holcombe, Osmia caerulescens, Chlenias macrochorda, Diospyros vera)"
+    },
+    {
+     "reference": "John P. A. Ioannidis. (2005). Why Most Published Research Findings Are False. PLOS Medicine, 2(8), e124. https://doi.org/10.1371/journal.pmed.0020124",
+     "link": "https://pubpeer.com/publications/14B6D332F814462D2673B6E9EF9AF9",
+     "note": "13 comments on PubPeer (by Ulrich Schimmack, Matthias Wjst, Matthew Elvey, Phoma destructiva, Dunaliella minuta, Elattoneura vittata, Peer 1)"
     }
    ]
   },

@@ -3,6 +3,7 @@
  "module": "codebook_check",
  "looked_at": [
   "1122_v1",
+  "1125_v1",
   "1126_v1",
   "1127_v1",
   "1128_v1",
@@ -201,6 +202,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 27 variable definitions from codebook/README files.\n-  29 of 29 data columns (100%) are documented in a codebook; 0 are not.\n-  8 matched columns have a conflicting or ambiguous label that needs resolution.",
+   "findings": []
+  },
+  {
+   "id": "1125_v1",
+   "title": "No Evidence Supporting Post-Activation Performance Enhancement in Countermovement Jump Height after Heavy Back Squats in Trained Athletes. A Multicentre, Randomised Replicated Crossover, Conceptual Replication Trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1125",
+   "published": "2026-10-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 29 extracted data columns.",
    "findings": []
   },
   {
