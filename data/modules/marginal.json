@@ -3,6 +3,7 @@
  "module": "marginal",
  "looked_at": [
   "1084_v2",
+  "1096_v1",
   "1100_v2",
   "1102_v3",
   "1105_v1",
@@ -156,6 +157,20 @@
     },
     {
      "sentence": "Function Eigenvalue % variance Canonical r Wilks' Λ p 1 1.200 55.8 0.739 0.202 0.043 2 0.535 24.9 0.590 0.444 0.619 3 0.222 10.3 0.426 0.682 0.937 4 0.132 6.1 0.341 0.833 0.956 5 0.061 2.8 0.240 0.943 0.937 The Wilks' Λ and p in each row test the set of functions from that row onward; only the full set (functions 1-5) approached significance."
+    }
+   ]
+  },
+  {
+   "id": "1096_v1",
+   "title": "Positional Competition and Position-Specific Demands: Their Interaction and Association with Sport-Related Anxiety in Collegiate Athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1096",
+   "published": "2026-10-07",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 1 effect with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "For somatic anxiety, the interaction reached marginal significance, F(2, 91) = 3.10, p = .050."
     }
    ]
   }

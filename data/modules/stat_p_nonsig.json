@@ -3,6 +3,7 @@
  "module": "stat_p_nonsig",
  "looked_at": [
   "1084_v2",
+  "1096_v1",
   "1100_v2",
   "1102_v3",
   "1105_v1",
@@ -354,6 +355,16 @@
    "title": "Acute effects of six real-world warm-up and stretching strategies on strength, power and sprinting",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/1119",
    "published": "2026-10-16",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 13 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1096_v1",
+   "title": "Positional Competition and Position-Specific Demands: Their Interaction and Association with Sport-Related Anxiety in Collegiate Athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1096",
+   "published": "2026-10-07",
    "report_page": true,
    "light": "yellow",
    "summary": "We found 13 non-significant p values that should be checked for appropriate interpretation.",
