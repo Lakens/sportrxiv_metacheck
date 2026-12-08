@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "1102_v3",
   "1105_v1",
   "1106_v1",
   "1107_v1",
@@ -286,6 +287,27 @@
      "reference": "B.A. Nosek, C.R. Ebersole, A.C. DeHaven, D.T. Mellor, The preregistration revolution, Proc. Natl. Acad. Sci. U. S. A. 115 (2018) 2600-2606. https://doi.org/10.1073/pnas.1708274114.",
      "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
      "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
+    }
+   ]
+  },
+  {
+   "id": "1102_v3",
+   "title": "Show me the muscle: how much can protein really add to exercise gains?",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1102",
+   "published": "2026-11-09",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Ross-Hellauer T. What is open peer review? A systematic review. F1000Res. 2017;6:588. doi.org/10.12688/f1000research.11369.2",
+     "link": "https://pubpeer.com/publications/1D572B3BB306D019FF2471B9CFC6B0",
+     "note": "2 comments on PubPeer (by Trichoderma aethiopicum, Sclerotheca forsteri)"
+    },
+    {
+     "reference": "Oikawa SY, Kamal MJ, Webb EK, McGlory C, Baker SK, Phillips SM. Whey protein but not collagen peptides stimulate acute and longer-term muscle protein synthesis with and without resistance exercise in healthy older women: a randomized controlled trial. Am J Clin Nutr. 2020;111(3):708-718. doi.org/10.1093/ajcn/nqz332",
+     "link": "https://pubpeer.com/publications/638143BA711092151CE886E42D27C0",
+     "note": "2 comments on PubPeer (by Puccinellia vahliana, Epipedobates anthonyi)"
     }
    ]
   },

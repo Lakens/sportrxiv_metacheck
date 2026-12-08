@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1102_v3",
   "1105_v1",
   "1106_v1",
   "1107_v1",
@@ -194,6 +195,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1102_v3",
+   "title": "Show me the muscle: how much can protein really add to exercise gains?",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1102",
+   "published": "2026-11-09",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 6 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {

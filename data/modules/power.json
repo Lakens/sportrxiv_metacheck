@@ -2,6 +2,7 @@
  "format": 2,
  "module": "power",
  "looked_at": [
+  "1102_v3",
   "1105_v1",
   "1106_v1",
   "1107_v1",
@@ -127,6 +128,21 @@
     {
      "sentence": "Following Ditroilo et al. (2025), a sensitivity analysis was conducted instead. For the primary outcome (the proportion of true flags missed, compared between paired conditions with an exact McNemar test at the Bonferroni-adjusted α of 0.0042 and 80% power), the minimum detectable difference was estimated with the normal approximation for paired proportions (Connor, 1987), assuming that up to 1% of true flags could be missed by the comparison condition but not by the raw feed. With 238 true sprint flags, 808 high-speed-running flags, 952 sustained-acceleration (2.5 m s -2 ) flags and 603 sust…",
      "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "1102_v3",
+   "title": "Show me the muscle: how much can protein really add to exercise gains?",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1102",
+   "published": "2026-11-09",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "existing trial is that of Cribb et al.[31]. Repeating its protein comparison with much larger groups would be a stronger test, and the size of the groups decides what the test can show. With 50 per group, a two-arm trial has about 80% power to detect a standardized difference of roughly 0.55, which is larger than any pooled effect of protein on lean mass in Nunes et al.[4] (0.17 to 0.30 standard deviations across the intake groups, 0.22 overall).Detecting 0.3 standard deviations takes about 175 per group, 0.2 about 390, and 0.1, near the smallest difference anyone would call worth having, abo…",
+     "note": "Not found: the software."
     }
    ]
   },
