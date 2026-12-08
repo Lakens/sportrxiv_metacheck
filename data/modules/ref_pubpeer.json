@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "1111_v1",
   "1113_v1",
   "1114_v1",
   "1117_v1",
@@ -391,6 +392,22 @@
      "reference": "Steele, C. M., & Aronson, J. (1995). Stereotype threat and the intellectual test performance of African Americans. Journal of Personality and Social Psychology, 69(5), 797-811. https://doi.org/10.1037/0022-3514.69.5.797",
      "link": "https://pubpeer.com/publications/2DE4A5E1182DD0616AF5BBC99CF3BA",
      "note": "1 comment on PubPeer"
+    }
+   ]
+  },
+  {
+   "id": "1111_v1",
+   "title": "Feasibility of an inclusive physical education program and pre–post change in students’ attitudes toward peers with disabilities: a single-arm pilot study: Inclusion Stories in Physical Education",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1111",
+   "published": "2026-10-13",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Lakens D. Calculating and reporting effect sizes to facilitate cumulative science: a practical primer for t-tests and ANOVAs. Front Psychol. 2013;4:863. doi:10.3389/fpsyg.2013.00863",
+     "link": "https://pubpeer.com/publications/959075CB0244448DA48859A025357F",
+     "note": "4 comments on PubPeer (by Unregistered Submission, Peer 2)"
     }
    ]
   }
