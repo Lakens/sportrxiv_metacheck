@@ -3,6 +3,7 @@
  "module": "repo_check",
  "looked_at": [
   "1084_v2",
+  "1093_v1",
   "1095_v1",
   "1096_v1",
   "1100_v2",
@@ -239,6 +240,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1 file in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 1 file naming problem to fix.",
+   "findings": []
+  },
+  {
+   "id": "1093_v1",
+   "title": "Measurement Constructs and Physiological Inference in Human Skeletal Muscle Hypertrophy Research: A Critical Methodological Review",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1093",
+   "published": "2026-10-02",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://osf.io/xcjs2 (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   },
   {
