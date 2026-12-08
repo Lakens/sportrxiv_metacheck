@@ -2,6 +2,7 @@
  "format": 2,
  "module": "prereg_check",
  "looked_at": [
+  "1100_v2",
   "1102_v3",
   "1105_v1",
   "1106_v1",
@@ -155,6 +156,16 @@
    "report_page": true,
    "light": "info",
    "summary": "We found 1 preregistration.",
+   "findings": []
+  },
+  {
+   "id": "1100_v2",
+   "title": "Weekly volume, not its division into sessions, predicts hypertrophy: a re-analysis of a published dose-response dataset",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1100",
+   "published": "2026-10-28",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 preregistration. 1 Open-Ended Registration was not counted.",
    "findings": []
   },
   {

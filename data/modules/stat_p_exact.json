@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_exact",
  "looked_at": [
+  "1100_v2",
   "1102_v3",
   "1105_v1",
   "1106_v1",
@@ -292,6 +293,37 @@
     {
      "sentence": "Meta-regression with the addition of the moderator “age” to the subgroup analysis for “motor skills” did not substantially change the results (SMD 0.392; 95% CI 0.165 to 0.619; p < 0.006; I² = 66.492%; τ² = 0.076).",
      "mark": "p < 0.006",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1100_v2",
+   "title": "Weekly volume, not its division into sessions, predicts hypertrophy: a re-analysis of a published dose-response dataset",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1100",
+   "published": "2026-10-28",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 imprecise *p* values out of 32 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Every other p value in the paper is unadjusted and descriptive, and secondary estimates that reach p < 0.05 are called nominal.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "On the log(x + 1) scale, offset constants of 0.25, 0.5 and 2 gave per-session slopes of 0.135, 0.161 and 0.239 (all p ≤ 0.022).",
+     "mark": "p ≤ 0.022",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The partitioning coefficients were -0.104, -0.100 and -0.101 (all p ≥ 0.06).",
+     "mark": "p ≥ 0.06",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure3. Coefficients from the three pairwise decompositions of weekly = per-session × frequency, on log(x + 1) (220 effects) and the exact log (209 effects). Pink diamonds, partitioning coefficient (frequency at fixed weekly volume); dark points, unadjusted p < 0.05. On the exact log, rows that the identity makes equal are equal.",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]

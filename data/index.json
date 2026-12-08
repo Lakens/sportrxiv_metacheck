@@ -1422,6 +1422,38 @@
    }
   },
   {
+   "id": "1100_v2",
+   "base_id": "1100",
+   "version": 2,
+   "title": "Weekly volume, not its division into sessions, predicts hypertrophy: a re-analysis of a published dose-response dataset",
+   "authors": [
+    "Anthony Gordon Boutagy",
+    "Mark McKean"
+   ],
+   "published": "2026-10-28",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1100",
+   "checked": "2026-12-08T17:49:51+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "yellow",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1143_v1",
    "base_id": "1143",
    "version": 1,

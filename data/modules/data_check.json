@@ -2,6 +2,7 @@
  "format": 2,
  "module": "data_check",
  "looked_at": [
+  "1100_v2",
   "1102_v3",
   "1105_v1",
   "1106_v1",
@@ -24965,6 +24966,83 @@
      "column": null,
      "label": "gps_raw_data",
      "detail": "6 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "1100_v2",
+   "title": "Weekly volume, not its division into sessions, predicts hypertrophy: a re-analysis of a published dose-response dataset",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1100",
+   "published": "2026-10-28",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 135 files: 87 data, 13 code, 10 documentation, 24 materials, 1 output.\n-  We found 87 tabular data files and extracted 971 columns from 85 of them.\n-  We grouped the files into 1 study group (ex0), plus 3 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 971 columns; 11 columns have at least one potential issue (9 columns with inconsistent category casing; 2 columns with numeric values stored as text).",
+   "findings": [
+    {
+     "file": "modality_code.csv",
+     "column": "group_label",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1-SET/1-set; LOW/Low; HIGH/High"
+    },
+    {
+     "file": "table1_studies.csv",
+     "column": "male",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NR\""
+    },
+    {
+     "file": "table1_studies.csv",
+     "column": "rest",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 3 values cannot be parsed: \"1.5-3\", \"NR\", \"4.01-4.05\""
+    },
+    {
+     "file": "effects_with_smcr.csv",
+     "column": "group_label",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1-SET/1-set; LOW/Low; HIGH/High"
+    },
+    {
+     "file": "analysis_dataset_derived.csv",
+     "column": "group_label",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1-SET/1-set; LOW/Low; HIGH/High"
+    },
+    {
+     "file": "Version 2.2 November 2026/esc_codes.csv",
+     "column": "group_label",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: HIGH/High; LOW/Low; 1-SET/1-set"
+    },
+    {
+     "file": "Version 2.2 November 2026/data_deposit.csv",
+     "column": "group_label",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1-SET/1-set; LOW/Low; HIGH/High"
+    },
+    {
+     "file": "Version 2.2 November 2026/workspace.RData",
+     "column": "group_label",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1-SET/1-set; LOW/Low; HIGH/High"
+    },
+    {
+     "file": "Version 2/data/data_deposit.csv",
+     "column": "group_label",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1-SET/1-set; LOW/Low; HIGH/High"
+    },
+    {
+     "file": "Version 2/data/esc_codes.csv",
+     "column": "group_label",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: HIGH/High; LOW/Low; 1-SET/1-set"
+    },
+    {
+     "file": "Version 2/outputs/workspace.RData",
+     "column": "group_label",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 1-SET/1-set; LOW/Low; HIGH/High"
     }
    ]
   },

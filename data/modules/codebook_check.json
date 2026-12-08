@@ -2,6 +2,7 @@
  "format": 2,
  "module": "codebook_check",
  "looked_at": [
+  "1100_v2",
   "1102_v3",
   "1105_v1",
   "1106_v1",
@@ -185,6 +186,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 21 variable definitions from codebook/README files.\n-  21 of 21 data columns (100%) are documented in a codebook; 0 are not.\n-  6 matched columns have a conflicting or ambiguous label that needs resolution.",
+   "findings": []
+  },
+  {
+   "id": "1100_v2",
+   "title": "Weekly volume, not its division into sessions, predicts hypertrophy: a re-analysis of a published dose-response dataset",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1100",
+   "published": "2026-10-28",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 971 extracted data columns.",
    "findings": []
   },
   {
