@@ -1,0 +1,1764 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: When do athletes’ mood scores trigger a
+pre-training flag? A simulation study of PINGO’s rules for the Brunel
+Mood Scale</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+When do athletes’ mood scores trigger a pre-training flag? A simulation
+study of PINGO’s rules for the Brunel Mood Scale
+</p>
+<p class="meta">
+2026-12-08 · Metacheck 0.5.2.3
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>16</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="na">Not applicable <span class="n">(16)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a simulation study named in the title or abstract;
+simulations), so we do not expect an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Keywords: athlete monitoring, mood, Brunel Mood Scale, within-athlete
+z score, individual baseline, Monte Carlo simulation,
+reproducibility</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 17 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 17 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 17 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>In PINGO, a protocol for athlete monitoring, a pre-training session can be referred for psychological review when either the pre-training composite or total mood disturbance exceeds +1.5 on its within-athlete standardized scale. Fatigue and tension enter the composite with positive weights and vigor with a negative weight. A third rule requires at least two consecutive scheduled sessions with vigor below −1.0 and total mood disturbance below +1.0 on their standardized scales. We estimated how often the criteria were met under stable score distributions. For one normally distributed measure with independent observations and no minimum standard deviation, the probability of exceeding +1.5 was 21.8% with two previous scores and 8.05% with the 19 available when PINGO first permits operational use, compared with 6.68% if the mean and standard deviation were known. In a reconstructed simulation of the three rules based on the Brunel Mood Scale (BRUMS), with 20,000 histories of 80 sessions per condition, between 11.4% and 16.9% of sessions 21–40 met at least one criterion across nine stable conditions that varied the distribution of scores and the correlation between consecutive sessions. A higher correlation raised the proportion of sessions meeting a criterion and lowered the proportion of athletes with at least one such session. We then scored the same trajectories against two references, all previous sessions and the most recent 20, with and without three sessions of increased fatigue and tension and reduced vigor. With continuous, independent scores on an improving trend, the smallest imposed change was followed by a composite crossing in 40.7% of histories with the cumulative reference and 55.0% with the recent window; without the change, the window already crossed in 15.3% of the same histories and the cumulative reference in 7.9%. After we calibrated the window threshold to the cumulative reference’s no-change rate in a separate sample, the cumulative reference crossed more often during the change in all 12 conditions examined. A separate implementation reproduced 33 expected outputs from 17 specified test cases. Testing whether the rules prioritize sessions that warrant review requires independent assessment of flagged and unflagged sessions in practice.</p>
+<p>Keywords: athlete monitoring, mood, Brunel Mood Scale, within-athlete z score, individual baseline, Monte Carlo simulation, reproducibility</p>
+<p>Frederico Santos Veloso1 and Willian Vagner Dorneles Schneider2 1 Instituto de Psicologia Aplicada (INPA), Brasília, Brazil 2 Programa de Pós-Graduação em Nutrição Humana, Universidade de Brasília, Brasília, Brazil</p>
+<p>ORCID: Veloso, 0009-0005-3026-9902 • Schneider, 0000-0002-3950-0606</p>
+<p>Correspondence: Frederico Santos Veloso, freddyvelloso@gmail.com</p>
+<p>This preprint has not been peer reviewed.</p>
+<h3>1 Introduction</h3>
+<p>When an athlete reports unusual fatigue before training, the psychologist must judge the increase against the variation in that athlete’s earlier reports. A practitioner who has seen only two previous reports has little basis for estimating how widely this athlete’s fatigue varies from one session to the next. After several weeks of monitoring, the same numerical threshold is applied to a much better characterized history. How often, at either point, would the score draw attention even if the athlete’s underlying pattern of responses had remained stable?</p>
+<p>Knowing that one athlete generally reports more fatigue than another tells us little about whether either athlete’s fatigue has changed this week. Generalizing from differences between people to change within a person requires conditions that cannot be assumed (Fisher et al., 2018; Molenaar, 2004).</p>
+<p>Using the athlete’s own prior scores as the reference is a form of idiographic assessment (Haynes et al., 2009). Such references are used in athlete monitoring, where Rebelo et al. (2026) discuss how thresholds derived from individual score distributions can lead to decision errors. Z-score methods have been applied to longitudinal biomarker series in professional soccer players (Saulière et al., 2019) and extended to soccer players and cyclists (Berthelot et al., 2026).</p>
+<p>The underlying statistical difficulty also has a longer history in quality control, where a new observation must be standardized against a start-up series whose mean and variability are themselves unknown (Hawkins, 1987; Quesenberry, 1991). For an athlete, the precision of both estimates depends on how many earlier scores are available.</p>
+<p>We developed PINGO (Protocolo de Integração N=1 para Gestão e Orientação) as a protocol for screening and longitudinal monitoring in high-performance sport. The technical specification (Sistema PINGO, 2026, version 5.6) describes how the protocol combines scores from six questionnaires completed by the athlete and assigns a review priority to each training session. Here we examine the rules that can be evaluated from one of those questionnaires alone, the Brunel Mood Scale (BRUMS), administered before training.</p>
+<p>The BRUMS yields separate scores for tension, depression, anger, vigor, fatigue and confusion (Terry et al., 1999, 2003; Brazilian version by Rohlfs et al., 2008). A rise in reported fatigue, for example, identifies a change the psychologist can ask about. Determining what influenced the athlete’s report requires evidence beyond the score (see Contreras et al., 2023, on descriptive and functional assessment).</p>
+<p>In PINGO, a Yellow session calls for an assessment by the psychology team. Red gives that assessment priority and also notifies the supervisor and the technical lead. For the two rules based directly on total mood disturbance and vigor, assessment is due before that training session begins. When a recovery–stress assessment completes the requirements for a signal, review is due before the next scheduled session.</p>
+<p>The professionals involved decide what action, if any, to take. A signal can remain active across sessions and can still contribute to the session color after a referral has closed. Counting how often a rule is met thus answers a different question from counting how often the psychologist opens a case or contacts an athlete.</p>
+<p>PINGO applies thresholds to two BRUMS summary scores. The first is a pre-training composite of fatigue, tension and vigor, in which greater fatigue or tension raises the score and greater vigor lowers it. A value above +1.5 on its standardized scale meets the lower threshold for review, and a value above +2.0 meets the threshold for priority review.</p>
+<p>The second is total mood disturbance, whose standardized value must exceed +1.5 for a separate rule to apply. A third rule requires at least two consecutive scheduled sessions in which standardized vigor is below −1.0 and standardized total mood disturbance is below +1.0. These cutoffs, the weights used to form the composite and the minimum variability allowed in standardizing each score were specified in advance as working rules.</p>
+<p>PINGO permits operational use from the 20th valid pre-training assessment. Because the current report is excluded from its own reference, this first operational decision draws on 19 earlier assessments. For an independent normal series, we calculated the probability of exceeding each threshold at that first operational assessment. The specification permits the minimum to be raised through a dated amendment and calls for monitoring the frequency of flags and their subsequent assessment.</p>
+<p>We examined how bounded mood scores, dependence between consecutive sessions and overlapping rules affect comparisons against an athlete’s own history. We began with a single score whose distribution remained stable, so that any difference in the frequency of threshold crossings could be attributed to the amount of history available under the stated assumptions.</p>
+<p>For the BRUMS simulation, we counted qualifying sessions and athletes with at least one qualifying session separately. We imposed a three-session change in series with and without gradual improvement and scored each series against all prior sessions and against the most recent 20. Because the two references can differ in how often they cross the threshold without any change, each comparison was paired with the same trajectories scored without the imposed change.</p>
+<p>We compared a separate implementation with the expected outputs from selected examples in the technical specification. An earlier simulation of the weight assigned to coaching context in the full index is reported in Appendix B, separately from the BRUMS simulation reconstructed here. All analyses in this article concern specified calculations or synthetic observations. The study included no independent judgments of whether individual sessions warranted review.</p>
+<h3>2 Methods</h3>
+<h3>2.1 From a pre-training mood report to a session flag</h3>
+<p>To interpret the Fatigue score, for example, PINGO compares it with that athlete’s Fatigue scores from earlier sessions. Together these earlier scores form the reference for the current observation.</p>
+<p>The calculation uses all eligible earlier reports collected with the same questionnaire version and scoring procedure. Records are included once valid, confirmed or accepted after late entry. The reference excludes the current score. In a complete series, the 20th session therefore has 19 earlier scores.</p>
+<p>For a mood score X at session t, the ordinary within-athlete z score is the difference between today’s value and the athlete’s earlier mean (m), divided by the sample standard deviation of those earlier values (s, calculated with n − 1 in the denominator). PINGO modifies the denominator when an athlete’s earlier scores vary very little.</p>
+<p>The BRUMS yields six subscale scores, each from 0 to 16. Total mood disturbance (DTH) sums Tension, Depression, Anger, Fatigue and Confusion, then subtracts Vigor. PINGO sets a minimum standard deviation, which we call the dispersion floor, at 5% of each score’s possible range. For Fatigue, for example, if the athlete’s earlier scores are identical, the observed standard deviation is zero, and the calculation uses 0.8 points instead.</p>
+<p>The dispersion floor is 0.8 for each subscale and 4.8 for DTH. When the observed standard deviation exceeds the floor, the calculation uses the observed value. Two eligible earlier reports suffice to calculate the first subscale or DTH z score, at the third administration.</p>
+<p>One monitoring rule combines Fatigue, Tension and Vigor into a pre-training mood score (C). The composite weights the standardized Fatigue, Tension and Vigor scores by 0.50, 0.30 and −0.20, respectively. To determine how unusual today’s combination is, we recalculate C for each prior session using the subscale means and effective standard deviations available today. We then standardize today’s C against those recalculated values to obtain ZC.</p>
+<p>The spread of these historical composite scores sets the scale for ZC. If an athlete has always given the same Fatigue score, for example, Fatigue contributes no observed variation to that history. For each of its three subscales k, ck is the weight and sk is the observed standard deviation. The effective standard deviation is the larger of sk and the dispersion floor. The sum below adds to the observed composite variance only when a subscale’s standard deviation falls below its floor. The square root gives the denominator for ZC.</p>
+<p>ZC can be calculated once at least two prior sessions are eligible and the resulting denominator is positive. If the weighted terms exactly cancel, the denominator can still be zero (Appendix A, case 51). In that situation the composite is unavailable. DTH and individual subscale scores can still be used when their own requirements are met.</p>
+<p>PINGO first uses the BRUMS rules to assign a session an attention level at the 20th valid administration, the stage the protocol calls E3. Under the magnitude rule alone, a ZC above +1.5 and up to and including +2.0 gives Yellow (assessment). A value above +2.0 gives Red (priority assessment).</p>
+<p>Two further rules use total mood disturbance and Vigor directly. The specification labels them Acute Reactivity (R1) and Silent Disengagement (R5). We refer to them by their identifiers, because the labels describe behavioral interpretations that the numerical criteria do not establish. R1 requires a DTH z score above +1.5. Case 37 in Appendix A shows how the rule treats three possible responses against the same reference: DTH scores of 10, 13 and 18 yield z scores of 0, 0.625 and approximately 1.667, respectively, and only the score of 18 crosses the R1 threshold. Whether a session is eligible for review depends on the stage of monitoring.</p>
+<p>R5 is met when the Vigor z score is below −1.0 and the DTH z score is below +1.0 for at least two consecutive scheduled sessions. Interpreting this sequence as withdrawal from training or from the monitoring relationship would require an independent criterion. Missing an eligible BRUMS report on a scheduled training day breaks the sequence. A rest day with no scheduled session leaves it intact.</p>
+<p>R1 and R5 can each give a Yellow flag. Their DTH requirements exclude one another within a session, so only the size of ZC can produce Red when BRUMS is the sole source of information. The full protocol can also raise the priority when different types of signal occur together, a rule termed convergence. R1 belongs to the Acute domain and R5 to Vigor. Two rules combining recovery and stress (RESTQ-Sport-36) with mood (BRUMS) count together as one Accumulation domain (R² and R3).</p>
+<p>A rule combining athletic coping skills (ACSI-28BR) with mood counts toward the Structural domain (R4). Three or more active domains, or Accumulation and Vigor together, give Red. The session receives the higher priority indicated by the size of the score or by convergence.</p>
+<p>A later stage (E4) allows the standardized functional risk index (ZI) to contribute to the session’s priority. This broader index combines mood, recovery relative to stress, coping and self-efficacy. All four measures must be current and calculable, ZC must be available, and there must be at least 20 eligible prior sessions in which all four measures were current. Their historical weighted sum (J, defined in Appendix B) must also have a positive standard deviation. If a session falls short of any requirement, PINGO uses the available E3 rules. A partially calculated functional risk index (IRF) cannot determine a session’s color.</p>
+<h3>2.2 Threshold crossings for a single measure with a stable distribution</h3>
+<p>To calculate the crossing probability under a stable distribution, we assumed that the current score and all n earlier scores are independent observations from the same normal distribution.</p>
+<p>We used the sample standard deviation without a dispersion floor. Both the mean and the standard deviation have to be estimated from the earlier scores. The resulting z score is a standardized error in predicting the next observation. Dividing it by √(1 + 1/n) gives a Student’s t variable with n − 1 degrees of freedom (Hawkins, 1987; Quesenberry, 1991). The first expression below gives the probability of exceeding a fixed threshold c at that reference size. The second gives the threshold needed for a chosen upper-tail probability α.</p>
+<p>For comparison, if the population mean and standard deviation were known, 6.68% of observations from that normal distribution would exceed +1.5 and 2.28% would exceed +2.0. The first percentage includes observations above +2.0. The equation gives an exact benchmark for one independent, normally distributed score without a dispersion floor.</p>
+<p>The BRUMS composite uses three estimated subscale standard deviations, each with a floor, and can require the variance adjustment above. We used simulations to study that composite when scores were bounded or successive reports were correlated.</p>
+<h3>2.3 Simulated BRUMS reports</h3>
+<p>We followed the simulation reporting framework of Morris et al. (2019). The simulation generated a sequence of 80 pre-training BRUMS reports for each synthetic athlete. Each report contained six subscale scores, generated from six underlying continuous values, one per subscale, with unit variance and a first-order autoregressive structure. Within a session, the five negative mood dimensions correlated at 0.40 with one another, and each correlated at −0.30 with Vigor.</p>
+<p>We varied the score distribution, the correlation between successive sessions and the trajectory of the underlying mean. As a comparison, we used continuous, unbounded scores equal to 8 + 2.5 times the underlying value. Without a trend or correlation across sessions, each such score satisfies the assumptions in Section 2.2 before a dispersion floor is applied. The other two conditions produced whole numbers from 0 to 16, as in the BRUMS. In the condition we call a moderate concentration at zero, Fatigue scored zero in about 16% of sessions and each of the other four negative subscales in 48%.</p>
+<p>In the condition we call a pronounced concentration at zero, the target proportions were 35% for Fatigue, 80% for Tension and 87% for Depression, Anger and Confusion. Vigor was centered at the scale midpoint in both conditions. A concentration at zero is a property of the distribution of responses; the dispersion floor in Section 2.1 is a rule of calculation that sets the smallest standard deviation used in standardization.</p>
+<p>We set the underlying lag-one autocorrelation to 0, 0.30 or 0.60 and simulated trajectories with and without gradual improvement (drift). The mean either stayed constant or moved linearly by one underlying standard deviation, downward for the five negative mood subscales and upward for Vigor; the shift reached its full size at session 61 and remained there. Each combination included 20,000 synthetic athletes. We chose the nine stable conditions by crossing the three score distributions with the three autocorrelation levels. We did not estimate these parameters from athlete records. The range of results across them describes the influence of those choices and is not an interval estimate for any population of athletes.</p>
+<h3>2.4 References, criteria and outcomes in stable series</h3>
+<p>For each series we scored the same reports twice. PINGO’s cumulative reference used all eligible earlier sessions. An experimental alternative used at most the 20 most recent. For series without an imposed change, we counted sessions in which ZC exceeded +1.5 or +2.0, sessions satisfying R1 or R5, and sessions meeting any of the three criteria (ZC &gt; +1.5, R1 or R5). Within each session block (3–5, 6–10, 11–20, 21–40 and 41–80), we distinguished the percentage of sessions meeting a criterion from the percentage of athletes with at least one such session. An athlete can have several flagged sessions but counts only once in the latter measure.</p>
+<p>Within sessions 21–40, we identified each athlete’s runs, defined as maximal sequences of consecutive sessions meeting at least one criterion. For each condition we recorded the mean number of runs per athlete, the mean run length and the percentage of qualifying sessions that belonged to a run of two or more sessions. A run is a property of the simulated scores. In practice, one referral may span several runs, and a run may continue a signal that is already being handled.</p>
+<p>The early blocks show how the calculations behave before a team is authorized to use them. In the initial stage (E0, 0–4 valid reports), we calculated possible crossings retrospectively for sessions 3 and 4. The protocol treats ZC as provisional at E1 (5–9 valid reports) and E2 (10–19), with a bootstrap interval available to authorized staff. A session’s attention status remains UNDER CONSTRUCTION through E2. With complete records, sessions 11–20 therefore include nine provisional sessions and the first session eligible for an operational flag.</p>
+<p>For crossings of a composite threshold, the denominator was the number of sessions in which ZC could be calculated. For the frequency of meeting any of the three BRUMS criteria, it was the number of simulated session opportunities. For the percentage of athletes meeting a criterion at least once in a block, it was 20,000.</p>
+<h3>2.5 Imposed changes and paired controls</h3>
+<p>We next examined how each reference responded to a brief change in the same underlying series. During sessions 41–43, we raised Fatigue by δ underlying standard deviations, raised Tension by δ/2 and lowered Vigor by δ/2, with δ equal to 1, 2 or 3. This profile moves all three components of the composite in the direction that raises it.</p>
+<p>The outcome was the percentage of trajectories in which ZC crossed +1.5 at least once during sessions 41–43, among trajectories with a calculable ZC in at least one of those sessions. We call this the crossing rate during the change, and use the paired contrast below to estimate the net change attributable to the imposed shift.</p>
+<p>Because a threshold can be crossed in sessions 41–43 without any change, each trajectory was also scored over the same three sessions without the change. For each reference, we estimated the net change as the paired difference in crossing rates with and without the imposed change. We compared these net changes between references, retaining the pairing by trajectory.</p>
+<p>These paired contrasts were estimated for the eight combinations of score distribution, drift and reference examined previously (continuous scores and a pronounced concentration at zero, each with and without drift, all with independent sessions), at each δ.</p>
+<p>Differences in crossing rates during the imposed change may partly reflect differences already present without it. To compare the two references at the same frequency of crossing without a change, we raised the window threshold to target the cumulative reference’s no-change crossing rate at +1.5, using at least one crossing in sessions 41–43 as the outcome. The threshold was estimated in an independent set of 20,000 trajectories generated with a different seed and then applied to the main set. This calibration uses knowledge of the simulated scenario that a team would not have; it serves to compare the references and is not a proposed operating threshold.</p>
+<p>To see whether conclusions about the composite extended to the other two rules, we tested two additional change profiles. In the first, Depression, Anger and Confusion each rose by 2δ/3 underlying standard deviations, which changes the sum of the underlying values entering DTH by the same amount (2δ) as the composite profile while leaving Fatigue, Tension and Vigor unchanged. In the second, Vigor alone fell by δ. For these comparisons we used continuous scores and independent sessions, with and without drift, δ of 1 and 2, and recorded the added crossings for ZC &gt; +1.5, R1, R5 and any criterion during sessions 41–43.</p>
+<p>The historical analysis compared the two fixed cutoffs with thresholds adjusted for the number of prior observations as described in Section 2.2. At session 41, the cumulative reference contained 40 previous sessions and the window contained 20.</p>
+<h3>2.6 Reconstruction, revision analyses and Monte Carlo uncertainty</h3>
+<p>We had the original BRUMS tables but neither the program nor the synthetic trajectories that produced them. We therefore reconstructed the simulation from those tables and the PINGO version 5.6 specification, including its amendment of 26 November 2026. The original account left the order of random-number draws and the scaling and rounding of bounded scores partly unspecified. In the reconstruction we used NumPy’s PCG64 generator.</p>
+<p>For each autocorrelation level, its seed sequence contained 20261128 and the index of that level (0, 1 or 2). The same underlying trajectories were used for both references and for their paired changes. To generate each bounded score we multiplied the underlying value by 2.5, added a location chosen for the target proportion of zeros, rounded to the nearest integer (ties upward) and clipped the result to the range 0–16.</p>
+<p>Unless labeled historical, simulation estimates in the Results come from the reconstruction. Tables 2, 4 and 5 give the corresponding historical estimates in parentheses.</p>
+<p>The revision scripts used the archived functions for trajectory generation, score conversion and standardization without modification. They produced the paired controls, the matched-rate comparison, the alternative change profiles, the analysis of runs and Figure 1.</p>
+<p>The additional analyses used the same underlying main-sample trajectories as Tables 2, 4 and 5. Table 6 repeats the crossing rates under the imposed change from Table 5. Only the calibration sample for the matched-rate comparison was new; it used the seed sequence containing 20261128 and 10. Before running the new scripts, we reran the archived simulation in the pinned environment.</p>
+<p>The archived results for crossings during the imposed changes were identical to the archived files, as were all rate estimates reported in the tables; a single trajectory differed, affecting a few unreported estimates for continuous scores in sessions 3–5 near the numerical cutoff for a calculable composite.</p>
+<p>Monte Carlo uncertainty was estimated with the trajectory as the unit. For each estimate based on trajectories, and for each paired difference, we computed the per-trajectory value and report its standard deviation divided by √20,000 as the Monte Carlo standard error (SE).</p>
+<p>For session percentages, we calculated a proportion within each trajectory and used the between-trajectory variation to estimate Monte Carlo uncertainty. Finally, we subtracted each of the 109 rounded historical estimates from its reconstructed counterpart to describe the discrepancies between runs in percentage points.</p>
+<h3>2.7 Verification against worked examples in the specification</h3>
+<p>We checked selected calculations against examples for which the PINGO specification supplies both the input and the expected answer. Formal release requires all 51 acceptance cases to pass. Appendix A lists the 17 cases examined and their 33 expected outputs. For 31 numerical answers the allowed absolute difference was 10^−9. The remaining two were cases in which a score should be unavailable.</p>
+<p>The research implementation used Python and NumPy functions with double-precision arithmetic for the individual z scores, the corrected standard deviation of the composite and the full index adjustments. The earlier check derived the appendix calculations from the specification using rational moments and evaluating square roots to 80 decimal digits. It also tested the color cutoffs of +1.5 and +2.0 in case 14.</p>
+<p>For the present reconstruction we checked the 33 answers using symbolic arithmetic. We also evaluated six boundary values, testing each cutoff exactly, at one nearby value below it and at one nearby value above it. For the code that scores many simulated athletes at once, we used seven worked composite or total mood disturbance examples and one constructed series to check whether future observations could affect earlier scores.</p>
+<p>Case 3 requires a qualification. It gives numerical examples for coping and self-efficacy based on a single prior measurement, although a sample standard deviation requires at least two. We reproduced those two outputs under the example’s convention of substituting the dispersion floor. That comparison leaves open how the application handles eligibility or an unavailable component of a partial index.</p>
+<p>Formal acceptance also requires agreement with the deployed application on all 51 cases, including rules, deadlines and permissions. For each case the required record includes the input, expected and observed results, calculator version, date and person responsible.</p>
+<h3>3 Results</h3>
+<h3>3.1 Threshold crossings with a short history</h3>
+<p>At the third assessment, just two earlier scores are available to estimate an athlete’s usual level and variability. For a single measure with independent, normally distributed observations and no minimum imposed on the standard deviation, the chance of exceeding +1.5 was 21.8% with two earlier scores and 16.2% with three (Table 1).</p>
+<p>At the 20th valid assessment, when PINGO first permits operational use, 19 earlier scores were available and the probability was 8.05%. For comparison, it would be 6.68% if the underlying mean and standard deviation were known.</p>
+<p>The higher threshold, +2.0, was also crossed more often than its standard normal benchmark of 2.28%. The probabilities were 17.5% with two earlier scores, 11.3% with three and 3.35% with 19. With 20 earlier scores, the excess over the benchmark was about 19% in relative terms at +1.5 and 45% at +2.0. At that reference size, thresholds of 1.61 and 2.19 would restore the respective benchmark rates for a single measure. Even with 60 earlier scores, both fixed thresholds were still crossed more often than their benchmarks.</p>
+<p>Table 1. Probability that a new observation from a stable normal distribution exceeds a threshold when its mean and standard deviation are estimated from previous observations. The last two columns give the thresholds needed to keep the probability at 6.68% or 2.28%. Observations are independent and no dispersion floor is imposed. Scores above +2.0 are included in the column for scores above +1.5. Thresholds use the unrounded standard normal upper-tail probabilities at 1.5 and 2.0.</p>
+<p>For the BRUMS composite, the historical run reported crossing rates for continuous scores from independent sessions at fixed history lengths. The reconstruction did not tabulate those rates. With exactly 20 earlier sessions, ZC crossed +1.5 in 8.5% of sessions, compared with 8.0% for the single measure. With 40 earlier sessions, the corresponding rates were 7.4% and 7.3%. When the two thresholds were adjusted for the amount of history available at each session, composite crossing rates in the historical run were 7.0% and 2.4% in sessions 21–40 and 6.8% and 2.3% in sessions 41–80, closer to the single-measure benchmarks.</p>
+<h3>3.2 Sessions meeting one or more mood criteria</h3>
+<p>In sessions 21–40, each simulated athlete had enough prior assessments for the mood rules to operate. With continuous, independent scores and no underlying change, the composite exceeded +1.5 in 7.92% of calculable sessions, and in 9.22% when adjacent sessions were strongly correlated (autocorrelation 0.60; Table 2).</p>
+<p>When zeros were especially common, an occasional higher score could lie several standard deviations above the athlete’s mean, and the composite crossed +2.0 in 5.63% to 6.39% of sessions across the three levels of correlation, two to three times the 2.28% expected for a standard normal score. R5, which requires consecutive qualifying sessions, was met in 0.75% to 0.77% of independent sessions and in up to 2.85% at an autocorrelation of 0.60.</p>
+<p>Across the nine conditions, the percentage of sessions meeting at least one of the three criteria ranged from 11.37%, with continuous scores and independent sessions, to 16.90%, with a moderate concentration at zero and an autocorrelation of 0.60. These limits are the smallest and largest rates across the nine simulated conditions. Within any one condition, Monte Carlo uncertainty was small: the Monte Carlo SE of a session percentage was at most 0.08 percentage points, and that of an athlete percentage at most 0.24. The largest absolute difference between the 54 historical and reconstructed estimates was 0.52 percentage points.</p>
+<p>Table 2. Mood criteria in simulated sessions 21–40 with a stable underlying distribution and all previous scores as the reference. Each row represents 20,000 athletes. ZC denotes the composite, R1 an elevated total mood disturbance z score, and R5 two or more consecutive sessions of low Vigor with total mood disturbance below its cutoff. The first five outcome columns are percentages of sessions (for ZC, of sessions with a calculable composite); “Any criterion” counts a session once if ZC &gt; +1.5, R1 or R5 was present. The last column is the percentage of athletes with at least one qualifying session. Zero concentration refers to the proportion of simulated subscale scores at zero, not to the dispersion floor used in standardization. Values are from the reconstruction; the historical estimate is in parentheses.</p>
+<h3>3.3 More flagged sessions, fewer flagged athletes</h3>
+<p>With continuous scores and no trend, raising the correlation between consecutive sessions from 0 to 0.60 increased the percentage of sessions meeting a criterion from 11.37% to 14.96%, a difference of 3.60 percentage points (SE 0.09). Over the same 20 sessions, the percentage of athletes with at least one qualifying session fell from 90.82% to 86.43%, a difference of −4.40 points (SE 0.32). The same pattern appeared with both concentrations at zero (Table 2).</p>
+<p>Table 3 gives the number and length of runs. With continuous scores, the mean number of runs per athlete fell from 2.02 at an autocorrelation of 0 to 1.86 at 0.60, while the mean run length rose from 1.12 to 1.61 sessions and the share of qualifying sessions that belonged to a run of two or more rose from 21% to 61%. Among athletes with at least one qualifying session, the number of such sessions rose from 2.50 to 3.46. Greater session-to-session dependence therefore concentrated qualifying sessions in fewer athletes and in longer runs.</p>
+<p>Table 3. Distribution of qualifying sessions in sessions 21–40 of stable simulated series, cumulative reference. A run is a maximal sequence of consecutive sessions meeting at least one BRUMS criterion. Same trajectories as Table 2; Monte Carlo SEs were 0.009 or less for runs per athlete. Session and athlete percentages for the same conditions are in Table 2.</p>
+<h3>3.4 Threshold crossings as the history grows</h3>
+<p>In each of the three conditions shown in Table 4, the composite exceeded +1.5 in roughly one in five calculable sessions in the first block (sessions 3–5), even though the underlying mood distribution remained stable. In the reconstruction the proportion fell to 12.29–16.52% during sessions 6–10. At sessions 3 and 4 the calculation was retrospective, and from the fifth through the 19th valid assessment PINGO treats the composite as provisional and does not use it to initiate a referral.</p>
+<p>Operational use begins at session 20. The crossing rate was 1.4 to 2.3 percentage points lower in sessions 21–40 than in sessions 11–20. In both conditions with bounded scores, it still exceeded 9% during sessions 41–80. The first 20 operational assessments in a complete series are sessions 20–39, whereas the table groups the observations into the specified blocks. Across the 15 cells, the largest difference between runs was 0.31 percentage points.</p>
+<p>Table 4. Percentage of calculable sessions in which the BRUMS composite exceeded +1.5, by position in a stable simulated series. The reference includes all previous eligible sessions. Session 20 is the first eligible for operational use. Values are from the reconstruction; the historical estimate is in parentheses. Counts of unavailable composites were not retained in the historical early blocks.</p>
+<h3>3.5 Composite crossings during an imposed change</h3>
+<p>When the five negative mood scores trended downward and Vigor trended upward, the cumulative reference continued to include the athlete’s earlier, less favorable scores. Its mean lagged behind the improving scores, and the trend could increase the estimated variability by mixing scores from different stages of improvement. With continuous, independent scores and no imposed change, the composite exceeded +1.5 in 4.04% of sessions 21–40 and 1.84% of sessions 41–80 with the cumulative reference, and in 5.44% and 6.33% with the 20-session window (Table 5).</p>
+<p>With the same drift, the smallest imposed change (δ = 1) was followed by at least one composite crossing during sessions 41–43 in 40.72% of trajectories with the cumulative reference and 54.96% with the window. The window, however, already crossed more often in those three sessions without the change: scored without it, the same 20,000 trajectories crossed in 7.95% of cases with the cumulative reference and 15.28% with the window. The change thus added 32.78 percentage points (SE 0.33) with the cumulative reference and 39.68 (SE 0.35) with the window, a difference of 6.90 points (paired SE 0.34). Figure 1 shows a trajectory in which the 20-session window crossed +1.5 even without the imposed change.</p>
+<p>Figure 1. One simulated trajectory (continuous, independent scores with gradual improvement) scored with and without the imposed change in sessions 41–43 (shaded; δ = 1). (A) Fatigue score. (B) ZC against all previous sessions. (C) ZC against the most recent 20 sessions. Filled markers show crossings of +1.5 with the change; open markers show crossings that occur without it. Here the window crosses +1.5 at session 43 even without the change (ZC = 1.97), whereas the cumulative reference crosses only with it. The trajectory (number 24 of the archived set) was selected to illustrate this mechanism and is not typical of every history; Table 6 gives the frequencies. Sessions after 43 differ slightly between the two versions because the changed reports enter later references.</p>
+<p>Table 6 extends the paired control to every condition of Table 5. The window’s no-change crossing rate in sessions 41–43 exceeded that of the cumulative reference in all conditions, by 2.3 percentage points without drift and by 7.3 to 8.8 points with drift. The window added more crossings than the cumulative reference only for the smallest change after gradual improvement: by 6.90 points (SE 0.34) with continuous scores and 5.61 (SE 0.35) with a pronounced concentration at zero.</p>
+<p>In the other ten comparisons the cumulative reference added more, by 1.37 to 8.61 points. Without drift, the window’s crossing rate during the change was close to the cumulative one at δ = 1 (0.5 to 0.8 points higher) and lower at δ = 2 and 3; with continuous scores and δ = 2, for example, the cumulative reference crossed in 95.57% of trajectories in the reconstruction and the window in 94.71%.</p>
+<p>When the window threshold was calibrated to the cumulative reference’s no-change crossing rate in sessions 41–43 (Table 7), it required thresholds of 1.57 to 2.06. In the main set of trajectories, the achieved no-change rates differed from those of the cumulative reference by 0.05 to 0.09 percentage points, except with a pronounced concentration at zero and no drift, where the window’s rate was 0.49 points lower. Ties in the maximum composite for bounded scores can limit how closely a threshold matches the target.</p>
+<p>At these thresholds the cumulative reference crossed during the change more often than the window in all 12 comparisons, by 0.2 to 6.3 points. For the smallest change after gradual improvement, the difference was 3.33 points (SE 0.25) with continuous scores and 2.84 (SE 0.26) with a pronounced concentration at zero.</p>
+<p>The historical run also adjusted the two fixed thresholds for the length of history (Section 2.2). Without drift and with continuous scores, the adjustment gave a crossing rate of 7.1% in sessions 31–40 for each reference, and reduced the crossing rate during the smallest change from 65.8% to 63.4% with the cumulative reference and from 66.3% to 61.3% with the window. The reconstruction did not repeat this comparison.</p>
+<p>Table 5. Composite crossings of +1.5 for the cumulative and 20-session references with independent simulated sessions. The first two outcome columns give the percentage of calculable sessions above +1.5 with no imposed change. The last three give the percentage of eligible trajectories with at least one crossing during sessions 41–43 when the change was imposed; at size δ, Fatigue increased by δ underlying standard deviations, Tension by δ/2, and Vigor decreased by δ/2. These columns are not corrected for crossings that would have occurred without the change (see Table 6). Values are from the reconstruction; the historical estimate is in parentheses. Pronounced = pronounced concentration of responses at zero. Improving = gradual improvement over sessions 1–61.</p>
+<p>Table 6. Paired control for composite crossings in sessions 41–43. For each reference, the first value is the percentage of trajectories with at least one crossing of +1.5 when the change was imposed and the second the percentage in the same trajectories without the change. Net change = with minus without, computed within trajectories; Window − cumulative = difference between references in net change. Monte Carlo SEs, with the trajectory as the unit, are in parentheses. 20,000 trajectories per row, independent sessions; same trajectories as Table 5, whose crossing rates with the change are repeated here. Improving = gradual improvement over sessions 1–61.</p>
+<p>Table 7. Composite crossings during the change in sessions 41–43 after calibrating the window threshold. The cumulative reference uses +1.5. In an independent sample, we set the window threshold to target the proportion of no-change trajectories with at least one crossing in sessions 41–43 under the cumulative reference at +1.5. Percentages are of trajectories in the main set; the difference is window minus cumulative, computed within trajectories, with its Monte Carlo SE.</p>
+<h3>3.6 Which rules respond to which change</h3>
+<p>The composite profile raised Fatigue and Tension and lowered Vigor. All three shifts were in the direction that raises the composite. Table 8 gives the net change for each rule under both alternative profiles. When Depression, Anger and Confusion rose and the composite’s components were left unchanged, ZC added no crossings, by construction, whereas R1 added the same crossings as under the composite profile, because the change in DTH was the same: 20.37 points (SE 0.28) at δ = 1 without drift. R5 was met less often than without the change (−1.25, SE 0.08), because the rise in DTH moved sessions above the rule’s DTH limit.</p>
+<p>When Vigor alone fell, R5 added 14.94 points (SE 0.27) at δ = 1 and 39.79 (SE 0.36) at δ = 2 without drift, and 12.79 and 46.19 with drift; the composite, in which Vigor carries a weight of −0.20, added 10.41 and 21.61 points without drift. All three profiles increased the proportion of trajectories meeting at least one criterion. Without drift at δ = 1, the increases were 39.85 points for the composite profile, 14.20 for higher Depression, Anger and Confusion, and 22.94 for lower Vigor. For the 20-session window, estimates of the change in crossing rates were within 8 percentage points of the corresponding cumulative estimates.</p>
+<p>Table 8. Net change in the percentage of trajectories meeting each criterion at least once in sessions 41–43 under three change profiles (percentage points, Monte Carlo SE in parentheses). Continuous, independent scores; cumulative reference; 20,000 trajectories, the same as in Tables 5 and 6. Composite profile: Fatigue +δ, Tension +δ/2, Vigor −δ/2. D, A, Cf up: Depression, Anger and Confusion each +2δ/3, the same change in the underlying sum entering DTH as the composite profile. Vigor down: Vigor −δ. The no-change rates are percentages of trajectories with at least one session meeting the criterion in sessions 41–43.</p>
+<h3>3.7 Agreement with the expected test-case outputs</h3>
+<p>Across 17 selected test cases, all 31 numerical outputs agreed with their expected values within the specified tolerance, including the two case 3 outputs evaluated under the historical single-observation convention. Both examples expected to return no score also did so (Appendix A). The cases included a typical mood profile, histories in which one or three subscales stayed constant, and a history in which the terms of the composite canceled exactly. Additional cases checked the dispersion floor for individual scores, the minimum history needed for scoring, initial coping and self-efficacy scores, the joint contribution of those two measures and five configurations of the full index.</p>
+<p>The largest numerical discrepancy in the independent reconstruction was 6.66 × 10^−16 in double-precision arithmetic. Appendix A gives the values recorded in the earlier implementation. In case 39 a single earlier total mood disturbance score was insufficient to estimate variability. In case 51 exact cancellation left the composite with a zero denominator. Each returned “not computable.” A separate check of case 14 established how the rule handles scores exactly on a color boundary. When no other signal was active, exactly +1.5 remained Green and exactly +2.0 remained Yellow. The other rules’ boundaries were outside that check.</p>
+<p>Case 51 also exposed a difference in how software handles zero. Although the historical terms cancel exactly on paper, a computer can retain a standard deviation on the order of 10^−16. The earlier implementation treated standard deviations below 10^−12 as zero. For this example the independent check established cancellation algebraically. In the reconstructed simulations, the code recalculated the variance around its mean and treated a remaining variance of 10^−28 or less as unavailable. This numerical convention is specific to the simulation. The protocol itself requires a strictly positive, unrounded denominator.</p>
+<h3>4 Discussion</h3>
+<h3>4.1 Flagged sessions, flagged athletes and a psychologist’s workload</h3>
+<p>A mood score more than 1.5 estimated standard deviations above an athlete’s usual level is more common early in monitoring than later. With only a few earlier questionnaires, the estimates of the athlete’s average and variability are imprecise, and even if successive scores are independent and the underlying distribution remains normal and unchanged, a new score crosses +1.5 more often than the standard normal distribution would predict. At the first session eligible for operational use, this probability is 8.05% for a single measure, with 3.4% of observations at that assessment exceeding +2.0.</p>
+<p>The BRUMS composite adds other sources of variation. With continuous scores, increasing lag-one autocorrelation from 0 to 0.60 raised the proportion of calculable sessions with ZC &gt; +1.5 from 7.92% to 9.22%, and when many subscale scores clustered at zero, the composite exceeded +2.0 at two to three times the 2.28% expected for a standard normal score.</p>
+<p>When consecutive reports resembled one another more closely, more sessions met a criterion while fewer athletes met one at all, and the qualifying sessions were grouped into fewer and longer runs (Tables 2 and 3).</p>
+<p>A team that tracked only the total number of flagged sessions could conclude that the system was reaching more athletes when, in these trajectories, the opposite occurred. Those counts alone give no estimate of the time a psychologist would spend reviewing alerts.</p>
+<p>With five sessions per athlete per week, a roster of 100 athletes produces 500 sessions. If their scores behaved like the stable series in the simulation, 57 to 85 of those sessions in a week would meet a BRUMS criterion, and the block-based counts would correspond to roughly 46–59 runs per 500 sessions. Neither number is a count of referrals.</p>
+<p>A run can continue a signal already under review, a referral can span several runs, and the specification’s rules for avoiding duplicate referrals were not simulated. Estimating the professional demand of a given roster requires two measures the simulation does not provide: how many distinct referrals are opened and how much time each assessment takes. The specification proposes tracking assessment hours against the number of athletes per professional who have reached the stages for operational decisions (E3 or E4); those records, rather than the present counts, are the basis on which a staffing ratio can be evaluated.</p>
+<h3>4.2 Cumulative and 20-session references before and after threshold calibration</h3>
+<p>During gradual improvement, the cumulative reference still included earlier, less favorable mood scores. At +1.5, the 20-session window crossed more often during the smallest imposed change.</p>
+<p>The window also crossed more often in the same three sessions when no change was imposed, and once crossings without the change were subtracted, the excess for the window with continuous scores fell from 14.24 to 6.90 percentage points. Under larger changes, or without drift, the cumulative reference added more crossings.</p>
+<p>After the window threshold was calibrated to approximate the cumulative reference’s no-change crossing rate, the cumulative reference crossed more often during the change in every comparison. The excess ranged from 0.16 to 6.32 percentage points across window thresholds of +1.57 to +2.06 (Table 7). These comparisons changed both the reference history and the window threshold.</p>
+<p>A preference would depend on how often crossings without a change can be tolerated, how large and how sustained the changes of interest are, and how the athlete’s scores evolve beforehand. Tables 5–7 compare one window length with the cumulative history, under either stable conditions or gradual improvement. All three magnitudes refer to the same three-session change profile.</p>
+<p>Further comparisons could vary the window length and direction of drift, recording crossings both during the imposed change and in the paired no-change trajectories. Version 5.6 retains the cumulative reference.</p>
+<h3>4.3 Interpreting change in an athlete’s self-report</h3>
+<p>The imposed change in Table 5 was constructed to raise the composite: fatigue and tension, which carry positive weights, increased, and vigor, which carries a negative weight, decreased. Table 8 tests how the rules respond when other subscales change. Whether any of these score patterns indicates deterioration in an athlete remains untested.</p>
+<p>A rise in depression, anger and confusion that produced the same change in the underlying DTH sum as the composite profile left the composite unchanged. R1 was the only rule met more often under this profile. R5 was met less often. When only Vigor fell, R5 showed the largest increase in the proportion of trajectories meeting an individual criterion. An athlete’s state can change through many combinations of responses, and the simulation does not establish which combinations would warrant professional attention.</p>
+<p>R5 identifies a sequence of low Vigor with total mood disturbance below a set limit, and that sequence is verifiable from the scores. Calling it disengagement attributes to the athlete a behavioral pattern that would need to be established by an independent criterion, such as observed participation in training or in the monitoring relationship.</p>
+<p>A sequence of BRUMS scores can tell the psychologist which reported mood score changed, when it changed relative to the athlete’s own history, and whether the change recurred. It leaves open what happened during training and what consequences, if any, influenced how the athlete reported feeling. In behavior analysis, evidence that two events occurred together is insufficient to establish the function of a response (Contreras et al., 2023).</p>
+<p>Consider an athlete who reports unusual fatigue. A psychologist might call the athlete. If that call led staff to modify training, the next report would follow a different session. To examine whether contact with staff influenced later reports, investigators would first need to establish that the contact occurred and when. Following each signal through referral, professional decision and any subsequent contact or modification to training would allow a field study to distinguish changes following an intervention from changes already under way when a session was flagged. In the simulation, review criteria could be met under stable conditions, but no contact between an athlete and a psychologist took place.</p>
+<h3>4.4 Adjusting the threshold for history length</h3>
+<p>For a single measure with independent observations from a stable normal distribution and no dispersion floor, the history-specific thresholds in Table 1 recover the nominal crossing rates. An equivalent way to express the same calculation is to report how often a score at least this high would arise under the assumptions in Section 2.2. In the historical run, calibration from session 21 onward brought crossing rates for the continuous, independent composite close to their nominal values and reduced the crossing rate during the δ = 1 profile (Fatigue +1, Tension +0.5 and Vigor −0.5 underlying standard deviations) by 2 to 5 percentage points. To assess performance at a common target no-change rate, the achieved control rates and the rates during change should be reported together.</p>
+<p>Calibration for history length also leaves unaddressed the asymmetry that arises when many scores are at the lowest response level, particularly at the upper threshold. PINGO requires an evaluation and a dated amendment before either the threshold or the reference is changed.</p>
+<h3>4.5 Reproducing a calculation and establishing its utility in sport</h3>
+<p>Baer et al. (1968) distinguished describing procedures well enough for others to repeat them, showing which variables produced a change, and establishing the practical importance of that change. For the 17 selected cases, we tested whether another implementation could recover the expected outputs from the specified inputs and the assumptions reported in Section 2.7.</p>
+<p>Across 17 selected cases, the research implementation recovered the expected values for the pre-training composite, individual scores and full index, including the two expected unavailable scores. The two numerical outputs for case 3 used the example’s single-observation convention. Rerunning the archived simulation in its pinned environment reproduced its tabulated rates. One trajectory differed in unreported calculations for sessions 3–5.</p>
+<p>Checking the deployed application requires running all 51 acceptance cases in the application itself and documenting agreement with the expected results, including which scores are eligible, who can act on a referral, when a review is due, how signals combine across domains, and when a signal closes.</p>
+<p>Han et al. (2022) supported the six-factor structure of the BRUMS among athletes and non-athletes in Singapore, and Rohlfs et al. (2008) examined the Brazilian version in professional soccer players. More broadly, self-report measures can be sensitive to training load (Saw et al., 2016). Whether a particular combination of BRUMS scores selects sessions that warrant professional attention is a separate empirical question, and the crossing rates in Tables 5 to 8 refer to changes whose timing, direction and magnitude we set in advance.</p>
+<h3>4.6 Limits of the simulations</h3>
+<p>We generated normally distributed underlying scores with fixed correlations and chose the frequency of scores at the scale minimum without estimates from athletes. Gradual change was linear and lowered mean scores on the five negative mood dimensions while raising mean Vigor; a trend in the opposite direction could increase crossing rates, but we did not test it.</p>
+<p>We examined one window length, three change profiles of three sessions each, and a matching procedure that used knowledge of each scenario. The main simulation covered three BRUMS criteria and omitted the other rules and the process that avoids duplicate referrals. We did not isolate the effect of imposing a dispersion floor on total mood disturbance.</p>
+<p>All simulated series were complete. Because a missing report on a scheduled training day breaks the sequence that R5 requires, the frequency of R5 in these complete 80-session series may differ from its frequency under incomplete reporting.</p>
+<p>Reconstructing the earlier BRUMS simulation required choices about rounding, conversion to bounded scores and the order of random draws. The surviving aggregate results do not show which of these choices account for the differences between runs.</p>
+<p>The analyses added in this revision reuse the archived trajectories and functions, so they share the reconstruction’s assumptions and are subject to the same limits.</p>
+<h3>4.7 An independent criterion for professional review</h3>
+<p>To test prospectively whether flagged sessions are more likely to warrant review, investigators could sample both flagged and unflagged sessions, define in advance what constitutes a need for review, and ask assessors who cannot see the assigned color or the score that triggered selection to judge that need. The psychologist’s routine judgment that an alert is substantiated, unsubstantiated or inconclusive would document how the scores, dates and personal reference were interpreted, but it would not provide an independent assessment.</p>
+<p>Alongside that comparison, the specification calls for recording how many scheduled assessments yielded usable data, how often the dispersion floor was applied, the proportion of classified sessions that were Yellow or Red, and the proportion of referrals decided before training began. The simulated range of 11% to 17% supplies no target field rate. A prospective study would require ethics approval, informed consent and, for athletes under 18, consent from a parent or guardian, with alerts and professional decisions recorded as they occur.</p>
+<h3>5 Conclusion</h3>
+<p>In sessions 3–5, before PINGO can issue a flag, about one in five calculable composite scores exceeded +1.5 in each of the three conditions in Table 4. Across nine stable simulated conditions, at least one BRUMS criterion was met in 11.4% to 16.9% of sessions 21–40, and greater dependence between consecutive sessions produced more flagged sessions among fewer athletes.</p>
+<p>A recent 20-session window crossed the composite threshold more often than the cumulative history during a three-session change superimposed on gradual improvement, but it also crossed more often without the change; after calibration to the cumulative no-change rate, the cumulative reference produced more crossings during the change in all 12 comparisons. These conclusions concern the composite and the profile of change imposed on it; raising Depression, Anger and Confusion increased R1 crossings and left the composite unchanged. Lowering Vigor alone added more R5 crossings than R1 or composite crossings.</p>
+<p>The separate implementation recovered 31 numerical and two categorical outputs across 17 selected cases, using the historical single-observation convention for case 3. Whether the rules give priority to sessions in which a psychologist’s review is warranted remains to be answered with flagged and unflagged sessions from sport.</p>
+<h3>Declarations</h3>
+<p>Ethics. This computational study involved no human participants. It used mathematical derivations, simulated observations and worked examples from the PINGO specification.</p>
+<p>Data and code availability. The original supplement PINGO_Verificacao_Canonica.zip contains inputs, scripts and tabulations for Table 1 and Appendix A and the counts checked against the earlier coaching study for Table B1. The original BRUMS program and trajectories were unavailable. The research package Within-athlete z-score alert rules: symbolic verification and reconstructed BRUMS simulation, version 0.1.0, contains the reconstruction scripts, archived results, environment specifications and all 109 comparisons for Tables 2, 4 and 5; Zenodo published it on 30 November 2026 (https://doi.org/10.5281/zenodo.24699569). The scripts for Tables 3 and 6–8 and Figure 1 (revision_analyses.py and revision_figure1.py), which call the archived functions unchanged, and their outputs are included in version 0.2.0 (https://doi.org/10.5281/zenodo.24731544).</p>
+<p>Competing interests. Frederico Santos Veloso and Willian Vagner Dorneles Schneider co-founded the company involved in developing PINGO. Both authors contributed to the system’s development and hold rights to the associated research software. These relationships constitute potential competing interests.</p>
+<p>Funding. The computational reconstruction received no specific funding.</p>
+<p>Author contributions. Frederico Santos Veloso and Willian Vagner Dorneles Schneider co-authored this manuscript and co-created the research software for the reconstruction.</p>
+<p>Acknowledgments. We thank the reviewers. The paired contrast in the abstract reproduces a calculation made with the archived reconstruction during review.</p>
+<p>Use of artificial intelligence. AI assistance was used to generate and check the Python reconstruction. The archived software materials do not identify the model version used at that stage. OpenAI Codex (GPT-6) assisted with comparing the earlier tables with the reconstructed outputs and with drafting and revising the previous version of the manuscript. Claude (Anthropic; Claude Opus 5.5) wrote the scripts for Tables 3 and 6–8 and Figure 1 (which call the archived functions unchanged). ChatGPT (OpenAI) was used for proofreading, improving the fluency of the text and checking the consistency of the reference list. The authors reviewed all AI-assisted text, code and outputs and take full responsibility for the content. The formula checks and simulations were run in Python. Verification of the production application by a third party was outside the study.</p>
+<p>License. The authors license this manuscript under Creative Commons Attribution 4.0 International (CC BY 4.0). The software archive distributes code under the MIT License and documentation and results under CC BY 4.0.</p>
+<h3>Appendix A. Expected and obtained values for the selected test cases</h3>
+<p>Each row pairs the value specified for a test case with the value obtained in the earlier implementation. Case numbers come from the PINGO specification. DTH denotes total mood disturbance, A the total coping score and G the total self-efficacy score. J is the base sum of the full functional risk index (IRF). ZI expresses the index after contextual adjustments relative to the prior distribution of J. The two outputs for case 3 use the historical convention of applying the dispersion floor when only one earlier observation is available, as described in Section 2.7.</p>
+<p>Table A1. Expected and obtained values for 17 selected test cases.</p>
+<h3>Appendix B. Coaching context and advance warnings in the full index</h3>
+<h3>B.1 How coaching context entered the full index</h3>
+<p>A separate, earlier simulation asked whether an athlete’s report about the coach should change the contribution of elevated Tension and Anger to the full index. It varied the weight of that adjustment and counted how often a Yellow or Red session preceded a simulated episode of functional difficulty. We report the earlier study’s tables and documentation here without rerunning that simulation. Because its outcome and its set of eligible sessions differ from those of the BRUMS analysis, its results are kept apart from the main text.</p>
+<p>In version 5.6 the adjustment adds 0.40 × w × K × U to the unadjusted index J. The coaching contrast K is the normalized mean for Negative Personal Rapport minus that for Personal Rapport. The historical model used dimension means from the 36-item Coaching Behavior Scale for Sport (CBSS) named in the specification. Its correspondence with the form examined by Koh et al. (2014) requires verification. To calculate U, the protocol takes the amount by which each raw Tension or Anger score exceeds the athlete’s earlier mean, counts zero for a score at or below that mean, sums the two amounts and divides by the effective standard deviation of DTH. Thus the coaching term contributes only if Tension or Anger rises above its own mean. The simulation varied the coaching weight w across 0, 0.25, 0.50, 0.75 and 1.00, the last being the specified operational weight. The separate weight for motivational climate remained at 0.25.</p>
+<p>The base sum J combines total mood disturbance (DTH) with the balance of recovery minus stress (B), total coping (A) and total self-efficacy (G). For each historical session the protocol takes the measures current at that session and standardizes them using the reference available at today’s session t.</p>
+<p>IC is the index after the coaching adjustment. The second adjustment concerns motivational climate. Its contrast, L, is the difference between the mean ego and task scores divided by four. It applies to the amount by which IC exceeds the historical mean of J. If IC is at or below that mean, the climate adjustment is zero. The mean and sample standard deviation of J are calculated before either contextual adjustment and provide the reference for the final standardized index, ZI. If a contextual profile is unavailable, the protocol omits the associated adjustment and records the reason.</p>
+<p>The coaching study simulated 4,096 one-year athlete histories with at most one session per day. The simulated schedule included pre-training BRUMS scores, weekly recovery and stress scores (RESTQ-Sport-36), and coping (ACSI-28BR), self-efficacy (GSE-10) and motivational climate (PMCSQ-2BR) scores every 13 weeks. Coaching behavior scores (CBSS dimension means) were generated every 26 weeks. The day’s eligible measures were available before training. Of 1,081,026 scheduled sessions, 713,049 met the E4 requirements. Scoring used the cumulative reference and the highest priority indicated by ZC, ZI or active domains.</p>
+<p>A logistic model generated episodes of functional difficulty from the acute state, accumulation, demand, an athlete-specific random intercept and the interaction between underlying context and affective activation. The inputs to the outcome model excluded the IRF, session colors and flags. We compared four possible relationships between context and outcome, ranging from inverse or null to moderately or strongly favorable. Within each hypothesis, the same trajectories and random draws were used at all five weights.</p>
+<p>An episode began after three days free of events. Advance warning could be assessed only if at least one E4 session took place in the three days before onset, excluding the onset day. Any Yellow or Red session in that window counted as an advance warning, including a signal that was already active. The simulation did not generate referrals or interventions.</p>
+<p>For the cost comparison, 697,230 E4 sessions had a complete three-day follow-up window containing at least one scheduled training session. The cost assigned to a window with an episode but no warning was three times the cost of a window with a warning but no episode. Within each hypothesis, we measured the extra cost of each weight relative to the least costly of the five. We then identified the weight with the smallest worst-case extra cost across the four hypotheses and examined how stable that choice was in 1,000 paired resamples by athlete or synthetic pair.</p>
+<h3>B.2 Advance warnings under different coaching weights</h3>
+<p>Increasing the weight given to coaching context from zero to its specified value of 1.00 changed the proportion of episodes with advance warning by less than one percentage point under every assumed relationship between coaching context and subsequent difficulty (Table B1). The change was −0.106 percentage points (95% interval −0.216 to −0.002) under the inverse relationship, +0.166 (+0.058 to +0.272) under the null, +0.366 (+0.261 to +0.473) under the moderately favorable relationship and +0.615 (+0.508 to +0.717) under the strongly favorable relationship.</p>
+<p>Moving from weight zero to 1.00 also raised the proportion of warnings in windows with no episode in the next three days under all four assumptions. Across the 713,049 sessions eligible for the full index (stage E4), the change in weight altered the assigned color in 14,390 sessions (2.02%), including switches between Yellow and Red. In the seven change scenarios, one of which altered data coverage, the median time from onset to the first flagged E4 session was the same at weights of zero, 0.50 and 1.00.</p>
+<p>The preferred weight depended on how costly it was to miss an episode relative to issuing a warning followed by no episode. When a missed episode carried three times the cost of an unconfirmed warning, a weight of 0.50 had the smallest worst-case excess cost across the four assumed relationships (0.43 per 1,000 opportunities, compared with 1.26 at weight zero, 0.83 at 0.25, 0.96 at 0.75 and 1.54 at 1.00). The same weight was selected in 95.6% of 1,000 paired resamples. Equal costs favored 0.25. A fivefold cost for a missed episode again favored 0.50 (72.4% of resamples). At 0.50 the coaching adjustment can multiply the contribution of increases in Tension and Anger by 0.50 to 1.50; at the specified weight of 1.00 the range is zero to two. Other rules can still assign a higher session priority. The simulated cost comparison does not establish which weight would be preferable for athletes. Version 5.6 retains w = 1.00. Any change would require evaluation and a dated amendment.</p>
+<p>Table B1. Coaching adjustment in 4,096 simulated year-long histories from the earlier study. “Anticipated episodes” is the percentage of evaluable episodes preceded by a Yellow or Red session in the previous three days. The last column group gives the percentage of eligible E4 sessions flagged among those with complete follow-up, at least one scheduled session and no episode beginning in the next three days. The present reconstruction did not rerun this simulation.</p>
+<p>Table B1 starts with sessions eligible for the full index and asks how often they were flagged when no episode followed. Table 2 counts sessions meeting a mood criterion in stable simulated series. In the stable scenario for the full index, counting all flagged sessions regardless of subsequent episodes yielded 17.1 per 100 E4 opportunities at weight zero and 17.3 at weight 1.00.</p>
+<h3>References</h3>
+<p>Baer, D. M., Wolf, M. M., &amp; Risley, T. R. (1968). Some current dimensions of applied behavior analysis. Journal of Applied Behavior Analysis, 1(1), 91–97. https://doi.org/10.1901/jaba.1968.1-91</p>
+<p>Berthelot, G., Gelein, B., Meinadier, É., Orhant, E., &amp; Dedecker, J. (2026). A guide to Z-score-based methods, with illustrations from biological data sets. The Journal of Sport and Exercise Science, 10(1), 54–70. https://doi.org/10.36905/jses.2026.01.06</p>
+<p>Contreras, B. P., Tate, S. A., Morris, S. L., &amp; Kahng, S. (2023). A systematic review of the correspondence between descriptive assessment and functional analysis. Journal of Applied Behavior Analysis, 56(1), 146–165. https://doi.org/10.1002/jaba.958</p>
+<p>Fisher, A. J., Medaglia, J. D., &amp; Jeronimus, B. F. (2018). Lack of group-to-individual generalizability is a threat to human subjects research. Proceedings of the National Academy of Sciences, 115(27), E6106–E6115. https://doi.org/10.1073/pnas.1711978115</p>
+<p>Han, C. S. Y., Parsons-Smith, R. L., Fogarty, G. J., &amp; Terry, P. C. (2022). Psychometric properties of the Brunel Mood Scale among athletes and non-athletes in Singapore. International Journal of Sport and Exercise Psychology, 20(3), 698–714. https://doi.org/10.1080/1612197X.2021.1919740</p>
+<p>Hawkins, D. M. (1987). Self-starting cusum charts for location and scale. The Statistician, 36(4), 299–316. https://doi.org/10.2307/2348827</p>
+<p>Haynes, S. N., Mumma, G. H., &amp; Pinson, C. (2009). Idiographic assessment: Conceptual and psychometric foundations of individualized behavioral assessment. Clinical Psychology Review, 29(2), 179–191. https://doi.org/10.1016/j.cpr.2008.12.003</p>
+<p>Koh, K. T., Kawabata, M., &amp; Mallett, C. J. (2014). The Coaching Behavior Scale for Sport: Factor structure examination for Singaporean youth athletes. International Journal of Sports Science &amp; Coaching, 9(6), 1311–1324. https://doi.org/10.1260/1747-9541.9.6.1311</p>
+<p>Molenaar, P. C. M. (2004). A manifesto on psychology as idiographic science: Bringing the person back into scientific psychology, this time forever. Measurement: Interdisciplinary Research and Perspectives, 2(4), 201–218. https://doi.org/10.1207/s15366359mea0204_1</p>
+<p>Morris, T. P., White, I. R., &amp; Crowther, M. J. (2019). Using simulation studies to evaluate statistical methods. Statistics in Medicine, 38(11), 2074–2102. https://doi.org/10.1002/sim.8086</p>
+<p>Quesenberry, C. P. (1991). SPC Q charts for start-up processes and short or long runs. Journal of Quality Technology, 23(3), 213–224. https://doi.org/10.1080/00224065.1991.11979327</p>
+<p>Rebelo, A., Bishop, C., Thorpe, R. T., Turner, A. N., &amp; Gabbett, T. J. (2026). Monitoring training effects in athletes: A multidimensional framework for decision-making. Sports Medicine, 56(7), 1603–1624. https://doi.org/10.1007/s40279-026-02417-4</p>
+<p>Rohlfs, I. C. P. M., Rotta, T. M., Luft, C. D. B., Andrade, A., Krebs, R. J., &amp; Carvalho, T. (2008). A Escala de Humor de Brunel (Brums): instrumento para detecção precoce da síndrome do excesso de treinamento. Revista Brasileira de Medicina do Esporte, 14(3), 176–181. https://doi.org/10.1590/S1517-86922008000300003</p>
+<p>Saulière, G., Dedecker, J., Marquet, L.-A., Rochcongar, P., Toussaint, J.-F., &amp; Berthelot, G. (2019). Z-scores-based methods and their application to biological monitoring: An example in professional soccer players. Biostatistics, 20(1), 48–64. https://doi.org/10.1093/biostatistics/kxx044</p>
+<p>Saw, A. E., Main, L. C., &amp; Gastin, P. B. (2016). Monitoring the athlete training response: Subjective self-reported measures trump commonly used objective measures: A systematic review. British Journal of Sports Medicine, 50(5), 281–291. https://doi.org/10.1136/bjsports-2015-094758</p>
+<p>Sistema PINGO: Documento Canônico de Engenharia Comportamental (versão 5.6). (2026). [Especificação técnica não publicada].</p>
+<p>Terry, P. C., Lane, A. M., &amp; Fogarty, G. J. (2003). Construct validity of the Profile of Mood States–Adolescents for use with adults. Psychology of Sport and Exercise, 4(2), 125–139. https://doi.org/10.1016/S1469-0292(01)00035-8</p>
+<p>Terry, P. C., Lane, A. M., Lane, H. J., &amp; Keohane, L. (1999). Development and validation of a mood measure for adolescents. Journal of Sports Sciences, 17(11), 861–872. https://doi.org/10.1080/026404199365425</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
