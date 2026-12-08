@@ -3,6 +3,7 @@
  "module": "ethics_check",
  "looked_at": [
   "1122_v1",
+  "1126_v1",
   "1127_v1",
   "1128_v1",
   "1129_v2",
@@ -110,6 +111,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "1126_v1",
+   "title": "What if mechanistic inconsistency were a signal? The differentiated-signatures hypothesis of stereotype threat in the motor domain",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1126",
+   "published": "2026-10-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
    "findings": []
   }
  ]
