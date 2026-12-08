@@ -2,6 +2,7 @@
  "format": 2,
  "module": "power",
  "looked_at": [
+  "1105_v1",
   "1106_v1",
   "1107_v1",
   "1108_v1",
@@ -232,6 +233,21 @@
     {
      "sentence": "The present study was a secondary analysis of an existing dataset, and the available sample size was therefore fixed by the original data collection. The sample size for the parent study (approximately 40 participants) was determined by combining a Bayesian simulation approach with pragmatic constraints, with repeated assessment of each participant across six condition × load combinations and three trials per load expected to provide substantial information for estimating mean responses and within-participant variability across the loading range. No separate a priori sample-size calculation w…",
      "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "1105_v1",
+   "title": "Comparative Analysis of Postural Control in Competitive Cross-Country Skiers and Non-Skiers",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1105",
+   "published": "2026-10-07",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Given the exploratory nature of the study, no a priori sample-size calculation was performed. Instead, a simulation-based sensitivity analysis was conducted using the fitted statistical models (Ditroilo et al., 2025). For each outcome, the analysis estimated the minimum interaction magnitude associated with 80% power at α = 0.05. The sensitivity analysis targeted the Group × Pole interaction in double stance and the Group × Beam × Pole interaction in single stance. Because the models used a log link, minimum detectable effects were expressed as interaction ratios on the response scale, with 1…",
+     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
     }
    ]
   }
