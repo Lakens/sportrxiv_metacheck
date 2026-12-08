@@ -2,6 +2,7 @@
  "format": 2,
  "module": "marginal",
  "looked_at": [
+  "1113_v1",
   "1114_v1",
   "1117_v1",
   "1118_v1",
@@ -98,6 +99,23 @@
    "findings": [
     {
      "sentence": "46.3%), a difference that was only borderline statistically significant, and that acceptance of private insurance was also higher in expansion states (96.7% vs 91.3%). 13 The median wait for a first appointment was 2 days in both groups, although the range was wider in expansion states. 13 The most common reason practices gave for not accepting Medicaid was having no contract with the program, and the authors of both audits suspected that low reimbursement underlies many such responses. 13, 31 Taken together, these findings suggest that expanding insurance coverage through Medicaid did not (on its own) close the gap in physical therapy access between publicly and privately insured patients, and that reimbursement rates, provider network participation, or other factors may be more direct drivers of access than coverage eligibility alone."
+    }
+   ]
+  },
+  {
+   "id": "1113_v1",
+   "title": "Unconscious Solar Archetypes in Elite Hockey Management: Evaluating Front-Office Selection Bias and On-Ice Tactical Execution",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1113",
+   "published": "2026-10-21",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 2 effects with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "While underlying possession metrics (CF%, xGF%) yielded a decisive null finding for both the Aries and broader Fire cohorts, analysis of Actual Goals For Percentage (GF%) revealed a borderline significant anomaly among Fire-element skaters with a large effect size (47.39% vs."
+    },
+    {
+     "sentence": "Conversely, the borderline significant anomaly and large effect size observed in Actual Goals For Percentage (GF%;, Cohen's ) suggest that this cohort over-performs its underlying 𝑝 = 0.0736 𝑑 = 0.81 expected metrics through opportunistic finishing and shooting efficiency."
     }
    ]
   },

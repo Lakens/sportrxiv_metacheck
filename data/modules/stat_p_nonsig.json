@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1113_v1",
   "1114_v1",
   "1117_v1",
   "1118_v1",
@@ -287,6 +288,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1113_v1",
+   "title": "Unconscious Solar Archetypes in Elite Hockey Management: Evaluating Front-Office Selection Bias and On-Ice Tactical Execution",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1113",
+   "published": "2026-10-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
