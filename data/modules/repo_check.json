@@ -2,6 +2,7 @@
  "format": 2,
  "module": "repo_check",
  "looked_at": [
+  "1084_v2",
   "1100_v2",
   "1102_v3",
   "1105_v1",
@@ -166,6 +167,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 3 files in 3 repositories.\n-  We found 0 README files and 3 repositories without READMEs.\n-  We found 3 files with a naming suggestion.",
+   "findings": []
+  },
+  {
+   "id": "1084_v2",
+   "title": "Fall Risk Screening Practices in Emergency Departments: A Scoping Review",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1084",
+   "published": "2026-11-03",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 file in 1 repository. The paper cites osf.io/VE5WQ only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 1 file naming problem to fix.",
    "findings": []
   },
   {
