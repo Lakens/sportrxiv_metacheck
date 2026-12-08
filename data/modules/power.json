@@ -2,6 +2,7 @@
  "format": 2,
  "module": "power",
  "looked_at": [
+  "1119_v1",
   "1121_v3",
   "1122_v1",
   "1125_v1",
@@ -184,6 +185,29 @@
     {
      "sentence": "Table A3 Behm et al. 2013 Soleus H/M ratio after tapotement with or without stretch Behm DG, Peach A, Maddigan M, Aboodarda SJ, DiSanto MC, Button DC, et al. Massage and stretching reduce spinal reflex excitability without affecting twitch contractile properties. Journal of Electromyography and Kinesiology. 2013;23(5):1215-1221. https://doi.org/10.1016/j.jelekin.2013.05.002 Methods Findings Timing and recovery Caveats Authors' interpretation (reported, not endorsed) Participants/design. 17 healthy recreationally active students (13 women, 22.2 ± 0.8 years; four men, 31 ± 8.4 years). Randomize…",
      "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "1119_v1",
+   "title": "Acute effects of six real-world warm-up and stretching strategies on strength, power and sprinting",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1119",
+   "published": "2026-10-16",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 3 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "Groups were not matched on age or sex: the static-stretching group was both older (32.9 ± 10.7 y, vs 19-24 y in the other groups) and predominantly male (9 males, 1 female), while the specific-warm-up-set group was predominantly female (2 males, 8 females). Although change scores reduce the influence of absolute between-person differences and no sex × group interaction was detected, residual confounding of the between-groups comparisons by age and sex cannot be excluded, particularly given the significant multivariate sex main effect. With 10 participants per group, power to detect small betw…",
+     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "The study was designed and conducted in the mid-2000s, before a priori sample size estimation was routine practice in this field, and no a priori calculation was performed; the sample comprised all 60 eligible volunteers recruited, allocated 10 per group. In line with current recommendations for studies without a priori estimation 22, a sensitivity analysis was conducted for the primary analyses: for a six-group one-way ANOVA with n = 10 per group and α = 0.05, the design provides 80% power to detect a between-groups effect of Cohen's f ≥ 0.49 (η² ≥ 0.19). The significant omnibus effects obse…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "In a factorial MANOVA with sex, treatment group and their interaction as factors, the multivariate effect of sex was significant (Wilks' Λ = 0.535, F(12, 37) = 2.68, p = 0.011, partial η² = 0.465, observed power = 0.94), whereas the warm-up (group) effect was not (Wilks' Λ = 0.203, F(60, 177) = 1.20, p = 0.185, partial η² = 0.273), and there was no sex × group interaction (Wilks' Λ = 0.294, F(60, 177) = 0.88, p = 0.710, partial η² = 0.217). Without sex in the model, the group-only multivariate criterion was at best borderline (Wilks' Λ = 0.202, p = 0.047; Pillai's trace = 1.249, p = 0.085).",
+     "note": "Not found: the sample size, the alpha level, the effect size, the software."
     }
    ]
   }

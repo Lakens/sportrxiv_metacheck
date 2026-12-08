@@ -2,6 +2,7 @@
  "format": 2,
  "module": "prereg_check",
  "looked_at": [
+  "1119_v1",
   "1121_v3",
   "1122_v1",
   "1125_v1",
@@ -173,6 +174,16 @@
    "report_page": true,
    "light": "info",
    "summary": "We found 1 preregistration.",
+   "findings": []
+  },
+  {
+   "id": "1119_v1",
+   "title": "Acute effects of six real-world warm-up and stretching strategies on strength, power and sprinting",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1119",
+   "published": "2026-10-16",
+   "report_page": true,
+   "light": "info",
+   "summary": "No preregistration links were found.",
    "findings": []
   }
  ]

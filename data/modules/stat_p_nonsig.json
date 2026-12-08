@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1119_v1",
   "1121_v3",
   "1122_v1",
   "1125_v1",
@@ -293,6 +294,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 14 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1119_v1",
+   "title": "Acute effects of six real-world warm-up and stretching strategies on strength, power and sprinting",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1119",
+   "published": "2026-10-16",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 13 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

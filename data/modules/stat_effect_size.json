@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_effect_size",
  "looked_at": [
+  "1119_v1",
   "1121_v3",
   "1122_v1",
   "1125_v1",
@@ -415,6 +416,37 @@
      "sentence": "Omnibus Interaction: (F (2, 171) = 1.44, p = .24).",
      "mark": "F(2, 171) = 1.44",
      "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "1119_v1",
+   "title": "Acute effects of six real-world warm-up and stretching strategies on strength, power and sprinting",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1119",
+   "published": "2026-10-16",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "There was no between-groups difference in the change in CMJ height (F(5, 54) = 0.503, p = 0.773), flight time (F = 0.594, p = 0.705) or contact time (F = 1.506, p = 0.203).",
+     "mark": "F(5, 54) = 0.503",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The omnibus ANOVA was significant for 10-m sprint time (F(5, 54) = 4.112, p = 0.003).",
+     "mark": "F(5, 54) = 4.112",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "In a factorial MANOVA with sex, treatment group and their interaction as factors, the multivariate effect of sex was significant (Wilks' Λ = 0.535, F(12, 37) = 2.68, p = 0.011, partial η² = 0.465, observed power = 0.94), whereas the warm-up (group) effect was not (Wilks' Λ = 0.203, F(60, 177) = 1.20, p = 0.185, partial η² = 0.273), and there was no sex × group interaction (Wilks' Λ = 0.294, F(60, 177) = 0.88, p = 0.710, partial η² = 0.217).",
+     "mark": "F(60, 177) = 1.20",
+     "note": "The effect size partial η² = 0.273 does not fit the test. No match under partial eta-squared formula from F and dfs. Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
+    },
+    {
+     "sentence": "In a factorial MANOVA with sex, treatment group and their interaction as factors, the multivariate effect of sex was significant (Wilks' Λ = 0.535, F(12, 37) = 2.68, p = 0.011, partial η² = 0.465, observed power = 0.94), whereas the warm-up (group) effect was not (Wilks' Λ = 0.203, F(60, 177) = 1.20, p = 0.185, partial η² = 0.273), and there was no sex × group interaction (Wilks' Λ = 0.294, F(60, 177) = 0.88, p = 0.710, partial η² = 0.217).",
+     "mark": "F(60, 177) = 0.88",
+     "note": "The effect size partial η² = 0.217 does not fit the test. No match under partial eta-squared formula from F and dfs. Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
     }
    ]
   }
