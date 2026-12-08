@@ -3,6 +3,7 @@
  "module": "reproducibility_check",
  "looked_at": [
   "1122_v1",
+  "1128_v1",
   "1129_v2",
   "1131_v1",
   "1132_v1",
@@ -204,6 +205,23 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "1128_v1",
+   "title": "Muscle load in trail running: A proposal to separate eccentric dose from response",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1128",
+   "published": "2026-11-18",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "muscle_load_analysis.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "muscle_load_analysis.py: error: the following arguments are required: --registro, --sessions, --streams",
+     "missing_files": null
+    }
+   ],
+   "scripts": 3
   },
   {
    "id": "1164_v1",
