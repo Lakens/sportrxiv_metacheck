@@ -3,6 +3,7 @@
  "module": "stat_p_nonsig",
  "looked_at": [
   "1084_v2",
+  "1092_v2",
   "1093_v1",
   "1095_v1",
   "1096_v1",
@@ -360,6 +361,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 13 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1092_v2",
+   "title": "Exploring new heights: Visual behaviour of novice, intermediate, and experienced climbers",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1092",
+   "published": "2026-10-14",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {

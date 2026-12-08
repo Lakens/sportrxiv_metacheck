@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1084_v2",
+  "1092_v2",
   "1093_v1",
   "1095_v1",
   "1096_v1",
@@ -439,6 +440,22 @@
     {
      "reference": "Steele, C. M., & Aronson, J. (1995). Stereotype threat and the intellectual test performance of African Americans. Journal of Personality and Social Psychology, 69(5), 797-811. https://doi.org/10.1037/0022-3514.69.5.797",
      "link": "https://pubpeer.com/publications/2DE4A5E1182DD0616AF5BBC99CF3BA",
+     "note": "1 comment on PubPeer"
+    }
+   ]
+  },
+  {
+   "id": "1092_v2",
+   "title": "Exploring new heights: Visual behaviour of novice, intermediate, and experienced climbers",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1092",
+   "published": "2026-10-14",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Vickers, J. N. (1996). Visual control when aiming at a far target. Journal of Experimental Psychology: Human perception and performance, 22(2), 342. https://doi.org/10.1037/0096-1523.22.2.342",
+     "link": "https://pubpeer.com/publications/F0900CEF17E8BA9E824FAFEAD06799",
      "note": "1 comment on PubPeer"
     }
    ]
