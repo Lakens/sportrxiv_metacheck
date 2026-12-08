@@ -3,6 +3,7 @@
  "module": "stat_effect_size",
  "looked_at": [
   "1122_v1",
+  "1127_v1",
   "1128_v1",
   "1129_v2",
   "1131_v1",
@@ -344,6 +345,72 @@
     {
      "sentence": "Pooled 20 - 120-s mean exceeded baseline and later means (F(3,33) = 4.44), and control (F(1,21) = 9.83); p < .05. Group × time F(7,154) = 2.59 and F(2,44) = 4.54, p < .05. Control unchanged.",
      "mark": "F(2,44) = 4.54",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "1127_v1",
+   "title": "Framing Running Difficulty: Effects on Exertion Prediction Error and Pleasure",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1127",
+   "published": "2026-10-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 11 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Approach over avoidance tendencies also differed by physical activity level (F (2, 161) = 5.06, p = .007), being greater in more active participants (see OSF for output files: https://osf.io/dw2jp/files/osfstorage).",
+     "mark": "F(2, 161) = 5.06",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The interaction of PEexert and framing approached significance (F (2, 50) = 2.86, p = .06).",
+     "mark": "F(2, 50) = 2.86",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Omnibus Framing effect: (F (2, 173) = 9.81, p < .001).",
+     "mark": "F(2, 173) = 9.81",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Omnibus Framing effect: (F (2, 173) = 6.94, p = .001).",
+     "mark": "F(2, 173) = 6.94",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Omnibus Framing effect: (F (2, 173) = 2.01, p = .13).",
+     "mark": "F(2, 173) = 2.01",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Omnibus Framing effect: (F (2, 170) = 2.78, p = .06).",
+     "mark": "F(2, 170) = 2.78",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Omnibus Interaction: (F (2, 170) = .91, p = .40).",
+     "mark": "F(2, 170) = .91",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Omnibus Framing effect: (F (2, 170) = .39, p = .68).",
+     "mark": "F(2, 170) = .39",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Omnibus Interaction: (F (2, 170) = .68, p = .51).",
+     "mark": "F(2, 170) = .68",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Omnibus Framing effect: (F (2, 171) = .15, p = .85).",
+     "mark": "F(2, 171) = .15",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Omnibus Interaction: (F (2, 171) = 1.44, p = .24).",
+     "mark": "F(2, 171) = 1.44",
      "note": "No effect size reported with this test."
     }
    ]

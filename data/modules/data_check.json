@@ -3,6 +3,7 @@
  "module": "data_check",
  "looked_at": [
   "1122_v1",
+  "1127_v1",
   "1128_v1",
   "1129_v2",
   "1131_v1",
@@ -24949,6 +24950,197 @@
      "column": null,
      "label": "gps_raw_data",
      "detail": "6 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "1127_v1",
+   "title": "Framing Running Difficulty: Effects on Exertion Prediction Error and Pleasure",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1127",
+   "published": "2026-10-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 6 files: 4 data, 2 documentation.\n-  We found 4 tabular data files and extracted 197 columns from 4 of them.\n-  We grouped the files into 1 study group (pilot1). We ran automated data-quality checks on 197 columns; 28 columns have at least one potential issue (15 columns whose name contains file-illegal characters or is excessively long; 9 columns with no observed values (entirely empty); 4 columns with numeric values stored as text). We detected demographic column for Gender. 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Pilot Data_Framing_2024_for sample size estimation.omv",
+     "column": "1/3rpe",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Pilot Data_Framing_2024_for sample size estimation.omv",
+     "column": "2/3rpe",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Pilot Data_Framing_2024_for sample size estimation.omv",
+     "column": "3/3rpe",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Pilot Data_Framing_2024_for sample size estimation.omv",
+     "column": "ipaq_class",
+     "label": "Empty column",
+     "detail": "Column is empty: all 240 values are missing."
+    },
+    {
+     "file": "Analyses_24.09.26_final.omv",
+     "column": "gender",
+     "label": "Empty column",
+     "detail": "Column is empty: all 182 values are missing."
+    },
+    {
+     "file": "Analyses_24.09.26_final.omv",
+     "column": "weather",
+     "label": "Empty column",
+     "detail": "Column is empty: all 182 values are missing."
+    },
+    {
+     "file": "Analyses_24.09.26_final.omv",
+     "column": "mud",
+     "label": "Empty column",
+     "detail": "Column is empty: all 182 values are missing."
+    },
+    {
+     "file": "Analyses_24.09.26_final.omv",
+     "column": "physical_activity_level",
+     "label": "Empty column",
+     "detail": "Column is empty: all 182 values are missing."
+    },
+    {
+     "file": "Analyses_24.09.26_final.omv",
+     "column": "framing",
+     "label": "1 = easy, 0 = control, 2 = difficult",
+     "detail": "Column is empty: all 182 values are missing."
+    },
+    {
+     "file": "Analyses_24.09.26_final.omv",
+     "column": "1/3_rpe",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Analyses_24.09.26_final.omv",
+     "column": "2/3_rpe",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Analyses_24.09.26_final.omv",
+     "column": "3/3_rpe",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Analyses_24.09.26_final.omv",
+     "column": "familiarity_w_trail",
+     "label": "Empty column",
+     "detail": "Column is empty: all 182 values are missing."
+    },
+    {
+     "file": "Analyses_24.09.26_final.omv",
+     "column": "mean_3segments_rpe",
+     "label": "Empty column",
+     "detail": "Column is empty: all 182 values are missing."
+    },
+    {
+     "file": "Raw Data_06.10.2026.xlsx [raw_items]",
+     "column": "1/3 RPE",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw Data_06.10.2026.xlsx [raw_items]",
+     "column": "2/3 RPE",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw Data_06.10.2026.xlsx [raw_items]",
+     "column": "3/3 RPE",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw Data_06.10.2026.xlsx [raw_items]",
+     "column": "Average speed",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "Raw Data_06.10.2026.xlsx [raw_items]",
+     "column": "Distance",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "Raw Data_06.10.2026.xlsx [raw_scores]",
+     "column": "1/3 RPE",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw Data_06.10.2026.xlsx [raw_scores]",
+     "column": "2/3 RPE",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw Data_06.10.2026.xlsx [raw_scores]",
+     "column": "3/3 RPE",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw Data_06.10.2026.xlsx [raw_scores]",
+     "column": "Average speed",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "Raw Data_06.10.2026.xlsx [raw_scores]",
+     "column": "Distance",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "Pilot Data_Framing_2026_with new covariates.omv",
+     "column": "1/3rpe",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Pilot Data_Framing_2026_with new covariates.omv",
+     "column": "2/3rpe",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Pilot Data_Framing_2026_with new covariates.omv",
+     "column": "3/3rpe",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Pilot Data_Framing_2026_with new covariates.omv",
+     "column": "ipaq_class",
+     "label": "Empty column",
+     "detail": "Column is empty: all 240 values are missing."
+    },
+    {
+     "file": "Raw Data_06.10.2026.xlsx",
+     "column": null,
+     "label": "raw_items",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Raw Data_06.10.2026.xlsx",
+     "column": null,
+     "label": "raw_scores",
+     "detail": "1 column is empty or has a blank header."
     }
    ]
   }

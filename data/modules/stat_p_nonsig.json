@@ -3,6 +3,7 @@
  "module": "stat_p_nonsig",
  "looked_at": [
   "1122_v1",
+  "1127_v1",
   "1128_v1",
   "1129_v2",
   "1131_v1",
@@ -266,6 +267,16 @@
    "title": "The Transient Window: Constraints, complexity, and the case for a time-limited opportunity in Performance Therapy",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/1137",
    "published": "2026-10-23",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 14 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1127_v1",
+   "title": "Framing Running Difficulty: Effects on Exertion Prediction Error and Pleasure",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1127",
+   "published": "2026-10-19",
    "report_page": true,
    "light": "yellow",
    "summary": "We found 14 non-significant p values that should be checked for appropriate interpretation.",

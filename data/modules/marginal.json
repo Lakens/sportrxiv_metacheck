@@ -3,6 +3,7 @@
  "module": "marginal",
  "looked_at": [
   "1122_v1",
+  "1127_v1",
   "1128_v1",
   "1129_v2",
   "1131_v1",
@@ -90,6 +91,20 @@
    "findings": [
     {
      "sentence": "46.3%), a difference that was only borderline statistically significant, and that acceptance of private insurance was also higher in expansion states (96.7% vs 91.3%). 13 The median wait for a first appointment was 2 days in both groups, although the range was wider in expansion states. 13 The most common reason practices gave for not accepting Medicaid was having no contract with the program, and the authors of both audits suspected that low reimbursement underlies many such responses. 13, 31 Taken together, these findings suggest that expanding insurance coverage through Medicaid did not (on its own) close the gap in physical therapy access between publicly and privately insured patients, and that reimbursement rates, provider network participation, or other factors may be more direct drivers of access than coverage eligibility alone."
+    }
+   ]
+  },
+  {
+   "id": "1127_v1",
+   "title": "Framing Running Difficulty: Effects on Exertion Prediction Error and Pleasure",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1127",
+   "published": "2026-10-19",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 1 effect with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "The interaction of PEexert and framing approached significance (F (2, 50) = 2.86, p = .06)."
     }
    ]
   }

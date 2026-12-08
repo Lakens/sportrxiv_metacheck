@@ -3,6 +3,7 @@
  "module": "code_check",
  "looked_at": [
   "1122_v1",
+  "1127_v1",
   "1128_v1",
   "1129_v2",
   "1131_v1",
@@ -189,6 +190,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 106 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  21 code files (comparar_contacto_cmu.py, crear_zip.py, evaluar_ajuste.py, __init__.py, degradacion.py, elevador.py, esqueleto.py, video.py, ondas_movi.py, test_degradacion.py, test_event_sensitivity.py, comparar_contacto_cmu.py, crear_zip.py, evaluar_ajuste.py, __init__.py, degradacion.py, elevador.py, esqueleto.py, video.py, ondas_movi.py, test_degradacion.py) had no comments.\n-  Libraries/imports were loaded in multiple places in ajustar_elevador.py, analisis_carga.py, campo_videos.py, experimento_sensibilidad.py, figuras_articulo.py, figuras_campo.py, figuras_visuales.py, gemelo_movi.py, generar_documentos.py, detector.py, elevador.py, video.py, informe_sensibilidad.py, ondas_movi.py, test_angulos.py, test_camara_elevador.py, test_carga.py, test_cmu.py, test_metricas.py, test_movi.py, validar_video_movi.py, videos.py, ajustar_elevador.py, analisis_carga.py, campo_videos.py, experimento_sensibilidad.py, figuras_articulo.py, figuras_campo.py, figuras_visuales.py, gemelo_movi.py, generar_documentos.py, detector.py, elevador.py, video.py, informe_sensibilidad.py, ondas_movi.py, test_angulos.py, test_camara_elevador.py, test_carga.py, test_cmu.py, test_metricas.py, test_movi.py, validar_video_movi.py, videos.py.\n-  A list of Python packages was found (requirements.txt, requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "1127_v1",
+   "title": "Framing Running Difficulty: Effects on Exertion Prediction Error and Pleasure",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1127",
+   "published": "2026-10-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  3 code files were not checked; the report names them and says why.\n-  1 code file (Sample Size Estimation_Framing.R) had no comments.\n-  setwd() calls were found.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]

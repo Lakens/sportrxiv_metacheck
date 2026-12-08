@@ -3,6 +3,7 @@
  "module": "stat_check",
  "looked_at": [
   "1122_v1",
+  "1127_v1",
   "1128_v1",
   "1129_v2",
   "1131_v1",
@@ -67,6 +68,55 @@
      "decision_error": false,
      "one_tailed_in_text": false,
      "section": "Thrust and mobilization affected excitability differently."
+    }
+   ]
+  },
+  {
+   "id": "1127_v1",
+   "title": "Framing Running Difficulty: Effects on Exertion Prediction Error and Pleasure",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1127",
+   "published": "2026-10-19",
+   "report_page": true,
+   "findings": [
+    {
+     "test": "F (2, 50) = 2.86, p = .06",
+     "sentence": "The interaction of PEexert and framing approached significance (F (2, 50) = 2.86, p = .06).",
+     "reported_p": 0.06,
+     "p_comp": "=",
+     "computed_p": 0.0666764416509399,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "4.1. The impact of PEexert and framing on retrospective pleasure with the preregistered covariates"
+    },
+    {
+     "test": "F (7, 173) = 2.17, p = .03",
+     "sentence": "Overall Model: (F (7, 173) = 2.17, p = .03, R² = .08).",
+     "reported_p": 0.03,
+     "p_comp": "=",
+     "computed_p": 0.0390938751715673,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "5. Results of the Regression Analyses and Bootstrapped Confidence Intervals"
+    },
+    {
+     "test": "F (2, 173) = 2.01, p = .13",
+     "sentence": "Omnibus Framing effect: (F (2, 173) = 2.01, p = .13).",
+     "reported_p": 0.13,
+     "p_comp": "=",
+     "computed_p": 0.137105798040266,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "5. Results of the Regression Analyses and Bootstrapped Confidence Intervals"
+    },
+    {
+     "test": "F (2, 171) = .15, p = .85",
+     "sentence": "Omnibus Framing effect: (F (2, 171) = .15, p = .85).",
+     "reported_p": 0.85,
+     "p_comp": "=",
+     "computed_p": 0.860821102624918,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "Preregistered Model 5: State-Anxiety Change (Difference Score) Table"
     }
    ]
   }
