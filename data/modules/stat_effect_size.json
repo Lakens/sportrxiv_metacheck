@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_effect_size",
  "looked_at": [
+  "1108_v1",
   "1111_v1",
   "1113_v1",
   "1114_v1",
@@ -354,6 +355,27 @@
     {
      "sentence": "Pooled 20 - 120-s mean exceeded baseline and later means (F(3,33) = 4.44), and control (F(1,21) = 9.83); p < .05. Group × time F(7,154) = 2.59 and F(2,44) = 4.54, p < .05. Control unchanged.",
      "mark": "F(2,44) = 4.54",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "1108_v1",
+   "title": "The Effect Of Set Volume Autoregulation On Hypertrophy And Exploratory Relationships With Subjective Feedback Metrics",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1108",
+   "published": "2026-10-20",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "[-0.099, 0.088], t(330) = -0.118, p = 0.906) or ΔAC (ꞵ = 0.114, SE = 0.083, 95% CI [-0.050, 0.277], t(330) = 1.364, p = 0.173), indicating that changes over time did not differ between conditions for either outcome. Adjusted pre-to post-testing ΔMT values were 0.216 cm (95% CI [0.137, 0.295], p < 0.0001) and 0.222 cm (95% CI [0.125, 0.319], p < 0.0001) for AUTO and FIX, respectively. The between-condition difference in change (AUTO-FIX) was -0.006 (95% CI [-0.099, 0.088], p = 0.906), indicating both conditions increased MT over time with a negligible difference between conditions. Individual limb responses are shown in Figure 3. Adjusted pre-to post-testing ΔAC values were 0.254 cm (95% CI [-0.041, 0.548], p = 0.091) and 0.140 cm (95% CI [-0.126, 0.406], p = 0.301) for AUTO and FIX, respectively. The between-condition difference in change (AUTO-FIX) was 0.114 cm (95% CI [-0.050, 0.277], p = 0.173), indicating negligible changes over time in each condition and a negligible difference between conditions. Individual limb responses are shown in Figure 4.",
+     "mark": "t(330) = -0.118",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "[-0.099, 0.088], t(330) = -0.118, p = 0.906) or ΔAC (ꞵ = 0.114, SE = 0.083, 95% CI [-0.050, 0.277], t(330) = 1.364, p = 0.173), indicating that changes over time did not differ between conditions for either outcome. Adjusted pre-to post-testing ΔMT values were 0.216 cm (95% CI [0.137, 0.295], p < 0.0001) and 0.222 cm (95% CI [0.125, 0.319], p < 0.0001) for AUTO and FIX, respectively. The between-condition difference in change (AUTO-FIX) was -0.006 (95% CI [-0.099, 0.088], p = 0.906), indicating both conditions increased MT over time with a negligible difference between conditions. Individual limb responses are shown in Figure 3. Adjusted pre-to post-testing ΔAC values were 0.254 cm (95% CI [-0.041, 0.548], p = 0.091) and 0.140 cm (95% CI [-0.126, 0.406], p = 0.301) for AUTO and FIX, respectively. The between-condition difference in change (AUTO-FIX) was 0.114 cm (95% CI [-0.050, 0.277], p = 0.173), indicating negligible changes over time in each condition and a negligible difference between conditions. Individual limb responses are shown in Figure 4.",
+     "mark": "t(330) = 1.364",
      "note": "No effect size reported with this test."
     }
    ]

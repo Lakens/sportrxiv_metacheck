@@ -2,6 +2,7 @@
  "format": 2,
  "module": "reproducibility_check",
  "looked_at": [
+  "1108_v1",
   "1111_v1",
   "1113_v1",
   "1114_v1",
@@ -607,6 +608,65 @@
     }
    ],
    "scripts": 3
+  },
+  {
+   "id": "1108_v1",
+   "title": "The Effect Of Set Volume Autoregulation On Hypertrophy And Exploratory Relationships With Subjective Feedback Metrics",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1108",
+   "published": "2026-10-20",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Final_Dissertation Other Analyses and Plots.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "df_session.rds"
+    },
+    {
+     "file": "Final_Mediation Analysis_MT.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "Final_Mediation Analysis_AC.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "Final_Mediation Analysis_IS.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "Final_Session RPE.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in initialize(...) : Invalid path to Chrome",
+     "missing_files": null
+    },
+    {
+     "file": "Final_Dissertation Correlations Subj Metics.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in fmt_number(., columns = where(is.numeric), decimals = 3) : could not find function \"fmt_number\"",
+     "missing_files": null
+    },
+    {
+     "file": "Final_Dissertation Data ICC.SEM.MDC.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    }
+   ],
+   "scripts": 9
   },
   {
    "id": "1127_v1",

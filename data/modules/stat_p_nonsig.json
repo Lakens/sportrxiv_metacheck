@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1108_v1",
   "1111_v1",
   "1113_v1",
   "1114_v1",
@@ -299,6 +300,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1108_v1",
+   "title": "The Effect Of Set Volume Autoregulation On Hypertrophy And Exploratory Relationships With Subjective Feedback Metrics",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1108",
+   "published": "2026-10-20",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 32 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
