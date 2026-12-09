@@ -118,7 +118,7 @@
      "file": "full_feed_audit.py",
      "outcome": "errored",
      "reason": "file",
-     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/paper/restarts.parquet'",
+     "message": "FileNotFoundError: /sandbox/data/paper/restarts.parquet",
      "missing_files": null
     },
     {
@@ -139,7 +139,7 @@
      "file": "paper_audit.py",
      "outcome": "errored",
      "reason": "file",
-     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/paper/restarts.parquet'",
+     "message": "FileNotFoundError: /sandbox/data/paper/restarts.parquet",
      "missing_files": null
     },
     {
@@ -160,7 +160,7 @@
      "file": "video_sample.py",
      "outcome": "errored",
      "reason": "file",
-     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/pbp/pbp-2018.parquet'",
+     "message": "FileNotFoundError: /sandbox/data/pbp/pbp-2018.parquet",
      "missing_files": null
     }
    ],
