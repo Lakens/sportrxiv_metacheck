@@ -1,13 +1,8 @@
 {
- "newest": "2026-12-09T13:39:08Z",
+ "newest": "2026-12-09T13:41:13Z",
  "backfill_day": "2026-09-21",
  "backfill_sent": 74,
  "queue": [
-  {
-   "id": "1088_v1",
-   "published": "2026-09-29",
-   "source": "rerun"
-  },
   {
    "id": "1090_v1",
    "published": "2026-09-28",
@@ -45,7 +40,6 @@
  "older_sent_at": "2026-12-09T07:43:14+00:00",
  "not_stored": {
   "1090_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
-  "1088_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
   "1087_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
   "1085_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist."
  }
