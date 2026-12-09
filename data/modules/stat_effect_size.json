@@ -3,6 +3,7 @@
  "module": "stat_effect_size",
  "looked_at": [
   "1084_v2",
+  "1090_v1",
   "1091_v1",
   "1092_v2",
   "1093_v1",
@@ -522,6 +523,37 @@
      "sentence": "The analysis revealed a statistically significant difference in the worry category between the groups (t(95) = -2.881, p = .005; see Figure 1).",
      "mark": "t(95) = -2.881",
      "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "1090_v1",
+   "title": "A Magnesium-Based Multi-Ingredient Supplement Improves Subjective Sleep Quality but Not Short-Term Recovery Following Exercise-Induced Muscle Damage in Recreationally Active Adults",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1090",
+   "published": "2026-09-28",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "There was no significant effect of treatment condition (supplement vs. placebo) on jump distance (F(1, 13) = 0.07, p = .792), nor was there a significant treatment × time interaction (F(2, 26) = 1.25, p = .303).",
+     "mark": "F(1, 13) = 0.07",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "There was no significant effect of treatment condition (supplement vs. placebo) on jump distance (F(1, 13) = 0.07, p = .792), nor was there a significant treatment × time interaction (F(2, 26) = 1.25, p = .303).",
+     "mark": "F(2, 26) = 1.25",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "No significant main effect of treatment condition was observed for pressure pain threshold (PPT) (F(1, 13) = 0.40, p = .536).",
+     "mark": "F(1, 13) = 0.40",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Similarly, there was no significant main effect of time (F(1, 13) = 0.63, p * (F(1, 13) = 3.33, p = .091, ηp² = .204).",
+     "mark": "F(1, 13) = 0.63",
+     "note": "The effect size ηp² = .204 does not fit the test. No match under partial eta-squared formula from F and dfs. Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
     }
    ]
   }

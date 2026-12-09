@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1084_v2",
+  "1090_v1",
   "1091_v1",
   "1092_v2",
   "1093_v1",
@@ -490,6 +491,22 @@
      "reference": "Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., da Silva Santos, L. B., Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., … Mons, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3, Article 160018. https://doi.org/10.1038/sdata.2016.18",
      "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
      "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    }
+   ]
+  },
+  {
+   "id": "1090_v1",
+   "title": "A Magnesium-Based Multi-Ingredient Supplement Improves Subjective Sleep Quality but Not Short-Term Recovery Following Exercise-Induced Muscle Damage in Recreationally Active Adults",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1090",
+   "published": "2026-09-28",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Rahimi A, Alimohammadi M, Faramarzi F, Alizadeh-Navaei R, Rafiei A. The effects of apigenin administration on the inhibition of inflammatory responses and oxidative stress in the lung injury models: a systematic review and meta-analysis of preclinical evidence. Inflammopharmacology. 2022;30(4):1259-76.",
+     "link": "https://pubpeer.com/publications/811C88AEBCAC45E4974AB498CF67FA",
+     "note": "1 comment on PubPeer (by Alexander Magazinov)"
     }
    ]
   }

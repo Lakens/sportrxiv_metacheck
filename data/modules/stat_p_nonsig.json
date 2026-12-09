@@ -3,6 +3,7 @@
  "module": "stat_p_nonsig",
  "looked_at": [
   "1084_v2",
+  "1090_v1",
   "1091_v1",
   "1092_v2",
   "1093_v1",
@@ -382,6 +383,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 13 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1090_v1",
+   "title": "A Magnesium-Based Multi-Ingredient Supplement Improves Subjective Sleep Quality but Not Short-Term Recovery Following Exercise-Induced Muscle Damage in Recreationally Active Adults",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1090",
+   "published": "2026-09-28",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 15 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
