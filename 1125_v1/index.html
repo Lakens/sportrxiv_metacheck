@@ -200,7 +200,7 @@ A Multicentre, Randomised Replicated Crossover, Conceptual Replication
 Trial
 </p>
 <p class="meta">
-2026-12-08 · Metacheck 0.5.2.3
+2026-12-09 · Metacheck 0.5.2.29
 </p>
 </header>
 <div class="mc-main">
@@ -7804,7 +7804,7 @@ dnf
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -7843,7 +7843,7 @@ NA
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -7882,7 +7882,7 @@ measure
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -7921,7 +7921,7 @@ measure
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8120,7 +8120,7 @@ gym_exp
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8159,7 +8159,7 @@ height
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8198,7 +8198,7 @@ mass
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8316,7 +8316,7 @@ sport_exp
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8403,7 +8403,7 @@ jh_3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8442,7 +8442,7 @@ jh_2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8481,7 +8481,7 @@ jh_post0
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8520,7 +8520,7 @@ jh_post12
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8559,7 +8559,7 @@ jh_1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8598,7 +8598,7 @@ jh_post3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8637,7 +8637,7 @@ jh_post6
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8676,7 +8676,7 @@ jh_post9
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8839,7 +8839,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -8853,16 +8853,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+1.500
 </td>
 <td style="text-align:right;">
-NA
+0.501
 </td>
 <td style="text-align:right;">
-NA
+1.00
 </td>
 <td style="text-align:right;">
-NA
+2.0
 </td>
 </tr>
 </tbody>
@@ -8921,7 +8921,7 @@ Max
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -9390,7 +9390,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-19.7
+9.1
 </td>
 </tr>
 </tbody>
@@ -9422,49 +9422,49 @@ produced.</em></p>
 &gt; )
 &gt; exact_result$main_results
                power partial_eta_squared      cohen_f non_centrality
-condition          5        2.292662e-32 1.514154e-16   1.123404e-30
-time               5        7.233828e-33 8.505192e-17   1.417830e-30
-condition:time     5        5.005976e-32 2.237404e-16   9.811713e-30
+condition          5        2.548391e-33 5.048159e-17   1.248711e-31
+time               5        1.465741e-32 1.210678e-16   2.872852e-30
+condition:time     5        1.879722e-32 1.371029e-16   3.684254e-30
 &gt; head(exact_result$emm_results)
                                         contrast power partial_eta_squared
-1 condition_trt time_12 - condition_ctrl time_12     5        9.095701e-33
-2 condition_ctrl time_3 - condition_ctrl time_12     5        1.247670e-36
-3  condition_trt time_3 - condition_ctrl time_12     5        5.763926e-34
-4 condition_ctrl time_6 - condition_ctrl time_12     5        3.932528e-32
-5  condition_trt time_6 - condition_ctrl time_12     5        5.352649e-33
-6 condition_ctrl time_9 - condition_ctrl time_12     5        1.350108e-31
+1 condition_trt time_12 - condition_ctrl time_12     5        5.411883e-32
+2 condition_ctrl time_3 - condition_ctrl time_12     5        1.609580e-31
+3  condition_trt time_3 - condition_ctrl time_12     5        2.628405e-32
+4 condition_ctrl time_6 - condition_ctrl time_12     5        5.104606e-32
+5  condition_trt time_6 - condition_ctrl time_12     5        1.544766e-32
+6 condition_ctrl time_9 - condition_ctrl time_12     5        8.394622e-33
        cohen_f non_centrality
-1 9.537138e-17   4.456893e-31
-2 1.116992e-18   6.113584e-35
-3 2.400818e-17   2.824323e-32
-4 1.983060e-16   1.926939e-30
-5 7.316180e-17   2.622798e-31
-6 3.674381e-16   6.615527e-30
+1 2.326345e-16   2.651822e-30
+2 4.011957e-16   7.886941e-30
+3 1.621236e-16   1.287919e-30
+4 2.259337e-16   2.501257e-30
+5 1.242886e-16   7.569353e-31
+6 9.162217e-17   4.113365e-31
 &gt; exact_result$emmeans$emmeans
  condition      time          emmean    SE df lower.CL upper.CL
- condition_ctrl time_12     1.16e-17 0.594 49    -1.19     1.19
- condition_trt  time_12    -1.45e-16 0.707 49    -1.42     1.42
- condition_ctrl time_3      1.02e-17 0.594 49    -1.19     1.19
- condition_trt  time_3     -4.54e-17 0.849 49    -1.71     1.71
- condition_ctrl time_6      2.72e-16 0.594 49    -1.19     1.19
- condition_trt  time_6     -1.44e-16 0.806 49    -1.62     1.62
- condition_ctrl time_9      4.95e-16 0.594 49    -1.19     1.19
- condition_trt  time_9     -2.68e-16 0.750 49    -1.51     1.51
- condition_ctrl time_immed -6.95e-17 0.594 49    -1.19     1.19
- condition_trt  time_immed  1.32e-16 0.891 49    -1.79     1.79
+ condition_ctrl time_12    -1.55e-16 0.594 49    -1.19     1.19
+ condition_trt  time_12     2.26e-16 0.707 49    -1.42     1.42
+ condition_ctrl time_3      3.73e-16 0.594 49    -1.19     1.19
+ condition_trt  time_3      2.30e-16 0.849 49    -1.71     1.71
+ condition_ctrl time_6      1.42e-16 0.594 49    -1.19     1.19
+ condition_trt  time_6      1.10e-16 0.806 49    -1.62     1.62
+ condition_ctrl time_9     -3.45e-17 0.594 49    -1.19     1.19
+ condition_trt  time_9      2.18e-16 0.750 49    -1.51     1.51
+ condition_ctrl time_immed  1.58e-16 0.594 49    -1.19     1.19
+ condition_trt  time_immed  9.47e-17 0.891 49    -1.79     1.79
 
 Confidence level used: 0.95 
 &gt; exact_result$emmeans$contrasts
- contrast                                            estimate    SE df t.ratio
- condition_trt time_12 - condition_ctrl time_12     -1.56e-16 0.234 49   0.000
- condition_ctrl time_3 - condition_ctrl time_12     -1.47e-18 0.188 49   0.000
- condition_trt time_3 - condition_ctrl time_12      -5.70e-17 0.339 49   0.000
- condition_ctrl time_6 - condition_ctrl time_12      2.61e-16 0.188 49   0.000
- condition_trt time_6 - condition_ctrl time_12      -1.56e-16 0.305 49   0.000
- condition_ctrl time_9 - condition_ctrl time_12      4.83e-16 0.188 49   0.000
- condition_trt time_9 - condition_ctrl time_12      -2.80e-16 0.262 49   0.000
- condition_ctrl time_immed - condition_ctrl time_12 -8.11e-17 0.188 49   0.000
- condition_trt time_immed - condition_ctrl time_12   1.20e-16 0.376 49   0.000
+ contrast                                           estimate    SE df t.ratio
+ condition_trt time_12 - condition_ctrl time_12     3.81e-16 0.234 49   0.000
+ condition_ctrl time_3 - condition_ctrl time_12     5.27e-16 0.188 49   0.000
+ condition_trt time_3 - condition_ctrl time_12      3.85e-16 0.339 49   0.000
+ condition_ctrl time_6 - condition_ctrl time_12     2.97e-16 0.188 49   0.000
+ condition_trt time_6 - condition_ctrl time_12      2.65e-16 0.305 49   0.000
+ condition_ctrl time_9 - condition_ctrl time_12     1.20e-16 0.188 49   0.000
+ condition_trt time_9 - condition_ctrl time_12      3.73e-16 0.262 49   0.000
+ condition_ctrl time_immed - condition_ctrl time_12 3.13e-16 0.188 49   0.000
+ condition_trt time_immed - condition_ctrl time_12  2.50e-16 0.376 49   0.000
  p.value
   1.0000
   1.0000
@@ -9522,18 +9522,18 @@ condition:time  99.79257           0.1402560 0.4039021       31.97483
 &gt; head(pape_exact$emm_results)
                                         contrast power partial_eta_squared
 1 condition_trt time_12 - condition_ctrl time_12   100        6.391900e-01
-2 condition_ctrl time_3 - condition_ctrl time_12     5        1.908054e-29
+2 condition_ctrl time_3 - condition_ctrl time_12     5        4.770134e-30
 3  condition_trt time_3 - condition_ctrl time_12   100        7.518885e-01
-4 condition_ctrl time_6 - condition_ctrl time_12     5        1.908054e-29
+4 condition_ctrl time_6 - condition_ctrl time_12     5        4.770134e-30
 5  condition_trt time_6 - condition_ctrl time_12   100        7.309942e-01
-6 condition_ctrl time_9 - condition_ctrl time_12     5        1.908054e-29
+6 condition_ctrl time_9 - condition_ctrl time_12     5        4.770134e-30
        cohen_f non_centrality
 1 1.330993e+00   8.680556e+01
-2 4.368127e-15   9.349463e-28
+2 2.184064e-15   2.337366e-28
 3 1.740818e+00   1.484919e+02
-4 4.368127e-15   9.349463e-28
+4 2.184064e-15   2.337366e-28
 5 1.648451e+00   1.331522e+02
-6 4.368127e-15   9.349463e-28
+6 2.184064e-15   2.337366e-28
 &gt; pape_exact$emmeans$emmeans
  condition      time       emmean    SE df lower.CL upper.CL
  condition_ctrl time_12      30.0 0.424 49     29.1     30.9
@@ -10999,8 +10999,9 @@ several sheets; a sheet of notes or a codebook is treated as
 documentation when the file has another table. Following DDI, a column
 is described by orthogonal facets rather than a single type:
 <code>representation</code> (numeric/text/datetime/code — how it is
-stored), <code>measurement_level</code> (Stevens:
-nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
 reaction_time/age/gender/likert/id/…), <code>role</code>
 (identifier/measure/condition/timestamp), <code>unit</code>, and a
 <code>quality</code> state (ok/empty/constant). Concepts are detected by
@@ -11332,21 +11333,30 @@ How Replication Check works
 studies for which replication or reproduction studies exist in the FLoRA
 database.</p>
 <p>The Replication Check module compares the reference list against
-studies in the FLoRA (FORRT Library of Replication Attempts) database
-based on the DOI. If a study in the database is found, a reminder is
-provided that a replication or reproduction of the original study
-exists, and should be cited. No reminder is given when the paper already
-cites that replication or reproduction (matched by its DOI).</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
 <p>It is possible the original study was cited for other reasons than
 the empirical claim tested, or that the replication/reproduction in the
 FLoRA database is for only one of the studies in the paper, and not the
 study the authors discuss.</p>
 <p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
 <p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
 Wallrich</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
