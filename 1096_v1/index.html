@@ -195,16 +195,16 @@ MetaCheck Report
 POSITIONAL COMPETITION AND POSITION DEMANDS
 </p>
 <p class="meta">
-2026-12-08 · Metacheck 0.5.2.3
+2026-12-09 · Metacheck 0.5.2.29
 </p>
 </header>
 <div class="mc-main">
 <nav class="counts" aria-label="Results">
 <a class="count fix" href="#fix"><b>2</b><span>to
-fix</span></a><a class="count improve" href="#improve"><b>2</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>1</b><span>to
 check</span></a><span class="count decide zero"><b>0</b><span>to decide
 by
-hand</span></span><a class="count fine" href="#fine"><b>3</b><span>fine</span></a><a class="count na" href="#na"><b>9</b><span>not
+hand</span></span><a class="count fine" href="#fine"><b>4</b><span>fine</span></a><a class="count na" href="#na"><b>9</b><span>not
 applicable</span></a>
 </nav>
 <h2 id="fix">To fix <span class="n">(2)</span></h2>
@@ -569,58 +569,7 @@ NA
 </div>
 </details>
 </div>
-<h2 id="improve">To check <span class="n">(2)</span></h2>
-<div class="check improve">
-<div class="check-head">
-<p><span class="tag improve">To check</span> <span class="check-title">Power Analysis Check</span></p>
-</div>
-<div class="rows">
-<div class="label">
-<p>What we found</p>
-</div>
-<div class="text">
-<p>No power analyses were detected. 1 of 2 paragraphs could not be
-checked by the LLM, so power analyses in it are not counted. Re-run the
-check, or check it manually.</p>
-</div>
-</div>
-<details>
-<summary>
-Show details
-</summary>
-<div class="fold">
-<p>1 of 2 paragraphs could not be checked by the LLM, so power analyses
-in it are not counted. Re-run the check, or check it manually.</p>
-<p>No power analyses were detected.</p>
-<div class="callout-tip" title="Learn More" collapse="true">
-<p>Power analyses need to contain the following information to be
-interpretable: the type of power analysis, the statistical test, the
-software used, sample size, critical alpha criterion, power level,
-effect size, and an effect size metric. In addition, it is recommended
-to make sure the power analysis is reproducible (by sharing the code, or
-a screenshot, of the power analysis), and to provide good arguments for
-why the study was designed to detect an effect of this size.</p>
-<p>For an a-priori power analysis, where the sample size is determined,
-reporting all information would look like:</p>
-<blockquote>
-<p>An a priori power analysis for an independent samples t-test,
-conducted using the pwr.t.test function from pwr (Champely, 2020),
-indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
-desired power level of 80% required at least 64 participants in each
-group.</p>
-</blockquote>
-<p>For a sensitivity power analysis, this sentence would look like:</p>
-<blockquote>
-<p>A sensitivity power analysis for an independent samples t-test,
-conducted using the pwr.t.test function from pwr (Champely, 2020),
-indicated that with 64 participants in each group, and an alpha level of
-0.05, a desired power level of 80% was reached for an effect size of d =
-0.5.</p>
-</blockquote>
-</div>
-</div>
-</details>
-</div>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
 <div class="check improve">
 <div class="check-head">
 <p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
@@ -831,7 +780,7 @@ Your Statistical Inferences</a>.</p>
 </div>
 </details>
 </div>
-<h2 id="fine">Fine <span class="n">(3)</span></h2>
+<h2 id="fine">Fine <span class="n">(4)</span></h2>
 <div class="done">
 <div class="done-row">
 <div class="tagcell">
@@ -843,6 +792,17 @@ Your Statistical Inferences</a>.</p>
 <div class="d">
 <p>All papers that appeared to report data about people or animals that
 need an ethics statement contained one.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>We detected 1 potential power analysis.</p>
 </div>
 </div>
 <div class="done-row">
@@ -1011,6 +971,122 @@ recruited.</p>
 <p>After IRB approval, recruitment began via social media, email, and
 word-of-mouth.</p>
 </blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>We used the LLM model ‘vllm/qwen3.5:4b’ to check the contents of 2
+paragraphs that contained words suggesting they might contain power
+analyses.</p>
+<p>All essential information could be detected.</p>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+power_<wbr>type
+</th>
+<th style="text-align:left;">
+statistical_<wbr>test
+</th>
+<th style="text-align:right;">
+sample_<wbr>size
+</th>
+<th style="text-align:right;">
+alpha_<wbr>level
+</th>
+<th style="text-align:right;">
+power
+</th>
+<th style="text-align:right;">
+effect_<wbr>size
+</th>
+<th style="text-align:left;">
+effect_<wbr>size_<wbr>metric
+</th>
+<th style="text-align:left;">
+software
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+unknown
+</td>
+<td style="text-align:left;">
+other
+</td>
+<td style="text-align:right;">
+82
+</td>
+<td style="text-align:right;">
+0.05
+</td>
+<td style="text-align:right;">
+0.8
+</td>
+<td style="text-align:right;">
+0.35
+</td>
+<td style="text-align:left;">
+Cohen’s f
+</td>
+<td style="text-align:left;">
+G*Power
+</td>
+</tr>
+</tbody>
+</table>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+text
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+A <strong>power</strong> analysis for a one-way analysis of covariance
+(ANCOVA) was conducted in G*<strong>Power</strong> to determine a
+minimum sample size using an alpha of .05, a <strong>power</strong> of
+.80, and a moderate to large effect size (Cohen’s f = .35), the analysis
+indicated a require…
+</td>
+</tr>
+</tbody>
+</table>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
 </div>
 </details>
 <details id="detail-14">
@@ -1740,8 +1816,9 @@ several sheets; a sheet of notes or a codebook is treated as
 documentation when the file has another table. Following DDI, a column
 is described by orthogonal facets rather than a single type:
 <code>representation</code> (numeric/text/datetime/code — how it is
-stored), <code>measurement_level</code> (Stevens:
-nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
 reaction_time/age/gender/likert/id/…), <code>role</code>
 (identifier/measure/condition/timestamp), <code>unit</code>, and a
 <code>quality</code> state (ok/empty/constant). Concepts are detected by
@@ -2073,21 +2150,30 @@ How Replication Check works
 studies for which replication or reproduction studies exist in the FLoRA
 database.</p>
 <p>The Replication Check module compares the reference list against
-studies in the FLoRA (FORRT Library of Replication Attempts) database
-based on the DOI. If a study in the database is found, a reminder is
-provided that a replication or reproduction of the original study
-exists, and should be cited. No reminder is given when the paper already
-cites that replication or reproduction (matched by its DOI).</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
 <p>It is possible the original study was cited for other reasons than
 the empirical claim tested, or that the replication/reproduction in the
 FLoRA database is for only one of the studies in the paper, and not the
 study the authors discuss.</p>
 <p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
 <p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
 Wallrich</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
