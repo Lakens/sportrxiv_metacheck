@@ -1361,11 +1361,11 @@
    ],
    "published": "2026-10-30",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/1150",
-   "checked": "2026-12-07T19:56:17+00:00",
+   "checked": "2026-12-09T11:21:38+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "green",
-    "power": "yellow",
+    "power": "na",
     "prereg_check": "na",
     "marginal": "na",
     "stat_check": "green",
