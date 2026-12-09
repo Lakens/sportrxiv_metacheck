@@ -1,8 +1,13 @@
 {
- "newest": "2026-12-09T21:31:35Z",
+ "newest": "2026-12-09T21:32:54Z",
  "backfill_day": "2026-09-15",
  "backfill_sent": 81,
  "queue": [
+  {
+   "id": "1082_v1",
+   "published": null,
+   "source": "redo"
+  },
   {
    "id": "1059_v1",
    "published": null,
@@ -13,9 +18,7 @@
  "skipped": {
   "1202_v1": "not the newest version"
  },
- "failed": {
-  "1082_v1": "The service restarted while the job was running."
- },
+ "failed": {},
  "listed": {
   "1214": "2026-12-08T07:32:36Z"
  },
