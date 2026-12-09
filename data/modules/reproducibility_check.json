@@ -2,6 +2,7 @@
  "format": 2,
  "module": "reproducibility_check",
  "looked_at": [
+  "1068_v1",
   "1070_v1",
   "1079_v1",
   "1080_v1",
@@ -833,6 +834,128 @@
     }
    ],
    "scripts": 9
+  },
+  {
+   "id": "1068_v1",
+   "title": "From Race Car Telemetry to Actionable Insight: An Open-Source Toolkit for Researchers and Practitioners",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1068",
+   "published": "2026-09-21",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "corner_analysis_interactive.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "create_synthetic_lap.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "telemetry_harmonizer_and_preprocessing.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "telemetry_lap_level_summary_interactive.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "track_mapping_compare_interactive.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "track_mapping_interactive.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "check_acceleration_axes.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Set real_file to the path of a raw telemetry CSV, e.g. real_file <- \"C:/path/to/telemetry.csv\"; source(\"validation/check_acceleration_axes.R\")",
+     "missing_files": "telemetry.csv"
+    },
+    {
+     "file": "validate_composite_lap.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Cannot open file for writing: * './validation/validation_composite_lap_results.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "validate_corner_wrap.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "validate_filter.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "validate_interpolation_peaks.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "validate_position_check.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "validate_real_lap_times.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "telemetry.csv"
+    },
+    {
+     "file": "validate_stress.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "validate_time_weighting.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "validate_units.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    }
+   ],
+   "scripts": 18
   }
  ]
 }

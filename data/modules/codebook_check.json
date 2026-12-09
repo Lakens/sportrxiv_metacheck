@@ -2,6 +2,7 @@
  "format": 2,
  "module": "codebook_check",
  "looked_at": [
+  "1068_v1",
   "1070_v1",
   "1079_v1",
   "1080_v1",
@@ -301,6 +302,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 30 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "1068_v1",
+   "title": "From Race Car Telemetry to Actionable Insight: An Open-Source Toolkit for Researchers and Practitioners",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1068",
+   "published": "2026-09-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 4 variable definitions from codebook/README files.\n-  0 of 256 data columns (0%) are documented in a codebook; 256 are not.",
    "findings": []
   }
  ]

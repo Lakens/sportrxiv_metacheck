@@ -2,6 +2,7 @@
  "format": 2,
  "module": "data_check",
  "looked_at": [
+  "1068_v1",
   "1070_v1",
   "1079_v1",
   "1080_v1",
@@ -26045,6 +26046,53 @@
      "column": null,
      "label": "Sheet1",
      "detail": "5 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "1068_v1",
+   "title": "From Race Car Telemetry to Actionable Insight: An Open-Source Toolkit for Researchers and Practitioners",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1068",
+   "published": "2026-09-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 70 files: 26 data, 38 code, 4 documentation, 2 materials.\n-  We found 26 tabular data files and extracted 256 columns from 26 of them.\n-  We grouped the files into 1 study group (ex1), plus 2 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 256 columns; 6 columns have at least one potential issue (6 columns that look like geographic coordinates).",
+   "findings": [
+    {
+     "file": "validation/telemetry_validation.csv",
+     "column": "carCoordinatesY",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "validation/telemetry_validation_stress.csv",
+     "column": "carCoordinatesY",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "validation/telemetry_validation_uneven.csv",
+     "column": "carCoordinatesY",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "lsumotorlab/telemetry_to_insight-v1.1.0.zip/lsumotorlab-telemetry_to_insight-ccd86c5/validation/telemetry_validation.csv",
+     "column": "carCoordinatesY",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "lsumotorlab/telemetry_to_insight-v1.1.0.zip/lsumotorlab-telemetry_to_insight-ccd86c5/validation/telemetry_validation_stress.csv",
+     "column": "carCoordinatesY",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "lsumotorlab/telemetry_to_insight-v1.1.0.zip/lsumotorlab-telemetry_to_insight-ccd86c5/validation/telemetry_validation_uneven.csv",
+     "column": "carCoordinatesY",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
     }
    ]
   }
