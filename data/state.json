@@ -1,28 +1,22 @@
 {
- "newest": "2026-12-09T07:14:19Z",
+ "newest": "2026-12-09T07:38:16Z",
  "backfill_day": "2026-09-22",
  "backfill_sent": 74,
- "queue": [
-  {
-   "id": "1082_v1",
-   "published": null,
-   "source": "older"
-  }
- ],
- "tries": {
-  "1082_v1": 1
- },
+ "queue": [],
+ "tries": {},
  "skipped": {
   "1202_v1": "not the newest version"
  },
- "failed": {},
+ "failed": {
+  "1082_v1": "The service restarted while the job was running."
+ },
  "listed": {
   "1214": "2026-12-08T07:32:36Z"
  },
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-09T06:36:12+00:00",
+ "older_sent_at": "2026-12-09T07:43:14+00:00",
  "not_stored": {
   "1129_v2": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
   "1133_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
