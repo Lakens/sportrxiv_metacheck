@@ -113,8 +113,8 @@ OLDER_GAP_MINUTES = 60          # an older preprint is sent at most once in this
 # pCloud), after new preprints and before older days; the page of totals counts
 # only current results. Raise these two to check every preprint again after a
 # later improvement of metacheck.
-CURRENT_FROM = "0.4.4.25"
-CURRENT_SINCE = "2026-11-19T09:10:35+00:00"   # metacheck 0.4.4.25 installed on the server
+CURRENT_FROM = "0.5.2.29"
+CURRENT_SINCE = "2026-12-09T07:30:17+00:00"   # metacheck 0.5.2.29 installed on the server
 MAX_REQUEST = 495 * 1024 ** 2   # the server takes at most 500 MB in one request (api.R)
 FIRST_DAY = dt.date.fromisoformat("2021-08-12")  # SportRxiv's first preprints
 # files the report page carries inside it that the site has too
