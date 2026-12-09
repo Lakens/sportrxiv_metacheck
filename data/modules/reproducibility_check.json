@@ -448,8 +448,8 @@
     {
      "file": "Version 2.2 November 2026/extra_sweep.R",
      "outcome": "errored",
-     "reason": "other",
-     "message": "Error: abs(m4r$b[m4r$ri == RI0 & m4r$scale == \"per ln f\"] - m4l$b) < .... is not TRUE",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
      "missing_files": null
     },
     {
@@ -472,6 +472,13 @@
      "reason": "file",
      "message": "Error: `path` does not exist: ‘data/ext.xlsx’",
      "missing_files": "ext.xlsx"
+    },
+    {
+     "file": "Version 2/code/extra_sweep.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
     },
     {
      "file": "figures.py",
