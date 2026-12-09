@@ -3,6 +3,7 @@
  "module": "code_check",
  "looked_at": [
   "1084_v2",
+  "1088_v1",
   "1090_v1",
   "1091_v1",
   "1092_v2",
@@ -263,6 +264,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/xcjs2 (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "1088_v1",
+   "title": "(EIDOS/HYLE)^TT: a physics- and physiology-based workbench for cycling time-trial pacing strategy",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1088",
+   "published": "2026-09-29",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 179 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  24 code files (__main__.py, __main__.py, __main__.py, branding.py, __init__.py, plot_limits.py, __main__.py, __main__.py, __main__.py, __main__.py, __main__.py, test_manager_labels.py, __main__.py, __main__.py, __main__.py, branding.py, __init__.py, plot_limits.py, __main__.py, __main__.py, __main__.py, __main__.py, __main__.py, test_manager_labels.py) had no comments.\n-  Libraries/imports were loaded in multiple places in calibration_cache.py, calibrator.py, data_manager.py, schema.py, __init__.py, dialogs.py, models.py, widgets.py, window.py, workers.py, designer.py, exporter.py, generator.py, editor_panes.py, file_managers.py, manager_panes.py, window.py, navigator.py, trainer.py, dialogs.py, widgets.py, window.py, calibration_diagnostics.py, optimizer.py, pdf_exporter.py, data_mixin.py, draw_mixin.py, __init__.py, __init__.py, __init__.py, __init__.py, common.py, test_manager_labels.py, test_registry_consistency.py, calibration_cache.py, calibrator.py, data_manager.py, schema.py, __init__.py, dialogs.py, models.py, widgets.py, window.py, workers.py, designer.py, exporter.py, generator.py, editor_panes.py, file_managers.py, manager_panes.py, window.py, navigator.py, trainer.py, dialogs.py, widgets.py, window.py, calibration_diagnostics.py, optimizer.py, pdf_exporter.py, data_mixin.py, draw_mixin.py, __init__.py, __init__.py, __init__.py, __init__.py, common.py, test_manager_labels.py, test_registry_consistency.py.\n-  A list of Python packages was found (pyproject.toml, pyproject.toml).",
    "findings": []
   }
  ]

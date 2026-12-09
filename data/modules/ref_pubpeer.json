@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1084_v2",
+  "1088_v1",
   "1090_v1",
   "1091_v1",
   "1092_v2",
@@ -491,6 +492,22 @@
      "reference": "Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., da Silva Santos, L. B., Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., … Mons, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3, Article 160018. https://doi.org/10.1038/sdata.2016.18",
      "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
      "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    }
+   ]
+  },
+  {
+   "id": "1088_v1",
+   "title": "(EIDOS/HYLE)^TT: a physics- and physiology-based workbench for cycling time-trial pacing strategy",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1088",
+   "published": "2026-09-29",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Philip F. Skiba, Weerapong Chidnok, Anni Vanhatalo, and Andrew M. Jones. Modeling the expenditure and reconstitution of work capacity above critical power. Medicine & Science in Sports & Exercise, 44(8):1526-1532, 2012. doi: 10.1249/MSS.0b013e3182517a80.",
+     "link": "https://pubpeer.com/publications/DD84D8655ADFCDBF878AA250E9B5D2",
+     "note": "1 comment on PubPeer (by Unregistered Submission)"
     }
    ]
   },
