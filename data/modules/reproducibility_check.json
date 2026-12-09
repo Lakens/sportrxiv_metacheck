@@ -2,6 +2,7 @@
  "format": 2,
  "module": "reproducibility_check",
  "looked_at": [
+  "1067_v2",
   "1068_v1",
   "1070_v1",
   "1079_v1",
@@ -217,6 +218,23 @@
      "outcome": "errored",
      "reason": "environment",
      "message": "Error in h(simpleError(msg, call)) : error in evaluating the argument 'x' in selecting a method for function 'print': object 'fig_5' not found",
+     "missing_files": null
+    }
+   ],
+   "scripts": 1
+  },
+  {
+   "id": "1067_v2",
+   "title": "Force–Velocity and Load–Velocity Profiles: Limited Consistency of Dominance Classification Across Sprinting, Jumping, and Squatting",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1067",
+   "published": "2026-11-27",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Statistik.R",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "Error in `left_join()`: ! Join columns in `x` must be present in the data. ✖ Problem with `ID` and `Run`.",
      "missing_files": null
     }
    ],

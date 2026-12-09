@@ -2,6 +2,7 @@
  "format": 2,
  "module": "code_check",
  "looked_at": [
+  "1067_v2",
   "1068_v1",
   "1070_v1",
   "1079_v1",
@@ -128,6 +129,16 @@
    "id": "1175_v2",
    "title": "Energy System Contributions During a Pad-Based Simulation of Full Contact Kickboxing in Highly Trained to World Class Athletes",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/1175",
+   "published": "2026-11-27",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "1067_v2",
+   "title": "Force–Velocity and Load–Velocity Profiles: Limited Consistency of Dominance Classification Across Sprinting, Jumping, and Squatting",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1067",
    "published": "2026-11-27",
    "report_page": true,
    "light": "yellow",

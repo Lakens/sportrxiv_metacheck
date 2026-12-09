@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_exact",
  "looked_at": [
+  "1067_v2",
   "1068_v1",
   "1070_v1",
   "1079_v1",
@@ -159,6 +160,37 @@
     {
      "sentence": "By year, the margin-based statistic is significant (one-sided p < 0.05) in every period except 2024 (Z = 0.43) and the partial year 2026 (Z = -0.76); both estimates are within two standard errors of the pooled value.",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1067_v2",
+   "title": "Force–Velocity and Load–Velocity Profiles: Limited Consistency of Dominance Classification Across Sprinting, Jumping, and Squatting",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1067",
+   "published": "2026-11-27",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 imprecise *p* values out of 7 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Among genuinely independent movement pairs, the strongest correlations for Pmax were consistently between LVPs rather than FVPs: between CMJ LVP and sprint LVP (r = 0.61, p < 0.01) and between CMJ LVP and squat LVP (MPV) (r = 0.60, p < 0.01).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Among genuinely independent movement pairs, the strongest correlations for Pmax were consistently between LVPs rather than FVPs: between CMJ LVP and sprint LVP (r = 0.61, p < 0.01) and between CMJ LVP and squat LVP (MPV) (r = 0.60, p < 0.01).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "This was found between the two isokinetic squat FVPs (peak vs. mean velocity), which are deterministically related, since mean velocity was computed from the pre-set peak velocity and the device's fixed acceleration rather than measured independently (κ = 0.82 [95% CI: 0.60-1.00], p < 0.01; Table S2).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "CMJ LVP, r = 0.77, both p < 0.001), with no independent modality pair reaching significance (all p ≥ 0.29).",
+     "mark": "p ≥ 0.29",
      "note": "imprecise"
     }
    ]
