@@ -2,6 +2,7 @@
  "format": 2,
  "module": "data_check",
  "looked_at": [
+  "1059_v1",
   "1066_v1",
   "1067_v2",
   "1068_v1",
@@ -27169,6 +27170,209 @@
      "column": null,
      "label": "Sheet1",
      "detail": "5 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "1059_v1",
+   "title": "Leagues Are Leagues: Fixture Curation and the Unauthored Calendar in the English Premier League",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1059",
+   "published": "2026-09-22",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 25 files: 20 data, 5 documentation.\n-  We found 20 tabular data files and extracted 154 columns from 20 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 154 columns; 13 columns have at least one potential issue (13 columns whose name contains file-illegal characters or is excessively long). 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx [Summary]",
+     "column": "Same-weekend shift (<=3 days)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx [Summary]",
+     "column": "Full reschedule (>3 days)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "lunch.csv",
+     "column": "14/08/2021",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "season_2021_22.csv",
+     "column": "13/08/2021",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "season_2021_22.csv",
+     "column": "20:00",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "season_2022_23.csv",
+     "column": "05/08/2022",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "season_2022_23.csv",
+     "column": "21:00",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "season_2023_24.csv",
+     "column": "11/08/2023",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "season_2023_24.csv",
+     "column": "20:00",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "season_2024_25.csv",
+     "column": "16/08/2024",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "season_2024_25.csv",
+     "column": "20:00",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "season_2025_26.csv",
+     "column": "15/08/2025",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "season_2025_26.csv",
+     "column": "20:00",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 4; above it is a partial label row (Premier League fixture list: published in June vs actually played); then a partial label row (Date changes only. A fixture moved from Saturday 15:00 to Saturday 17:30 keeps its date and counts as unchanged, so the true 'moved for TV' f…"
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "16 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "7 columns are empty or have a blank header."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "By club",
+     "detail": "63 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "By club",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "By club",
+     "detail": "8 columns are empty or have a blank header."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "Opening weekend",
+     "detail": "168 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "Opening weekend",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "Opening weekend",
+     "detail": "7 columns are empty or have a blank header."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "Blackout by club",
+     "detail": "133 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "Blackout by club",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "Blackout by club",
+     "detail": "6 columns are empty or have a blank header."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "2021-22",
+     "detail": "6 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "2022-23",
+     "detail": "6 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "2023-24",
+     "detail": "6 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "2024-25",
+     "detail": "6 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "2025-26",
+     "detail": "6 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "PL_fixture_changes_2021-2026.xlsx",
+     "column": null,
+     "label": "Sources & method",
+     "detail": "5 fully empty rows inside the data range."
     }
    ]
   },

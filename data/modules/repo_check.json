@@ -2,6 +2,7 @@
  "format": 2,
  "module": "repo_check",
  "looked_at": [
+  "1059_v1",
   "1066_v1",
   "1067_v2",
   "1068_v1",
@@ -314,6 +315,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 87 files in 2 repositories.\n-  We found 1 README file and 1 repository without READMEs.\n-  We could not classify 1 file.\n-  We found 4 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "1059_v1",
+   "title": "Leagues Are Leagues: Fixture Curation and the Unauthored Calendar in the English Premier League",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1059",
+   "published": "2026-09-22",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 25 files in 1 repository.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 4 file naming problems to fix.",
    "findings": []
   },
   {
