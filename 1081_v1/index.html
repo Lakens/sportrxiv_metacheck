@@ -1,0 +1,1920 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Experiences and perceptions of community-based,
+group exercise interventions for stroke survivors: A scoping
+review</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Experiences and perceptions of community-based, group exercise
+interventions for stroke survivors: A scoping review
+</p>
+<p class="meta">
+2026-12-09 · Metacheck 0.5.2.29
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>3</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>13</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(3)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Repository Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We could not check 1 repository: <a href="https://osf.io/9gcbj" class="uri">https://osf.io/9gcbj</a> (private).</li>
+<li>We found 0 files in 1 repository.</li>
+<li>We found 0 README files and 0 repositories without READMEs.</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<h4 id="repositories-that-could-not-be-checked">Repositories that could
+not be checked</h4>
+<p>These repositories are linked in the paper, but their contents could
+not be retrieved, so nothing below describes them. When the reason is
+that the platform did not answer, running the check again later may
+work.</p>
+<ul>
+<li><a href="https://osf.io/9gcbj" class="uri">https://osf.io/9gcbj</a>:
+private</li>
+</ul>
+<h4 id="whose-deposits">Whose Deposits</h4>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Repository
+</th>
+<th style="text-align:left;">
+Cited in
+</th>
+<th style="text-align:left;">
+Whose
+</th>
+<th style="text-align:left;">
+Why
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+<a href="https://osf.io/9gcbj" target="_blank">osf.io/9gcbj</a>
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+the authors’, for this paper
+</td>
+<td style="text-align:left;">
+a link in the main text, not shown to be anyone else’s
+</td>
+</tr>
+</tbody>
+</table>
+<h4 id="repositories">Repositories</h4>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Repository
+</th>
+<th style="text-align:left;">
+Platform
+</th>
+<th style="text-align:left;">
+Error
+</th>
+<th style="text-align:right;">
+All Files
+</th>
+<th style="text-align:right;">
+Data Files
+</th>
+<th style="text-align:right;">
+Code Files
+</th>
+<th style="text-align:right;">
+READMEs
+</th>
+<th style="text-align:right;">
+Archives
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+<a href="https://osf.io/9gcbj" target="_blank">osf.io/9gcbj</a>
+</td>
+<td style="text-align:left;">
+osf
+</td>
+<td style="text-align:left;">
+private
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+0
+</td>
+</tr>
+</tbody>
+</table>
+<p>README files were found in all repositories.</p>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Code Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</li>
+<li>We could not list every file of 1 repository, so the checks did not
+see all its files: <a href="https://osf.io/9gcbj" class="uri">https://osf.io/9gcbj</a> (could not be listed:
+private).</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div id="repositories-not-listed-in-full" class="fold">
+<h4>Repositories not listed in full</h4>
+<p>The checks below did not see every file of this repository, because
+it could not be listed in full:</p>
+<ul>
+<li><a href="https://osf.io/9gcbj" class="uri">https://osf.io/9gcbj</a>:
+could not be listed (private), so none of its files were checked.</li>
+</ul>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Data Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found no files to analyse.</li>
+<li>We could not list every file of 1 repository, so the checks did not
+see all its files: <a href="https://osf.io/9gcbj" class="uri">https://osf.io/9gcbj</a> (could not be listed:
+private).</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div id="repositories-not-listed-in-full-1" class="fold">
+<h4>Repositories not listed in full</h4>
+<p>The checks below did not see every file of this repository, because
+it could not be listed in full:</p>
+<ul>
+<li><a href="https://osf.io/9gcbj" class="uri">https://osf.io/9gcbj</a>:
+could not be listed (private), so none of its files were checked.</li>
+</ul>
+</div>
+</details>
+</div>
+<h2 id="na">Not applicable <span class="n">(13)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-3">Preregistration Check</a></p>
+</div>
+<div class="d">
+<p>We found 2 OSF links, but no accessible registrations. 2 registration
+links could not be accessed (private, embargoed, or withdrawn).</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a review or meta-analysis named in the title or
+abstract; a literature search), so we do not expect an ethics
+statement.</p>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-3">
+<summary>
+Preregistration Check
+</summary>
+<div class="fold">
+<p>The following registration links could not be accessed and may be
+private, embargoed, or withdrawn: <a href="https://osf.io/9gcbj" class="uri">https://osf.io/9gcbj</a>, osf.io/9gcbj.</p>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 96 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 96 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 96 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<p>James Smith1*, Ewan Dean1, Daniel Allen1, Lucy Watson1, Ellie Bance1, Philip Nagy1, David Tod1, Carol Holland1, Hannah Jarvis1 1 Faculty of Health and Medicine, Lancaster University, Lancaster, United Kingdom * Corresponding author</p>
+<p>Email: j.a.smith6@lancaster.ac.uk</p>
+<p>Address: Health Innovation One, Sir John Fisher Drive, Lancaster, LA1 4AT</p>
+<p>The authors declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.</p>
+<p>The primary author is supported by a PhD studentship provided by Lancaster University Faculty of Health and Medicine. The funder had no influence on the design of the study.</p>
+<p>There are no human participants in this article and informed consent is not required.</p>
+<p>All data generated or analysed during this study are included in this published article (and its supplementary information files).</p>
+<h3>Abstract</h3>
+<h3>Objective</h3>
+<p>This scoping review aimed to provide a comprehensive overview of the literature that has investigated experiences and perceptions of stroke stakeholders involved with a community-based, group exercise intervention.</p>
+<h3>Data sources</h3>
+<p>Embase, MEDLINE, CINAHL, APA PsycINFO, SPORTDiscus, and Scopus were searched using a combination of subject headings and free-text strings. Grey literature was searched using ProQuest. Citation tracking was also performed.</p>
+<h3>Review methods</h3>
+<p>The review followed the Joanna Briggs Institute Scoping Review guidance. Studies that included stroke stakeholders (stroke survivors, carers, staff) and investigated perceptions or experiences of community-based, group exercise programmes were eligible for inclusion. Screening and data extraction was completed in duplicate. Qualitative content analysis was used to identify common categories in the included studies, which were then used for mapping.</p>
+<h3>Results</h3>
+<p>A total of 66 studies were included, of which seven were available as conference abstract only. Patients only were included in 35 studies, carers in one, staff in seven, and multiple stakeholders in 23. There was significant heterogeneity in the specific exercise programmes being evaluated. Following coding, seven categories were identified: Benefits (49 primary studies), motivators and facilitators (37), barriers (41), positive aspects (52), areas for improvement (39), need for community exercise programmes (12), and evaluation and outcome data (4).</p>
+<h3>Conclusion</h3>
+<p>This review has highlighted a large body of research, across multiple stakeholder groups, that will be of great value to clinicians and researchers aiming to develop and implement exercise-based interventions for stroke survivors.</p>
+<h3>Clinical messages</h3>
+<p>Forty-six unique community-based, group exercise programmes for stroke survivors from around the world have been evaluated, the findings of which offer useful insights for clinicians and researchers aiming to implement similar interventions.</p>
+<p>The predominance of studies conducted in Western cultural contexts may limit the transferability of these findings to other populations. Additional research is needed to establish cross-cultural validity.</p>
+<h3>Introduction</h3>
+<p>Stroke is a leading cause of disability globally, and the number of people living with its effects is growing.1 Managing the varied sequalae of stroke places significant burden on healthcare services, and stroke survivors across the world have expressed dissatisfaction with the rehabilitation they have received.2 Utilising community facilities to deliver stroke rehabilitation is acceptable by both service users,3–5 and providers6–8, and may reduce burden on healthcare services. One of the most well established community exercise programmes, Together in Movement and Exercise (TIME), has shown that this model of service delivery is both sustainable and effective.9,10 The safety of group exercise for stroke survivors has long since been established,11 and given that exercise has been shown to improve motor function,12 cognitive function,13 mental health,12,14 and reduce the risk of secondary cardiovascular events,15 clinical guidelines are now recommending that stroke survivors participate in group exercise.16,17</p>
+<p>A community-based, group exercise intervention is classified as a complex intervention, due to the components involved, skills required to deliver the intervention, and social dynamics.18 Stakeholder consultations and evidence reviews are vital components of developing complex interventions,18–20 and to date, six reviews have evaluated stroke stakeholder perceptions and experiences of community-based, group exercise interventions.3,21–25 However, only one of these reviews considered stakeholders other than stroke survivors (carers).24 Across these six reviews, only 11 unique qualitative primary studies related to the perceptions and experiences of group exercise programmes were identified.4,26–35 Even without a systematic search of the literature it is clear that a number of primary studies have not been captured by these reviews.6,7,9,10,36–38 The extent of literature in this area is currently unknown, and there is a clear need for a scoping exercise. An overview of qualitative literature in this area will be of great value to those intending to develop new group exercise interventions for stroke survivors.</p>
+<p>Therefore, the primary aim of this scoping review is to map the qualitative literature that has investigated experiences and perceptions of stroke stakeholders involved with a community-based, group exercise intervention. The literature will be mapped to categories identified through inductive content analysis. The secondary aim is to describe the characteristics of exercise programmes that have been evaluated in the included literature.</p>
+<h3>Methods</h3>
+<p>This scoping review was conducted in accordance with the Joanna Briggs Institute Manual for Evidence Synthesis,39 and reporting has followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews statement (Supplementary Materials).40 The review protocol was prospectively registered on the Open Science Framework (osf.io/9gcbj).</p>
+<h3>Eligibility criteria</h3>
+<p>Population - Studies that included adult (aged over 18) stakeholders who have a diagnosis of stroke, or who are involved with the care of, or service provision for, stroke patients were eligible for inclusion. Studies that included a mixed population, provided stroke stakeholders were also included, were eligible for inclusion.</p>
+<p>Concept - The phenomena of interest were the perceptions and/or experiences of taking part in, or delivering, a community-based, group exercise intervention. Eligible studies must have investigated a sample that has been involved with an intervention that included a component of exercise, defined as: planned, structured, and repetitive bodily movement done to improve or maintain a component of physical fitness.41 Multi-component interventions (interventions that included exercise and one or more other modalities) were also eligible for inclusion. Studies that included a sample that had not yet taken part in an eligible intervention (for example, to inform the development of an intervention) were excluded.</p>
+<p>Context - This scoping review aims to summarise data on a global context; therefore, no restrictions were placed on geographical location. However, interventions must have been community- and group-based. Community interventions were defined as ‘a programme based outside the individuals place of residency, delivered by a clinician, exercise instructor or exercise professional’.3 In order to be group-based, the intervention must have included two or more participants simultaneously. Studies published in non-English language were machine translated using google translate to facilitate eligibility assessment and data extraction, which has been shown to be a viable method of reducing language bias in reviews.42</p>
+<p>Study design – Any study design that investigated perceptions and/or experiences were eligible for inclusion. Grey literature, including conference abstracts, were eligible for inclusion. Reviews were not included.</p>
+<h3>Search strategy</h3>
+<p>Comprehensive pearl growing was used to develop the initial search strategy for Embase (Ovid), which consisted of a combination of medical headings and free-text terms.43 This was then reviewed by a health librarian before being adapted for other databases. The complete search strategy for Embase (Ovid) can be found in the Supplementary Materials. Embase (Ovid), MEDLINE (Ovid), CINAHL (EBSCO), APA PsycINFO (EBSCO), SPORTDiscus (EBSCO), and Scopus were searched on January 30, 2025, with no restrictions or limits applied. Grey literature was searched using ProQuest Dissertations &amp; Theses Global, and ProQuest Publicly Available Content.</p>
+<h3>Study selection</h3>
+<p>The results of electronic database searches were uploaded to EndNote 21 (Clarivate, Analytics, PA, USA) for de-duplication, using the method outlined by Bramer et al.,44 then exported to Rayyan for screening.45 Both title and abstract, and full-text screening were conducted by two independent reviewers (JS and one of ED, DA, EB, or LW). Conflicts were resolved through discussion, or involvement of a third reviewer if consensus could not be reached. Interrater reliability, for both title and abstract, and full-text screening, was calculated using percentage agreement. A complete list of studies excluded at the full-text stage can be found in the Supplementary Materials. After full-text screening, forwards and backwards citation tracking was conducted. Furthermore, any author named on two or more studies included in this review were contacted to identify any potential records that have not been retrieved by the search strategy.</p>
+<h3>Data extraction and analysis</h3>
+<p>Data extraction was completed by one reviewer (JS), using a bespoke extraction tool created using Microsoft Excel, then checked by a second reviewer (one of ED, DA, EB, or LW). The data extraction tool was initially developed by JS, then refined by other reviewers. Extracted data included: country of study, aims of study, methods (study design, data collection, sampling, analysis), intervention parameters (setting, frequency, intensity, time, type, duration, co-interventions, instructors, supervisor-to-patient ratio) participant characteristics (stakeholders included, sample size, age, gender, time since stroke, functional ability, stroke aetiology), and findings. In cases of missing or unclear data, the corresponding author was contacted for clarification.</p>
+<p>All data, except results, were extracted directly from the full-text manuscripts of included studies. For results data, as recommended by the Joanna Briggs Institute, qualitative content analysis was used to categorise the experiences and perceptions of stakeholders from the included studies.39,46 The results sections of all included studies were extracted, which composed the data used for analysis. The six steps of content analysis were: immersion, inductive analysis, open coding, developing coding framework, extraction, and categorisation.46 All six steps were completed in duplicate by two authors (JS + DA). As the aim of this review was to identify common themes in the literature, frequencies of categories and sub-categories have been reported. It is important to note that a higher frequency does not signify greater meaning.</p>
+<h3>Results</h3>
+<h3>Study selection</h3>
+<p>A total of 66 studies were included in this review.4–10,26–38,47–92 The study selection process is presented in Figure 1. The inter-rater reliability for title and abstract screening was 96.25%. One full-text records was unable to be retrieved.93 A complete list of studies excluded at the full-text stage, with reasons for exclusion, can be found in the Supplementary Materials.</p>
+<p>Figure 1. Study selection.</p>
+<h3>Characteristics of included studies</h3>
+<p>Table 1 summarises the characteristics of the included studies. A stroke-specific sample was studied in 53 included articles, and a mixed disability sample in 13. Patients only were included in 35 (53%) articles, carers only in one (1%), staff only in seven (11%), and multiple stakeholders in 23 (35%) (Figure 2). In multiple stakeholder studies, 23 (100%) included patients, 15 (65%) included carers, and 14 (61%) included staff. In total, patients were included in 57 studies, carers in 16, and staff in 21. A wide range of different staff members were included across all studies, these included: fitness instructors, clinicians, programme co-ordinators, programme managers, healthcare partners, charity co-ordinators, and academics. Research was conducted in ten different countries: United Kingdom (n=25), Canada (n=20), Australia (n=10), United States of America (n=9), Ireland (n=3), France (n=1), South Korea (n=1), India (n=1), New Zealand (n=1), and Singapore (n=1).</p>
+<p>Table 1. Characteristics of included studies.</p>
+<p>UK: United Kingdom. USA: United States of America. *: Conference abstract only.</p>
+<h3>Characteristics of evaluated programmes</h3>
+<p>Of the included studies, 57 aimed to evaluate a specific community-based, group exercise intervention. The most investigated programme was Together in Movement and Exercise, which was evaluated by seven primary studies.6,7,9,10,36–38 In total, 46 unique exercise programmes, of which 32 were stroke-specific, were captured by this review. The characteristics of each programme can be found in Table 2. The duration was reported for 36 programmes and ranged from 5 weeks to open-ended. Session frequency ranged from 1-3 sessions per week, and session duration ranged from 30 to 120 minutes, although for programmes with co-interventions, this included time spent participating in non-exercise components. Instructor to patient ratios were reported for 14 programmes, which ranged from 1:1 to 1:10, with 1:4 and 1:5 being most common (n=3 each). The most common exercise types were aerobic and resistance (n=26 each).</p>
+<p>Table 2. Parameters of evaluated programmes.</p>
+<p>NR: Not reported.</p>
+<h3>Stakeholder perceptions and experiences</h3>
+<p>Seven categories, and 46 sub-categories, were identified during analysis. Table 3 shows the sub-categories that were identified in each included study, and Table 4 contains the definitions for all 46 sub-categories.</p>
+<p>Due to the size of Table 3, it is not possible to display the table in the thesis. However, an interactive HTML version is available here: https://james-smith2000.github.io/thesis/Table_3_interactive_subcategory_table.html</p>
+<p>Table 4. Definitions of sub-categories.</p>
+<h3>Benefits of being involved in a community-based, group exercise intervention</h3>
+<p>Benefits were defined as positive outcomes perceived by stakeholders as a result of participating in a community-based, group exercise intervention. Across all sub-categories, 49 studies discussed benefits of participating in a community-based, group exercise intervention.4,5,9,26,28–35,37,48–55,59–62,64–68,70–78,80,83–87,89–92 The most common benefits identified were to psychosocial functioning (n=46), followed by physical function (n=34) and behavioural changes (n=26).</p>
+<p>The types of benefits reported varied by stakeholder group. Patients reported benefits across all three sub-categories, whereas carers only reported psychosocial benefits for themselves, such as increased socialisation with peers,9 and improved relationship with the stroke survivor they care for,86 although they did acknowledge physical benefits and behavioural changes from the perspective of the stroke survivor. Only one staff-only sample reported benefits,53 noting that staff confidence grew over the duration of the programme. The limited reporting of benefits in staff-only samples should not be interpreted as an absence of perceived benefit, as most staff-focused studies did not explicitly aim to explore this outcome.</p>
+<h3>Motivators and facilitators</h3>
+<p>Motivators and facilitators were defined as factors that aided the participation in, or reasons for wanting to attend, community-based, group exercise interventions.</p>
+<p>These were identified in 37 studies,4–6,8,26,28,29,31–34,36,48,50,51,54–58,60,61,64,65,67,70–72,74,76,78,87,90–92 and were sub-categorised into personal drivers, psychosocial motivators, environmental facilitators, and programme design and delivery.</p>
+<p>Personal drivers and psychosocial motivators were the most reported motivators, particularly among mixed stakeholder and patient-only samples. Personal drivers pertained to improving function, knowledge, and/ or wellbeing, and many saw these programmes as an opportunity to improve their current condition. Psychosocial motivators were strongly linked to group dynamics, with many patients feeling motivated by the social opportunity, witnessing other success, feeling of accountability, and peer support. None of the carer- or staff-only studies reported psychosocial motivators. Environmental facilitators were also most reported by mixed stakeholder and patient-only samples. Transport was a heavily discussed facilitator, as well as the availability of equipment. Three out of seven staff-only samples identified components of program design and delivery as motivators and facilitators. Staff acknowledged that the quality and reputation of the programme is important to funders, which motivated them to deliver the highest quality intervention. Staff also discussed how online delivery could facilitate engagement for some stroke survivors. Patients identified affordable membership costs, and aphasia friendly language as facilitators.</p>
+<h3>Barriers</h3>
+<p>Barriers were defined as factors that prevented or hindered engagement or attendance in community, exercise-based interventions, and were identified in 41 studies with nine sub-categories.4–8,26–29,31,32,35–38,47,48,50,51,53–58,63–65,69–72,74,76–78,81,84,87,91,92</p>
+<p>The most reported barrier was impairments, which were identified by both mixed stakeholder and patient-only samples. Staff-only samples did not report environmental barriers, impairments or technology as barriers; however, as mentioned above, this should not be interpreted that staff do not consider these to be barriers. Barriers that staff-only samples were more likely to identify were capacity of community facilities and staff barriers. Environmental barriers related to lack of transport, poor weather, and inaccessibility of the built environment. Studies that identified poor weather in a barrier were conducted in Australia, Canada, the United Kingdom, and the United States of America. Safety concerns were reported in six studies, five of which were patient-only samples. Technology was the least reported barrier, being identified by two mixed stakeholder studies.</p>
+<p>Eleven studies reported other barriers that did not fit into any of the above sub-categories but were too heterogenous to form their own sub-category. The other barriers discussed were: narrow eligibility criteria,36 low service demand,7,8 lack of observed benefits,5,64,87 discharge taking priority over promoting programmes,69 language such as ‘gym’ and ‘exercise’,71 high functioning patients feeling guilty for using services,27 life events,91 and lack of physical activity as an inpatient.92</p>
+<h3>Positive aspects of community-based, group exercise interventions</h3>
+<p>Positive aspects were defined as components of community-based, group exercise interventions that offered utility to stakeholders. Although many of these were linked to benefits, the key distinguishing factor between the two categories is that positive aspects were components of the programme, and benefits were an outcome of participating. Ten sub-categories were identified across 52 studies that reported positive aspects.4–10,26–28,30–37,48,50–57,59,60,62,64,65,67,69,71,72,74,76–82,84,85,87–92</p>
+<p>The most reported sub-category was programme design and delivery. These factors were highly specific to the individual programme, and given the heterogeneity in the evaluated programmes, these were highly varied. However, some of the positive aspects identified were: progressive exercise plan, physiological monitoring, providing challenge, non-medicalised setting, goal-setting, and group size. Positive social aspects were identified by all stakeholder groups across 29 studies. All stakeholder groups felt more educated (for staff this related to training) after taking part in the programme. Less commonly reported positive aspects were recruitment, venue, and safety – none of which were reported by carer- or staff-only samples.</p>
+<p>Three studies identified other positive aspects that did not fit neatly into one of the above sub-categories but were too heterogenous to form their own.10,35,64 Jackson et al. found that allowing patients to be autonomous during the programme was a positive.64 Aravind et al. found that ensuring alignment of programme and organisational objectives, maintaining economic viability, an absence of competing programmes, using fundraising and membership fees to support the programme, and utilising volunteers to minimise cost were all positive aspect of the programme.10 Smith et al. found that providing service users with a record sheet was another positive.35</p>
+<h3>Areas for improvement in community-based, group exercise interventions</h3>
+<p>Areas for improvement were defined as components of a community, exercise-based intervention that stakeholders thought should be changed to improve the programme. These components were not considered barriers, as they did not prevent engagement with the programme. Thirteen sub-categories were identified across the 39 studies that reported areas for improvement.4,5,7,9,27,28,32,34,35,37,38,47,48,50–54,56,57,59,64,69,71–74,76,78–82,84,85,88,90–92</p>
+<p>Several of the sub-categories identified as an area for improvement, were also sub-categories within positive aspects, such as education, recruitment, venue, and communication. There were two reasons for this. First, that given the heterogeneity in the evaluated programmes, some executed a particular component well, such as recruitment, whereas others did not. Second, due to individual preferences and needs, even within the same programme, some may have considered a given component to be a positive, whereas others viewed it negatively. An example of this is communication, where some preferred instructors to use a directive approach, and others preferred a non-directive approach. This demonstrates the difficulties of managing individual preferences in a group context.</p>
+<p>Similar to positive aspects, areas for improvement were highly dependent on the specific programme, hence the wide range of components highlighted. The sub-categories identified in mixed stakeholder and patient-only studies were generally well balanced, unlike staff-only samples, who did not report overchallenging, lack of continuity, session timing, recruitment, session content, or the venue as areas of improvement. However, multiple staff-only samples reported technology, education, and staffing as areas to be improved. The one carer-only study reported technology, session timing, and session content as areas for improvement.</p>
+<h3>Need for community-based, group exercise interventions</h3>
+<p>The need for community-based, group exercise interventions was discussed in 12 studies.4,27,33,34,53,56,69,72,78,87,90,92 Two sub-categories were identified: extending rehabilitation after discharge, and unmet needs from formal rehabilitation. Compared to other categories, this was less frequently reported, although few studies explored this area. Of the 12 studies in this category, two were mixed stakeholder samples, eight were patient-only, and two staff-only. Four of the six studies that reported extending rehabilitation after discharge, were conducted in the United Kingdom.</p>
+<h3>Evaluation and outcome data</h3>
+<p>The evaluation and outcome data category captured factors related to the collection of data from community-based, group exercise interventions. This was a relatively unexplored category with references from only four studies,6,9,70,82 of which three were mixed stakeholder samples and one staff-only. Three studies discussed the importance of capturing evaluation data from these programmes, two of which were from a staff perspective, and one from patients and carers. Three studies discussed the acceptability of collecting evaluation data, all of which were mixed stakeholder studies. One study discussed ways of reducing the burden of data collection, which was from both patient and staff perspectives, and suggested the use of technology to collect and share data, and the option to complete evaluations over the phone or online.70</p>
+<h3>Discussion</h3>
+<p>This scoping review provides a comprehensive overview of the current literature that has evaluated the experiences of various stroke stakeholders who have taken part in a community-based, group exercise intervention. Of the 66 included studies, 57 included patients, 16 included carers, and 21 included staff. However, due to some studies including multiple stakeholders, the data from specific stakeholders could not be isolated in all these studies. This is particularly prominent for carers, as only one study included a carer-specific population.85 Carer wellbeing influences stroke rehabilitation outcomes, and involving carers in rehabilitation programmes may enhance their effectiveness.94 Findings from the included studies highlight the importance of involving carers in intervention development to ensure programmes meet their needs.9,35,37,48,62,67</p>
+<p>Research in this area has been conducted in multiple continents; however, the majority of studies have been conducted in only four socioculturally-similar countries – the United Kingdom, Canada, Australia, and the United States of America.95 This limits transferability of these findings to areas with cultural, geographical, and socioeconomic differences. A lack of funding, awareness, time, and organisational support may be barriers to implementation research being conducted in Asia and other developing regions.96 It may be tempting for intervention developers exposed to these barriers to skip stakeholder consultations and instead use only secondary data from the studies included in this review, to save time and resources. However, this risks propagating ethnocentric assumptions, which has been a problem in healthcare for decades.97</p>
+<p>Across the included studies, a wide range of categories and sub-categories were identified, demonstrating substantial heterogeneity in stakeholder experiences. Even within the same exercise programme and stakeholder group, what is viewed positively by one participant, can be viewed negatively by another. For example, online delivery acted as both a barrier and facilitator depending on individual circumstances.48 Preferences for individualised rehabilitation are consistently reported in discrete choice experiments,98 and align with the findings of this review. However, greater individualisation results in higher running costs,99 meaning intervention developers must strike a balance between individualised and group-components to ensure programme feasibility. Group-formats also offer psychosocial benefits to service users, as this review has found. Given the high prevalence of loneliness among stroke survivors,100 and evidence from other populations that group interventions can reduce social isolation,101 group-based interventions represent a valuable approach for future stroke rehabilitation programmes.</p>
+<p>There was significant heterogeneity in the programmes evaluated. Exercise programme parameters varied substantially across studies, including delivery format, dosage, exercise type, and use of co-interventions, highlighting the absence of a standardised approach to community-based, group exercise following stroke. This heterogeneity has implications for both practice and research. For clinicians and service providers, variation in programme design complicates decisions about which intervention models can be implemented or adapted within local contexts. For researchers, substantial heterogeneity in intervention parameters and reported experiences may limit the appropriateness of meta-synthesis in future systematic reviews. Although existing guidelines provide direction on many parameters,102 they cannot fully account for contextual differences between settings, reinforcing the need for careful consideration of programme fit and local adaptation.</p>
+<p>Strengths of this review include following established scoping review methodology;39 conducting a comprehensive search of both published and grey literature with no language restrictions; and the utilisation of double screening, data extraction, and coding. Despite the use of pearl growing and extensive pilot testing of the search strategy, there were still 21 studies that were identified from citation tracking, suggesting this is a topic where database searching alone may be insufficient. This is also supported by the low number of primary studies identified by other reviews in this area.3,21–24 It is strongly advisable for future review authors in this area to utilise citation tracking and other search methods additional to database searches. Non-English language databases were not searched, as nobody in the review team had expertise in foreign languages. The only full-text that could not be retrieved was from a Chinese Journal,93 suggesting more literature may be available in non-English databases. Due to the aims of the study, and per JBI guidelines,39 the methodological quality of included studies was not assessed.</p>
+<p>This review provides the first comprehensive overview of qualitative research that has evaluated stroke stakeholders’ perceptions and experiences of being involved with a community-based, group exercise intervention. While a substantial body of research exists across multiple stakeholder groups, mixed-sample designs often limit the ability to isolate the experiences of specific groups. Only one included study used a carer specific sample, and there is a clear need for more primary research to fill this gap. For stroke survivors and staff-specific samples, there is sufficient primary research for focused systematic reviews, but due to heterogeneity in both intervention parameters and experiences, the use of meta-synthesis should be carefully considered by authors. These findings provide a foundation to guide future intervention development and evidence synthesis in this field.</p>
+<h3>References</h3>
+<p>Valery L. Feigin, Melsew Dagne Abate, Yohannes Habtegiorgis Abate, Samar Abd ElHafeez, Foad Abd-Allah, Ahmed Abdelalim, Atef Abdelkader, Michael Abdelmasseh, Sherief Abd-Elsalam, Parsa Abdi, Arash Abdollahi, Meriem Abdoun, Rami Abd-Rabu, Deldar Morad Abdulah, Auwal Abdullahi, Mesfin Abebe, Roberto Ariel Abeldaño Zuñiga, E. S. Abhilash, Olugbenga Olusola Abiodun, Olumide Abiodun, Rahim Abo Kasem, Richard Gyan Aboagye, Mohamed Abouzid, Lucas Guimarães Abreu, Woldu Aberhe Abrha, Dariush Abtahi, Samir Abu Rumeileh, Ahmed Abualhasan, Hasan Abualruz, Eman Abu-Gharbieh, Hana J. Abukhadijah, Niveen ME Abu-Rmeileh, Salahdein Aburuz, Ahmed Abu-Zaid, Juan Manuel Acuna, Denberu Eshetie Adane, Mesafint Molla Adane, Isaac Yeboah Addo, Rufus Adesoji Adedoyin, Oyelola A. Adegboye, Victor Adekanmbi, Kishor Adhikari, Qorinah Estiningtyas Sakilah Adnani, Saryia Adra, Leticia Akua Adzigbli, Abdelrahman Yousry Afify, Aanuoluwapo Adeyimika Afolabi, Fatemeh Afrashteh, Muhammad Sohail Afzal, Saira Afzal, Shahin Aghamiri, Williams Agyemang-Duah, Bright Opoku Ahinkorah, Aqeel Ahmad, Muayyad M. Ahmad, Sajjad Ahmad, Shahzaib Ahmad, Tauseef Ahmad, Amir Mahmoud Ahmadzade, Ali Ahmed, Ayman Ahmed, Haroon Ahmed, Syed Anees Ahmed, Marjan Ajami, Budi Aji, Essona Matatom Akara, Rufus Olusola Akinyemi, Mohammed Ahmed Akkaif, Ashley E. Akrami, Salah Al Awaidy, Hanadi Al Hamad, Syed Mahfuz Al Hasan, Mohammad Al Qadire, Omar Al Ta&#x27;ani, Yazan Al-Ajlouni, Samer O. Alalalmeh, Tariq A. Alalwan, Ziyad Al-Aly, Rasmieh Mustafa Al-amer, Wafa A. Aldhaleei, Mohammed S. Aldossary, Seyedeh Yasaman Alemohammad, Bassam Al-Fatly, Adel Ali Saeed Al-Gheethi, Fadwa Naji Alhalaiqa, Maryam Alharrasi, Abid Ali, Mohammed Usman Ali, Rafat Ali, Syed Shujait Ali, Waad Ali, Akram Al-Ibraheem, Sheikh Mohammad Alif, Syed Mohamed Aljunid, Wael Almahmeed, Sabah Al-Marwani, Mahmoud A. Alomari, Jordi Alonso, Jaber S. Alqahtani, Rajaa M. Mohammad Al-Raddadi, Ahmad Alrawashdeh, Mohammed A. Alsabri, Najim Z. Alshahrani, Zaid Altaany, Awais Altaf, Alaa B. Al-Tammemi, Diala Altwalbeh, Nelson Alvis-Guzman, Hassan Alwafi, Mohammad Al-Wardat, Yaser Mohammed Al-Worafi, Hany Aly, Safwat Aly, Mohammad Sharif Ibrahim Alyahya, Karem H. Alzoubi, Walid Adnan Al-Zyoud, Reza Amani, Prince M. Amegbor, Tewodros Getnet Amera, Tarek Tawfik Amin, Alireza Amindarolzarbi, Sohrab Amiri, Hubert Amu, Dickson A. Amugsi, Ganiyu Adeniyi Amusa, Robert Ancuceanu, Deanna Anderlini, Dhanalakshmi Angappan, Abhishek Anil, Mohammed Tahir Tahir Ansari, Alireza Ansari-Moghaddam, Rockson Ansong, Saeid Anvari, Saleha Anwar, Sumadi Lukman Anwar, Ekenedilichukwu Emmanuel Anyabolo, Anayochukwu Edward Anyasodor, Geminn Louis Carace Apostol, Francis Appiah, Muhammad Aqeel, Jalal Arabloo, Razman Arabzadeh Bahri, Mosab Arafat, Aleksandr Y. Aravkin, Ali Ardekani, Demelash Areda, Brhane Berhe Aregawi, Getnet Mesfin Aregu, Olatunde Aremu, Hidayat Arifin, Johan Ärnlöv, Anton A. Artamonov, Judie Arulappan, Umesh Raj Aryal, Zahra Aryan, Akram M. Asbeutah, Mulusew A. Asemahagn, Mulu Tiruneh Asemu, Mohammad Asghari-Jafarabadi, Mubarek Yesse Ashemo, Tahira Ashraf, Armin Aslani, Haftu Asmerom Asmerom, Thomas Astell-Burt, Seyyed Shamsadin Athari, Prince Atorkey, Maha Moh&#x27;d Wahbi Atout, Alok Atreya, Avinash Aujayeb, Marcel Ausloos, Abolfazl Avan, Hamzeh Awad, Adedapo Wasiu Awotidebe, Lemessa Assefa A. Ayana, Setognal Birara Aychiluhm, Amdehiwot A. Aynalem, Zewdu Bishaw Aynalem, Sina Azadnajafabad, Hiva Azami, Shahkaar Aziz, Ahmed Y. Azzam, Abraham Samuel Babu, Giridhara Rathnaiah Babu, Muhammad Badar, Ashish D. Badiye, Pegah Bahrami Taghanaki, Saeed Bahramian, Ruhai Bai, Atif Amin Baig, Shankar M. Bakkannavar, Abdulaziz T. Bako, Ovidiu Constantin Baltatu, Kiran Bam, Maciej Banach, Morteza Banakar, Soham Bandyopadhyay, Palash Chandra Banik, Kannu Bansal, Yanping Bao, Miguel A. Barboza, Mainak Bardhan, Noel C. Barengo, Suzanne Lyn Barker-Collo, Till Winfried Bärnighausen, Hiba Jawdat Barqawi, Amadou Barrow, Lingkan Barua, Azadeh Bashiri, Hameed Akande Bashiru, Afisu Basiru, Mohammad-Mahdi Bastan, Sanjay Basu, Saurav Basu, Kavita Batra, Ahmet Begde, Babak Behnam, Amir Hossein Behnoush, Melesse B. Y. Belayneh, Michael Belingheri, Umar Muhammad Bello, Derrick A. Bennett, Isabela M. Bensenor, Fentaw Tadese Berhe, Amiel Nazer C. Bermudez, Habtamu B. B. Beyene, Kebede A. Beyene, Devidas S. Bhagat, Akshaya Srikanth Bhagavathula, Neeraj Bhala, Ashish Bhalla, Nikha Bhardwaj, Pankaj Bhardwaj, Sonu Bhaskar, Ajay Nagesh Bhat, Vivek Bhat, Gurjit Kaur Bhatti, Jasvinder Singh Singh Bhatti, Mohiuddin Ahmed Bhuiyan, Subarna Bhusal, Boris Bikbov, Cem Bilgin, Antonio Biondi, Keralem Anteneh Bishaw, Atanu Biswas, Bijit Biswas, Trupti Bodhare, Eyob Ketema Bogale, Archith Boloor, Milad Bonakdar Hashemi, Aime Bonny, Berrak Bora Basara, Hamed Borhany, Samuel Adolf Bosoka, Souad Bouaoud, Abdelhakim Bouyahya, Edward J. Boyko, Marija M. Bozic, Dejana Braithwaite, Susanne Breitner, Hermann Brenner, Gabrielle Britton, Andre R. Brunoni, Dana Bryazka, Raffaele Bugiardini, Lemma N. Bulto, Katrin Burkart, Yasser Bustanji, Zahid A. Butt, Florentino Luciano Caetano Santos, Luis Alberto Cámera, Luciana Aparecida Campos, Ismael R. Campos-Nonato, Fan Cao, Angelo Capodici, Rosario Cárdenas, Sinclair Carr, Giulia Carreras, Andre F. Carvalho, Felix Carvalho, Joao Mauricio Castaldelli-Maia, Carlos A. Castañeda-Orjuela, Giulio Castelpietra, Alberico L. Catapano, Maria Sofia Cattaruzza, Luca Cegolon, Francieli Cembranel, Edina Cenko, Ester Cerin, Joshua Chadwick, Chiranjib Chakraborty, Sandip Chakraborty, Jeffrey Shi Kai Chan, Rama Mohan Chandika, Eeshwar K. Chandrasekar, Gashaw Sisay Chanie, Vijay Kumar Chattu, Anis Ahmad Chaudhary, Akhilanand Chaurasia, Haowei Chen, Mingling Chen, Simiao Chen, Gerald Chi, Fatemeh Chichagi, Ritesh Chimoriya, Patrick R. Ching, Abdulaal Chitheer, So Mi Jemma Cho, Dong-Woo Choi, Bryan Chong, Chean Lin Chong, Hitesh Chopra, Sonali Gajanan Choudhari, Rahul Choudhary, Dinh-Toi Chu, Isaac Sunday Chukwu, Sheng-Chia Chung, Zinhle Cindi, Iolanda Cioffi, Rebecca M. Cogen, Alyssa Columbus, Simona Costanzo, Rosa A. S. Couto, Michael H. Criqui, Natalia Cruz-Martins, Silvia Magali Cuadra-Hernández, Alanna Gomes Silva, Sriharsha Dadana, Omid Dadras, Xiaochen Dai, Koustuv Dalal, Lachlan L. Dalli, Giovanni Damiani, Emanuele D&#x27;Amico, Lalit Dandona, Rakhi Dandona, Amira Hamed Darwish, Saswati Das, Mohsen Dashti, Mohadese Dashtkoohi, Mohammad Dashtkoohi, Maedeh Dastmardi, Kairat Davletov, Vanessa De Cruz-Góngora, Sean DeAngelo, Aklilu Tamire Debele, Shayom Debopadhaya, Ivan Delgado-Enciso, Berecha Hundessa Demessa, Andreas K. Demetriades, Edgar Denova-Gutiérrez, Emina Dervišević, Hardik Dineshbhai Desai, Aragaw Tesfaw Desale, Fikreab Desta, Vinoth Gnana Chellaiyan Devanbu, Devananda Devegowda, Syed Masudur Rahman Dewan, Amol S. Dhane, Meghnath Dhimal, Vishal R. Dhulipala, Michael J. Diaz, Mengistie Diress, Milad Dodangeh, Phidelia Theresa Doegah, Sushil Dohare, Mohamed Fahmy Doheim, Klara Georgieva Dokova, Deepa Dongarwar, Mario D&#x27;Oria, Ojas Prakashbhai Doshi, Rajkumar Prakashbhai Doshi, Abdel Douiri, Robert Kokou Dowou, Ashel Chelsea Dsouza, Haneil Larson Dsouza, Viola Savy Dsouza, Bruce B. Duncan, Andre Rodrigues Duraes, Arkadiusz Marian Dziedzic, Michael Ekholuenetale, Ibrahim Farahat El Bayoumy, Maysaa El Sayed Zaki, Iffat Elbarazi, Faris El-Dahiyat, Islam Y. Elgendy, Muhammed Elhadi, Waseem El-Huneidi, Mohamed A. Elmonem, Adel B. Elmoselhi, Chadi Eltaha, Theophilus I. Emeto, Christopher Imokhuede Esezobor, Negin Esfandiari, Zahra Esmaeili, Francesco Esposito, Mohammad Etoom, Natalia Fabin, Ibtihal Fadhil, Adeniyi Francis Fagbamigbe, Omotayo Francis Fagbule, Shahriar Faghani, Ayesha Fahim, Ildar Ravisovich Fakhradiyev, Luca Falzone, Mohammad Fareed, Jawad Fares, Carla Sofia e Sá Farinha, MoezAlIslam Ezzat Mahmoud Faris, Pawan Sirwan Faris, Mohsen Farjoud Kouhanjani, Andre Faro, Hossein Farrokhpour, Abidemi Omolara Fasanmi, Nelsensius Klau Fauk, Patrick Fazeli, Timur Fazylov, Alireza Feizkhah, Ginenus Fekadu, Xiaoqi Feng, Seyed-Mohammad Fereshtehnejad, Pietro Ferrara, Nuno Ferreira, Getahun Fetensa, Bikila Regassa Feyisa, Florian Fischer, Luisa S. Flor, Kristen Marie Foley, Ana Catarina Fonseca, Roham Foroumadi, Behzad Foroutan, Daniela Fortuna, Matteo Foschi, Richard Charles Franklin, Ni Kadek Yuni Fridayani, Sridevi G, Peter Andras Gaal, Abhay Motiramji Gaidhane, Abduzhappar Gaipov, Yaseen Galali, Silvano Gallus, Aravind P. Gandhi, Balasankar Ganesan, Danijela Gasevic, Prem Gautam, Rupesh K. Gautam, Miglas Welay Gebregergis, Mesfin Gebrehiwot, Kebre Gebrekirstos Gebrekidan, Lemma Getacher, Genanew K. Getahun, Molla Getie, Delaram J. Ghadimi, Fataneh Ghadirian, Amir Ghaffari Jolfayi, Mansour Ghafourifard, Mohammad-Reza Ghasemi, Afsaneh Ghasemzadeh, Ramy Mohamed Ghazy, Ehsan Gholami, Zainab Gholami, Sherief Ghozy, Stefano Giannoni Luza, Jaleed Ahmed Gilani, Tiffany K. Gill, Richard F. Gillum, Ebisa Zerihun Gindaba, Elena V. Gnedovskaya, Amit Goel, Mohamad Goldust, Mahaveer Golechha, Pouya Goleij, Davide Golinelli, Philimon N. Gona, Giuseppe Gorini, Alessandra C. Goulart, Barbara Niegia Garcia Goulart, Mahdi Gouravani, Michal Grivna, Giuseppe Grosso, Ashna Grover, Shi-Yang Guan, Giovanni Guarducci, Avirup Guha, Stefano Guicciardi, Snigdha Gulati, Damitha Asanga Gunawardane, Cui Guo, Zhifeng Guo, Anish Kumar Gupta, Bhawna Gupta, Mohak Gupta, Rahul Gupta, Rajat Das Gupta, Rajeev Gupta, Sapna Gupta, Farrokh Habibzadeh, Najah R. Hadi, Mohammad Haghani Dogahe, Hamed Haghi-Aminjan, Dariush Haghmorad, Arvin Haj-Mirzaian, Aram Halimi, Nadia M. Hamdy, Samer Hamidi, Erin B. Hamilton, Asif Hanif, Nasrin Hanifi, Graeme J. Hankey, Md Abdul Hannan, Zaim Anan Haq, Arief Hargono, Netanja I. Harlianto, Josep Maria Haro, Eka Mishbahatul Marah Has, Ahmed I. Hasaballah, Ikramul Hasan, Md Saquib Hasnain, Ikrama Hassan, Mahgol Sadat Hassan Zadeh Tabatabaei, Johannes Haubold, Rasmus J. Havmoeller, Simon I. Hay, Youssef Hbid, Jeffrey J. Hebert, Omar E. Hegazi, Mohammad Heidari, Mehdi Hemmati, Demisu Zenbaba Heyi, Kamal Hezam, Yuta Hiraike, Nguyen Quoc Hoan, Ramesh Holla, Nobuyuki Horita, Md Mahbub Hossain, Hassan Hosseinzadeh, Mehdi Hosseinzadeh, Ahmad Hosseinzadeh Adli, Mihaela Hostiuc, Sorin Hostiuc, Ben Hu, Chengxi Hu, Junjie Huang, Ayesha Humayun, Salman Hussain, Le Duc Huy, Hong-Han Huynh, Bing-Fang Hwang, Segun Emmanuel Ibitoye, Nayu Ikeda, Adalia Ikiroma, Olayinka Stephen Ilesanmi, Irena M. Ilic, Milena D. Ilic, Mohammad Tarique Imam, Mustapha Immurana, Leeberk Raja Inbaraj, Muhammad Iqhrammullah, Arnaud Iradukunda, Lalu Muhammad Irham, Md Rabiul Islam, Faisal Ismail, Nahlah Elkudssiah Ismail, Hiroyasu Iso, Gaetano Isola, Ramaiah Itumalla, Masao Iwagami, Chidozie Declan CD Iwu, Vinothini J, Jalil Jaafari, Louis Jacob, Abdollah Jafarzadeh, Haitham Jahrami, Akhil Jain, Nityanand Jain, Ammar Abdulrahman Jairoun, Abhishek Jaiswal, Mihajlo Jakovljevic, Reza Jalilzadeh Yengejeh, Balamurugan Janakiraman, Abubakar Ibrahim Jatau, Sathish Kumar Jayapal, Shubha Jayaram, Sun Ha Jee, Jayakumar Jeganathan, Mihretu Jegnie, Alelign Tasew Jema, Bijay Mukesh Jeswani, Angeline Jeyakumar, Anil K. Jha, Ravi Prakash Jha, Zixiang Ji, Heng Jiang, Shuai Jin, Yingzhao Jin, Mohammad Jokar, Jost B. Jonas, Tamas Joo, Jobinse Jose, Nitin Joseph, Charity Ehimwenma Joshua, Farahnaz Joukar, Jacek Jerzy Jozwiak, Mikk Jürisson, Ali Kabir, Md Awal Kabir, Zubair Kabir, Vidya Kadashetti, Rizwan Kalani, Sanjay Kalra, Vineet Kumar Kamal, Arun Kamireddy, Haidong Kan, Mona Kanaan, Himal Kandel, Kehinde Kazeem Kanmodi, Rami S. Kantar, Neeti Kapoor, Paschalis Karakasis, Ibraheem M. Karaye, André Karch, Hanie Karimi, Salah Eddin Karimi, Yeganeh Karimi, Arman Karimi Behnagh, Prabin Karki, Hengameh Kasraei, Joonas H. Kauppila, Harkiran Kaur, Neda Kaydi, Gbenga A. Kayode, Foad Kazemi, Sina Kazemian, Emmanuelle Kesse-Guyot, Yousef Saleh Khader, Morteza Abdullatif Khafaie, Inn Kynn Khaing, Himanshu Khajuria, Amirmohammad Khalaji, Nauman Khalid, Anees Ahmed Khalil, Asaduzzaman Khan, Fayaz Khan, M. Nuruzzaman Khan, Maseer Khan, Mohammad Jobair Khan, Moien AB Khan, Yusra H. Khan, Shaghayegh Khanmohammadi, Khaled Khatab, Haitham Khatatbeh, Moawiah Mohammad Khatatbeh, Sorour Khateri, Mahalaqua Nazli Khatib, Maryam Khayamzadeh, Hamid Reza Khayat Kashani, Feriha Fatima Khidri, Manoj Khokhar, Atulya Aman Khosla, Majid Khosravi, Jagdish Khubchandani, Saeid Kian, Kwanghyun Kim, Min Seo Kim, Yun Jin Kim, Ruth W. Kimokoti, Adnan Kisa, Sezer Kisa, Ali-Asghar Kolahi, Kamrun Nahar Koly, Farzad Kompani, Shivakumar KM Marulasiddaiah Kondlahalli, Miikka Korja, Vladimir Andreevich Korshunov, Oleksii Korzh, Soewarta Kosen, Karel Kostev, Nikhil Kothari, Ashwin Laxmikant Kotnis, Sindhura Lakshmi Koulmane Laxminarayana, Kewal Krishan, Varun Krishna, Vijay Krishnamoorthy, Bindu Krishnan, Jera Kruja, Barthelemy Kuate Defo, Burcu Kucuk Bicer, Md Abdul Kuddus, Mohammed Kuddus, Nuworza Kugbey, Mukhtar Kulimbet, Vishnutheertha Kulkarni, Akshay Kumar, Ashish Kumar, Dewesh Kumar, G. Anil Kumar, Nithin Kumar, Rakesh Kumar, Senthil Kumaran D, Amartya Kundu, Satyajit Kundu, Setor K. Kunutsor, Om P. Kurmi, Dian Kusuma, L. V. Simhachalam Kutikuppala, Ambily Kuttikkattu, Ville Kytö, Carlo La Vecchia, Ben Lacey, Chandrakant Lahariya, Dharmesh Kumar Lal, Tea Lallukka, Judit Lám, Iván Landires, Anders O. Larsson, Savita Lasrado, Kaveh Latifinaibin, Paolo Lauriola, Pablo M. Lavados, Basira Kankia Lawal, Long Khanh Dao Le, Nhi Huu Hanh Le, Thao Thi Thu Le, Trang Diep Thanh Le, Paul H. Lee, Seung Won Lee, Wei-Chen Lee, Yo Han Lee, Ming-Chieh Li, Wei Li, Xiaopan Li, Yichong Li, Lee-Ling Lim, Stephen S. Lim, John C. Lin, Daniel Lindholm, Shai Linn, Gang Liu, Runben Liu, Shuke Liu, Xiaofeng Liu, Xuefeng Liu, Erand Llanaj, Chun-Han Lo, Warren David Lo, Valerie Lohner, José Francisco López-Gil, László Lorenzovici, Stefan Lorkowski, Paulo A. Lotufo, Giancarlo Lucchetti, Lisha Luo, Jay B. Lusk, Zheng Feei Ma, Monika Machoy, Farzan Madadizadeh, Ralph Maddison, Elham Mahmoudi, Golnaz Mahmoudvand, Omar M. Makram, Elaheh Malakan Rad, Kashish Malhotra, Ahmad Azam Malik, Iram Malik, Tauqeer Hussain Mallhi, Deborah Carvalho Malta, Abdullah A. Mamun, Yosef Manla, Mohammad Hadi Mansouri, Pejman Mansouri, Vahid Mansouri, Mohammad Ali Mansournia, Lorenzo Giovanni Mantovani, Emmanuel Manu, Hamid Reza Marateb, Abdoljalal Marjani, Daniela Martini, Santi Martini, Miquel Martorell, Sharmeen Maryam, Roy Rillera Marzo, Awoke Masrie, Yasith Mathangasinghe, Pallab K. Maulik, Mahsa Mayeli, Mohsen Mazidi, Martin McKee, Steven M. McPhail, Enkeleint A. Mechili, Asim Mehmood, Kamran Mehrabani-Zeinabad, Tesfahun Mekene Meto, Hadush Negash Meles, Walter Mendoza, Ritesh G. Menezes, George A. Mensah, Sultan Ayoub Meo, Atte Meretoja, Tuomo J. Meretoja, Tomislav Mestrovic, Chamila Dinushi Kukulege Mettananda, Tomasz Miazgowski, Irmina Maria Michalek, Ana Carolina Micheletti Gomide Nogueira Sá, Giuseppe Minervini, Le Huu Nhat Minh, G. K. Mini, Mojgan Mirghafourvand, Andreea Mirica, Erkin M. Mirrakhimov, Mohammad Mirza-Aghazadeh-Attari, Manish Mishra, Sanjeev Misra, Prasanna Mithra, Ahmed Ismail Mohamed, Jama Mohamed, Nouh Saad Mohamed, Ameen Mosa Mohammad, Esmaeil Mohammadi, Saeed Mohammadi, Soheil Mohammadi, Abdollah Mohammadian-Hafshejani, Ibrahim Mohammadzadeh, Hussen Mohammed, Mustapha Mohammed, Salahuddin Mohammed, Shafiu Mohammed, Ali H. Mokdad, Hossein Molavi Vardanjani, Mariam Molokhia, Shaher Momani, Lorenzo Monasta, Mohammad Ali Moni, Fateme Montazeri, AmirAli Moodi Ghalibaf, Mahmood Moosazadeh, Maryam Moradi, Yousef Moradi, Paula Moraga, Lidia Morawska, Rafael Silveira Moreira, Shane Douglas Morrison, Reza Mosaddeghi Heris, Elias Mossialos, Parsa Mousavi, Ahmed Msherghi, Sumaira Mubarik, Lorenzo Muccioli, Admir Mulita, Malaisamy Muniyandi, Kavita Munjal, Efren Murillo-Zamora, Sathish Muthu, Woojae Myung, Amin Nabavi, Ashraf Fawzy Nabhan, Ayoub Nafei, Ahamarshan Jayaraman Nagarajan, Pirouz Naghavi, Ganesh R. Naik, Gurudatta Naik, Mukhammad David Naimzada, Sanjeev Nair, Tapas Sadasivan Nair, Soroush Najdaghi, Hastyar Hama Rashid Najmuldeen, Noureddin Nakhostin Ansari, Vinay Nangia, Sreenivas Narasimha Swamy, Shumaila Nargus, Delaram Narimani Davani, Bruno Ramos Nascimento, Gustavo G. Nascimento, Ali Nasrollahizadeh, Amir Nasrollahizadeh, Zuhair S. Natto, Javaid Nauman, Samidi Nirasha Kumari Navaratna, Biswa Prakash Nayak, Vinod C. Nayak, Athare Nazri-Panjaki, Rawlance Ndejjo, Ionut Negoi, Ruxandra Irina Negoi, Seyed Aria Nejadghaderi, Chakib Nejjari, Mohammad Hadi Nematollahi, Samata Nepal, Charles Richard James Newton, Dang H. Nguyen, Duc Hoang Nguyen, Hau Thi Hien Nguyen, Hien Quang Nguyen, Nhien Ngoc Y. Nguyen, Phat Tuan Nguyen, Van Thanh Nguyen, Robina Khan Niazi, Yeshambel T. Nigatu, Nasrin Nikravangolsefid, Dina Nur Anggraini Ningrum, Chukwudi A. Nnaji, Lawrence Achilles Nnyanzi, Shuhei Nomura, Syed Toukir Ahmed Noor, Bo Norrving, Nawsherwan Nawsherwan, Jean Jacques Noubiap, Chisom Adaobi Nri-Ezedi, George Ntaios, Mpiko Ntsekhe, Fred Nugen, Mario Cesare Nurchis, Dieta Nurrika, Chimezie Igwegbe Nzoputam, Ogochukwu Janet Nzoputam, Bogdan Oancea, Kehinde O. Obamiro, Ismail A. Odetokun, Martin James O&#x27;Donnell, James Odhiambo Oguta, In-Hwan Oh, Tolulope R. Ojo-Akosile, Hassan Okati-Aliabad, Sylvester Reuben Okeke, Akinkunmi Paul Okekunle, Lawrence Okidi, Osaretin Christabel Okonji, Morteza Oladnabi, Andrew T. Olagunju, Muideen Tunbosun Olaiya, Oladotun Victor Olalusi, Tosin Abiola Olasehinde, Omotola O. Olasupo, Matthew Idowu Olatubi, Arão Belitardo Oliveira, Gláucia Maria Moraes Oliveira, Abdulhakeem Abayomi Olorukooba, Isaac Iyinoluwa Olufadewa, Yinka Doris Doris Oluwafemi, Gideon Olamilekan Oluwatunase, Hany A. Omar, Ahmed Omar Bali, Adrienne E. O&#x27;Neil, Sok King Ong, Obinna E. Onwujekwe, Abdulahi Opejin Opejin, Michal Ordak, Raffaele Ornello, Doris V. Ortega-Altamirano, Alberto Ortiz, Esteban Ortiz-Prado, Wael M. S. Osman, Uchechukwu Levi Osuagwu, Stanislav S. Otstavnov, Mayowa O. Owolabi, Ifeoluwa Temitayo Oyeyemi, Ahmad Ozair, Mahesh Padukudru P. A, Kevin Pacheco-Barrios, Alicia Padron-Monedero, Jagadish Rao Padubidri, Tamás Palicz, Raul Felipe Palma-Alvarez, Feng Pan, Songhomitra Panda-Jonas, Deepshikha Pande Katare, Anamika Pandey, Ashok Pandey, Seithikurippu R. Pandi-Perumal, Leonidas D. Panos, Ioannis Pantazopoulos, Paraskevi Papadopoulou, Shahina Pardhan, Pragyan Paramita Parija, Romil R. Parikh, Nicholas Parsons, Roberto Passera, Dimitrios Patoulias, Uttam Paudel, Shrikant Pawar, Amy E. Peden, Paolo Pedersini, Prince Peprah, Maria Odete Pereira, Mario F. P. Peres, Arokiasamy Perianayagam, Norberto Perico, Simone Perna, Richard G. Pestell, Ionela-Roxana Petcu, Fanny Emily Petermann-Rocha, Hoang Nhat Pham, Hoang Tran Pham, Michael R. Phillips, Thomas Pilgrim, Michael A. Piradov, Saeed Pirouzpanah, Evgenii Plotnikov, Dimitri Poddighe, Ramesh Poluru, Djordje S. Popovic, Maarten J. Postma, Akram Pourshams, Naeimeh Pourtaheri, Jalandhar Pradhan, Pranil Man Singh Pradhan, V. Prakash, Manya Prasad, Elton Junio Sady Prates, Dimas Ria Angga Pribadi, Jagadeesh Puvvula, Ibrahim Qattea, Gangzhen Qian, Yanan Qiao, Alberto Raggi, Pankaja Raghav Raghav, Pracheth Raghuveer, Fakher Rahim, Md Jillur Rahim, Mahban Rahimifard, Vafa Rahimi-Movaghar, Md Mosfequr Rahman, Mohammad Hifz Ur Rahman, Mosiur Rahman, Muhammad Aziz Rahman, Amir Masoud Rahmani, Mohammad Rahmanian, Nazanin Rahmanian, Vahid Rahmanian, Rahem Rahmati, Setyaningrum Rahmawaty, Gerard Marshall Raj, Sathish Rajaa, Vinoth Rajendran, Pushp Lata Rajpoot, Prashant Rajput, Pradhum Ram, Mahmoud Mohammed Ramadan, Majed Ramadan, Venkitachalam Ramanarayanan, Shakthi Kumaran Ramasamy, Sheena Ramazanu, Juwel Rana, Kritika Rana, Rishabh Kumar Rana, Chhabi Lal Ranabhat, Nemanja Rancic, Amey Rane, Annemarei Ranta, Mithun Rao, Sowmya J. Rao, Sina Rashedi, Mohammad-Mahdi Rashidi, Ashkan Rasouli-Saravani, Devarajan Rathish, Santosh Kumar Rauniyar, Salman Rawaf, Christian Razo, Murali Mohan Rama Krishna Reddy, Elrashdy Moustafa Mohamed Redwan, Inayat Ur Rehman, Giuseppe Remuzzi, Nazila Rezaei, Mohsen Rezaeian, Hossein Rezazadeh, Taeho Gregory Rhee, Mavra A. Riaz, Antonio Luiz P. Ribeiro, Monica Rodrigues, Thales Philipe R. Rodrigues Silva, Jefferson Antonio Buendia Rodriguez, Leonardo Roever, Debby Syahru Romadlon, Allen Guy Ross, Himanshu Sekhar Rout, Bedanta Roy, Priyanka Roy, Simanta Roy, Guilherme de Andrade Ruela, Michele Russo, Godfrey M. Rwegerera, Chandan S. N, Aly M. A. Saad, Korosh Saber, Maha Mohamed Saber-Ayad, Cameron John Sabet, Siamak Sabour, Simona Sacco, Basema Ahmad Saddik, Erfan Sadeghi, Mohammad Reza Saeb, Umar Saeed, Sher Zaman Zaman Safi, Rajesh Sagar, Alireza Saghafi, Dominic Sagoe, Fatemeh Saheb Sharif-Askari, Amirhossein Sahebkar, Pragyan Monalisa Sahoo, Soumya Swaroop Sahoo, Mirza Rizwan Sajid, Afeez Abolarinwa Salami, Luciane B. Salaroli, Mohamed A. Saleh, Mohammed Z. Y. Salem, Giovanni A. Salum, Sara Samadzadeh, Saad Samargandy, Yoseph Leonardo Samodra, Vijaya Paul Samuel, Abdallah M. Samy, Juan Sanabria, Itamar S. Santos, Milena M. Santric-Milicevic, Made Ary Sarasmita, Aswini Saravanan, Yaser Sarikhani, Gargi Sachin Sarode, Sachin C. Sarode, Maheswar Satpathy, Zafer Sattouf, Ganesh Kumar Saya, Md Abu Sayeed, Mehdi Sayyah, Nikolaos Scarmeas, Benedikt Michael Schaarschmidt, Markus P. Schlaich, Maria Inês Schmidt, Ione Jayce Ceola Schneider, Art Schuermans, Austin E. Schumacher, Aletta Elisabeth Schutte, David C. Schwebel, Siddharthan Selvaraj, Parijat Sen, Sabyasachi Senapati, Subramanian Senthilkumaran, Mihretu Tagesse Sergindo, Yashendra Sethi, Allen Seylani, Mahan Shafie, Pritik A. Shah, Saeed Shahabi, Ataollah Shahbandi, Samiah Shahid, Hamid R. Shahsavari, Moyad Jamal Shahwan, Masood Ali Shaikh, Ali S. Shalash, Muhammad Aaqib Shamim, Mehran Shams-Beyranvand, Anas Shamsi, Alfiya Shamsutdinova, Mohd Shanawaz, Mohammed Shannawaz, Medha Sharath, Amin Sharifan, Azam Sharifi, Javad Sharifi-Rad, Anupam Sharma, Manoj Sharma, Sourabh Sharma, Ujjawal Sharma, Vishal Sharma, Rahim Ali Sheikhi, Adithi Shetty, Mahabalesh Shetty, Premalatha K. Shetty, Desalegn Shiferaw, Mika Shigematsu, Tariku Shimels, Min-Jeong Shin, Rahman Shiri, Aminu Shittu, Abdul-karim Olayinka Shitu, Ivy Shiue, Seyed Afshin Shorofi, Sunil Shrestha, Kerem Shuval, Yafei Si, Emmanuel Edwar Siddig, Mithun Sikdar, João Pedro Silva, Luís Manuel Lopes Rodrigues Silva, Abhinav Singh, Baljinder Singh, Garima Singh, Harmanjit Singh, Jasvinder A. Singh, Kuldeep Singh, Narinder Pal Singh, Paramdeep Singh, Puneetpal Singh, Jussi O. T. Sipilä, Shravan Sivakumar, Valentin Yurievich Skryabin, Anna Aleksandrovna Skryabina, David A. Sleet, Farrukh Sobia, Bogdan Socea, Abdullah Al Mamun Sohag, Ranjan Solanki, Shipra Solanki, Yerukneh Solomon, Yi Song, Soroush Soraneh, Reed J. D. Sorensen, Houman Sotoudeh, Ireneous N. Soyiri, Michael Spartalis, Chandrashekhar T. Sreeramareddy, Suresh Kumar Srinivasamurthy, Panagiotis Stachteas, Lauryn K. Stafford, Benjamin A. Stark, Antonina V. Starodubova, Narayan Subedi, Vetriselvan Subramaniyan, Muhammad Suleman, Abida Sultana, Zhong Sun, Johan Sundström, Vinay Suresh, Sri Susanty, Chandan Kumar Swain, Lukasz Szarpak, Sree Sudha T. Y, Payam Tabaee Damavandi, Rafael Tabarés-Seisdedos, Seyyed Mohammad Tabatabaei, Shima Tabatabai, Celine Tabche, Mohammad Tabish, Jyothi Tadakamadla, Santosh Kumar Tadakamadla, Amirmasoud Taheri, Jabeen Taiba, Iman M. Talaat, Ashis Talukder, Mircea Tampa, Jacques Lukenze Tamuzi, Ker-Kan Tan, Haosu Tang, Manoj Tanwar, Ingan Ukur Tarigan, Elvis Enowbeyang Tarkang, Nathan Y. Tat, Seyed Mohammad Tavangar, Arash Tehrani-Banihashemi, Mojtaba Teimoori, Mohamad-Hani Temsah, Reem Mohamad Hani Temsah, Masayuki Teramoto, Wegen Beyene Tesfamariam, Edosa Geta Tesfaye Gta, Ramna Thakur, Pugazhenthan Thangaraju, Rajshree Thapa, Rekha Thapar, Rasiah Thayakaran, Sathish Thirunavukkarasu, Joe Thomas, Nikhil Kenny Kenny Thomas, Amanda G. Thrift, Jing Tian, Ales Tichopad, Jansje Henny Vera Ticoalu, Chalachew Tiruneh, Krishna Tiwari, Amir Tiyuri, Marcello Tonelli, Roman Topor-Madry, Marcos Roberto Tovani-Palone, Khaled Trabelsi, Ngoc Ha Tran, Thang Huu Tran, Nguyen Tran Minh Duc, Domenico Trico, Samuel Joseph Tromans, Thien Tan Tri Tai Truyen, Daniel Hsiang-Te Tsai, Aristidis Tsatsakis, Evangelia Eirini Tsermpini, Ermias A. A. Turuse, Stefanos Tyrovolas, Aniefiok John Udoakang, Arit Udoh, Atta Ullah, Sana Ullah, Muhammad Umair, Muhammad Umar, Brigid Unim, Bhaskaran Unnikrishnan, Daniele Urso, Jibrin Sammani Usman, Marco Vacante, Seyed Mohammad Vahabi, Sanaz Vahdati, Asokan Govindaraj Vaithinathan, Omid Vakili, Rohollah Valizadeh, Jef Van Eynde, Orsolya Varga, Shoban Babu Varthya, Tommi Juhani Vasankari, Balachandar Vellingiri, Narayanaswamy Venketasubramanian, Madhur Verma, Massimiliano Veroux, Georgios-Ioannis Verras, Dominique Vervoort, Jorge Hugo Villafañe, Simona Villani, Manish Vinayak, Maria Viskadourou, Simona Ruxandra Volovat, Victor Volovici, Hatem A. Wafa, Yasir Waheed, Waseem Wahood, Cong Wang, Fang Wang, Shu Wang, Song Wang, Yanzhong Wang, Yuan-Pang Wang, Mary Njeri Wanjau, Muhammad Waqas, Emebet Gashaw Wassie, Gizachew Tadesse Wassie, Zihan Wei, Robert G. Weintraub, Haftom Legese Weldetinsaa, Dakshitha Praneeth Wickramasinghe, Nuwan Darshana Wickramasinghe, Tissa Wijeratne, Peter Willeit, Charles D. A. Wolfe, Yen Jun Wong, Utoomporn Wongsin, Chenkai Wu, Felicia Wu, YaJuan Wu, Zenghong Wu, Hong Xiao, Suowen Xu, Xiaoyue Xu, Kazumasa Yamagishi, Danting Yang, Yuichiro Yano, Amir Yarahmadi, Habib Yaribeygi, Yuichi Yasufuku, Hiroshi Yatsuya, Fereshteh Yazdanpanah, Mohammad Hosein Yazdanpanah, Pengpeng Ye, Renjulal Yesodharan, Saber Yezli, Siyan Yi, Xinglin Yi, Dehui Yin, Dong Keon Yon, Naohiro Yonemoto, Chuanhua Yu, Elaine A. Yu, Ke Yun, Hadiza Yusuf, Siddhesh Zadey, Nima Zafari, Burhan Abdullah Zaman, Sojib Bin Zaman, Aurora Zanghì, Iman Zare, Fatemeh Zarimeidani, Armin Zarrintan, Michael Zastrozhin, Dawit Zemedikun, Youjie Zeng, Beijian Zhang, Haijun Zhang, Liqun Zhang, Yunquan Zhang, Zhiqiang Zhang, Hanqing Zhao, Claire Chenwen Zhong, Shang Cheng Zhou, Bin Zhu, Lei Zhu, Abzal Zhumagaliuly, Makan Ziafati, Magdalena Zielińska, Yossef Teshome Zikarg, Ghazal Zoghi, Sa&#x27;ed H. Zyoud, Samer H. Zyoud, Catherine O. Johnson, Gregory A. Roth, Balakrishnan Sukumaran Nair, Ilari Rautalin, Anjali Bhati, Catherine Bisignano, Theo Vos, Christopher J. L. Murray. (2024). Global, regional, and national burden of stroke and its risk factors, 1990–2021: a systematic analysis for the Global Burden of Disease Study 2021. The Lancet Neurology, 23(10), 973-1003. https://doi.org/10.1016/S1474-4422(24)00369-7</p>
+<p>Hanan Abu Saydah, Ruqayyah Turabi, Catherine Sackley, Fiona Moffatt. (2023). Stroke Survivor’s Satisfaction and Experience with Rehabilitation Services: A Qualitative Systematic Review. Journal of Clinical Medicine, 12(16), 5413. https://doi.org/10.3390/jcm12165413</p>
+<p>Rachel E. Young, David Broom, Karen Sage, Kay Crossland, Christine Smith. (2021). Experiences of venue based exercise interventions for people with stroke in the UK: a systematic review and thematic synthesis of qualitative research. Physiotherapy, 110, 5-14. https://doi.org/10.1016/j.physio.2019.06.001</p>
+<p>Mary Reed, Rachel Harrington, Áine Duggan, Victorine A Wood. (2010). Meeting stroke survivors’ perceived needs: a qualitative study of a community-based exercise and education scheme. Clinical Rehabilitation, 24(1), 16-25. https://doi.org/10.1177/0269215509347433</p>
+<p>Meriel Norris, Leon Poltawski, Raff Calitri, Anthony I. Shepherd, Sarah Gerard Dean, ReTrain Team. (2018). Acceptability and experience of a functional training programme (ReTrain) in community-dwelling stroke survivors in South West England: a qualitative study. BMJ open, 8(7), e022175. https://doi.org/10.1136/bmjopen-2018-022175</p>
+<p>Gayatri Aravind, Kainat Bashir, Jill I. Cameron, Mark T. Bayley, Robert W. Teasell, Jo-Anne Howe, Alda Tee, Susan B. Jaglal, Susan Hunter, Nancy M. Salbach. (2023). What matters to program partners when implementing a community-based exercise program for people post-stroke? A theory-based qualitative study and cost analysis. Frontiers in Rehabilitation Sciences, 4. https://doi.org/10.3389/fresc.2023.1064206</p>
+<p>Olivia Skrastins, Stephanie Tsotsos, Hammad Aqeel, Anthony Qiang, Jessica Renton, Jo-Anne Howe, Alda Tee, Jason Moller, Nancy M. Salbach. (2020). Fitness coordinators’ and fitness instructors’ perspectives on implementing a task-oriented community exercise program within a healthcare-recreation partnership for people with balance and mobility limitations: a qualitative study. Disability and Rehabilitation, 42(19), 2687-2695. https://doi.org/10.1080/09638288.2019.1570357</p>
+<p>Meredith Fairbairn, Emily Wicks, Sabrina Ait-Ouali, Olivia Drodge, Dina Brooks, Maria Huijbregts, Diane Blonski. (2018). Facilitators of and Barriers to Providing Access to Community-Based Exercise Programmes for Adults with Post-Stroke Aphasia from the Perspective of Programme Representatives. Physiotherapy Canada, 70(3), 280-288. https://doi.org/10.3138/ptc.2016-103</p>
+<p>Gayatri Aravind, Kainat Bashir, Jill I. Cameron, Jo-Anne Howe, Susan B. Jaglal, Mark T. Bayley, Robert W. Teasell, Rahim Moineddin, Joanne Zee, Walter P. Wodchis, Alda Tee, Susan Hunter, Nancy M. Salbach. (2022). Community-based exercise programs incorporating healthcare-community partnerships to improve function post-stroke: feasibility of a 2-group randomized controlled trial. Pilot and Feasibility Studies, 8(1), 88. https://doi.org/10.1186/s40814-022-01037-9</p>
+<p>Gayatri Aravind, Ian D. Graham, Jill I. Cameron, Michelle Ploughman, Nancy M. Salbach. (2023). Conditions and strategies influencing sustainability of a community-based exercise program incorporating a healthcare-community partnership for people with balance and mobility limitations in Canada: A collective case study of the Together in Movement and Exercise (TIME™) program. Frontiers in Rehabilitation Sciences, 4. https://doi.org/10.3389/fresc.2023.1064266</p>
+<p>Janice J. Eng, Kelly S. Chu, C. Maria Kim, Andrew S. Dawson, Anne Carswell, Katherine E. Hepburn. (2003). A Community-Based Group Exercise Program for Persons with Chronic Stroke:. Medicine &amp; Science in Sports &amp; Exercise, 35(8), 1271-1278. https://doi.org/10.1249/01.MSS.0000079079.58477.0B</p>
+<p>David H Saunders, Mark Sanderson, Sara Hayes, Liam Johnson, Sharon Kramer, Daniel D Carter, Hannah Jarvis, Miriam Brazzelli, Gillian E Mead. (2020). Physical fitness training for stroke patients. Cochrane Database of Systematic Reviews, 2020(3). https://doi.org/10.1002/14651858.CD003316.pub7</p>
+<p>Lauren E. Oberlin, Aashna M. Waiwood, Toby B. Cumming, Anna L. Marsland, Julie Bernhardt, Kirk I. Erickson. (2017). Effects of Physical Activity on Poststroke Cognitive Function: A Meta-Analysis of Randomized Controlled Trials. Stroke, 48(11), 3093-3100. https://doi.org/10.1161/STROKEAHA.117.017319</p>
+<p>Janice J. Eng, Birgit Reime. (2014). Exercise for depressive symptoms in stroke patients: a systematic review and meta-analysis. Clinical Rehabilitation, 28(8), 731-739. https://doi.org/10.1177/0269215514523631</p>
+<p>Yuji Kono, Hiroyuki Kawajiri, Kenta Kamisaka, Kuniyasu Kamiya, Keigo Akao, Chikako Asai, Kana Inuzuka, Sumio Yamada. (2015). Predictive Impact of Daily Physical Activity on New Vascular Events in Patients with Mild Ischemic Stroke. International Journal of Stroke, 10(2), 219-223. https://doi.org/10.1111/ijs.12392</p>
+<p>(2023). Overview | Stroke rehabilitation in adults | Guidance | NICE. NICE</p>
+<p>Living Clinical Guidelines for Stroke Management. InformMe</p>
+<p>Kathryn Skivington, Lynsay Matthews, Sharon Anne Simpson, Peter Craig, Janis Baird, Jane M. Blazeby, Kathleen Anne Boyd, Neil Craig, David P. French, Emma McIntosh, Mark Petticrew, Jo Rycroft-Malone, Martin White, Laurence Moore. (2021). A new framework for developing and evaluating complex interventions: update of Medical Research Council guidance. BMJ, 374, n2061. https://doi.org/10.1136/bmj.n2061</p>
+<p>Alicia O’Cathain, Liz Croot, Katie Sworn, Edward Duncan, Nikki Rousseau, Katrina Turner, Lucy Yardley, Pat Hoddinott. (2019). Taxonomy of approaches to developing interventions to improve health: a systematic methods overview. Pilot and Feasibility Studies, 5(1), 41. https://doi.org/10.1186/s40814-019-0425-6</p>
+<p>Jemma Hawkins, Kim Madden, Adam Fletcher, Luke Midgley, Aimee Grant, Gemma Cox, Laurence Moore, Rona Campbell, Simon Murphy, Chris Bonell, James White. (2017). Development of a framework for the co-production and prototyping of public health interventions. BMC Public Health, 17(1), 689. https://doi.org/10.1186/s12889-017-4695-8</p>
+<p>Shannon Cheary, Tamina Levy, Joyce S. Ramos, Belinda Lange. (2025). Understanding how cardiorespiratory training is implemented to address cardiorespiratory fitness in adults following a stroke: a systematic review. Disability and Rehabilitation, 47(17), 4297-4315. https://doi.org/10.1080/09638288.2024.2449397</p>
+<p>Megan Lloyd, Dawn A. Skelton, Gillian E. Mead, Brian Williams, Frederike Wijck. (2018). Physical fitness interventions for nonambulatory stroke survivors: A mixed‐methods systematic review and meta‐analysis. Brain and Behavior, 8(7), e01000. https://doi.org/10.1002/brb3.1000</p>
+<p>Sarah Nicholson, Falko F. Sniehotta, Frederike Wijck, Carolyn A. Greig, Marie Johnston, Marion E. T. McMurdo, Martin Dennis, Gillian E Mead. (2013). A Systematic Review of Perceived Barriers and Motivators to Physical Activity after Stroke. International Journal of Stroke, 8(5), 357-364. https://doi.org/10.1111/j.1747-4949.2012.00880.x</p>
+<p>Maggie Lawrence, Jan Pringle, Susan Kerr, Joanne Booth. (2016). Stroke survivors’ and family members’ perspectives of multimodal lifestyle interventions for secondary prevention of stroke and transient ischemic attack: a qualitative review and meta-aggregation. Disability and Rehabilitation, 38(1), 11-21. https://doi.org/10.3109/09638288.2015.1031831</p>
+<p>Toni L. Williams, Jasmin K. Ma, Kathleen A. Martin Ginis. (2017). Participant experiences and perceptions of physical activity-enhancing interventions for people with physical impairments and mobility limitations: a meta-synthesis of qualitative research evidence. Health Psychology Review, 11(2), 179-196. https://doi.org/10.1080/17437199.2017.1299027</p>
+<p>Jennifer H. White, Bridget L. Bynon, Jodie Marquez, Anne Sweetapple, Michael Pollack. (2013). ‘Masterstroke: a pilot group stroke prevention program for community dwelling stroke survivors’. Disability and Rehabilitation, 35(11), 931-938. https://doi.org/10.3109/09638288.2012.717578</p>
+<p>Kaye M Hillsdon, Paula Kersten, Hayden JS Kirk. (2013). A qualitative study exploring patients’ experiences of standard care or cardiac rehabilitation post minor stroke and transient ischaemic attack. Clinical Rehabilitation, 27(9), 845-853. https://doi.org/10.1177/0269215513478956</p>
+<p>Debbie Neal. (2012). Groupwork to support self care after stroke. Groupwork, 19(2), 101-120. https://doi.org/10.1921/gpwk.v19i2.671</p>
+<p>Helen Sharma, Cathy Bulley, Frederike M. J. Wijck. (2012). Experiences of an exercise referral scheme from the perspective of people with chronic stroke: a qualitative study. Physiotherapy, 98(4), 336-343. https://doi.org/10.1016/j.physio.2011.05.004</p>
+<p>Jennifer Dickman Portz, Emily Waddington, Karen E. Atler, Marieke Van Puymbroeck, Arlene A. Schmid. (2018). Self-Management and Yoga for Older Adults with Chronic Stroke: A Mixed-Methods Study of Physical Fitness and Physical Activity. Clinical Gerontologist, 41(4), 374-381. https://doi.org/10.1080/07317115.2016.1252453</p>
+<p>Elizabeth W. Regan, Reed Handlery, Jill C. Stewart, Joseph L. Pearson, Sara Wilcox, Stacy Fritz. (2021). Feasibility of integrating survivors of stroke into cardiac rehabilitation: A mixed methods pilot study. PLOS ONE, 16(3), e0247178. https://doi.org/10.1371/journal.pone.0247178</p>
+<p>Sarah Patterson, Benjamin Ross-Edwards. (2009). Long-term stroke survivors&#x27; needs and perceptions of an exercise maintenance model of care. International Journal of Therapy and Rehabilitation, 16(12), 659-669. https://doi.org/10.12968/ijtr.2009.16.12.45422</p>
+<p>Gail Carin-Levy, Marilyn Kendall, Archie Young, Gillian Mead. (2009). The Psychosocial Effects of Exercise and Relaxation Classes for Persons Surviving a Stroke. Canadian Journal of Occupational Therapy, 76(2), 73-80. https://doi.org/10.1177/000841740907600204</p>
+<p>Meriel Norris, Cherry Kilbride, Amir Mohagheghi, Christina Victor, Commentary by, Taryn M Jones, Catherine M Dean. (2013). Exercise instructor-led functional training programme for community dwelling stroke survivors: A qualitative study. International Journal of Therapy and Rehabilitation, 20(12), 597-605. https://doi.org/10.12968/ijtr.2013.20.12.597</p>
+<p>(2015). ARNI techniques for chronic stage of stroke in a group setting-a pilot programme research report</p>
+<p>K. Alsbury-Nealy, S. Scodras, H. Colquhoun, S. B. Jaglal, S. Munce, N. M. Salbach. (2025). Exploring the role of healthcare partners in referrals to a community-based exercise program with a healthcare-community partnership designed for people with balance and mobility limitations. Disability and Rehabilitation, 47(8), 2045-2053. https://doi.org/10.1080/09638288.2024.2390045</p>
+<p>Saira Merali, Jill I. Cameron, Ruth Barclay, Nancy M. Salbach. (2020). Experiences of people with stroke and multiple sclerosis and caregivers of a community exercise programme involving a healthcare-recreation partnership. Disability and Rehabilitation, 42(9), 1220-1226. https://doi.org/10.1080/09638288.2018.1519042</p>
+<p>Nancy M. Salbach, Jo-Anne Howe, Diem Baldry, Saira Merali, Sarah E. P. Munce. (2018). Considerations for expanding community exercise programs incorporating a healthcare-recreation partnership for people with balance and mobility limitations: a mixed methods evaluation. BMC Research Notes, 11(1), 214. https://doi.org/10.1186/s13104-018-3313-x</p>
+<p>Micah D.J. Peters, Casey Marnie, Andrea C. Tricco, Danielle Pollock, Zachary Munn, Lyndsay Alexander, Patricia McInerney, Christina M. Godfrey, Hanan Khalil. (2020). Updated methodological guidance for the conduct of scoping reviews. JBI Evidence Synthesis, 18(10), 2119-2126. https://doi.org/10.11124/JBIES-20-00167</p>
+<p>Andrea C. Tricco, Erin Lillie, Wasifa Zarin, Kelly K. O&#x27;Brien, Heather Colquhoun, Danielle Levac, David Moher, Micah D.J. Peters, Tanya Horsley, Laura Weeks, Susanne Hempel, Elie A. Akl, Christine Chang, Jessie McGowan, Lesley Stewart, Lisa Hartling, Adrian Aldcroft, Michael G. Wilson, Chantelle Garritty, Simon Lewin, Christina M. Godfrey, Marilyn T. Macdonald, Etienne V. Langlois, Karla Soares-Weiser, Jo Moriarty, Tammy Clifford, Özge Tunçalp, Sharon E. Straus. (2018). PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation. Annals of Internal Medicine, 169(7), 467-473. https://doi.org/10.7326/M18-0850</p>
+<p>C. J. Caspersen, K. E. Powell, G. M. Christenson. (1985). Physical activity, exercise, and physical fitness: definitions and distinctions for health-related research. Public Health Reports (Washington, D.C.: 1974), 100(2), 126-131</p>
+<p>Jeffrey L Jackson, Akira Kuriyama, Andreea Anton, April Choi, Jean-Pascal Fournier, Anne-Kathrin Geier, Frederique Jacquerioz, Dmitry Kogan, Cecilia Scholcoff, Rao Sun. (2019). The Accuracy of Google Translate for Abstracting Data From Non–English-Language Trials for Systematic Reviews. Annals of Internal Medicine, 171(9), 677. https://doi.org/10.7326/M19-0891</p>
+<p>Ralf W. Schlosser, Oliver Wendt, Suresh Bhavnani, Barbara Nail‐Chiwetalu. (2006). Use of information‐seeking strategies for developing systematic reviews and engaging in evidence‐based practice: the application of traditional and comprehensive Pearl Growing. A review. International Journal of Language &amp; Communication Disorders, 41(5), 567-582. https://doi.org/10.1080/13682820600742190</p>
+<p>Wichor M. Bramer, Dean Giustini, Gerdien B. Jonge, Leslie Holland, Tanja Bekhuis. (2016). De-duplication of database search results for systematic reviews in EndNote. Journal of the Medical Library Association: JMLA, 104(3), 240-243. https://doi.org/10.3163/1536-5050.104.3.014</p>
+<p>Mourad Ouzzani, Hossam Hammady, Zbys Fedorowicz, Ahmed Elmagarmid. (2016). Rayyan—a web and mobile app for systematic reviews. Systematic Reviews, 5(1), 210. https://doi.org/10.1186/s13643-016-0384-4</p>
+<p>Danielle Pollock, Micah D.J. Peters, Hanan Khalil, Patricia McInerney, Lyndsay Alexander, Andrea C. Tricco, Catrin Evans, Érica Brandão De Moraes, Christina M. Godfrey, Dawid Pieper, Ashrita Saran, Cindy Stern, Zachary Munn. (2023). Recommendations for the extraction, analysis, and presentation of results in scoping reviews. JBI Evidence Synthesis, 21(3), 520-532. https://doi.org/10.11124/JBIES-22-00123</p>
+<p>Olive Lennon, Anne Gallagher, Hazel Cooney, Muireann O’Sullivan, Michael Ross, Jack Smith, Sean Murphy. (2020). A Comparison of Cardiac Rehabilitation for Non-Disabling Stroke and Cardiac Conditions: Outcomes and Healthcare Professionals’ Perceptions. EMJ Int Cardiol Interventional Cardiology 8.1 2020, 8(1), 26-38. https://doi.org/10.33590/emjintcardiol/20-00015</p>
+<p>Hardeep Singh, Tram Nguyen, Shoshana Hahn-Goldberg, Samantha Lewis-Fung, Suzanne Smith-Bayley, Michelle L. A. Nelson. (2022). A qualitative study exploring the experiences of individuals living with stroke and their caregivers with community-based poststroke services: A critical need for action. PLOS ONE, 17(10), e0275673. https://doi.org/10.1371/journal.pone.0275673</p>
+<p>(2023). Abstracts presented at Stroke 2023 – The Combined Stroke Society of Australasia and Smart Strokes Nursing and Allied Health Scientific Meeting, 22-25 August 2023, Melbourne, Australia. International Journal of Stroke, 18(2_suppl), 3-78. https://doi.org/10.1177/17474930231188838</p>
+<p>N. Clague-Baker, T. Robinson, C. L. Gillies, S. Drewry, A. Hagenberg, S. Singh. (2022). Adapted cardiac rehabilitation for people with sub-acute, mild-to-moderate stroke: a mixed methods feasibility study. Physiotherapy, 115, 93-101. https://doi.org/10.1016/j.physio.2021.11.002</p>
+<p>Pradeepa Nayak, Amreen Mahmood, Senthil Kumaran D, Manikandan Natarajan, Bhaskaran Unnikrishnan, John M. Solomon. (2021). Adaptive sports for promoting physical activity in community-dwelling adults with stroke: A feasibility study. Journal of Bodywork and Movement Therapies, 28, 341-347. https://doi.org/10.1016/j.jbmt.2021.07.004</p>
+<p>Andy Kerr, Maisie Keogh, Milena Slachetka, Madeleine Grealy, Philip Rowe. (2023). An Intensive Exercise Program Using a Technology-Enriched Rehabilitation Gym for the Recovery of Function in People With Chronic Stroke: Usability Study. JMIR Rehabilitation and Assistive Technologies, 10(1), e46619. https://doi.org/10.2196/46619</p>
+<p>Nicola Clague-Baker, Thompson Robinson, Annegret Hagenberg, Sophie Drewry, Sally Singh. (2024). Attitudes of cardiac rehabilitation and stroke teams towards integration of stroke survivors into adapted cardiac rehabilitation: A focus group study. Clinical Rehabilitation, 38(9), 1264-1275. https://doi.org/10.1177/02692155241253476</p>
+<p>Diane C. Blonski, Megan Covert, Roxanne Gauthier, Alanna Monas, Danielle Murray, Kelly K. O&#x27;Brien, Anita Debbie Mendelson, Maria Huijbregts. (2014). Barriers to and Facilitators of Access and Participation in Community-Based Exercise Programmes from the Perspective of Adults with Post-stroke Aphasia. Physiotherapy Canada, 66(4), 367-375. https://doi.org/10.3138/ptc.2013-70</p>
+<p>Robyne Garrett, Maarten A. Immink, Susan Hillier. (2011). Becoming connected: the lived experience of yoga participation after stroke. Disability and Rehabilitation, 33(25-26), 2404-2415. https://doi.org/10.3109/09638288.2011.573058</p>
+<p>Marie-Louise Bird, B William Mortenson, Francis Chu, Nicole Acerra, Eric Bagnall, Angela Wright, Karen Hayley, Jennifer Yao, Janice J Eng. (2019). Building a Bridge to the Community: An Integrated Knowledge Translation Approach to Improving Participation in Community-Based Exercise for People After Stroke. Physical Therapy, 99(3), 286-296. https://doi.org/10.1093/ptj/pzy146</p>
+<p>Kelsea Michelle Ross, Tami Howe, Lorienne M. Jenstad. (2023). Designing a group yoga class for adults with aphasia: “From the minute you walk in… it is communicatively accessible”. Aphasiology, 37(11), 1798-1817. https://doi.org/10.1080/02687038.2022.2124504</p>
+<p>(2020). ESO-WSO 2020 Joint Meeting Abstracts. https://doi.org/10.1177/1747493020963387</p>
+<p>Jun Sheng Gary Koh, Anne-Marie Hill, Keith D Hill, Christopher Etherton-Beer, Jacqueline Francis-Coad, Elizabeth Bell, Liz Bainbridge, Lex D Jong. (2020). Evaluating a Novel Multifactorial Falls Prevention Activity Programme for Community-Dwelling Older People After Stroke: A Mixed-Method Feasibility Study. Clinical Interventions in Aging, 15, 1099-1112. https://doi.org/10.2147/CIA.S251516</p>
+<p>Vithusha Coomaran, Ali Khan, Erin Tyson, Holly Bardutz, Tristan D. Hopper, Cameron S. Mang. (2022). Evaluating and Characterizing an Individually-Tailored Community Exercise Program for Older Adults With Chronic Neurological Conditions: A Mixed-Methods Study. Journal of Aging and Physical Activity, 30(6), 1047-1060. https://doi.org/10.1123/japa.2021-0292</p>
+<p>Maria P.J. Huijbregts, Sara McEwen, Denise Taylor. (2009). Exploring the Feasibility and Efficacy of a Telehealth Stroke Self-Management Programme: A Pilot Study. Physiotherapy Canada, 61(4), 210-220. https://doi.org/10.3138/physio.61.4.210</p>
+<p>Denise M. Taylor, Jill I. Cameron, Leenah Walsh, Sara McEwen, Aura Kagan, David L. Streiner, Maria P. J. Huijbregts. (2009). Exploring the feasibility of videoconference delivery of a self-management program to rural participants with stroke. Telemedicine Journal and E-Health: The Official Journal of the American Telemedicine Association, 15(7), 646-654. https://doi.org/10.1089/tmj.2008.0165</p>
+<p>Susan Marzolini, Amaris Balitsky, David Jagroop, Dale Corbett, Dina Brooks, Sherry L. Grace, Danielle Lawrence, Paul I. Oh. (2016). Factors Affecting Attendance at an Adapted Cardiac Rehabilitation Exercise Program for Individuals with Mobility Deficits Poststroke. Journal of Stroke and Cerebrovascular Diseases, 25(1), 87-94. https://doi.org/10.1016/j.jstrokecerebrovasdis.2015.08.039</p>
+<p>Julia Jackson, Toni L. Williams, Brittany M. McEachern, Amy E. Latimer-Cheung, Jennifer R. Tomasone. (2019). Fostering quality experiences: Qualitative perspectives from program members and providers in a community-based exercise program for adults with physical disabilities. Disability and Health Journal, 12(2), 296-301. https://doi.org/10.1016/j.dhjo.2018.11.008</p>
+<p>John Fry, Naoimh E. McMahon, Philip J. Hall, David J. Barron, Thomas Davies, Chris Yiannaki, Caroline Watkins. (2017). ‘Getting Back Into the Swing of Things’: A Qualitative Study Into Barriers and Facilitators to Golf Participation for Stroke Survivors. International Journal of Golf Science, 6(1), 20-34. https://doi.org/10.1123/ijgs.2017-0011</p>
+<p>C. Gault-Colas, A. Behnegar, C. Hennegrave, E. Lamour, S. Joudoux, T. Santiago, J. -M. Gracies. (2012). Group workshops as part of guided self-rehabilitation contracts in spastic paresis: Our 2009–2012 experience. Annals of Physical and Rehabilitation Medicine, 55, e301-e302. https://doi.org/10.1016/j.rehab.2012.07.761</p>
+<p>Maria P. J. Huijbregts, Anita M. Myers, David Streiner, Robert Teasell. (2008). Implementation, Process, and Preliminary Outcome Evaluation of Two Community Programs for Persons with Stroke and Their Care Partners. Topics in Stroke Rehabilitation. https://doi.org/10.1310/tsr1505-503</p>
+<p>Marieke Van Puymbroeck, Jared Allsop, Kristine K. Miller, Arlene A. Schmid. (2014). Improvements in ICF Components in Individuals With Chronic Stroke Following a Yoga-Based Intervention. Archives of Physical Medicine and Rehabilitation, 95(10), e24. https://doi.org/10.1016/j.apmr.2014.07.054</p>
+<p>Isabelle Jeffares, Niamh A. Merriman, Frank Doyle, Frances Horgan, Anne Hickey. (2022). Inclusion of stroke patients in expanded cardiac rehabilitation services: a cross-national qualitative study with cardiac and stroke rehabilitation professionals. Disability and Rehabilitation, 44(14), 3610-3622. https://doi.org/10.1080/09638288.2021.1874548</p>
+<p>Sarah L. Adam, Kerri A. Morgan. (2018). Meaningful components of a community-based exercise program for individuals with disabilities: A qualitative study. Disability and Health Journal, 11(2), 301-305. https://doi.org/10.1016/j.dhjo.2017.09.001</p>
+<p>Leon Poltawski, Kate Boddy, Anne Forster, Victoria A. Goodwin, Amanda C. Pavey, Sarah Dean. (2015). Motivators for uptake and maintenance of exercise: perceptions of long-term stroke survivors and implications for design of exercise programmes. Disability and Rehabilitation, 37(9), 795-801. https://doi.org/10.3109/09638288.2014.946154</p>
+<p>Linda Schouten, Carolyn Murray, Kobie Boshoff. (2011). Overcoming the long-term effects of stroke: qualitative perceptions of involvement in a group rehabilitation programme. International Journal of Therapy and Rehabilitation, 18(4), 198-207. https://doi.org/10.12968/ijtr.2011.18.4.198</p>
+<p>Purvis T, Thayabaranathan T, Immink M.a, Hillier S, Hancock S, Brancatisano O, Cadilhac D.a. (2024). Participant perceptions of the support after stroke with group-based classes (SASS) feasibility trial. https://doi.org/10.1159/000541320</p>
+<p>Emma C. Lape, Jeffrey N. Katz, Elena Losina, Hannah M. Kerman, Marissa A. Gedman, Cheri A. Blauwet. (2018). Participant-Reported Benefits of Involvement in an Adaptive Sports Program: A Qualitative Study. PM&amp;R, 10(5), 507-515. https://doi.org/10.1016/j.pmrj.2017.10.008</p>
+<p>Jennifer A. Weaver, Abby K. Richard, Denny Press, Kalpana Gupta, Arlene A. Schmid, Jaclyn A. Stephens. (2024). Participants With Acquired Brain Injury Realized They “Could Still Do Things” After a Yoga Intervention: A Qualitative Descriptive Study. The American Journal of Occupational Therapy, 78(2), 7802180150. https://doi.org/10.5014/ajot.2024.050409</p>
+<p>Maria Sammut, Kirsti Haracz, Coralie English, David Shakespeare, Gary Crowfoot, Michael Nilsson, Heidi Janssen. (2021). Participants’ Perspective of Engaging in a Gym-Based Health Service Delivered Secondary Stroke Prevention Program after TIA or Mild Stroke. International Journal of Environmental Research and Public Health, 18(21), 11448. https://doi.org/10.3390/ijerph182111448</p>
+<p>A. Harris, M. Austin, T. M. Blake, M. L. Bird. (2019). Perceived benefits and barriers to yoga participation after stroke: A focus group approach. Complementary Therapies in Clinical Practice, 34, 153-156. https://doi.org/10.1016/j.ctcp.2018.11.015</p>
+<p>Olive Lennon, Alexandra Crystal, Michelle Kwan, Caoimhe Tierney, Anne Gallagher, Sean Murphy. (2022). Perspectives and Experiences of Cardiac Rehabilitation after Stroke—A Qualitative Study. Healthcare, 10(8), 1579. https://doi.org/10.3390/healthcare10081579</p>
+<p>Praveen Kumar, Ellie O&#x27;Hanlon, Elinor Clift, Tilly Brooks, Becca Fry, Andrea Deeks. Remote provision of &#x27;next steps&#x27; exercise class in people with stroke: An online survey of participants&#x27; experience</p>
+<p>Amytis Towfighi, Eric M. Cheng, Valerie A. Hill, Frances Barry, Martin Lee, Natalie P. Valle, Brian Mittman, Monica Ayala-Rivera, Lilian Moreno, Annaliese Espinosa, Heidi Dombish, Debbie Wang, Dina Ochoa, Allison Chu, Michal Atkins, Barbara G. Vickrey. (2020). Results of a Pilot Trial of a Lifestyle Intervention for Stroke Survivors: Healthy Eating and Lifestyle after Stroke. Journal of Stroke and Cerebrovascular Diseases, 29(12), 105323. https://doi.org/10.1016/j.jstrokecerebrovasdis.2020.105323</p>
+<p>Jung-Lim Lee, Yuna Kim, Sungchul Huh, Yong-Il Shin, Sung-Hwa Ko. (2024). Status and Barriers of Physical Activity and Exercise in Community-Dwelling Stroke Patients in South Korea: A Survey-Based Study. Healthcare, 12(6), 697. https://doi.org/10.3390/healthcare12060697</p>
+<p>Tianma Xu, Clemson Lindy, O&#x27;Loughlin Kate, Lannin Natasha, Dean Catherine, Koh Gerald. (2020). Stepping On after Stroke falls-prevention programme for community stroke survivors in Singapore: A feasibility study. British Journal of Occupational Therapy, 84(6), 366-375. https://doi.org/10.1177/0308022620946640</p>
+<p>Ruth E. Taylor-Piliae, Melinda A. Zeimantz, Hanne Dolan, Anne G. Rosenfeld. (2020). Stroke Survivors&#x27; Feelings and Perceptions of Their Recovery After a Tai Chi Exercise Intervention: A Qualitative Descriptive Study. The Journal of Cardiovascular Nursing, 35(5), 468-474. https://doi.org/10.1097/JCN.0000000000000667</p>
+<p>Ruth Taylor-Piliae, Hanne Dolan, Aodet Yako. (2021). Stroke Survivors’ Personal Efficacy Beliefs and Outcome Expectations of Tai Chi Exercise: A Qualitative Descriptive Study. International Journal of Environmental Research and Public Health, 18(24), 13001. https://doi.org/10.3390/ijerph182413001</p>
+<p>David Jagroop, Amy Maebrae-Waller, Shilpa Dogra. (2018). The feasibility of an exercise program 12 months post-stroke in a small urban community. The Journal of Sports Medicine and Physical Fitness, 58(6), 895-902. https://doi.org/10.23736/S0022-4707.17.07414-X</p>
+<p>Seshnee L Dam, Daniel JA Rhind. (2020). The perceived benefits of community-based group exercise sessions for survivors of stroke. International Journal of Therapy and Rehabilitation, 27(2), 1-14. https://doi.org/10.12968/ijtr.2016.0049</p>
+<p>Lucy Walton, Juliana De Mendonca, Elisabeth Preston, Rachel Davey, Allyson Flynn, Nicole Freene. (2025). Transient Ischemic Attack and Mild Stroke Participant Perspectives on Barriers and Enablers to Participation in Cardiovascular Rehabilitation: A Qualitative Study Guided by the Theoretical Domains Framework and Capability, Opportunity, Motivation and Behavior Model. Journal of Cardiovascular Nursing, 40(6), E350. https://doi.org/10.1097/JCN.0000000000001155</p>
+<p>(2016). UK Stroke forum abstracts. International Journal of Stroke, 11(4_suppl), S6-S63. https://doi.org/10.1177/1747493016669275</p>
+<p>UK Stroke Forum Abstracts 2018. https://doi.org/10.1177/1747493018801108</p>
+<p>Matthew Smith, Andrew Scott, Serena Mellish, James Faulkner. (2023). Understanding the Experiences of People Living with Stroke Engaging in a Community-Based Physical-Activity Programme. Healthcare, 11(2), 154. https://doi.org/10.3390/healthcare11020154</p>
+<p>Nada Signal, Kathryn McPherson, Gwyn Lewis, Nicola Kayes, Nicola Saywell, Suzie Mudge, Denise Taylor. (2016). What influences acceptability and engagement with a high intensity exercise programme for people with stroke? A qualitative descriptive study. NeuroRehabilitation, 39(4), 507-517. https://doi.org/10.3233/NRE-161382</p>
+<p>Rachel Young, David Broom, Rachel O’Brien, Karen Sage, Christine Smith. (2021). Users’ experience of community-based power assisted exercise: a transition from NHS to third sector services. International Journal of Qualitative Studies on Health and Well-being, 16(1), 1949899. https://doi.org/10.1080/17482631.2021.1949899</p>
+<p>Huiling Shi, Qing Wang, Yuanyuan Jiang, Min Zhang, Yuting Dai, Kangling Ji. (2024). Exercise rehabilitation experience of stroke patients: a qualitative meta-synthesis. Chinese Journal of Nursing, 59(11), 1397-1404. https://doi.org/10.3761/j.issn.0254-1769.2024.11.017</p>
+<p>Jason A. Blake, D. Leann Long, Amy J. Knight, Burel R. Goodin, Michael Crowe, Suzanne E. Judd, J. David Rhodes, Olivio J. Clay. (2025). Caregiver Psychosocial Factors &amp; Stroke Survivor Cognitive Outcomes: A REGARDS-CARES Cohort Study. International Journal of Geriatric Psychiatry, 40(1), e70046. https://doi.org/10.1002/gps.70046</p>
+<p>Sibei Sun, Weiqing Song. (2025). Anglobal knowledge and reimagined geographies of provincialization: the Anglosphere as missing ‘area’ in area studies. Globalizations, 1-19. https://doi.org/10.1080/14747731.2025.2469393</p>
+<p>Wen Ting Tong, Chor Yau Ooi, Yee En Lim. (2025). Barriers to conducting implementation science research in Asia: An online survey. PLOS One, 20(6), e0325372. https://doi.org/10.1371/journal.pone.0325372</p>
+<p>S. B. Thiederman. (1986). Ethnocentrism: a barrier to effective health care. The Nurse Practitioner, 11(8), 52, 54, 59</p>
+<p>Laura Jolliffe, Lauren J. Christie, Nicola Fearn, Michael Nohrenberg, Rasia Liu, Julie F Williams, Mark W. Parsons, Alison M Pearce. (2024). A systematic review of discrete choice experiments in stroke rehabilitation. Topics in Stroke Rehabilitation, 31(6), 632-643. https://doi.org/10.1080/10749357.2024.2312641</p>
+<p>M. V. Hurley, N. E. Walsh, H. L. Mitchell, T. J. Pimm, E. Williamson, R. H. Jones, B. C. Reeves, P. A. Dieppe, A. Patel. (2007). Economic evaluation of a rehabilitation program integrating exercise, self‐management, and active coping strategies for chronic knee pain. Arthritis Care &amp; Research, 57(7), 1220-1229. https://doi.org/10.1002/art.23011</p>
+<p>Christopher Byrne, Christopher W N Saville, Rudi Coetzer, Richard Ramsey. (2021). Stroke Survivors Experience Elevated Levels of Loneliness: A Multi-Year Analysis of the National Survey for Wales. Archives of Clinical Neuropsychology, 37(2), 390-407. https://doi.org/10.1093/arclin/acab046</p>
+<p>Samantha Brady, Lisa A. D&#x27;Ambrosio, Adam Felts, Elizabeth Y. Rula, Kenneth P. Kell, Joseph F. Coughlin. (2020). Reducing Isolation and Loneliness Through Membership in a Fitness Program for Older Adults: Implications for Health. Journal of Applied Gerontology: The Official Journal of the Southern Gerontological Society, 39(3), 301-310. https://doi.org/10.1177/0733464818807820</p>
+<p>CANADIAN STROKE COMMUNITY-BASED EXERCISE RECOMMENDATIONS</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
