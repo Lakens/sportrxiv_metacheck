@@ -165,7 +165,7 @@
    "published": "2026-11-20",
    "report_page": true,
    "light": "red",
-   "summary": "We found 3 imprecise *p* values out of 16 detected *p* values.",
+   "summary": "We found 9 imprecise *p* values out of 27 detected *p* values.",
    "findings": [
     {
      "sentence": "Non-overlapping confidence intervals were interpreted as indicating significant differences (p<0.05, two-tailed).",
@@ -180,6 +180,36 @@
     {
      "sentence": "Wilcoxon signed-rank tests with Bonferroni correction revealed no significant differences in weighted mean p_pass between visualization conditions for either MP or AP decisions (all p > .26).",
      "mark": "p > .26",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p<.05",
+     "mark": "p<.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p<0.01",
+     "mark": "p<0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p<.05",
+     "mark": "p<.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p<0.01",
+     "mark": "p<0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p<.05",
+     "mark": "p<.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p<0.01",
+     "mark": "p<0.01",
      "note": "imprecise"
     }
    ]
