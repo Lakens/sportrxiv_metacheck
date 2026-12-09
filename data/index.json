@@ -2283,6 +2283,45 @@
    }
   },
   {
+   "id": "1083_v1",
+   "base_id": "1083",
+   "version": 1,
+   "title": "Perceptions and experiences of exercise after stroke: A qualitative study",
+   "authors": [
+    "James Smith",
+    "Pranav Gupta",
+    "Mostafa Sweed",
+    "Imaan Ullah",
+    "Kirsty Williams",
+    "Philip Nagy",
+    "David Tod",
+    "Carol Holland",
+    "Hannah Jarvis"
+   ],
+   "published": "2026-09-30",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1083",
+   "checked": "2026-12-09T05:32:54+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1091_v1",
    "base_id": "1091",
    "version": 1,
