@@ -1,0 +1,1804 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Sustained Use and Discontinuation in Digital
+Fitness Applications: A Systematic Review of Retention Patterns</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Sustained Use and Discontinuation in Digital Fitness Applications: A
+Systematic Review of Retention Patterns
+</p>
+<p class="meta">
+2026-12-09 · Metacheck 0.5.2.29
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<a class="count fix" href="#fix"><b>1</b><span>to fix</span></a><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>14</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="fix">To fix <span class="n">(1)</span></h2>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">Exact
+P-Values</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 1 imprecise <em>p</em> value out of 2 detected <em>p</em>
+values.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Reporting <em>p</em> values imprecisely (e.g., <em>p</em> &lt; .05)
+reduces transparency, reproducibility, and re-use (e.g., in <em>p</em>
+value meta-analyses). Best practice is to report exact p-values with
+three decimal places (e.g., <em>p</em> = .032) unless <em>p</em> values
+are smaller than 0.001, in which case you can use <em>p</em> &lt;
+.001.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (e.g., “decreased at the <em>p</em>
+&lt; .05 significance threshold”).</p>
+<table class="dt-static">
+<colgroup>
+<col style="width:10%" />
+<col style="width:90%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align:left;">
+P-Value
+</th>
+<th style="text-align:left;">
+Text
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+p &lt; .05
+</td>
+<td style="text-align:left;">
+Fuente-Vidal et al. ( 2026)reported small positive Spearman rank
+correlations between workout-based persistence and intrinsic motivation
+(rₛ = .19, p = .002) and identified motivation (rₛ = .12, p &lt; .05) in
+the motivational subsample.
+</td>
+</tr>
+</tbody>
+</table>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>The APA manual states: Report exact <em>p</em> values (e.g.,
+<em>p</em> = .031) to two or three decimal places. However, report
+<em>p</em> values less than .001 as <em>p</em> &lt; .001. However, 2
+decimals is too imprecise for many use-cases (e.g., a <em>p</em> value
+meta-analysis), so report <em>p</em> values with three digits.</p>
+<p>American Psychological Association (2020). <em>Publication manual of
+the American Psychological Association</em>, 7 edition. American
+Psychological Association.</p>
+</div>
+</div>
+</details>
+</div>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-3">Preregistration Check</a></p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(14)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a review or meta-analysis named in the title or
+abstract; a literature search), so we do not expect an ethics
+statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>This systematic review synthesized observed longitudinal persistence,
+discontinuation, and re-engagement in digital fitness and
+physical-activity applications and examined factors associated with
+sustained use.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-3">
+<summary>
+Preregistration Check
+</summary>
+<div class="fold">
+<p>No preregistration links were found.</p>
+<p>The article states that the study was not preregistered:</p>
+<blockquote>
+<p>The review was not prospectively registered.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 52 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 52 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 52 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Digital fitness and physical-activity applications can support exercise and activity promotion at scale, but their value depends partly on whether users continue engaging with the platform over time. Existing literature uses heterogeneous constructs and operational definitions for retention, discontinuation, adherence, and engagement. This systematic review synthesized observed longitudinal persistence, discontinuation, and re-engagement in digital fitness and physical-activity applications and examined factors associated with sustained use. Scopus and PubMed/MEDLINE were searched through September 15, 2026. Peer-reviewed adult studies were eligible when they reported observed longitudinal app use or an app-specific persistence signal rather than continuance intention alone. Outcomes were classified as direct/near-direct app persistence, app-mediated behavioral persistence, workout-persistence proxies, reengagement, or research-context technology attrition. Overlapping reports were linked at the study-family level. Because event definitions, denominators, censoring rules, and observation windows were not sufficiently commensurate, findings were synthesized narratively. Twenty-five eligible primary reports representing 21 study families were included; 19 reports were identified through the formal database searches and 6 through supplementary methods. Among studies reporting time-indexed early persistence or nonuse, substantial early disengagement was common, although meaningful long-term persistence was observed in selected platforms. Re-engagement after periods of inactivity was documented in large observational datasets, indicating that first disengagement does not necessarily represent permanent abandonment. Early behavioral consistency and frequency were the most recurrent cross-study correlates of subsequent persistence. Demographic and platform-related associations were less uniform, and causal inference was limited. Digital fitness retention is not a single construct and cannot be represented defensibly by one pooled percentage. Future research should distinguish direct app use from behavioral proxies, separate first disengagement from permanent cessation, report re-engagement, and adopt standardized time-indexed definitions that permit valid cross-study comparison.</p>
+<h3>1. Introduction</h3>
+<p>Digital fitness and physical-activity applications provide scalable tools for exercise programming, activity monitoring, goal setting, self-monitoring, feedback, and behavior-change support. Their potential value, however, depends not simply on adoption but on whether users continue interacting with the application or with its core behavior-change functions over time (Chen et al., 2026; Guertler et al., 2015; Yerrakalva et al., 2025). Initial registration, download, or short-term use therefore should not be treated as evidence of sustained exposure.</p>
+<p>Sustained use remains conceptually difficult to define. Digital-health research uses overlapping terms including retention, continued use, adherence, engagement, dropout, churn, nonusage attrition, abandonment, and disengagement, although these labels can refer to different behavioral events (Eysenbach, 2005; Kidman et al., 2024; Short et al., 2018). A participant may remain enrolled in a research study while no longer using its application, exercise adherence may continue after platform use stops, and temporary nonuse may be followed by re-engagement (Lau et al., 2022; Lin et al., 2018).</p>
+<p>Conflating these outcomes risks obscuring the distinction between study retention, exercise adherence, engagement intensity, and application persistence.</p>
+<p>A related problem is that the literature reflects partly distinct research traditions. Technology-acceptance and post-adoption research has frequently examined continuance intention, perceived usefulness, satisfaction, or willingness to continue using mobile fitness technologies, whereas behavioral and digitalhealth studies increasingly use longitudinal logs or repeated actual-use measures to determine when users stop, how long they remain active, and whether they return (Chen et al., 2026; Guertler et al., 2015; Lau et al., 2022). Continuance intention and observed persistence are related but non-equivalent constructs.</p>
+<p>Broader reviews have advanced understanding of continued mobile-fitness use and app abandonment, but they have not resolved the specific measurement problem of observed longitudinal persistence in digital fitness applications (Chen et al., 2026; Kidman et al., 2024).</p>
+<p>The temporal structure of discontinuation creates a further theoretical problem. Many behavioral studies classify users as retained or lost after crossing a predefined inactivity threshold, yet longitudinal evidence indicates that app use can occur in recurrent episodes. Lin et al. (2018) documented return after prolonged inactivity in a large activity-tracking dataset, and Lau et al. (2022) showed that users commonly experienced streaks, breaks, and subsequent re-engagement. These findings do not establish a universal trajectory for all digital fitness applications, but they support conceptualizing sustained use as a potentially multi-state process in which active use, reduced use, temporary disengagement, reengagement, and permanent cessation are analytically distinct states.</p>
+<p>Accordingly, the present systematic review focuses specifically on observed sustained use and discontinuation in digital fitness and physical-activity applications. It addresses three questions: (a) How long do users remain engaged when persistence is assessed through observed longitudinal behavior or explicit actual-use status? (b) How are retention, discontinuation, dropout, nonusage attrition, churn, and re-engagement operationalized across studies? and (c) Which user, behavioral, motivational, and platform-related factors are associated with sustained use or discontinuation? A secondary objective is to determine whether the available evidence is sufficiently commensurate for quantitative pooling and, where it is not, to identify reporting requirements needed for future synthesis.</p>
+<h3>2. Methods</h3>
+<p>This systematic review examined observed retention, discontinuation, and re-engagement in adult digital fitness and physical-activity applications. Reporting followed PRISMA 2020 principles (Page et al., 2021). Because the evidence base included heterogeneous observational, quasi-experimental, trialderived, and longitudinal survey designs, methodological appraisal was conducted with a prespecified construct-focused domain framework informed by JBI evidence-synthesis principles (Aromataris &amp; Munn, 2020). The framework was used to support transparent, design-sensitive interpretation of persistence estimates and was not presented as a validated design-specific risk-of-bias instrument.</p>
+<p>Eligibility and construct definitions were defined and locked before the final screening and synthesis workflow and were subsequently applied consistently.</p>
+<p>The evidence search was updated through September 15, 2026. Scopus was searched on September 14, 2026, and PubMed/MEDLINE on September 15, 2026, using concept blocks for mobile applications, fitness/exercise/physical activity, and retention/discontinuation-related outcomes. Full executed search strings are provided in Appendix B. Six additional eligible reports had been identified before the final database-search workflow through citation chasing, author-supplied full texts, and targeted source verification. Because the intermediate identification and screening records from this earlier supplementary pathway were not retained, this pathway could not be reconstructed as a fully reproducible supplementary search. These six reports were therefore treated as supplementary identified evidence rather than as part of the formal database-search yield. To maximize transparency, a dated report-level provenance audit was conducted on September 16, 2026. Each of the six reports was re-verified by exact title and DOI against bibliographic or publisher records, and targeted citation-linked checks were conducted around Guertler et al. (2015), Lin et al. (2018), Lau et al. (2022), and Chen et al. (2026). No additional eligible report was identified during this confirmatory audit. Appendix E documents the provenance and verification route for each supplementary report . This confirmatory audit is reported as a provenance check and is not treated as a substitute for the unavailable historical supplementary-search counts.</p>
+<h3>Domain Operational criterion</h3>
+<p>Population Adults (≥18 years) or samples explicitly described as adult/predominantly adult by the original study.</p>
+<p>Studies were excluded when adult eligibility could not be established securely from the report Exposure/platform A smartphone/mobile fitness or physical-activity application, or a digital physical-activity program in which the app constituted a substantive access, logging, or intervention channel. Eligible outcomes Observed longitudinal persistence, duration of use, retention at a defined time, time to nonuse/dropout/churn, explicit continued versus discontinued use at follow-up, streak/break patterns, or re-engagement after inactivity. Eligible measurement Objective app/platform logs, app-linked behavioral logs, or longitudinal self-report of actual current use. Proxy measures were retained only when explicitly labeled as such. Exclusions Continuance intention without actual use; research-study attrition without technology attrition; exercise adherence with no app-persistence signal; cross-sectional adoption-stage studies without longitudinal observation; studies selected only from long-term survivors when retention could not be estimated; wearables without an app-specific persistence outcome; and clinical therapeutic apps whose main purpose was treatment/rehabilitation rather than general fitness or physical activity. Publication type Peer-reviewed original research in English. Reviews were used for citation chasing and contextual synthesis but were not counted as primary evidence.</p>
+<p>A priori construct separation was central to the review. Platform retention was not assumed to be equivalent to exercise adherence, intervention completion, study retention, or engagement intensity.</p>
+<p>Where a study used completion of workouts or availability of sensor-derived step data as the persistence signal, the outcome was retained only as an app-mediated or workout-persistence proxy and was interpreted separately from direct app interaction. This distinction was necessary because passive data transfer can continue without active app engagement, while users may also interact with an application without completing the target behavior.</p>
+<p>Five outcome classes were applied: (A) direct or near-direct app persistence, including app openings, interaction logs, active logging, or explicit current-use status; (B) app-mediated behavioral persistence, such as continued app-linked step or activity data; (C) workout-persistence proxies, such as weekly apprecorded workouts or time to last recorded training session; (D) re-engagement or multiple-lives outcomes; and (E) research-context technology attrition, where cessation of app use could be distinguished from withdrawal from the study. These classes were preserved throughout the synthesis to prevent false equivalence across outcome types. Class Outcome family Typical signal Interpretive rule A Direct/near-direct app persistence App openings, interactions, active logging, or explicit current-use status Closest match to platform retention B App-mediated behavioral persistence Repeated app-linked step/activity data May conflate target behavior with platform use C Workout-persistence proxy Weekly workouts or time to last recorded training session Exercise persistence proxy; not pure app retention D Re-engagement / multiple lives Return after a defined period of inactivity Separates temporary nonuse from permanent discontinuation E Research-context technology attrition Stops app use but remains enrolled in study Must be separated from study attrition Duplicate records were removed before content screening, with exact DOI matching used for crossdatabase reconciliation and title-level verification used where required. Title/abstract screening was conducted by the lead reviewer using the prespecified eligibility criteria and a documented screening log. All reports progressing to full-text assessment were then evaluated against the same locked criteria. A second reviewer (Labrini Mantziou) independently verified the final full-text inclusion/exclusion decisions and agreed with all final decisions; no disagreements required adjudication. The review was not prospectively registered. Reports from the same platform were not automatically treated as independent evidence. Mitchell et al. (2020) and Lau et al. (2022) were treated as substantially overlapping Carrot Rewards reports from British Columbia/Newfoundland; Nguyen et al. (2025) represented a distinct Ontario cohort. Zakrzewska et al. (2025) and Fuente-Vidal et al. (2026) were linked within the Mammoth Hunters family. Althoff et al. (2017) and Lin et al. (2018) used the Argus/Azumio source platform with overlapping calendar periods, and Rayward et al. (2019) partially overlapped the 2018 10,000 Steps cohort analyzed by Rayward et al. (2021), although the 2017 historical comparator in Rayward et al. (2019) was distinct. Konishi et al. (2024) was treated as a companion report to the Japanese panel represented more app-specifically by Takano et al. (2026). Patel et al. (2017) was not included because the full report could not be retrieved and smartphone-specific persistence could not be verified securely. For each eligible report, structured extraction captured publication year; country and setting; platform; design; analytic sample; observation period; data source; retention/discontinuation terminology; exact event or censoring rule; time-indexed retention or attrition estimates; re-engagement outcomes; associated demographic, behavioral, motivational, and platform variables; statistical methods; and potential cohort overlap. The lead reviewer performed the structured extraction into a master evidence matrix. Before synthesis, all extracted quantitative information used in the manuscript was rechecked against the corresponding source reports for denominators, timepoints, event definitions, and numerical consistency.</p>
+<p>This verification was conducted as an internal audit of the extracted data rather than as an independent duplicate-extraction procedure. When a report presented several definitions, the definitions were preserved rather than harmonized post hoc.</p>
+<p>The master evidence matrix maintained traceability between each narrative claim and the corresponding source report. Numerical results were retained only when they could be linked to an explicit denominator, timepoint, or event definition. Study attrition was recorded separately and was not substituted for technology attrition. Where a result could not be verified securely from the available report, it was not used as quantitative evidence.</p>
+<p>A design-sensitive, domain-based methodological appraisal was applied across the heterogeneous study designs. The prespecified domains were selection/representativeness, outcome ascertainment and construct validity, temporal adequacy, confounding, missingness/censoring, and appropriateness of analysis/reporting. Each domain was judged as low concern, some concern, or high concern using explicit anchors reported in Appendix D. Overall judgments were driven by the likelihood that identified limitations could materially distort the persistence estimate or the interpretation of associated factors; domain judgments were not converted into a summed quality score. Because the review question depended heavily on construct validity across non-equivalent persistence outcomes, the framework was used solely to support structured methodological interpretation and evidential weighting across heterogeneous designs. It was not intended to replace a validated design-specific risk-of-bias instrument, and its judgments should therefore be interpreted as review-specific methodological assessments rather than formal risk-of-bias classifications. Full study-level domain judgments are reported in Appendix F.</p>
+<p>Construct validity was treated explicitly. For example, a high-quality survival model does not by itself establish valid platform retention if its event is defined as failure to complete a weekly workout. Such studies were not discarded, but their estimates were labeled as workout-persistence proxies.</p>
+<p>Findings were synthesized narratively around early discontinuation, medium-and long-term persistence, re-engagement, factors associated with persistence, and methodological heterogeneity. A meta-analysis was not conducted because the evidence did not meet the construct and measurement comparability required for a meaningful pooled retention proportion or hazard estimate. Event definitions ranged from fixed inactivity windows to time to last recorded workout, valid step-data weeks, explicit current-use status, and weekly workout criteria with grace periods; denominators and observation windows also differed substantially. Quantitative pooling was therefore reserved in principle for genuinely homogeneous subsets, and no broad subset satisfied those requirements for the primary review question.</p>
+<h3>3. Results</h3>
+<p>The formal database searches identified 1,166 records (220 Scopus and 946 PubMed/MEDLINE). After removal of 106 verified duplicates, 1,060 unique records were screened; 1,031 were excluded at title/abstract stage. Twenty-nine reports were sought for retrieval, one was not retrieved, 28 were assessed at full text, and 9 were excluded, yielding 19 eligible reports from the formal database searches. Six additional eligible reports originated from the supplementary pathway and were subsequently re-verified in the September 16 confirmatory audit, producing a final corpus of 25 primary reports grouped into 21 study families after cohort-overlap assessment.</p>
+<p>The evidence base was dominated by large observational datasets but was not dominated by one operational definition. Direct app interaction or active logging was available in several studies; other studies used app-linked step records, app-recorded workouts, or self-reported current use. Consequently, retention percentages were interpreted only within their measurement class.</p>
+<p>Table 1 summarizes the eligible reports and the main persistence signal. Study Platform/context N Follow-up Persistence signal Key result Outcome class Ash et al., 2025 University PA platform; USA 335 30 d Time to last app opening 93.4% at 7 d; 63.9% at 30 d A Conti et al., 2026 Fitbod 389,481 12 mo Weekly workout persistence Beginners 10.1% at 52 wk; median dropout 19 wk C Edney et al., 2019 Active Team; Australia 301 100 d 30 d nonuse 31.9% gamified; 39.4% basic A/E Fuente-Vidal et al., 2026 Mammoth Hunters 2,771 retrospective logs Days to last training Male 135 vs female 109 d; Pro 154 vs free 81 d C Guertler et al., 2015 10,000 Steps; Australia 16,948 3-mo survival subgroup No logging &gt;=14 d 50% nonuse by day 30 A Study Platform/context N Follow-up Persistence signal Key result Outcome class Herrmann &amp; Kim, 2017 3 fitness apps; USA 64 5 mo Technology use stopped 31.9% technology-use attrition among completers E Lau et al., 2022 Carrot Rewards; Canada 41,207 12 mo Streaks/breaks/return &gt;60% &gt;=6 mo; 29% at 12 mo A/D Lin et al., 2018 Activity-tracking app &gt;1,000,000 31 mo Return after prolonged inactivity &gt;75% re-engaged after prolonged inactivity A/D Mitchell et al., 2020 Carrot Rewards; Canada 39,113 12 mo Weeks with valid step data 60% &gt;=24 wk; 20.3% had 52 wk B Mollee et al., 2017 Active2Gether; Netherlands 92 12 wk Fitbit-sync/app persistence proxy Mean use 70.5 d; 62.0% retained at 12 wk B/E Nguyen et al., 2025 Carrot Rewards; Ontario 516,818 24 mo Longitudinal data retention ~38-47% at 24 mo in early cohorts B Pontin et al., 2021 Bounts; UK 30,804 2016 calendar yr Days with recorded activity Longer usage with increasing age B Rayward et al., 2021 10,000 Steps; Australia 22,142 up to 12 mo No entries &gt;=14 d Median nonuse 31 d; mean 35 d A Salmani et al., 2026 Caterpillar Health; UK 46 5 wk At least 1 educational quiz in wk 5 25/46 retained at wk 5 (54.3%) A/E Sun et al., 2021 Exercise mHealth app; Taiwan 160 2 mo Stopped using app 44.4% stopped during study E Study Platform/context N Follow-up Persistence signal Key result Outcome class Takano et al., 2026 Commercial PA apps; Japan 4,465 6 mo Current use at follow-up 58.8% of longterm baseline users continued A Watanabe et al., 2025 ASHARE workplace; Japan 84 3 mo Weekly app launch 75% wk 1; 20% at 3 mo (12/61) A/E Watanabe et al., 2026 ASHARE RCT; Japan 793 26 wk Weekly dashboardrecorded access Mean 62.3% wk 1-13; 37.4% wk 14-26 A/E Yao et al., 2022 Healthy 365; Singapore 696,907 ~223 d Program engagement duration Median 74 d among valid-step users B Yerrakalva et al., 2025 NHS Active 10; UK 308,028 total; 201,668 analytic up to 30 mo Continued app use 35% &gt;6 mo; 21% &gt;12 mo; 6% &gt;24 mo B Zakrzewska et al., 2025 Mammoth Hunters 3,034 4/8-wk + interval No weekly workout / alternative rules Churn estimate highly definitionsensitive C Du et al., 2016 Fittle; USA 124 8 wk App disengagement: first full inactive week Team condition associated with longer app engagement; explicit survival endpoint E Study Platform/context N Follow-up Persistence signal Key result Outcome class Althoff et al., 2017 Argus/Azumio; global 6,000,000 5-y dataset; 52-wk retention window Continued weekly app use Social connection associated with 17% higher 1-y retention vs matched controls A Rayward et al., 2019 10,000 Steps; Australia 1,657 To 31 Dec of registration year 14-d no-step-entry nonusage Median lifetime usage 21 d; mean 25 d; SMC cohort shorter persistence than year-prior comparator A Fillol et al., 2022 Hybrid web + smartphone PA program; France 228 12 mo Duration of program use Mean 7.1 mo; 20.4% stopped before 2 mo; 39.8% used &gt;=10 mo E Table 1. Core characteristics of eligible primary reports. Outcome classes: A = direct/near-direct app persistence; B = app-mediated behavioral persistence; C = workout-persistence proxy; D = reengagement/multiple lives; E = research-context technology attrition. Dual labels indicate that a report contributed materially to more than one class. Percentages are not directly comparable across measurement classes. Taken together, the studies reporting time-indexed early persistence or nonuse consistently identified the early-use period as an important phase of disengagement. The magnitude and timing varied with the event definition, denominator, recruitment context, and platform, so the evidence supports a recurring earlydisengagement pattern rather than a universal fixed-time retention threshold.</p>
+<p>Long-term persistence varied substantially across platforms. In Carrot Rewards, Mitchell et al. (2020) found that 60% of the British Columbia/Newfoundland sample contributed at least 24 weeks of step data and approximately one-fifth contributed 52 weeks. Lau et al. (2022 This observation has methodological consequences. Survival models with a single terminal dropout event are appropriate only when the event definition is genuinely terminal or when the analysis explicitly states that it estimates first disengagement rather than permanent abandonment. Recurrent-event models, multistate models, or reporting of both first break and re-engagement would better reflect platforms in which episodic use is normal.</p>
+<p>Early behavioral consistency was the most recurrent cross-study correlate of subsequent persistence. In Fitbod, first-28-day training consistency was the strongest predictor within the study&#x27;s 12-month workoutpersistence model (Conti et al., 2026). In Mammoth Hunters, higher training frequency characterized users with longer persistence under several churn definitions (Zakrzewska et al., 2025). In 10,000 Steps, more physical-activity logging days were associated with lower nonusage hazard (Guertler et al., 2015), while Takano et al. (2026) found that more established and frequent use was associated with continuation six months later.</p>
+<p>The recurrence of this association across platforms suggests that the first weeks of use are informative for identifying users at greater risk of later disengagement. Because the included evidence is primarily observational, early frequency is best interpreted as a prognostic marker rather than as a demonstrated causal mechanism.</p>
+<p>Older age was generally associated with greater persistence.</p>
+<p>Guertler et al. (2015) found a modestly lower attrition hazard with increasing age; Lau et al. (2022) reported a lower risk of first break with age; Pontin et al. (2021) observed longer-term usage with increasing age; and Conti et al. (2026) reported higher 12month persistence among older users. Zakrzewska et al. (2025) also identified age as relevant to churn.</p>
+<p>The direction is therefore more consistent for age than for most demographic factors.</p>
+<p>Sex effects were heterogeneous. Guertler et al. (2015) found lower nonusage hazard among men, and Conti et al. (2026) observed higher workout persistence among men. In contrast, Lau et al. (2022) found that men had a higher hazard of experiencing a first break than women, while also being slightly more likely to resume a second streak after a break. Fuente-Vidal et al. (2026) reported longer mean workoutbased retention among men. These differences caution against treating sex as a universal retention determinant; the effect appears to depend on platform, target behavior, and the specific transition being modeled.</p>
+<p>Platform configuration and social architecture showed context-specific associations with persistence. In Guertler et al. (2015), app-only and combined web-plus-app users had lower nonusage hazards than webonly users. In the later 10,000 Steps cohort, Rayward et al. (2021) found that app-only logging did not materially reduce attrition relative to website-only logging after adjustment, whereas Fitbit-integrated combinations showed the largest apparent retention advantage. In Argus, creation of a new social-network connection was associated with 17% higher one-year retention and 30% higher in-app activity relative to matched controls (Althoff et al., 2017). Du et al. (2016) likewise reported longer Fittle engagement in team-based than solo conditions. These findings identify plausible platform-level correlates but do not establish general causal effects across applications.</p>
+<p>Participation in challenges was associated with lower nonusage hazard in the 10,000 Steps analyses.</p>
+<p>Financial incentives were integral to Carrot Rewards, which showed comparatively high long-term data persistence, while Salmani et al. (2026) reported 54.3% week-5 retention in a proof-of-concept app using micro-financial incentives. In Mammoth Hunters, paid subscription users also had longer mean workoutbased persistence than free users (Fuente-Vidal et al., 2026). Across these studies, the findings support platform-and context-specific associations rather than a general causal effect of incentives or payment status. Takano et al. (2026) also found that the purpose and perceived role of the application were associated with continuation. Lifestyle-management functions and use aimed at accessing health or exercise information and tracking daily condition were associated with continued use, whereas distraction-oriented use was associated with discontinuation. These findings are consistent with an interpretation centered on sustained perceived utility, but they do not establish a causal mechanism.</p>
+<p>Motivational variables were examined less often than behavioral indicators. Fuente-Vidal et al. ( 2026)reported small positive Spearman rank correlations between workout-based persistence and intrinsic motivation (rₛ = .19, p = .002) and identified motivation (rₛ = .12, p &lt; .05) in the motivational subsample.</p>
+<p>The effect sizes were modest, and the analysis does not establish a causal motivational mechanism. The findings are therefore best interpreted as limited correlational evidence that autonomous motivation may accompany longer persistence in this platform. Attrition estimates can therefore be biased upward or downward simply by choosing a different analytic entry point.</p>
+<p>A third source of heterogeneity was the distinction between active and passive use. Automatic synchronization can generate platform-linked data without requiring meaningful app interaction.</p>
+<p>Conversely, a user may open an app, read content, or plan a workout without generating the behavioral event used by the study. For this reason, apparent retention in hybrid app-wearable programs should not be equated with active cognitive or behavioral engagement.</p>
+<p>These differences precluded a defensible meta-analysis of overall retention. A pooled proportion would mix fundamentally different event definitions and create a summary that no individual study actually estimated. The same issue applies to pooled predictors because hazard ratios for first nonuse, return from a break, weekly workout failure, and self-reported continuation refer to different processes.</p>
+<p>Critical appraisal showed that evidential strength varied by design and outcome definition. Large objective log datasets and survival analyses provided strong temporal resolution, while smaller researchcontext studies contributed direct technology-use observations. Interpretation was therefore anchored to each study&#x27;s design, denominator, persistence signal, and degree of confounding rather than to sample size alone.</p>
+<p>Studies classified as high concern were retained when they contributed a distinct persistence signal, but their findings were used descriptively and were not given the same inferential weight as larger or methodologically stronger datasets. This approach preserved potentially informative evidence while preventing small exploratory samples, selected analytic subsets, or short follow-up periods from driving the synthesis.</p>
+<p>Large commercial and population datasets provided precise descriptions of behavior within specific platforms. Cross-platform generalization was therefore based on recurring patterns observed across multiple study families rather than on any single large dataset.</p>
+<p>Study family Main strengths Interpretive considerations Appraisal Guertler 2015; Rayward 2021 Large real-world logs; survival analysis Self-selected users; program/platformspecific; active vs passive logging Some concerns Herrmann 2017; Sun 2021 Explicit technology attrition Small samples; research context; selfreport/selection High concerns Lin 2018; Lau 2022 Longitudinal recurrent-use perspective Platform-specific; observational confounding Some concerns Mitchell 2020; Nguyen 2025 Very large long follow-up Step-data persistence is a proxy for app use; quasi-experimental confounding Some concerns Study family Main strengths Interpretive considerations Appraisal Yerrakalva 2025 Large population, multiple retention timepoints Analytic-sample restrictions; missing demographics Some concerns Zakrzewska 2025; Fuente-Vidal 2026 Detailed Mammoth logs; retention/churn modeling Overlapping cohort; workout-based proxy; selection/definition sensitivity Some to high Takano 2026 Prospective actual-use follow-up Self-reported use; follow-up dropout Some concerns Conti 2026 Very large 12-mo apprecorded workouts Exercise adherence proxy rather than direct app retention Some concerns Mollee 2017 Prospective app/behavioral persistence with survival comparison Small research-context sample; Fitbit-sync proxy; assigned conditions Some concerns Ash 2025 Direct app-opening retention; time-to-event analysis Single university/community program; observational confounding Some concerns Watanabe 2025 Objective weekly app-use logs Nonrandomized allocation; retention denominator conditioned on follow-up completers High concerns Watanabe 2026 Randomized design; objective weekly app-use logs; post-intervention follow-up Installation/usage subset and interventionspecific context Some concerns Edney 2019 RCT-derived objective appinteraction logs Secondary analysis; intervention context; modest sample Some concerns Pontin 2021; Yao 2022 Large real-world app-linked activity datasets Activity/passive-data persistence may not equal direct app interaction; self-selection Some concerns Salmani 2026 Explicit week-5 actual appcontent interaction criterion N=46; single-arm proof-of-concept; short horizon; self-selection High concerns The most recurrent cross-study association concerned early consistency and frequency of use. Users with more regular early interaction, logging, or training tended to show longer subsequent persistence across several platforms. This pattern supports treating the early-use period as a prognostically informative phase. Prospective studies are still needed to determine whether interventions that modify early-use trajectories can themselves improve long-term retention.</p>
+<p>A second major finding is that discontinuation can be reversible. Multiple-lives analyses show that prolonged inactivity may be followed by renewed use, indicating that first disengagement and permanent abandonment are not necessarily equivalent states (Lau et al., 2022; Lin et al., 2018). First-event survival curves therefore answer a different question from permanent cessation or cumulative lifetime engagement, and future studies should report re-engagement explicitly when return remains possible.</p>
+<p>Third, demographic effects were less consistent than behavioral indicators. Older age was relatively consistently associated with longer persistence, whereas sex effects changed direction across outcomes and platforms. This pattern favors retention models that prioritize observed behavioral trajectories and platform-context variables over fixed demographic assumptions.</p>
+<p>A central implication of this review is that the field should resist the attraction of a single pooled &#x27;fitnessapp retention rate&#x27; until reporting becomes more standardized. A meta-analysis is useful only when the pooled studies estimate sufficiently similar quantities. Here, even apparently identical percentages can refer to different states: active app use, passive sensor synchronization, completion of a workout, availability of step data, or self-reported current use. The observation window also matters because an inactivity period that constitutes dropout in one study may simply be a temporary break in another.</p>
+<p>The appropriate response to heterogeneity is not to abandon quantitative research but to standardize it. At minimum, future studies should report cumulative retention at predefined timepoints (for example 7, 30, 90, 180, and 365 days where feasible), the exact denominator at time zero, the event definition, the allowed inactivity window, censoring rules, whether passive data count as engagement, and the proportion who re-engage after first nonuse. Providing Kaplan-Meier estimates alongside raw retained/at-risk denominators would permit future synthesis without forcing incompatible definitions into one metric.</p>
+<p>The early-use period appears to be a high-information phase for identifying users at risk of later disengagement. Applications may therefore use early behavioral trajectories for risk stratification, while prospective evaluation is needed to determine which reminder, personalization, social, or incentive strategies can convert that prognostic information into improved long-term persistence.</p>
+<p>Automatic synchronization may reduce the burden of self-monitoring and was associated with longer persistence in some program configurations. Yet passive capture should not become the sole definition of engagement, because it can generate continuing platform-linked data without requiring active application interaction. A stronger design would separate background sensing from active behaviors such as reviewing feedback, setting goals, completing planned workouts, or participating in challenges.</p>
+<p>Financial and gamified features warrant context-specific interpretation. Carrot Rewards showed comparatively high long-term persistence, and challenge participation was associated with lower attrition in 10,000 Steps. The evidence therefore supports testing incentive, social, and challenge features as candidate retention-support strategies, particularly when they are integrated with personally meaningful utility, self-monitoring, and routine use rather than evaluated as isolated features.</p>
+<p>The evidence supports conceptualizing digital fitness persistence as potentially dynamic rather than exclusively binary. Users may move among active use, reduced use, temporary nonuse, re-engagement, and permanent cessation, and the available recurrent-use studies demonstrate that at least some platforms exhibit such trajectories. This multi-state perspective should be treated as an evidence-informed conceptual framework rather than as a universally validated model of all digital fitness applications.</p>
+<p>Self-determination theory provides a plausible interpretive lens for the small positive associations between autonomous motivation and persistence observed in Mammoth Hunters, while habit-related explanations are compatible with the recurring link between early consistency and later use. These mechanisms should be tested prospectively rather than inferred solely from usage traces.</p>
+<p>A key strength of this review is its strict separation of actual use from intention to continue, and of platform retention from study attrition and exercise adherence. The review also links overlapping cohorts rather than summing multiple publications as independent evidence, and it treats re-engagement as a distinct outcome. The evidence matrix preserves the operational definition used by each study, reducing the risk of false harmonization.</p>
+<p>The review should be interpreted within its predefined scope. Formal searches covered Scopus and PubMed/MEDLINE and were supplemented by citation-based and targeted identification. The earlier supplementary identification pathway was not fully reproducible because its intermediate identification and screening records had not been retained. To reduce the resulting uncertainty, all six supplementary reports were subsequently re-verified through a dated, report-level provenance audit with documented source routes; however, this verification should not be interpreted as equivalent to a prospectively documented supplementary search. Eligibility was restricted to peer-reviewed reports published in English, so relevant evidence published only in other languages may not have been captured.</p>
+<p>Title/abstract screening was performed by one reviewer, whereas all final full-text inclusion/exclusion decisions were independently verified by a second reviewer. The review was not prospectively registered.</p>
+<p>To reduce classification error, the review used locked construct definitions, explicit denominator tracking, report-level source verification, cohort-overlap auditing, and study-family synthesis rather than treating every publication as independent evidence.</p>
+<p>Finally, the review is focused on persistence, not health effectiveness. A platform can retain users without improving physical activity, and a user may achieve a goal and appropriately stop using an app.</p>
+<p>Therefore, low retention is not inherently failure, and high retention is not inherently success. Retention should ultimately be interpreted alongside user goals, behavior change, safety, and the possibility of successful disengagement after skills or habits become self-sustaining.</p>
+<h3>Reporting element Minimum recommendation</h3>
+<p>Entry denominator Report downloads, registrations, activated users, and analytic users separately.</p>
+<p>Retention timepoints Report at least 7/30/90 days and 6/12 months when follow-up permits.</p>
+<p>Event definition State exactly how many days/weeks of inactivity constitute nonuse/dropout.</p>
+<p>Active vs passive use Separate app interactions from background sensor synchronization.</p>
+<p>Censoring Report administrative censoring, incomplete observation, and grace periods.</p>
+<p>Re-engagement Report return after first break and distinguish temporary from permanent nonuse.</p>
+<p>Study vs technology attrition Provide both, never substitute one for the other.</p>
+<p>Behavior vs platform adherence Label workout/step persistence as a proxy unless direct app use is measured.</p>
+<p>Associated factors Report adjusted effect sizes with confidence intervals and prespecify candidate factors where possible.</p>
+<p>Cohort transparency State platform, geography, recruitment window, and reused datasets to enable overlap detection.</p>
+<h3>5. Conclusions</h3>
+<p>Sustained use of digital fitness applications is achievable but highly variable across platforms, populations, observation periods, and operational definitions. Among studies reporting time-indexed early persistence or nonuse, substantial early disengagement was common, while meaningful long-term persistence occurred in selected settings. Early consistency and frequency of use were the most recurrent cross-study correlates of later persistence; older age showed a comparatively consistent positive association, whereas sex effects were mixed. Platform integration, challenges, incentives, subscription status, social connection, and perceived utility were associated with persistence in specific studies, identifying plausible targets for future prospective retention research.</p>
+<p>The principal conceptual conclusion is that first disengagement should not automatically be equated with permanent abandonment. Evidence of repeated streaks, breaks, and return supports distinguishing temporary nonuse, re-engagement, and permanent cessation when the data permit. Because current studies use noncommensurate event definitions, denominators, censoring rules, and measurement modes, a single pooled fitness-app retention percentage would be misleading. Future research should standardize timeindexed reporting, separate direct app interaction from behavioral proxies, report censoring and grace periods explicitly, and measure re-engagement after first nonuse. These steps would create the measurement consistency needed for defensible cross-platform quantitative synthesis and stronger prospective tests of retention mechanisms.</p>
+<h3>Registration and protocol</h3>
+<p>This review was not prospectively registered, and no prospectively registered review protocol was available. Eligibility criteria and construct definitions were nevertheless locked before the final screening and synthesis workflow and were applied consistently to the final corpus.</p>
+<p>Study Decision Reason Jossa-Bastidas et al., 2021 Exclude primary The primary outcome was adherence to prescribed exercise rather than longitudinal persistence of application use. The report also overlapped with the Mammoth Hunters study family represented by included app-persistence analyses. König et al., 2018 Exclude primary Cross-sectional or retrospectively recalled adoptionstage data did not provide observed longitudinal persistence or discontinuation. Kwon et al., 2021 Exclude primary The study examined broader digital-health coaching and commercial-user churn rather than persistence in a fitness or physical-activity application meeting the predefined domain criterion. Elliott et al., 2019 (Sweatcoin) Exclude primary Retention-related analyses were conditioned on users with prolonged or sufficiently complete data, preventing estimation of cohort-wide persistence under the review&#x27;s predefined denominator rules. Kamada et al., 2022 Exclude primary The study evaluated long-term physical-activity effects but did not report an application-specific retention, discontinuation, or re-engagement outcome eligible for this review. Hermsen et al., 2017 Context only Sustained use referred primarily to a wearable activity-tracking device rather than an applicationspecific persistence outcome. Teepe et al., 2023 Exclude primary The application was designed primarily for therapeutic musculoskeletal rehabilitation or pain management and therefore fell outside the predefined general fitness and physical-activity scope. Study Decision Reason Olivas Martinez et al., 2023 Exclude primary / context Adult eligibility could not be established securely, and the retention analysis excluded users with no more than one workout, creating a survivor-selected denominator rather than cohort-wide retention. Ma et al., 2019 Exclude primary Although one-month application-use data addressed discontinued versus sustained use, the accessible report did not establish an adult or predominantly adult sample under the locked population criterion. Singh &amp; Malik, 2025 Exclude primary Sustained usage was measured as a post-adoption survey construct rather than through objective or explicit longitudinal actual-use retention or discontinuation. Manskow et al., 2024 Context / exclude primary The study reported sustained intervention use at 12 months, but the exposure combined an application with an activity tracker and the reported use outcome was not clearly application-specific under the predefined platform-retention criterion. Lim et al., 2019 Context / exclude primary Longitudinal streak and break data reflected tracker or step-record persistence rather than applicationspecific use. The study was retained only as contextual support for recurrent engagement. Yao &amp; Chen, 2026 Exclude primary The two-week objective application-use measure primarily captured initial use rather than sustained persistence, and the university sample could not be verified securely as adult or predominantly adult under the locked population criterion. Study Decision Reason Lagerlund et al., 2026 Exclude primary The study concerned a post-stroke or transientischemic-attack rehabilitation intervention and therefore fell outside the predefined general fitness and physical-activity application scope. Fosstveit et al., 2026 Exclude primary The study concerned a gynecologic cancersurvivorship intervention and therefore fell outside the predefined general fitness and physical-activity application scope; re-engagement findings were considered contextual only. Borst et al., 2023 Exclude primary The application was used in post-medicalrehabilitation after-care and therefore fell outside the review&#x27;s general fitness and physical-activity scope. Agachi et al., 2023 Exclude primary / context The intervention was a broad multidomain lifestyle mHealth program rather than a fitness or physicalactivity application meeting the locked domain criterion. Brindal et al., 2019 Exclude primary The application was designed primarily for weightloss maintenance, with physical activity representing only one component rather than the principal application domain. Gilson et al., 2016 Exclude primary The intervention combined wearable and application components, and the reported logging or participation outcomes did not provide a separable application-specific persistence endpoint. Study Decision Reason Carpenter et al., 2022 Exclude primary Disengagement was defined across multiple selfmonitoring technologies, including wearable, scale, and application components, rather than as application-specific persistence. Patel et al., 2017 Report not retrieved Potentially eligible smartphone/wearable sustained-use study; however, the full report could not be retrieved for eligibility verification, and the smartphone-specific persistence outcome could not therefore be assessed securely. The report was not included in the review</p>
+<h3>Appendix D. Critical appraisal decision rubric</h3>
+<p>The appraisal focused on sources of bias or interpretive distortion that were directly relevant to longitudinal persistence estimates. The same six domains were applied to every report, while the interpretation of each domain was adapted to the study design and outcome class. Low concern indicates that the domain was unlikely to materially distort the relevant persistence estimate; some concern indicates a limitation that required cautious interpretation but did not invalidate the persistence signal; high concern indicates a limitation with a plausible material effect on the estimate or associated-factor interpretation.</p>
+<p>Domain Low concern Some concern High concern Selection / representativeness Source population and analytic entry criteria are clear, with little evidence of survivor/completer conditioning that would distort persistence. Selected platform users or analytic restrictions are present but the entry denominator remains interpretable. Severe survivor/completer selection, unclear entry denominator, or conditioning likely to materially bias persistence. Outcome ascertainment / Direct objective app App-mediated behavior or Outcome substantially construct validity interaction or clearly defined actual-use status closely matches the review construct. self-report provides a plausible but imperfect persistence signal. conflates app use with study retention, exercise adherence, passive sensing, or another construct. Temporal adequacy Observation window and time origin are explicit and adequate for the stated persistence question. Follow-up is interpretable but comparatively short or incompletely characterized. Timing is too short, ambiguous, or incompatible with the claimed sustaineduse interpretation. Confounding Descriptive retention is not overinterpreted causally, or comparative analyses address key confounders appropriately. Observational associations are interpretable but residual confounding is plausible. Comparative or causal claims rely on materially unaddressed confounding or strong selection effects. Missingness / censoring Missing data, censoring, and administrative end of observation are clearly described and handled appropriately. Incomplete reporting or moderate missingness creates uncertainty without clearly invalidating the estimate. Completer-only conditioning, severe unexplained missingness, or inappropriate censoring is likely to distort persistence. Analysis / reporting Analysis matches the event definition and denominators, timepoints, and effect estimates are sufficiently clear for verification. Analysis is broadly appropriate but reporting limits full verification or comparability. Model/event mismatch, unclear denominators, or reporting deficiencies materially compromise interpretation.</p>
+<p>Overall judgment rule. An overall high-concern judgment was assigned when one or more domains contained a limitation likely to materially distort the central persistence estimate or its interpretation.</p>
+<p>Some concern was assigned when limitations required caution but the core persistence signal remained interpretable. Low concern was reserved for reports with no material domain-level limitation for the review question. The appraisal was used to weight interpretation, not as an exclusion threshold.</p>
+<h3>Appendix F. Study-level methodological appraisal</h3>
+<p>The table below reports the complete domain-level judgments used for interpretive weighting. These judgments are methodological-appraisal judgments specific to the review question and should not be interpreted as scores from a validated design-specific risk-of-bias instrument.</p>
+<p>Study Selection / representativeness Outcome ascertainment Temporal adequacy Confounding Missingness / censoring Analysis / reporting Overall Guertler et al. Some Low Low Some Some Low Some concerns Herrmann &amp; Kim High Some Low High High Some High concerns Lin et al. Some Low Low Some Some Low Some concerns Edney et al. Some Low Low Low Some Low Some concerns Mitchell et al. Some Some Low Some Some Low Some concerns Sun et al. High Some Low High High Some High concerns Rayward et al. Some Low Low Some Some Low Some concerns Pontin et al. Some Some Low Some Some Some Some concerns Lau et al. Some Low Low Some Some Low Some concerns Yao et al. Some Some Low Some Some Low Some concerns Study Selection / representativeness Outcome ascertainment Temporal adequacy Confounding Missingness / censoring Analysis / reporting Overall Yerrakalva et al. Some Low Low Some Some Low Some concerns Zakrzewska et al. Some Some Low Some Some Low Some concerns Nguyen et al. Some Some Low Some Some Low Some concerns Fuente-Vidal et al. High Some Some High High Some High concerns Takano et al. Some Some Low Some Some Low Some concerns Conti et al. Some Some Low Some Some Low Some concerns Mollee et al. Some Some Low Some Some Some Some concerns Ash et al. Some Low Low Some Some Low Some concerns Watanabe et al. 2025 High Low Low High High Some High concerns Watanabe et al. 2026 Some Low Low Low Some Low Some concerns Salmani et al. High Some Some High Some Low High concerns Study Selection / representativeness Outcome ascertainment Temporal adequacy Confounding Missingness / censoring Analysis / reporting Overall Du et al. High Low Some High Some Some High concerns Althoff et al. Some Low Low Some Some Low Some concerns Rayward et al. (2019) Some Low Low Some Some Low Some concerns Fillol et al. Some Some Low Some Some Some Some concerns</p>
+<h3>Funding</h3>
+<p>This research received no external funding.</p>
+<h3>Data availability</h3>
+<p>The report-level extraction matrix, screening log, search strings, eligibility decisions, outcome classifications, cohort-overlap notes, and critical-appraisal judgments underlying this review are retained as companion review materials. The complete study-level appraisal is also reported in Appendix F. The companion materials will be provided with the submission or deposited in an appropriate repository, subject to the requirements of the target journal.</p>
+<h3>Competing interests</h3>
+<p>The authors declare no competing interests.</p>
+<p>Appendix A. PRISMA 2020 flow for formal database searches Figure A1. PRISMA 2020 flow for the formal database arm and transparent reporting of the supplementary pathway. Stage n Audit note Database records identified 1166 Scopus 220 + PubMed 946 Duplicates removed 106 34 within Scopus + 72 PubMed-Scopus; PubMed internal = 0 Unique database records screened 1060 186 Scopus + 874 PubMed Title/abstract exclusions 1031 176 Scopus + 855 PubMed Reports sought 29 10 Scopus + 19 PubMed Reports not retrieved 1 Patel et al. 2017 Reports assessed 28 10 Scopus + 18 PubMed Full-text exclusions 9 4 Scopus + 5 PubMed Included from formal database searches 19 6 Scopus + 13 PubMed Eligible reports from earlier other methods 6 Intermediate pathway counts not retained; cannot be reconstructed Current total eligible reports 25 Grouped into 21 study families Appendix B. Executed database search strategies Scopus was searched on September 14, 2026, and PubMed/MEDLINE on September 15, 2026. The formal database arm was deduplicated and screened using the same locked eligibility framework. The executed search strategies are reported below for reproducibility. Database Search string / instruction Database Search string / instruction MEDLINE/PubMed ((&quot;Mobile Applications&quot;[Mesh] OR smartphone*[tiab] OR mobile[tiab] OR app[tiab] OR apps[tiab]) AND (fitness[tiab] OR exercise[tiab] OR &quot;physical activity&quot;[tiab] OR walking[tiab] OR workout*[tiab])) AND (retention[tiab] OR retain*[tiab] OR dropout[tiab] OR drop-out[tiab] OR discontinu*[tiab] OR churn[tiab] OR attrition[tiab] OR nonusage[tiab] OR &quot;non-use&quot;[tiab] OR &quot;continued use&quot;[tiab] OR &quot;sustained use&quot;[tiab] OR persistence[tiab] OR re-engag*[tiab] OR &quot;time to&quot;[tiab])) Scopus TITLE-ABS-KEY((&quot;fitness app*&quot; OR &quot;exercise app*&quot; OR &quot;physical activity app*&quot; OR &quot;mobile fitness&quot; OR &quot;activity tracking app*&quot; OR (mhealth W/3 (fitness OR exercise OR &quot;physical activity&quot;))) AND (retention OR retain* OR dropout OR &quot;drop out&quot; OR discontinu* OR churn OR attrition OR nonusage OR &quot;non-use&quot; OR &quot;continued use&quot; OR &quot;sustained use&quot; OR persistence OR re-engag*))</p>
+<h3>Appendix C. Full-text decision rules and near-miss studies</h3>
+<p>This appendix includes both reports excluded after formal full-text assessment and additional companion, contextual, or near-miss reports examined during supplementary identification, overlap assessment, or citation-linked verification. Only nine reports correspond to the formal full-text exclusions reported in the PRISMA flow; the remaining entries are presented for transparency and were not counted as formal fulltext exclusions.</p>
+<h3>Study Decision Reason</h3>
+<p>Konishi et al., 2024 Companion only Overlapping Japanese longitudinal panel combining smartphone applications and wearable devices. Takano et al. (2026) provided the more app-specific prospective continuation analysis and was retained as the primary report for this study family. Appendix E. Confirmatory supplementary-source audit On September 16, 2026, the six reports originally recovered outside the formal Scopus/PubMed pathway were re-verified by exact-title/DOI searches in bibliographic or publisher sources. Targeted citationlinked checks were also performed around Guertler et al. (2015), Lin et al. (2018), Lau et al. (2022), and Chen et al. (2026). This exercise was confirmatory and was intended to document report-level provenance for the six supplementary reports; it did not recreate unavailable historical screening counts and should not be interpreted as a fully reproducible supplementary search. No additional eligible report was added during the audit. Report DOI Verification route Audit outcome Sun et al. (2021) 10.2196/19941 Exact-title/DOI verification; JMIR citation page and indexed bibliographic record Re-identified; retained Pontin et al. (2021) 10.1016/j.socscimed.2021.114235 Exact-title/DOI verification; PubMed and publisher record Re-identified; retained Yao et al. (2022) 10.1161/JAHA.121.022508 Exact-title/DOI verification; PubMed/PMC record Re-identified; retained Yerrakalva et al. (2025) 10.1038/s41746-025-01785-x Exact-title/DOI verification; publisher record Re-identified; retained Mollee et al. (2017) 10.1145/3154862.3154933 Exact-title/DOI verification; conference/publisher and institutional records Re-identified; retained Watanabe et al. (2026) 10.2196/96072 Exact-title/DOI verification; JMIR citation page and indexed bibliographic Re-identified; retained record Audit scope note. The confirmatory audit documents the provenance of the six supplementary reports and checks citation-linked sources for additional candidates; it does not replace the exact formal database PRISMA counts reported in Appendix A.</p>
+<h3>References</h3>
+<p>Agachi, E., Bijmolt, T. H. A., van Ittersum, K., &amp; Mierau, J. O. (2023). The effect of periodic email prompts on participant engagement with a behavior change mHealth app: Longitudinal study. JMIR mHealth and uHealth, 11, e43033. https://doi.org/10.2196/43033</p>
+<p>Althoff, T., Jindal, P., &amp; Leskovec, J. (2017). Online actions with offline impact: How online social networks influence online and offline user behavior. In Proceedings of the Tenth ACM International Conference on Web Search and Data Mining (pp. 537-546). Association for Computing Machinery. https://doi.org/10.1145/3018661.3018672</p>
+<p>Aromataris, E., &amp; Munn, Z. (Eds.). (2020). JBI manual for evidence synthesis. JBI. https://doi.org/10.46658/JBIMES-20-01</p>
+<p>Ash, G. I., Mak, S. S., Haughton, A. D., Augustine, M., Bodurtha, P. O., Axtell, R. S., Borsari, B., Liu, J. J., Lou, S., Xin, X., Fucito, L. M., Jeon, S., Stults-Kolehmainen, M., &amp; Gerstein, M. B. (2025). College community-based physical activity support at a public university during the COVID-19 pandemic: Retrospective longitudinal analysis of intra-versus interpersonal components for uptake and outcome association. JMIR mHealth and uHealth, 13, e51707. https://doi.org/10.2196/51707</p>
+<p>Borst, F., Reuss-Borst, M., Boschmann, J., &amp; Schwarz, P. (2023). Can mobile-health applications contribute to long-term increase in physical activity after medical rehabilitation?-A pilot-study. PLOS Digital Health, 2(10), e0000359. https://doi.org/10.1371/journal.pdig.0000359</p>
+<p>Brindal, E., Hendrie, G. A., Freyne, J., &amp; Noakes, M. (2019). A mobile phone app designed to support weight loss maintenance and well-being (MotiMate): Randomized controlled trial. JMIR mHealth and uHealth, 7(9), e12882. https://doi.org/10.2196/12882</p>
+<p>Carpenter, C. A., Eastman, A., &amp; Ross, K. M. (2022). Consistency with and disengagement from self- monitoring of weight, dietary intake, and physical activity in a technology-based weight loss program: Exploratory study. JMIR Formative Research, 6(2), e33603. https://doi.org/10.2196/33603</p>
+<p>Chen, M., Carl, K. V., &amp; Hinz, O. (2026). Continued usage of mobile fitness applications: A systematic literature review. Management Review Quarterly, 76, 2533-2584. https://doi.org/10.1007/s11301-025-00537-1</p>
+<p>Conti, F., Marzagão, T., Galpin, A. J., &amp; Schoenfeld, B. J. (2026). Predictors of long-term resistance exercise adherence: Evidence from a large cohort of mobile app users of various experience levels. Frontiers in Sports and Active Living, 8, 1855668. https://doi.org/10.3389/fspor.2026.1855668</p>
+<p>Du, H., Venkatakrishnan, A., Youngblood, G. M., Ram, A., &amp; Pirolli, P. (2016). A group-based mobile application to increase adherence in exercise and nutrition programs: A factorial design feasibility study. JMIR mHealth and uHealth, 4(1), e4. https://doi.org/10.2196/mhealth.4900</p>
+<p>Edney, S., Ryan, J. C., Olds, T., Monroe, C., Fraysse, F., Vandelanotte, C., Plotnikoff, R., Curtis, R., &amp; Maher, C. (2019). User engagement and attrition in an app-based physical activity intervention: Secondary analysis of a randomized controlled trial. Journal of Medical Internet Research, 21(11), e14645. https://doi.org/10.2196/14645</p>
+<p>Elliott, M., Eck, F., Khmelev, E., Derlyatka, A., &amp; Fomenko, O. (2019). Physical activity behavior change driven by engagement with an incentive-based app: Evaluating the impact of Sweatcoin. JMIR mHealth and uHealth, 7(7), e12445. https://doi.org/10.2196/12445</p>
+<p>Eysenbach, G. (2005). The law of attrition. Journal of Medical Internet Research, 7(1), e11. https://doi.org/10.2196/jmir.7.1.e11</p>
+<p>Fillol, F., Paris, L., Pascal, S., Mulliez, A., Roques, C.-F., Rousset, S., &amp; Duclos, M. (2022). Possible impact of a 12-month web-and smartphone-based program to improve long-term physical activity in patients attending spa therapy: Randomized controlled trial. Journal of Medical Internet Research, 24(6), e29640. https://doi.org/10.2196/29640</p>
+<p>Fosstveit, S. H., Vistad, I., Skorstad, M., &amp; Berntsen, S. (2026). Long-term engagement with a physical activity app among gynecologic cancer survivors in the LETSGO trial: 12-month prospective, multicenter, quasi-experimental study. JMIR mHealth and uHealth, 14, e84838. https://doi.org/10.2196/84838</p>
+<p>Fuente-Vidal, A., Prat, R., Arribas-Marin, J. M., Bastidas-Jossa, O., Guerra-Balic, M., Garcia-Zapirain, B., Montane, J., &amp; Jerez-Roig, J. (2026). Analysis of training behavior in users of a fitness app: Cross- sectional study. JMIR mHealth and uHealth, 14, e72201. https://doi.org/10.2196/72201</p>
+<p>Gilson, N. D., Pavey, T. G., Vandelanotte, C., Duncan, M. J., Gomersall, S. R., Trost, S. G., &amp; Brown, W. J. (2016). Chronic disease risks and use of a smartphone application during a physical activity and dietary intervention in Australian truck drivers. Australian and New Zealand Journal of Public Health, 40(1), 91- 93. https://doi.org/10.1111/1753-6405.12501</p>
+<p>Guertler, D., Vandelanotte, C., Kirwan, M., &amp; Duncan, M. J. (2015). Engagement and nonusage attrition with a free physical activity promotion program: The case of 10,000 Steps Australia. Journal of Medical Internet Research, 17(7), e176. https://doi.org/10.2196/jmir.4339</p>
+<p>Hermsen, S., Moons, J., Kerkhof, P., Wiekens, C., &amp; De Groot, M. (2017). Determinants for sustained use of an activity tracker: Observational study. JMIR mHealth and uHealth, 5(10), e164. https://doi.org/10.2196/mhealth.7311</p>
+<p>Herrmann, L. K., &amp; Kim, J. (2017). The fitness of apps: A theory-based examination of mobile fitness app usage over 5 months. mHealth, 3, 2. https://doi.org/10.21037/mhealth.2017.01.03</p>
+<p>Jossa-Bastidas, O., Zahia, S., Fuente-Vidal, A., Sánchez Férez, N., Roda Noguera, O., Montane, J., &amp; Garcia-Zapirain, B. (2021). Predicting physical exercise adherence in fitness apps using a deep learning approach. International Journal of Environmental Research and Public Health, 18(20), 10769. https://doi.org/10.3390/ijerph182010769</p>
+<p>Kamada, M., Hayashi, H., Shiba, K., Taguri, M., Kondo, N., Lee, I.-M., &amp; Kawachi, I. (2022). Large- scale fandom-based gamification intervention to increase physical activity: A quasi-experimental study. Medicine &amp; Science in Sports &amp; Exercise, 54(1), 181-188. https://doi.org/10.1249/MSS.0000000000002770</p>
+<p>Kidman, P. G., Curtis, R. G., Watson, A., &amp; Maher, C. A. (2024). When and why adults abandon lifestyle behavior and mental health mobile apps: Scoping review. Journal of Medical Internet Research, 26, e56897. https://doi.org/10.2196/56897</p>
+<p>König, L. M., Sproesser, G., Schupp, H. T., &amp; Renner, B. (2018). Describing the process of adopting nutrition and fitness apps: Behavior stage model approach. JMIR mHealth and uHealth, 6(3), e55. https://doi.org/10.2196/mhealth.8261</p>
+<p>Konishi, N., Oba, T., Takano, K., Katahira, K., &amp; Kimura, K. (2024). Functions of smartphone apps and wearable devices promoting physical activity: Six-month longitudinal study on Japanese-speaking adults. JMIR mHealth and uHealth, 12, e59708. https://doi.org/10.2196/59708</p>
+<p>Kwon, H., Kim, H. H., An, J., Lee, J.-H., &amp; Park, Y. R. (2021). Lifelog data-based prediction model of digital health care app customer churn: Retrospective observational study. Journal of Medical Internet Research, 23(1), e22184. https://doi.org/10.2196/22184</p>
+<p>Lagerlund, H., Bezuidenhout, L., Humphries, S., Holmlund, L., Kwak, L., Häger, C. K., &amp; Moulaee Conradsson, D. (2026). Adherence to and engagement with an mHealth physical activity intervention after mild stroke or transient ischemic attack: Secondary analysis of a feasibility randomized controlled trial. JMIR mHealth and uHealth, 14, e75662. https://doi.org/10.2196/75662</p>
+<p>Lau, E. Y., Mitchell, M. S., &amp; Faulkner, G. (2022). Long-term usage of a commercial mHealth app: A &quot;multiple-lives&quot; perspective. Frontiers in Public Health, 10, 914433. https://doi.org/10.3389/fpubh.2022.914433</p>
+<p>Lim, B. Y., Kay, J., &amp; Liu, W. (2019). How does a nation walk? Interpreting large-scale step count activity with weekly streak patterns. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, 3(2), Article 57. https://doi.org/10.1145/3328928</p>
+<p>Lin, Z., Althoff, T., &amp; Leskovec, J. (2018). I&#x27;ll be back: On the multiple lives of users of a mobile activity tracking application. In Proceedings of the 2018 World Wide Web Conference (pp. 1501-1511). Association for Computing Machinery. https://doi.org/10.1145/3178876.3186062</p>
+<p>Ma, L., Zhao, X., &amp; Zhou, Z. (2019). The effect factors on sustained use of physical activity apps. In PACIS 2019 Proceedings (Paper 166). Association for Information Systems.</p>
+<p>Manskow, U. S., Sagelv, E. H., Antypas, K., &amp; Zanaboni, P. (2024). Adoption, acceptability and sustained use of digital interventions to promote physical activity among inactive adults: A mixed-method study. Frontiers in Public Health, 11, 1297844. https://doi.org/10.3389/fpubh.2023.1297844</p>
+<p>Mitchell, M., Lau, E., White, L., &amp; Faulkner, G. (2020). Commercial app use linked with sustained physical activity in two Canadian provinces: A 12-month quasi-experimental study. International Journal of Behavioral Nutrition and Physical Activity, 17, 24. https://doi.org/10.1186/s12966-020-00926-7</p>
+<p>Mollee, J. S., Middelweerd, A., te Velde, S. J., &amp; Klein, M. C. A. (2017). Evaluation of a personalized coaching system for physical activity: User appreciation and adherence. In Proceedings of the 11th EAI International Conference on Pervasive Computing Technologies for Healthcare (pp. 315-324). Association for Computing Machinery. https://doi.org/10.1145/3154862.3154933</p>
+<p>Nguyen, L., Faulkner, G., Taylor, C., &amp; Mitchell, M. S. (2025). Can fitness apps work long term? A 24- month quasiexperiment of 516,818 Canadian fitness app users. British Journal of Sports Medicine, 59, 1734-1742. https://doi.org/10.1136/bjsports-2025-109901</p>
+<p>Olivas Martinez, G., Orso, V., Bettelli, A., &amp; Gamberini, L. (2023). Exploiting mobile gamification to foster physical activity: A remotely-managed field study. Sensors, 23(5), 2598. https://doi.org/10.3390/s23052598</p>
+<p>Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T. C., Mulrow, C. D., Shamseer, L., Tetzlaff, J. M., Akl, E. A., Brennan, S. E., Chou, R., Glanville, J., Grimshaw, J. M., Hróbjartsson, A., Lalu, M. M., Li, T., Loder, E. W., Mayo-Wilson, E., McDonald, S., … Moher, D. (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. BMJ, 372, n71. https://doi.org/10.1136/bmj.n71</p>
+<p>Patel, M. S., Foschini, L., Kurtzman, G. W., Zhu, J., Wang, W., Rareshide, C. A. L., &amp; Zbikowski, S. M. (2017). Using wearable devices and smartphones to track physical activity: Initial activation, sustained use, and step counts across sociodemographic characteristics in a national sample. Annals of Internal Medicine, 167(10), 755-757. https://doi.org/10.7326/M17-1495</p>
+<p>Pontin, F., Lomax, N., Clarke, G., &amp; Morris, M. A. (2021). Socio-demographic determinants of physical activity and app usage from smartphone data. Social Science &amp; Medicine, 284, 114235. https://doi.org/10.1016/j.socscimed.2021.114235</p>
+<p>Rayward, A. T., Vandelanotte, C., Corry, K., Van Itallie, A., &amp; Duncan, M. J. (2019). Impact of a social media campaign on reach, uptake, and engagement with a free web-and app-based physical activity intervention: The 10,000 Steps Australia program. International Journal of Environmental Research and Public Health, 16(24), 5076. https://doi.org/10.3390/ijerph16245076</p>
+<p>Rayward, A. T., Vandelanotte, C., Van Itallie, A., &amp; Duncan, M. J. (2021). The association between logging steps using a website, app, or Fitbit and engaging with the 10,000 Steps physical activity program: Observational study. Journal of Medical Internet Research, 23(6), e22151. https://doi.org/10.2196/22151</p>
+<p>Salmani, B., Hiemstra, M. S., Prapavessis, H., Vanderloo, L. M., &amp; Mitchell, M. S. (2026). Evaluating an incentive-based mHealth app for physical activity promotion using the Obesity-Related Behavioral Intervention Trial model: Small cohort study. JMIR Formative Research, 10, e85484. https://doi.org/10.2196/85484</p>
+<p>Short, C. E., DeSmet, A., Woods, C., Williams, S. L., Maher, C., Middelweerd, A., Müller, A. M., Wark, P. A., Vandelanotte, C., Poppe, L., Hingle, M. D., &amp; Crutzen, R. (2018). Measuring engagement in eHealth and mHealth behavior change interventions: Viewpoint of methodologies. Journal of Medical Internet Research, 20(11), e292. https://doi.org/10.2196/jmir.9397</p>
+<p>Singh, P., &amp; Malik, G. (2025). From trial to triumph! A longitudinal design eliciting social impact perspective for sustained usage of gamified fitness apps. Asia Pacific Journal of Marketing and Logistics, 37(2), 382-402. https://doi.org/10.1108/APJML-03-2024-0315</p>
+<p>Sun, R.-T., Han, W., Chang, H.-L., &amp; Shaw, M. J. (2021). Motivating adherence to exercise plans through a personalized mobile health app: Enhanced action design research approach. JMIR mHealth and uHealth, 9(6), e19941. https://doi.org/10.2196/19941</p>
+<p>Takano, K., Oba, T., Katahira, K., &amp; Kimura, K. (2026). Usage styles of physical activity apps are associated with long-term activity levels: A 6-month prospective analysis. INQUIRY: The Journal of Health Care Organization, Provision, and Financing, 63, 1-12. https://doi.org/10.1177/00469580261442400</p>
+<p>Teepe, G. W., Kowatsch, T., Hans, F. P., &amp; Benning, L. (2023). Postmarketing follow-up of a digital home exercise program for back, hip, and knee pain: Retrospective observational study with a time-series and matched-pair analysis. Journal of Medical Internet Research, 25, e43775. https://doi.org/10.2196/43775</p>
+<p>Watanabe, K., Inoue, A., Sakuraya, A., Imamura, K., Yoshikawa, T., &amp; Tsutsumi, A. (2026). An mHealth intervention promoting physical activity to reduce psychological distress among workers: Randomized controlled trial. Journal of Medical Internet Research, 28, e96072. https://doi.org/10.2196/96072</p>
+<p>Watanabe, K., Sato, M., Okusa, S., &amp; Tsutsumi, A. (2025). Effectiveness and implementation outcomes of an mHealth app aimed at promoting physical activity and improving psychological distress in the workplace setting: Cluster-level nonrandomized controlled trial. JMIR mHealth and uHealth, 13, e70473. https://doi.org/10.2196/70473</p>
+<p>Yao, J., Lim, N., Tan, J., Müller, A. M., van Dam, R. M., Chen, C., Tan, C. S., &amp; Müller- Riemenschneider, F. (2022). Evaluation of a population-wide mobile health physical activity program in 696,907 adults in Singapore. Journal of the American Heart Association, 11(12), e022508. https://doi.org/10.1161/JAHA.121.022508</p>
+<p>Yao, X., &amp; Chen, Y. (2026). Commitment matters in sustainable digital health interventions: Understanding continued use of mobile fitness apps for physical activity promotion. Sustainability, 18(11), 5294. https://doi.org/10.3390/su18115294</p>
+<p>Yerrakalva, D., Hajna, S., Brage, S., &amp; Griffin, S. J. (2025). Evaluation of the NHS Active 10 walking app intervention through time-series analysis in 201,688 individuals. npj Digital Medicine, 8, 441. https://doi.org/10.1038/s41746-025-01785-x</p>
+<p>Zakrzewska, M., Bastidas-Jossa, O., Mendez-Zorrilla, A., Montane, J., &amp; Garcia-Zapirain, B. (2025). Survival analysis for predicting fitness app user churn. mHealth, 11, 64. https://doi.org/10.21037/mhealth-25-15</p>
+<p>Among studies that directly modeled time to nonuse, substantial disengagement often occurred early. In the 10,000 Steps Australia cohort studied byGuertler et al. (2015), 50% of users in the survival subgroup had reached nonusage by approximately day 30.Rayward et al. (2019), using a 14-day no-step-entry definition, reported that 99.4% eventually reached nonusage attrition, with mean time to attrition of 25 days and median lifetime usage of 21 days. The social-media campaign cohort showed shorter mean persistence than the historical comparator.Rayward et al. (2021), analyzing a broader 2018 10,000 Steps cohort, reported an estimated median time to nonusage of 31 days and a mean of 35 days. Because the 2019 report partially overlaps the later 2018 cohort, these findings were treated as linked evidence rather than independent replication. The Singapore National Steps Challenge evaluation(Yao et al., 2022) showed a somewhat longer central engagement period, with a median of 74 days among participants with valid step data. Research-context estimates were also heterogeneous.Edney et al. (2019)reported 30-day-nonuse attrition of 31.9% in a gamified app and 39.4% in the basic version during a 100-day trial, whereas Sun et al. (2021) reported 44.4% technology attrition over two months. These estimates are not interchangeable with free-living commercial churn because research contact, participant selection, explicit study expectations, and the operational definition of engagement can alter apparent persistence.Additional studies reinforced the importance of the early-use period while illustrating denominator and event-definition sensitivity. In the Active2Gether evaluation,Mollee et al. (2017) reported a mean app-use duration of 70.5 days and 62.0% still using the assigned system at 12 weeks, with lower persistence in the Fitbit-only comparison than in the coaching-app conditions.Ash et al. (2025) directly modeled time to last app opening in a university community program: 93.4% were retained through day 7 and 63.9% through day 30, with lower 30-day retention among undergraduates than graduate students or faculty/staff.Salmani et al. (2026) defined retention as completing at least one educational quiz in study week 5 and retained 25 of 46 enrolled adults (54.3%), illustrating how a content-interaction threshold differs from app-opening or inactivity-based definitions. In a Japanese workplace implementation study,Watanabe et al. (2025) observed weekly app retention declining from 75% in week 1 to 20% at three months; a distinct 2026 randomized worker cohort using the same ASHARE app showed mean weekly retention of 62.3% during the 13-week intervention and 37.4% during weeks 14-26 after the active intervention period. Collectively, these studies are consistent with frequent early disengagement while showing that support intensity, population, denominator selection, and event definition materially alter the observed retention curve.</p>
+<p>), using a substantially overlapping cohort but a different usage model, reported that more than 60% used the program for at least six months and 29% for 12 months. These two reports should not be summed or averaged; together they provide complementary descriptions of the same broad cohort and show how different engagement rules can yield different but compatible summaries.Yerrakalva et al. (2025) provided one of the clearest demonstrations of denominator sensitivity. Among 308,028 Active 10 users with at least one day of activity data, 35% continued beyond 6 months, 21% beyond 12 months, and 6% beyond 24 months. The primary analytic sample of 201,668 users, which required sufficient pre-and post-download data, yielded higher corresponding estimates of 55%, 32%, and 10%. These estimates were therefore retained with their original denominators rather than treated as interchangeable measures of a single retention rate.Nguyen et al. (2025) followed more than half a million Ontario Carrot users for up to two years. Twelvemonth retention varied by starting season from approximately 48% to 68%, while 24-month retention was approximately 38% to 47% for the earliest start cohorts. These estimates indicate that sustained engagement over two years is achievable in an incentivized population program, but the measure is based on app-linked data availability rather than a uniform direct app-opening criterion.Workout-based platforms showed a different scale of persistence.Conti et al. (2026)defined adherence as at least one app-recorded workout per week while allowing up to six missed weeks. Under that definition, 10.1% of beginners remained adherent at 52 weeks, compared with 18.3% of intermediate and 25.8% of advanced users; median dropout among beginners was 19 weeks. Fuente-Vidal et al. (2026) operationalized Mammoth Hunters retention as days from registration to the last recorded training session, finding longer mean retention among men than women and among subscription than free-plan users. These are valuable persistence signals, but they are not equivalent to direct platform retention because a lapse in training is treated as a lapse in app use. Takano et al. (2026) contributes a different measurement approach: actual use status was assessed prospectively by survey six months after baseline. Among users already classified as long-term users at baseline, 58.8% reported current app use at follow-up. The result supports the feasibility of sustained use outside a formal intervention but depends on self-report rather than digital traces.Two large observational analyses directly challenge the assumption that dropout is an absorbing state.Lin et al (2018) analyzed more than 115 million logged activities from over one million users over 31 months and reported that more than 75% of active users returned after prolonged periods of inactivity, regardless of the length of the inactive period examined. Re-engagement patterns resembled the beginning of a new usage episode more than a smooth continuation of the preceding episode.Lau et al. (2022) reached a similar conclusion within Carrot Rewards. Users were characterized by streaks of consecutive use separated by breaks; among users who experienced at least one streak, approximately 40% had two or more streaks. The median time to first break was 18 weeks, and time to resuming a second streak varied substantially. Together withLin et al. (2018), these findings support conceptualizing digital fitness use from a &#x27;multiple-lives&#x27; perspective in at least some platforms. A retention metric that declares a user permanently lost after one arbitrary inactivity window may therefore misclassify users who later return.</p>
+<p>Table 2. Cross-study pattern of factors associated with persistence.</p>
+<p>Table 3. Condensed critical appraisal of selected study families illustrating the principal methodological patterns across the evidence base. Complete study-level domain judgments for all included reports are This review identifies a substantive pattern and a methodological conclusion. Among studies reporting time-indexed early persistence or nonuse, substantial early disengagement was common, while a smaller subset of users remained engaged for many months and, in some platforms, one or two years. At the same time, the literature operationalizes retention in materially different ways. A 14-day nonlogging rule, a 30day nonuse rule, a last-workout date, and a week with sufficient step data represent different events and should not be interpreted as interchangeable estimates of the same construct.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
