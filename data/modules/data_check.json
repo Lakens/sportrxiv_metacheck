@@ -103,7 +103,7 @@
    "published": "2026-11-17",
    "report_page": true,
    "light": "red",
-   "summary": "-  We classified 68 files: 27 data, 33 code, 5 documentation, 2 materials, 1 output.\n-  We found 27 tabular data files and extracted 8227 columns from 25 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3), plus 4 collection-level files (README/ro-crate metadata).\n-  2 tabular data files could not be read because they were not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy. We ran automated data-quality checks on 8227 columns; 4030 columns have at least one potential issue (4015 columns with numeric values stored as text; 10 columns whose name contains file-illegal characters or is excessively long; 5 columns with no observed values (entirely empty)). We detected demographic column for Race. 19 of 25 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "summary": "-  We classified 68 files: 27 data, 33 code, 5 documentation, 2 materials, 1 output.\n-  We found 27 tabular data files and extracted 8227 columns from 25 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3), plus 4 collection-level files (README/ro-crate metadata).\n-  2 tabular data files could not be read because they were not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy. We ran automated data-quality checks on 8227 columns; 4026 columns have at least one potential issue (4007 columns with numeric values stored as text; 13 columns whose name contains file-illegal characters or is excessively long; 5 columns with no observed values (entirely empty); 1 column whose name suggests personal information). We detected demographic column for Race. 19 of 25 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
    "findings": [
     {
      "file": "Supplementary_Table_S3_MSO_sensitivity_Oct2026.xlsx [S3_summary]",
@@ -125,63 +125,57 @@
     },
     {
      "file": "Cyclists Speed to Power conversions_derived MSOs.xlsx",
-     "column": "...3",
+     "column": "Cyclist",
      "label": "Numeric as text",
-     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"200m sprint (time (s))\""
+     "detail": "Column is 80% numeric but 3 values cannot be parsed: \"*https://www.gribble.org/cycling/power_v_speed.html\", \"#used as MSOs in NetLogo sims and in manuscript\", \"$based on Pinot and Grappe 2010 where 6W/kg for Cat 2 junior; using ratio of 2.25 (based on 14.31s avg to use for scaling to 6W/kg) for 5 m…"
     },
     {
      "file": "Cyclists Speed to Power conversions_derived MSOs.xlsx",
-     "column": "...4",
-     "label": "Numeric as text",
-     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"Speed (m/s)\""
+     "column": "Cyclist initials",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: initials). Review before sharing."
     },
     {
      "file": "Cyclists Speed to Power conversions_derived MSOs.xlsx",
-     "column": "...5",
-     "label": "Numeric as text",
-     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"Speed (km/h)\""
+     "column": "Speed (m/s)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "Cyclists Speed to Power conversions_derived MSOs.xlsx",
-     "column": "...6",
-     "label": "Numeric as text",
-     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"Speed (mph)\""
+     "column": "Speed (km/h)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "Cyclists Speed to Power conversions_derived MSOs.xlsx",
-     "column": "...7",
-     "label": "Numeric as text",
-     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"*power (W) 135lb cyclist + 17 lb bike\""
+     "column": "*power (W) 135lb cyclist + 17 lb bike",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "Cyclists Speed to Power conversions_derived MSOs.xlsx",
-     "column": "Method for July 2026 paper",
+     "column": "$Scaled power",
      "label": "Numeric as text",
-     "detail": "Column is 86% numeric but 2 values cannot be parsed: \"$Scaled power\", \"mean\""
-    },
-    {
-     "file": "Cyclists Speed to Power conversions_derived MSOs.xlsx",
-     "column": "...9",
-     "label": "Numeric as text",
-     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"#Power (W) rounded\""
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"mean\""
     },
     {
      "file": "_____5.0__12 sim 2% scratch TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 12 scratch 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "_____5.0__12 sim 2% scratch TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 12 scratch 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "_____5.0__12 sim 2% scratch TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 12 scratch 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "_____5.0__12 sim 2% scratch TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 12 scratch 2%-spreadsheet.xlsx [Sheet1]",
@@ -1667,21 +1661,21 @@
     },
     {
      "file": "3.0 scratch 100 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 100 scratch 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "3.0 scratch 100 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 100 scratch 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "3.0 scratch 100 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 100 scratch 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "3.0 scratch 100 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 100 scratch 2%-spreadsheet.xlsx [Sheet1]",
@@ -3167,21 +3161,21 @@
     },
     {
      "file": "3.0 POINTS 14 sim 0% May 8 14 points 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "3.0 POINTS 14 sim 0% May 8 14 points 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "3.0 POINTS 14 sim 0% May 8 14 points 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "3.0 POINTS 14 sim 0% May 8 14 points 0%-spreadsheet.xlsx [Sheet1]",
@@ -4667,21 +4661,21 @@
     },
     {
      "file": "3.0 scratch 14 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 14 points 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "3.0 scratch 14 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 14 points 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "3.0 scratch 14 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 14 points 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "3.0 scratch 14 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 14 points 2%-spreadsheet.xlsx [Sheet1]",
@@ -6167,21 +6161,21 @@
     },
     {
      "file": "3.0 points 25 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 points 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "3.0 points 25 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 points 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "3.0 points 25 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 points 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "3.0 points 25 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 points 0%-spreadsheet.xlsx [Sheet1]",
@@ -7667,21 +7661,21 @@
     },
     {
      "file": "_____5.0__25 scratch 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "_____5.0__25 scratch 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "_____5.0__25 scratch 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "_____5.0__25 scratch 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 scratch 0%-spreadsheet.xlsx [Sheet1]",
@@ -9167,21 +9161,21 @@
     },
     {
      "file": "3.0 points 100 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 100 points 0% 25 runs-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "3.0 points 100 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 100 points 0% 25 runs-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "3.0 points 100 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 100 points 0% 25 runs-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "3.0 points 100 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 100 points 0% 25 runs-spreadsheet.xlsx [Sheet1]",
@@ -10667,21 +10661,21 @@
     },
     {
      "file": "3.0 scratch 50 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "3.0 scratch 50 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "3.0 scratch 50 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "3.0 scratch 50 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 scratch 0%-spreadsheet.xlsx [Sheet1]",
@@ -12167,21 +12161,21 @@
     },
     {
      "file": "_____5.0__12 sim 0% scratch TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 12 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "_____5.0__12 sim 0% scratch TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 12 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "_____5.0__12 sim 0% scratch TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 12 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "_____5.0__12 sim 0% scratch TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 12 scratch 0%-spreadsheet.xlsx [Sheet1]",
@@ -13667,21 +13661,21 @@
     },
     {
      "file": "3.0 scratch 50 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "3.0 scratch 50 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "3.0 scratch 50 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "3.0 scratch 50 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 scratch 0%-spreadsheet.xlsx [Sheet1]",
@@ -15167,21 +15161,21 @@
     },
     {
      "file": "3.0 scratch 100 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 100 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "3.0 scratch 100 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 100 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "3.0 scratch 100 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 100 scratch 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "3.0 scratch 100 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 100 scratch 0%-spreadsheet.xlsx [Sheet1]",
@@ -16714,40 +16708,22 @@
      "detail": "Column name has characters not allowed in file names (\"*\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
-     "file": "Scratch_race_12_riders_PCR_d062_October 4 2026.xlsx [Check]",
-     "column": "...2",
+     "file": "3.0 scratch 25 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 scratch 2%-spreadsheet.xlsx [Sheet1]",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"July 8 2026 (11 riders)\""
-    },
-    {
-     "file": "Scratch_race_12_riders_PCR_d062_October 4 2026.xlsx [Check]",
-     "column": "...3",
-     "label": "Numeric as text",
-     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"This workbook (12 riders)\""
-    },
-    {
-     "file": "Scratch_race_12_riders_PCR_d062_October 4 2026.xlsx [Check]",
-     "column": "...4",
-     "label": "Numeric as text",
-     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"Ratio\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "3.0 scratch 25 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 scratch 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "3.0 scratch 25 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 scratch 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
-    },
-    {
-     "file": "3.0 scratch 25 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 scratch 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
-     "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "3.0 scratch 25 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 scratch 2%-spreadsheet.xlsx [Sheet1]",
@@ -18239,7 +18215,7 @@
     },
     {
      "file": "1.0_Scratch PCR_Cx_CxP_Position data_natural log scratch _July 8 2026.xlsx [Scratch speeds_PCR]",
-     "column": "...5",
+     "column": "V5",
      "label": "Empty column",
      "detail": "Column is empty: all 643 values are missing."
     },
@@ -18281,21 +18257,21 @@
     },
     {
      "file": "3.0 points 100 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 points 100 0%-spreadsheet.xls [Sheet2]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "3.0 points 100 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 points 100 0%-spreadsheet.xls [Sheet2]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "3.0 points 100 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 points 100 0%-spreadsheet.xls [Sheet2]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "3.0 points 100 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 points 100 0%-spreadsheet.xls [Sheet2]",
@@ -19787,21 +19763,21 @@
     },
     {
      "file": "3.0 points 50 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 points 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "3.0 points 50 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 points 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "3.0 points 50 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 points 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "3.0 points 50 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 points 2%-spreadsheet.xlsx [Sheet1]",
@@ -21287,21 +21263,21 @@
     },
     {
      "file": "3.0 points 25 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 points 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "3.0 points 25 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 points 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "3.0 points 25 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 points 2%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "3.0 points 25 sim 2% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 25 points 2%-spreadsheet.xlsx [Sheet1]",
@@ -22787,21 +22763,21 @@
     },
     {
      "file": "3.0 points 50 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 points 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...2",
+     "column": "max-pxcor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pxcor\", \"ticks\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"ticks\""
     },
     {
      "file": "3.0 points 50 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 points 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...3",
+     "column": "min-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"min-pycor\", \"mean [pcr] of turtles\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [pcr] of turtles\""
     },
     {
      "file": "3.0 points 50 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 points 0%-spreadsheet.xlsx [Sheet1]",
-     "column": "...4",
+     "column": "max-pycor",
      "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"max-pycor\", \"total-positional-changes\""
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"total-positional-changes\""
     },
     {
      "file": "3.0 points 50 sim 0% TEST FIXED 0.62 May 4 2026 AND Coarse CX May 5 AJDUSTED d May 8 50 points 0%-spreadsheet.xlsx [Sheet1]",
@@ -24284,6 +24260,12 @@
      "column": "...251",
      "label": "Numeric as text",
      "detail": "Column is 100% numeric but 1 value cannot be parsed: \"mean [draft-coefficient] of turtles\""
+    },
+    {
+     "file": "Cyclists Speed to Power conversions_derived MSOs.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 3; above it is a partial label row (Method for July 2026 paper); then an empty row. Remove the rows above the header so the first row of the sheet is the column header — otherwise the file reads with invented column names (…1, …4) and the data mis-types."
     },
     {
      "file": "Cyclists Speed to Power conversions_derived MSOs.xlsx",
