@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1084_v2",
+  "1085_v1",
   "1087_v1",
   "1088_v1",
   "1090_v1",
@@ -525,6 +526,22 @@
      "reference": "Rahimi A, Alimohammadi M, Faramarzi F, Alizadeh-Navaei R, Rafiei A. The effects of apigenin administration on the inhibition of inflammatory responses and oxidative stress in the lung injury models: a systematic review and meta-analysis of preclinical evidence. Inflammopharmacology. 2022;30(4):1259-76.",
      "link": "https://pubpeer.com/publications/811C88AEBCAC45E4974AB498CF67FA",
      "note": "1 comment on PubPeer (by Alexander Magazinov)"
+    }
+   ]
+  },
+  {
+   "id": "1085_v1",
+   "title": "Does body build predict training response? Association between baseline somatotype and resistance training-induced muscle hypertrophy and strength gains",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1085",
+   "published": "2026-09-24",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Mersha TB, Abebe T. Self-reported race/ethnicity in the age of genomic research: its potential impact on understanding health disparities. Hum Genomics 2015 Jan 7;9(1):1-x.",
+     "link": "https://pubpeer.com/publications/B552736B41D78721F7A14BC51DB749",
+     "note": "1 comment on PubPeer (by Centella asiatica)"
     }
    ]
   }
