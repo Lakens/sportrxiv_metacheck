@@ -86,7 +86,7 @@
    "published": "2026-12-04",
    "report_page": true,
    "light": "red",
-   "summary": "We found 2 imprecise *p* values out of 8 detected *p* values.",
+   "summary": "We found 2 imprecise *p* values out of 16 detected *p* values.",
    "findings": [
     {
      "sentence": "The GEE model confirmed that all variables apart from three-point attempt rate were associated with winning (p ≤ .002).",
