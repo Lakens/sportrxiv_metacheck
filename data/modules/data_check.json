@@ -3,6 +3,7 @@
  "module": "data_check",
  "looked_at": [
   "1084_v2",
+  "1087_v1",
   "1088_v1",
   "1090_v1",
   "1091_v1",
@@ -25318,6 +25319,677 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/xcjs2 (could not be listed: private).",
    "findings": []
+  },
+  {
+   "id": "1087_v1",
+   "title": "Should I Stay or Should I Go Now? A Case Study of Contrasting International Travel Strategies and NFL Performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1087",
+   "published": "2026-09-28",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 35 files: 13 data, 11 code, 4 documentation, 7 materials.\n-  We found 12 tabular data files and extracted 2375 columns from 12 of them.\n-  We grouped the files into 1 study group (ex1), plus 2 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 2375 columns; 110 columns have at least one potential issue (108 columns with no observed values (entirely empty); 2 columns with leading/trailing whitespace).",
+   "findings": [
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "lateral_sack_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "lateral_sack_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "tackle_for_loss_2_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "tackle_for_loss_2_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "assist_tackle_3_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "assist_tackle_3_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "assist_tackle_3_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "assist_tackle_4_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "assist_tackle_4_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "assist_tackle_4_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "st_play_type",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "end_clock_time",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2010_asof_2026-09-24.rds",
+     "column": "end_yard_line",
+     "label": "Empty column",
+     "detail": "Column is empty: all 46892 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "lateral_sack_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "lateral_sack_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "lateral_interception_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "lateral_interception_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "assist_tackle_3_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "assist_tackle_3_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "assist_tackle_3_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "assist_tackle_4_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "assist_tackle_4_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "assist_tackle_4_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "st_play_type",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "end_clock_time",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2013_asof_2026-09-24.rds",
+     "column": "end_yard_line",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48158 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "lateral_sack_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "lateral_sack_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "tackle_for_loss_2_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "tackle_for_loss_2_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "assist_tackle_3_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "assist_tackle_3_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "assist_tackle_3_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "assist_tackle_4_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "assist_tackle_4_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "assist_tackle_4_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "st_play_type",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "end_clock_time",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2017_asof_2026-09-24.rds",
+     "column": "end_yard_line",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47245 values are missing."
+    },
+    {
+     "file": "pbp_2019_asof_2026-09-24.rds",
+     "column": "lateral_sack_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47260 values are missing."
+    },
+    {
+     "file": "pbp_2019_asof_2026-09-24.rds",
+     "column": "lateral_sack_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47260 values are missing."
+    },
+    {
+     "file": "pbp_2019_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47260 values are missing."
+    },
+    {
+     "file": "pbp_2019_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47260 values are missing."
+    },
+    {
+     "file": "pbp_2019_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47260 values are missing."
+    },
+    {
+     "file": "pbp_2019_asof_2026-09-24.rds",
+     "column": "st_play_type",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47260 values are missing."
+    },
+    {
+     "file": "pbp_2019_asof_2026-09-24.rds",
+     "column": "end_yard_line",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47260 values are missing."
+    },
+    {
+     "file": "pbp_2019_asof_2026-09-24.rds",
+     "column": "receiver",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"W.Gallman Jr \""
+    },
+    {
+     "file": "pbp_2019_asof_2026-09-24.rds",
+     "column": "fantasy",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"W.Gallman Jr \""
+    },
+    {
+     "file": "pbp_2025_asof_2026-09-24.rds",
+     "column": "lateral_sack_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48771 values are missing."
+    },
+    {
+     "file": "pbp_2025_asof_2026-09-24.rds",
+     "column": "lateral_sack_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48771 values are missing."
+    },
+    {
+     "file": "pbp_2025_asof_2026-09-24.rds",
+     "column": "lateral_punt_returner_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48771 values are missing."
+    },
+    {
+     "file": "pbp_2025_asof_2026-09-24.rds",
+     "column": "lateral_punt_returner_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48771 values are missing."
+    },
+    {
+     "file": "pbp_2025_asof_2026-09-24.rds",
+     "column": "lateral_kickoff_returner_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48771 values are missing."
+    },
+    {
+     "file": "pbp_2025_asof_2026-09-24.rds",
+     "column": "lateral_kickoff_returner_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48771 values are missing."
+    },
+    {
+     "file": "pbp_2025_asof_2026-09-24.rds",
+     "column": "tackle_for_loss_2_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48771 values are missing."
+    },
+    {
+     "file": "pbp_2025_asof_2026-09-24.rds",
+     "column": "tackle_for_loss_2_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48771 values are missing."
+    },
+    {
+     "file": "pbp_2025_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48771 values are missing."
+    },
+    {
+     "file": "pbp_2025_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48771 values are missing."
+    },
+    {
+     "file": "pbp_2025_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48771 values are missing."
+    },
+    {
+     "file": "pbp_2025_asof_2026-09-24.rds",
+     "column": "st_play_type",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48771 values are missing."
+    },
+    {
+     "file": "pbp_2025_asof_2026-09-24.rds",
+     "column": "end_yard_line",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48771 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "lateral_rusher_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "lateral_rusher_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "lateral_rushing_yards",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "lateral_sack_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "lateral_sack_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "lateral_interception_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "lateral_interception_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "lateral_punt_returner_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "lateral_punt_returner_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "lateral_kickoff_returner_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "lateral_kickoff_returner_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "own_kickoff_recovery_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "own_kickoff_recovery_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "tackle_for_loss_2_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "tackle_for_loss_2_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "forced_fumble_player_2_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "forced_fumble_player_2_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "forced_fumble_player_2_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "assist_tackle_3_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "assist_tackle_3_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "assist_tackle_3_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "assist_tackle_4_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "assist_tackle_4_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "assist_tackle_4_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "tackle_with_assist_2_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "fumbled_2_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "fumbled_2_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "fumbled_2_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "fumble_recovery_2_team",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "fumble_recovery_2_yards",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "fumble_recovery_2_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "fumble_recovery_2_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "safety_player_name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "safety_player_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "st_play_type",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "pbp_2026_asof_2026-09-24.rds",
+     "column": "end_yard_line",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5489 values are missing."
+    },
+    {
+     "file": "schedules_2010_2013_2017_2019_2025_2026_asof_2026-09-24.rds",
+     "column": "nfl_detail_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1625 values are missing."
+    },
+    {
+     "file": "schedules_2026_asof_2026-09-24.rds",
+     "column": "nfl_detail_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 272 values are missing."
+    }
+   ]
   }
  ]
 }
