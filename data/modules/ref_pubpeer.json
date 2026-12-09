@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "1080_v1",
   "1081_v1",
   "1083_v1",
   "1084_v2",
@@ -544,6 +545,22 @@
      "reference": "Mersha TB, Abebe T. Self-reported race/ethnicity in the age of genomic research: its potential impact on understanding health disparities. Hum Genomics 2015 Jan 7;9(1):1-x.",
      "link": "https://pubpeer.com/publications/B552736B41D78721F7A14BC51DB749",
      "note": "1 comment on PubPeer (by Centella asiatica)"
+    }
+   ]
+  },
+  {
+   "id": "1080_v1",
+   "title": "Strengthening Students’ Attitudes Toward Disability Inclusion : A Cluster Nonrandomized Controlled Pretest–Posttest Evaluation of a School-Based Intervention",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1080",
+   "published": "2026-09-21",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Hoffmann, T. C., Glasziou, P. P., Boutron, I., Milne, R., Perera, R., Moher, D., Altman, D. G., Barbour, V., Macdonald, H., Johnston, M., Lamb, S. E., Dixon-Woods, M., McCulloch, P., Wyatt, J. C., Chan, A.-W., & Michie, S. (2014). Better reporting of interventions: Template for intervention description and replication (TIDieR) checklist and guide. BMJ, 348, g1687. https://doi.org/10.1136/bmj.g1687",
+     "link": "https://pubpeer.com/publications/8E1047223E9E5CAD3738C488D794D6",
+     "note": "2 comments on PubPeer (by Polistes nimpha PMC: Paul Glasziou)"
     }
    ]
   }

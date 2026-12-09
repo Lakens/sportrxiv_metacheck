@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1080_v1",
   "1081_v1",
   "1083_v1",
   "1084_v2",
@@ -398,6 +399,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 15 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1080_v1",
+   "title": "Strengthening Students’ Attitudes Toward Disability Inclusion : A Cluster Nonrandomized Controlled Pretest–Posttest Evaluation of a School-Based Intervention",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1080",
+   "published": "2026-09-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 12 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

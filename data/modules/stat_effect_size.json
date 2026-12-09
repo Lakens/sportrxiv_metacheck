@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_effect_size",
  "looked_at": [
+  "1080_v1",
   "1081_v1",
   "1083_v1",
   "1084_v2",
@@ -559,6 +560,27 @@
      "sentence": "Similarly, there was no significant main effect of time (F(1, 13) = 0.63, p * (F(1, 13) = 3.33, p = .091, ηp² = .204).",
      "mark": "F(1, 13) = 0.63",
      "note": "The effect size ηp² = .204 does not fit the test. No match under partial eta-squared formula from F and dfs. Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
+    }
+   ]
+  },
+  {
+   "id": "1080_v1",
+   "title": "Strengthening Students’ Attitudes Toward Disability Inclusion : A Cluster Nonrandomized Controlled Pretest–Posttest Evaluation of a School-Based Intervention",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1080",
+   "published": "2026-09-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 2 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "At baseline, attitudes toward inclusion differed between intervention (M = 2.34, SD = 0.86) and control (M = 2.49, SD = 0.93) students, t(547.3) = -2.01, p = .045.",
+     "mark": "t(547.3) = -2.01",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "M = 2.17, SD = 0.67; t(554.8) = 2.09, p = .037), the opposite direction to the attitude imbalance.",
+     "mark": "t(554.8) = 2.09",
+     "note": "No effect size reported with this test."
     }
    ]
   }

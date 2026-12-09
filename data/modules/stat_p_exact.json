@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_exact",
  "looked_at": [
+  "1080_v1",
   "1081_v1",
   "1083_v1",
   "1084_v2",
@@ -656,6 +657,27 @@
     {
      "sentence": "No treatment effects were observed for frequent awakenings, disturbed sleep, early awakening, difficulty returning to sleep, feeling unrefreshed upon waking, perceived sleep quality, sleeping badly, or insufficient sleep (all p > 0.05), see supplementary file 1.",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1080_v1",
+   "title": "Strengthening Students’ Attitudes Toward Disability Inclusion : A Cluster Nonrandomized Controlled Pretest–Posttest Evaluation of a School-Based Intervention",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1080",
+   "published": "2026-09-21",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 37 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Behavioral intention and perceived behavioral control did not differ between arms (both p > .48), and the difference in injunctive norm did not reach significance (p = .055).",
+     "mark": "p > .48",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Among the mediator-to-intention paths, only injunctive norm (b = 0.20, p = .049) and perceived behavioral control (b = 0.49, p = .033) were significant (all others p ≥ .26), and only their cluster-bootstrap indirect effects excluded zero (0.47 [0.25, 0.77] and 1.17 [0.44, 1.57]).",
+     "mark": "p ≥ .26",
      "note": "imprecise"
     }
    ]
