@@ -150,13 +150,8 @@
    "published": "2026-11-09",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 1 potential power analysis.",
-   "findings": [
-    {
-     "sentence": "existing trial is that of Cribb et al.[31]. Repeating its protein comparison with much larger groups would be a stronger test, and the size of the groups decides what the test can show. With 50 per group, a two-arm trial has about 80% power to detect a standardized difference of roughly 0.55, which is larger than any pooled effect of protein on lean mass in Nunes et al.[4] (0.17 to 0.30 standard deviations across the intake groups, 0.22 overall).Detecting 0.3 standard deviations takes about 175 per group, 0.2 about 390, and 0.1, near the smallest difference anyone would call worth having, abo…",
-     "note": "Not found: the software."
-    }
-   ]
+   "summary": "No power analyses were detected. 1 of 3 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
+   "findings": []
   },
   {
    "id": "1129_v2",
