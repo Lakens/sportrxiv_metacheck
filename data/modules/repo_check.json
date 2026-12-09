@@ -2,6 +2,7 @@
  "format": 2,
  "module": "repo_check",
  "looked_at": [
+  "1070_v1",
   "1079_v1",
   "1080_v1",
   "1081_v1",
@@ -290,6 +291,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://osf.io/9gcbj (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "1070_v1",
+   "title": "Post-Exercise Recovery Methods: A Systematic Review and Meta-Analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1070",
+   "published": "2026-09-22",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 87 files in 2 repositories.\n-  We found 1 README file and 1 repository without READMEs.\n-  We could not classify 1 file.\n-  We found 4 file naming problems to fix.",
    "findings": []
   },
   {

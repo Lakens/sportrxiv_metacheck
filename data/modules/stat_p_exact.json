@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_exact",
  "looked_at": [
+  "1070_v1",
   "1079_v1",
   "1080_v1",
   "1081_v1",
@@ -658,6 +659,97 @@
     {
      "sentence": "No treatment effects were observed for frequent awakenings, disturbed sleep, early awakening, difficulty returning to sleep, feeling unrefreshed upon waking, perceived sleep quality, sleeping badly, or insufficient sleep (all p > 0.05), see supplementary file 1.",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1070_v1",
+   "title": "Post-Exercise Recovery Methods: A Systematic Review and Meta-Analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1070",
+   "published": "2026-09-22",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 16 imprecise *p* values out of 41 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "p >0.05",
+     "mark": "p >0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p<0.05",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p>0.05",
+     "mark": "p>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p<0.05",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p>0.05",
+     "mark": "p>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p<0.05",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p<0.05",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p<0.01",
+     "mark": "p<0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p<0.05",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p <0.05",
+     "mark": "p <0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p<0.05",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p >0.05",
+     "mark": "p >0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p>0.05",
+     "mark": "p>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p>0.05",
+     "mark": "p>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p >0.05",
+     "mark": "p >0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p>0.05",
+     "mark": "p>0.05",
      "note": "imprecise"
     }
    ]

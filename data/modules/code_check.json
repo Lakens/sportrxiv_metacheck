@@ -2,6 +2,7 @@
  "format": 2,
  "module": "code_check",
  "looked_at": [
+  "1070_v1",
   "1079_v1",
   "1080_v1",
   "1081_v1",
@@ -300,6 +301,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/9gcbj (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "1070_v1",
+   "title": "Post-Exercise Recovery Methods: A Systematic Review and Meta-Analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1070",
+   "published": "2026-09-22",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 9 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files (analysis_results.qmd, diagnostic_plots.qmd) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A pinned R/package environment was found (renv.lock).",
    "findings": []
   }
  ]

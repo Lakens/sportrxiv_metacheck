@@ -2,6 +2,7 @@
  "format": 2,
  "module": "prereg_check",
  "looked_at": [
+  "1070_v1",
   "1079_v1",
   "1080_v1",
   "1081_v1",
@@ -230,6 +231,16 @@
    "report_page": true,
    "light": "info",
    "summary": "No preregistration links were found.",
+   "findings": []
+  },
+  {
+   "id": "1070_v1",
+   "title": "Post-Exercise Recovery Methods: A Systematic Review and Meta-Analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1070",
+   "published": "2026-09-22",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 preregistration. 2 registration links could not be accessed (private, embargoed, or withdrawn).",
    "findings": []
   },
   {

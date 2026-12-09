@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1070_v1",
   "1079_v1",
   "1080_v1",
   "1081_v1",
@@ -400,6 +401,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 15 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1070_v1",
+   "title": "Post-Exercise Recovery Methods: A Systematic Review and Meta-Analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1070",
+   "published": "2026-09-22",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 25 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
