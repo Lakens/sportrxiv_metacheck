@@ -529,14 +529,14 @@
      "file": "comparar_contacto_cmu.py",
      "outcome": "errored",
      "reason": "other",
-     "message": "KeyError: \"None of [Index(['ensayo', 'lado', 'contacto_tobillo', 'contacto_balon', 'diferencia_ms', 'velocidad_balon_ms'], dtype='object')] are in the [columns]\"",
+     "message": "KeyError: \"None of [Index(['ensayo', 'lado', 'contacto_tobillo', 'contacto_balon', 'diferencia_ms', 'velocidad_balon_ms'], dtype='str')] are in the [columns]\"",
      "missing_files": null
     },
     {
      "file": "crear_zip.py",
      "outcome": "errored",
      "reason": "other",
-     "message": "OSError: [Errno 30] Read-only file system: '/proyecto_golpeo_laliga_2026-12-07.zip'",
+     "message": "OSError: [Errno 30] Read-only file system: '/proyecto_golpeo_laliga_2026-12-09.zip'",
      "missing_files": null
     },
     {

@@ -219,6 +219,21 @@
    ]
   },
   {
+   "id": "1131_v1",
+   "title": "What can be measured from the broadcast? Validity of single-camera video for football-kick kinematics and swing-leg joint loads",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1131",
+   "published": "2026-10-26",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Measurement error can attenuate an exposure-outcome association (Hutcheon et al. 2010). For an illustrative univariable proportional-hazards setting with a standardised exposure, a two-sided alpha of 0.05 and 80% power, Schoenfeld's event-count approximation (Schoenfeld 1983) gives 𝐷 = (𝑧 0.975 + 𝑧 0.8 ) 2 /(𝑞 ln 2 (HR)), where q is an independently justified information fraction. Under classical additive, nondifferential exposure error, q corresponds to reliability and to squared exposure-surrogate correlation. For a hypothesised HR of 1.5, q = 1, 0.5, 0.2 and 0.1 gives approximately 48, 96,…",
+     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
    "id": "1137_v1",
    "title": "The Transient Window: Constraints, complexity, and the case for a time-limited opportunity in Performance Therapy",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/1137",

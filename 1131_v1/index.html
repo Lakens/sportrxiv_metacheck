@@ -197,16 +197,16 @@ What can be measured from the broadcast? Validity of singlecamera video
 for football-kick kinematics and swing-leg joint loads
 </p>
 <p class="meta">
-2026-12-07 · Metacheck 0.5.2.3
+2026-12-09 · Metacheck 0.5.2.29
 </p>
 </header>
 <div class="mc-main">
 <nav class="counts" aria-label="Results">
 <a class="count fix" href="#fix"><b>2</b><span>to
-fix</span></a><a class="count improve" href="#improve"><b>4</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>5</b><span>to
 check</span></a><span class="count decide zero"><b>0</b><span>to decide
 by
-hand</span></span><a class="count fine" href="#fine"><b>2</b><span>fine</span></a><a class="count na" href="#na"><b>6</b><span>not
+hand</span></span><a class="count fine" href="#fine"><b>2</b><span>fine</span></a><a class="count na" href="#na"><b>5</b><span>not
 applicable</span></a>
 </nav>
 <h2 id="fix">To fix <span class="n">(2)</span></h2>
@@ -220,7 +220,7 @@ P-Values</span></p>
 <p>What we found</p>
 </div>
 <div class="text">
-<p>We found 1 imprecise <em>p</em> value out of 5 detected <em>p</em>
+<p>We found 1 imprecise <em>p</em> value out of 6 detected <em>p</em>
 values.</p>
 </div>
 </div>
@@ -314,7 +314,137 @@ for the details.</p>
 </div>
 </div>
 </div>
-<h2 id="improve">To check <span class="n">(4)</span></h2>
+<h2 id="improve">To check <span class="n">(5)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Power Analysis Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We detected 1 potential power analysis.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We used the LLM model ‘vllm/qwen3.5:4b’ to check the contents of 1
+paragraph that contained words suggesting they might contain power
+analyses.</p>
+<p>Some essential information could not be detected: sample_size,
+effect_size, effect_size_metric, software</p>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+power_<wbr>type
+</th>
+<th style="text-align:left;">
+statistical_<wbr>test
+</th>
+<th style="text-align:right;">
+sample_<wbr>size
+</th>
+<th style="text-align:right;">
+alpha_<wbr>level
+</th>
+<th style="text-align:right;">
+power
+</th>
+<th style="text-align:right;">
+effect_<wbr>size
+</th>
+<th style="text-align:left;">
+effect_<wbr>size_<wbr>metric
+</th>
+<th style="text-align:left;">
+software
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+unknown
+</td>
+<td style="text-align:left;">
+other
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+0.05
+</td>
+<td style="text-align:right;">
+0.8
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+<td style="text-align:left;">
+NA
+</td>
+</tr>
+</tbody>
+</table>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+text
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+Measurement error can attenuate an exposure-outcome association
+(Hutcheon et al. 2010). For an illustrative univariable
+proportional-hazards setting with a standardised exposure, a two-sided
+alpha of 0.05 and 80% <strong>power</strong>, Schoenfeld’s event-count
+approximation (Schoenfeld 1983) gives …
+</td>
+</tr>
+</tbody>
+</table>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+</div>
 <div class="check improve">
 <div class="check-head">
 <p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
@@ -8622,21 +8752,8 @@ data-quality checks on 674 columns and found no issues.</li>
 </div>
 </div>
 </div>
-<h2 id="na">Not applicable <span class="n">(6)</span></h2>
+<h2 id="na">Not applicable <span class="n">(5)</span></h2>
 <div class="done">
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-2">Power Analysis Check</a></p>
-</div>
-<div class="d">
-<p>The LLM check for power analyses failed to run; no results could be
-extracted. This is not the same as finding no power analyses – please
-check manually or re-run the check.</p>
-</div>
-</div>
 <div class="done-row">
 <div class="tagcell">
 <p><span class="tag na">N/A</span></p>
@@ -8791,8 +8908,7 @@ app, or is a program that needs its arguments.</td>
 <td>Stopped with an error</td>
 <td><code>KeyError: “None of [Index([‘ensayo’, ‘lado’,
 ‘contacto_tobillo’, ‘contacto_balon’, ‘diferencia_ms’,
-‘velocidad_balon_ms’], dtype=‘object’)] are in the
-[columns]”</code></td>
+‘velocidad_balon_ms’], dtype=‘str’)] are in the [columns]”</code></td>
 </tr>
 <tr class="even">
 <td>contacto.py</td>
@@ -8803,7 +8919,7 @@ app, or is a program that needs its arguments.</td>
 <td>crear_zip.py</td>
 <td>Stopped with an error</td>
 <td><code>OSError: [Errno 30] Read-only file system:
-‘/proyecto_golpeo_laliga_2026-12-07.zip’</code></td>
+‘/proyecto_golpeo_laliga_2026-12-09.zip’</code></td>
 </tr>
 <tr class="even">
 <td>datos_cmu.py</td>
@@ -10257,7 +10373,7 @@ errored
 ValueError
 </td>
 <td style="text-align:right;">
-22.9
+22.4
 </td>
 </tr>
 <tr>
@@ -10310,7 +10426,7 @@ errored
 FileNotFoundError
 </td>
 <td style="text-align:right;">
-6.0
+5.8
 </td>
 </tr>
 <tr>
@@ -10323,7 +10439,7 @@ needs_a_person
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-3.7
+4.2
 </td>
 </tr>
 <tr>
@@ -10337,7 +10453,7 @@ errored
 KeyError
 </td>
 <td style="text-align:right;">
-1.7
+2.1
 </td>
 </tr>
 <tr>
@@ -10364,7 +10480,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.6
+1.7
 </td>
 </tr>
 <tr>
@@ -10378,7 +10494,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-1.4
+2.1
 </td>
 </tr>
 <tr>
@@ -10391,7 +10507,7 @@ needs_internet
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.4
+1.1
 </td>
 </tr>
 <tr>
@@ -10405,7 +10521,7 @@ errored
 FileNotFoundError
 </td>
 <td style="text-align:right;">
-4.9
+5.2
 </td>
 </tr>
 <tr>
@@ -10419,7 +10535,7 @@ dependency_unavailable
 dependency_unavailable
 </td>
 <td style="text-align:right;">
-4.6
+4.3
 </td>
 </tr>
 <tr>
@@ -10433,7 +10549,7 @@ errored
 OSError
 </td>
 <td style="text-align:right;">
-3.0
+3.1
 </td>
 </tr>
 <tr>
@@ -10447,7 +10563,7 @@ dependency_unavailable
 dependency_unavailable
 </td>
 <td style="text-align:right;">
-4.1
+3.6
 </td>
 </tr>
 <tr>
@@ -10461,7 +10577,7 @@ dependency_unavailable
 dependency_unavailable
 </td>
 <td style="text-align:right;">
-4.1
+3.9
 </td>
 </tr>
 <tr>
@@ -10475,7 +10591,7 @@ errored
 OSError
 </td>
 <td style="text-align:right;">
-3.8
+3.4
 </td>
 </tr>
 <tr>
@@ -10489,7 +10605,7 @@ errored
 OSError
 </td>
 <td style="text-align:right;">
-4.2
+3.6
 </td>
 </tr>
 <tr>
@@ -10502,7 +10618,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-2.4
+1.3
 </td>
 </tr>
 <tr>
@@ -10672,7 +10788,7 @@ dependency_unavailable
 dependency_unavailable
 </td>
 <td style="text-align:right;">
-5.1
+4.3
 </td>
 </tr>
 <tr>
@@ -10686,7 +10802,7 @@ errored
 OSError
 </td>
 <td style="text-align:right;">
-4.2
+3.2
 </td>
 </tr>
 <tr>
@@ -10700,7 +10816,7 @@ errored
 OSError
 </td>
 <td style="text-align:right;">
-3.8
+3.3
 </td>
 </tr>
 <tr>
@@ -10714,7 +10830,7 @@ errored
 FileNotFoundError
 </td>
 <td style="text-align:right;">
-3.9
+3.5
 </td>
 </tr>
 <tr>
@@ -10728,7 +10844,7 @@ errored
 ValueError
 </td>
 <td style="text-align:right;">
-4.1
+4.2
 </td>
 </tr>
 <tr>
@@ -10742,7 +10858,7 @@ errored
 ValueError
 </td>
 <td style="text-align:right;">
-3.9
+3.3
 </td>
 </tr>
 <tr>
@@ -10756,7 +10872,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-2.5
+1.4
 </td>
 </tr>
 <tr>
@@ -10770,7 +10886,7 @@ errored
 pandas.errors.EmptyDataError
 </td>
 <td style="text-align:right;">
-4.0
+3.4
 </td>
 </tr>
 <tr>
@@ -10784,7 +10900,7 @@ errored
 FileNotFoundError
 </td>
 <td style="text-align:right;">
-3.9
+3.7
 </td>
 </tr>
 <tr>
@@ -10798,7 +10914,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-1.8
+1.5
 </td>
 </tr>
 <tr>
@@ -10812,7 +10928,7 @@ errored
 OSError
 </td>
 <td style="text-align:right;">
-4.3
+3.3
 </td>
 </tr>
 <tr>
@@ -11105,7 +11221,7 @@ validar_video_movi.py
 produced.</em></p>
 <div class="callout-tip" title="Output — medir_error_2d.py (errored)" collapse="true">
 <p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>[0;93m2026-12-07 22:07:38.017981357 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at &quot;/sys/devices/pci0000:00/0000:00:02.0/virtio0&quot; because filename &quot;virtio0&quot; did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+<pre><code>[0;93m2026-12-09 12:10:44.010694941 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at &quot;/sys/devices/pci0000:00/0000:00:02.0/virtio0&quot; because filename &quot;virtio0&quot; did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 Downloading: &quot;/sandbox/modelos/rtmw/end2end.onnx&quot; to /tmp/.cache/rtmlib/hub/checkpoints/end2end.onnx
 Traceback (most recent call last):
   File &quot;/sandbox/medir_error_2d.py&quot;, line 117, in &lt;module&gt;
@@ -11146,21 +11262,21 @@ ValueError: unknown url type: &#39;/sandbox/modelos/rtmw/end2end.onnx&#39;</code
   File &quot;/sandbox/aceptabilidad.py&quot;, line 64, in conditions
     df = pd.read_csv(RES / &quot;sensibilidad.csv&quot;)
          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1026, in read_csv
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1876, in read_csv
     return _read(filepath_or_buffer, kwds)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 620, in _read
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 425, in _read
     parser = TextFileReader(filepath_or_buffer, **kwds)
              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1620, in __init__
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 2731, in __init__
     self._engine = self._make_engine(f, self.engine)
                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1880, in _make_engine
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 2998, in _make_engine
     self.handles = get_handle(
                    ^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/common.py&quot;, line 873, in get_handle
-    handle = open(
-             ^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/common.py&quot;, line 954, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: &#39;/sandbox/resultados/sensibilidad.csv&#39;</code></pre>
 </div>
 <div class="callout-tip" title="Output — ajustar_elevador.py (needs_a_person)" collapse="true">
@@ -11181,14 +11297,14 @@ IndexError: list index out of range</code></pre>
   File &quot;/sandbox/comparar_contacto_cmu.py&quot;, line 44, in main
     print(df[[&quot;ensayo&quot;, &quot;lado&quot;, &quot;contacto_tobillo&quot;, &quot;contacto_balon&quot;, &quot;diferencia_ms&quot;, &quot;velocidad_balon_ms&quot;]]
           ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/core/frame.py&quot;, line 4119, in __getitem__
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/core/frame.py&quot;, line 4336, in __getitem__
     indexer = self.columns._get_indexer_strict(key, &quot;columns&quot;)[1]
               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/core/indexes/base.py&quot;, line 6212, in _get_indexer_strict
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/core/indexes/base.py&quot;, line 6557, in _get_indexer_strict
     self._raise_if_missing(keyarr, indexer, axis_name)
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/core/indexes/base.py&quot;, line 6261, in _raise_if_missing
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/core/indexes/base.py&quot;, line 6606, in _raise_if_missing
     raise KeyError(f&quot;None of [{key}] are in the [{axis_name}]&quot;)
-KeyError: &quot;None of [Index([&#39;ensayo&#39;, &#39;lado&#39;, &#39;contacto_tobillo&#39;, &#39;contacto_balon&#39;, &#39;diferencia_ms&#39;, &#39;velocidad_balon_ms&#39;], dtype=&#39;object&#39;)] are in the [columns]&quot;</code></pre>
+KeyError: &quot;None of [Index([&#39;ensayo&#39;, &#39;lado&#39;, &#39;contacto_tobillo&#39;, &#39;contacto_balon&#39;, &#39;diferencia_ms&#39;, &#39;velocidad_balon_ms&#39;], dtype=&#39;str&#39;)] are in the [columns]&quot;</code></pre>
 </div>
 <div class="callout-tip" title="Output — crear_zip.py (errored)" collapse="true">
 <p><strong>Messages / errors (stderr):</strong></p>
@@ -11201,7 +11317,7 @@ KeyError: &quot;None of [Index([&#39;ensayo&#39;, &#39;lado&#39;, &#39;contacto_
   File &quot;/usr/local/lib/python3.11/zipfile.py&quot;, line 1337, in __init__
     self.fp = io.open(file, filemode)
               ^^^^^^^^^^^^^^^^^^^^^^^
-OSError: [Errno 30] Read-only file system: &#39;/proyecto_golpeo_laliga_2026-12-07.zip&#39;</code></pre>
+OSError: [Errno 30] Read-only file system: &#39;/proyecto_golpeo_laliga_2026-12-09.zip&#39;</code></pre>
 </div>
 <div class="callout-tip" title="Output — descargar_movi.py (errored)" collapse="true">
 <p><strong>Messages / errors (stderr):</strong></p>
@@ -11290,13 +11406,13 @@ urllib.error.URLError: &lt;urlopen error [Errno -3] Temporary failure in name re
   File &quot;/sandbox/evaluar_ajuste.py&quot;, line 34, in test_subjects
     return torch.load(CKPTS[k], map_location=&quot;cpu&quot;, weights_only=False)[&quot;test_subjects&quot;]
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/torch/serialization.py&quot;, line 1565, in load
+  File &quot;/usr/local/lib/python3.11/site-packages/torch/serialization.py&quot;, line 1566, in load
     with _open_file_like(f, &quot;rb&quot;) as opened_file:
          ^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/torch/serialization.py&quot;, line 795, in _open_file_like
+  File &quot;/usr/local/lib/python3.11/site-packages/torch/serialization.py&quot;, line 796, in _open_file_like
     return _open_file(name_or_buffer, mode)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/torch/serialization.py&quot;, line 776, in __init__
+  File &quot;/usr/local/lib/python3.11/site-packages/torch/serialization.py&quot;, line 777, in __init__
     super().__init__(open(name, mode))  # noqa: SIM115
                      ^^^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: &#39;/sandbox/modelos/ajustado/fold0.pth.tr&#39;</code></pre>
@@ -11493,26 +11609,26 @@ OSError: The c3d file could not be opened, please verify the path: iostream erro
   File &quot;/sandbox/analisis_carga.py&quot;, line 80, in main
     meta = pd.read_csv(RES / &quot;ensayos.csv&quot;)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1026, in read_csv
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1876, in read_csv
     return _read(filepath_or_buffer, kwds)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 620, in _read
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 425, in _read
     parser = TextFileReader(filepath_or_buffer, **kwds)
              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1620, in __init__
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 2731, in __init__
     self._engine = self._make_engine(f, self.engine)
                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1880, in _make_engine
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 2998, in _make_engine
     self.handles = get_handle(
                    ^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/common.py&quot;, line 873, in get_handle
-    handle = open(
-             ^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/common.py&quot;, line 954, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: &#39;/sandbox/resultados/ensayos.csv&#39;</code></pre>
 </div>
 <div class="callout-tip" title="Output — campo_videos.py (errored)" collapse="true">
 <p><strong>Messages / errors (stderr):</strong></p>
-<pre><code>[0;93m2026-12-07 22:08:54.174378598 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at &quot;/sys/devices/pci0000:00/0000:00:02.0/virtio0&quot; because filename &quot;virtio0&quot; did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+<pre><code>[0;93m2026-12-09 12:11:51.733084358 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at &quot;/sys/devices/pci0000:00/0000:00:02.0/virtio0&quot; because filename &quot;virtio0&quot; did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 Downloading: &quot;/sandbox/modelos/yolox/20230928/yolox_onnx/yolox_m_8xb8-300e_humanart-c2c7a14a/end2end.onnx&quot; to /tmp/.cache/rtmlib/hub/checkpoints/end2end.onnx
 Traceback (most recent call last):
   File &quot;/sandbox/campo_videos.py&quot;, line 200, in &lt;module&gt;
@@ -11592,22 +11708,22 @@ install pypandoc wheels with included pandoc.</code></pre>
   File &quot;/sandbox/informe_sensibilidad.py&quot;, line 88, in fig_contact
     c = pd.read_csv(RES / &quot;contacto_cmu.csv&quot;).dropna(subset=[&quot;contacto_balon&quot;])
         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1026, in read_csv
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1876, in read_csv
     return _read(filepath_or_buffer, kwds)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 620, in _read
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 425, in _read
     parser = TextFileReader(filepath_or_buffer, **kwds)
              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1620, in __init__
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 2731, in __init__
     self._engine = self._make_engine(f, self.engine)
                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1898, in _make_engine
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 3016, in _make_engine
     return mapping[engine](f, **self.options)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py&quot;, line 93, in __init__
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/c_parser_wrapper.py&quot;, line 107, in __init__
     self._reader = parsers.TextReader(src, **kwds)
                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;pandas/_libs/parsers.pyx&quot;, line 581, in pandas._libs.parsers.TextReader.__cinit__
+  File &quot;pandas/_libs/parsers.pyx&quot;, line 735, in pandas._libs.parsers.TextReader.__cinit__
 pandas.errors.EmptyDataError: No columns to parse from file</code></pre>
 </div>
 <div class="callout-tip" title="Output — convderover/convderover-broadcast-kick-biomechanics-6fc7889/analisis_carga.py (errored)" collapse="true">
@@ -11618,21 +11734,21 @@ pandas.errors.EmptyDataError: No columns to parse from file</code></pre>
   File &quot;/sandbox/convderover/convderover-broadcast-kick-biomechanics-6fc7889/analisis_carga.py&quot;, line 73, in main
     meta = pd.read_csv(RES / &quot;ensayos.csv&quot;)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1026, in read_csv
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1876, in read_csv
     return _read(filepath_or_buffer, kwds)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 620, in _read
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 425, in _read
     parser = TextFileReader(filepath_or_buffer, **kwds)
              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1620, in __init__
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 2731, in __init__
     self._engine = self._make_engine(f, self.engine)
                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1880, in _make_engine
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 2998, in _make_engine
     self.handles = get_handle(
                    ^^^^^^^^^^^
-  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/common.py&quot;, line 873, in get_handle
-    handle = open(
-             ^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/common.py&quot;, line 954, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: &#39;/sandbox/convderover/convderover-broadcast-kick-biomechanics-6fc7889/resultados/ensayos.csv&#39;</code></pre>
 </div>
 <div class="callout-tip" title="Output — convderover/convderover-broadcast-kick-biomechanics-6fc7889/generar_documentos.py (errored)" collapse="true">
@@ -12371,42 +12487,6 @@ informed consent</p>
 <p>No new ethics approval or formal exemption was obtained for this
 secondary analysis.</p>
 </blockquote>
-</div>
-</details>
-<details id="detail-2">
-<summary>
-Power Analysis Check
-</summary>
-<div class="fold">
-<p>The LLM check for power analyses failed to run; no results could be
-extracted. This is not the same as finding no power analyses – please
-check manually or re-run the check.</p>
-<div class="callout-tip" title="Learn More" collapse="true">
-<p>Power analyses need to contain the following information to be
-interpretable: the type of power analysis, the statistical test, the
-software used, sample size, critical alpha criterion, power level,
-effect size, and an effect size metric. In addition, it is recommended
-to make sure the power analysis is reproducible (by sharing the code, or
-a screenshot, of the power analysis), and to provide good arguments for
-why the study was designed to detect an effect of this size.</p>
-<p>For an a-priori power analysis, where the sample size is determined,
-reporting all information would look like:</p>
-<blockquote>
-<p>An a priori power analysis for an independent samples t-test,
-conducted using the pwr.t.test function from pwr (Champely, 2020),
-indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
-desired power level of 80% required at least 64 participants in each
-group.</p>
-</blockquote>
-<p>For a sensitivity power analysis, this sentence would look like:</p>
-<blockquote>
-<p>A sensitivity power analysis for an independent samples t-test,
-conducted using the pwr.t.test function from pwr (Champely, 2020),
-indicated that with 64 participants in each group, and an alpha level of
-0.05, a desired power level of 80% was reached for an effect size of d =
-0.5.</p>
-</blockquote>
-</div>
 </div>
 </details>
 <details id="detail-3">
@@ -59904,7 +59984,7 @@ calib_slope
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -59943,7 +60023,7 @@ icc21
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -59982,7 +60062,7 @@ loa_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60021,7 +60101,7 @@ loa_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60060,7 +60140,7 @@ r
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60099,7 +60179,7 @@ sdd
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60138,7 +60218,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60261,7 +60341,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -60334,7 +60414,7 @@ mae
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60373,7 +60453,7 @@ n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -60417,7 +60497,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -60451,7 +60531,7 @@ rmse
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60538,7 +60618,7 @@ calib_slope
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60577,7 +60657,7 @@ icc21
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60616,7 +60696,7 @@ loa_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60655,7 +60735,7 @@ loa_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60694,7 +60774,7 @@ r
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60733,7 +60813,7 @@ sdd
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60772,7 +60852,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -60895,7 +60975,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -60968,7 +61048,7 @@ mae
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61007,7 +61087,7 @@ n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -61051,7 +61131,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -61085,7 +61165,7 @@ rmse
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61172,7 +61252,7 @@ calib_slope
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61211,7 +61291,7 @@ icc21
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61250,7 +61330,7 @@ loa_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61289,7 +61369,7 @@ loa_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61328,7 +61408,7 @@ r
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61367,7 +61447,7 @@ sdd
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61406,7 +61486,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61529,7 +61609,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -61602,7 +61682,7 @@ mae
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61641,7 +61721,7 @@ n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -61685,7 +61765,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -61719,7 +61799,7 @@ rmse
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61806,7 +61886,7 @@ calib_slope
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61845,7 +61925,7 @@ icc21
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61884,7 +61964,7 @@ loa_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61923,7 +62003,7 @@ loa_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61962,7 +62042,7 @@ r
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62001,7 +62081,7 @@ sdd
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62040,7 +62120,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62163,7 +62243,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -62236,7 +62316,7 @@ mae
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62275,7 +62355,7 @@ n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -62319,7 +62399,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -62353,7 +62433,7 @@ rmse
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62440,7 +62520,7 @@ bias_ci90_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62479,7 +62559,7 @@ bias_ci90_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62518,7 +62598,7 @@ tost_p
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62596,7 +62676,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62680,7 +62760,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -62714,7 +62794,7 @@ icc21
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62753,7 +62833,7 @@ icc_ci_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62792,7 +62872,7 @@ icc_ci_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62836,7 +62916,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -62870,7 +62950,7 @@ mae
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62928,16 +63008,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+82.600
 </td>
 <td style="text-align:right;">
-NA
+0.495
 </td>
 <td style="text-align:right;">
-NA
+82.000
 </td>
 <td style="text-align:right;">
-NA
+83.000
 </td>
 </tr>
 <tr>
@@ -62948,7 +63028,7 @@ noise_to_swc
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62987,7 +63067,7 @@ sd_diff
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63026,7 +63106,7 @@ swc
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63104,7 +63184,7 @@ use_monitoring
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -63230,7 +63310,7 @@ bias_ci90_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63269,7 +63349,7 @@ bias_ci90_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63308,7 +63388,7 @@ tost_p
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63386,7 +63466,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63470,7 +63550,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -63504,7 +63584,7 @@ icc21
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63543,7 +63623,7 @@ icc_ci_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63582,7 +63662,7 @@ icc_ci_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63626,7 +63706,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -63660,7 +63740,7 @@ mae
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63718,16 +63798,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+82.600
 </td>
 <td style="text-align:right;">
-NA
+0.495
 </td>
 <td style="text-align:right;">
-NA
+82.000
 </td>
 <td style="text-align:right;">
-NA
+83.000
 </td>
 </tr>
 <tr>
@@ -63738,7 +63818,7 @@ noise_to_swc
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63777,7 +63857,7 @@ sd_diff
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63816,7 +63896,7 @@ swc
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63894,7 +63974,7 @@ use_monitoring
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -64020,7 +64100,7 @@ bias_ci90_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64059,7 +64139,7 @@ bias_ci90_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64098,7 +64178,7 @@ tost_p
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64176,7 +64256,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64260,7 +64340,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -64294,7 +64374,7 @@ icc21
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64333,7 +64413,7 @@ icc_ci_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64372,7 +64452,7 @@ icc_ci_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64416,7 +64496,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -64450,7 +64530,7 @@ mae
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64508,16 +64588,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+82.600
 </td>
 <td style="text-align:right;">
-NA
+0.495
 </td>
 <td style="text-align:right;">
-NA
+82.000
 </td>
 <td style="text-align:right;">
-NA
+83.000
 </td>
 </tr>
 <tr>
@@ -64528,7 +64608,7 @@ noise_to_swc
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64567,7 +64647,7 @@ sd_diff
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64606,7 +64686,7 @@ swc
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64684,7 +64764,7 @@ use_monitoring
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -64810,7 +64890,7 @@ bias_ci90_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64849,7 +64929,7 @@ bias_ci90_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64888,7 +64968,7 @@ tost_p
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64966,7 +65046,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65050,7 +65130,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -65084,7 +65164,7 @@ icc21
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65123,7 +65203,7 @@ icc_ci_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65162,7 +65242,7 @@ icc_ci_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65206,7 +65286,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -65240,7 +65320,7 @@ mae
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65298,16 +65378,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+82.600
 </td>
 <td style="text-align:right;">
-NA
+0.495
 </td>
 <td style="text-align:right;">
-NA
+82.000
 </td>
 <td style="text-align:right;">
-NA
+83.000
 </td>
 </tr>
 <tr>
@@ -65318,7 +65398,7 @@ noise_to_swc
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65357,7 +65437,7 @@ sd_diff
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65396,7 +65476,7 @@ swc
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65474,7 +65554,7 @@ use_monitoring
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -65600,7 +65680,7 @@ cadera_golpeo_extension_max_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65639,7 +65719,7 @@ cadera_golpeo_extension_max_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -65658,16 +65738,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -65678,7 +65758,7 @@ cadera_golpeo_rango_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65736,16 +65816,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+-0.123
 </td>
 <td style="text-align:right;">
-NA
+0.274
 </td>
 <td style="text-align:right;">
-NA
+-0.613
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -65756,7 +65836,7 @@ contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65795,7 +65875,7 @@ diferencia_ms
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65834,7 +65914,7 @@ rodilla_apoyo_flexion_contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65873,7 +65953,7 @@ rodilla_apoyo_flexion_contacto_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65912,7 +65992,7 @@ rodilla_golpeo_flexion_max_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -65951,7 +66031,7 @@ rodilla_golpeo_flexion_max_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -65970,16 +66050,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -65990,7 +66070,7 @@ tronco_inclinacion_lateral_contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66029,7 +66109,7 @@ tronco_inclinacion_lateral_contacto_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66068,7 +66148,7 @@ tronco_inclinacion_sagital_contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66107,7 +66187,7 @@ tronco_inclinacion_sagital_contacto_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66146,7 +66226,7 @@ velocidad_balon_ms
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66185,7 +66265,7 @@ cadera_golpeo_extension_max_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66224,7 +66304,7 @@ cadera_golpeo_rango_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66263,7 +66343,7 @@ contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -66341,7 +66421,7 @@ fps
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -66360,16 +66440,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+120.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+120.000
 </td>
 <td style="text-align:right;">
-NA
+120.000
 </td>
 </tr>
 <tr>
@@ -66380,7 +66460,7 @@ lado
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -66419,7 +66499,7 @@ rodilla_apoyo_flexion_contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66458,7 +66538,7 @@ rodilla_golpeo_flexion_max_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66497,7 +66577,7 @@ tronco_inclinacion_lateral_contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66536,7 +66616,7 @@ tronco_inclinacion_sagital_contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66623,7 +66703,7 @@ cadera_golpeo_extension_max_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66662,7 +66742,7 @@ cadera_golpeo_extension_max_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -66681,16 +66761,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -66701,7 +66781,7 @@ cadera_golpeo_rango_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66759,16 +66839,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+-0.123
 </td>
 <td style="text-align:right;">
-NA
+0.274
 </td>
 <td style="text-align:right;">
-NA
+-0.613
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -66779,7 +66859,7 @@ contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66818,7 +66898,7 @@ diferencia_ms
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66857,7 +66937,7 @@ rodilla_apoyo_flexion_contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66896,7 +66976,7 @@ rodilla_apoyo_flexion_contacto_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66935,7 +67015,7 @@ rodilla_golpeo_flexion_max_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -66974,7 +67054,7 @@ rodilla_golpeo_flexion_max_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -66993,16 +67073,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -67013,7 +67093,7 @@ tronco_inclinacion_lateral_contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67052,7 +67132,7 @@ tronco_inclinacion_lateral_contacto_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67091,7 +67171,7 @@ tronco_inclinacion_sagital_contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67130,7 +67210,7 @@ tronco_inclinacion_sagital_contacto_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67169,7 +67249,7 @@ velocidad_balon_ms
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67208,7 +67288,7 @@ cadera_golpeo_extension_max_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67247,7 +67327,7 @@ cadera_golpeo_rango_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67286,7 +67366,7 @@ contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -67364,7 +67444,7 @@ fps
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -67383,16 +67463,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+120.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+120.000
 </td>
 <td style="text-align:right;">
-NA
+120.000
 </td>
 </tr>
 <tr>
@@ -67403,7 +67483,7 @@ lado
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -67442,7 +67522,7 @@ rodilla_apoyo_flexion_contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67481,7 +67561,7 @@ rodilla_golpeo_flexion_max_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67520,7 +67600,7 @@ tronco_inclinacion_lateral_contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67559,7 +67639,7 @@ tronco_inclinacion_sagital_contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67646,7 +67726,7 @@ cadera_golpeo_extension_max_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67685,7 +67765,7 @@ cadera_golpeo_extension_max_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -67704,16 +67784,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -67724,7 +67804,7 @@ cadera_golpeo_rango_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67782,16 +67862,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+-0.123
 </td>
 <td style="text-align:right;">
-NA
+0.274
 </td>
 <td style="text-align:right;">
-NA
+-0.613
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -67802,7 +67882,7 @@ contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67841,7 +67921,7 @@ diferencia_ms
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67880,7 +67960,7 @@ rodilla_apoyo_flexion_contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67919,7 +67999,7 @@ rodilla_apoyo_flexion_contacto_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67958,7 +68038,7 @@ rodilla_golpeo_flexion_max_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -67997,7 +68077,7 @@ rodilla_golpeo_flexion_max_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -68016,16 +68096,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -68036,7 +68116,7 @@ tronco_inclinacion_lateral_contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68075,7 +68155,7 @@ tronco_inclinacion_lateral_contacto_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68114,7 +68194,7 @@ tronco_inclinacion_sagital_contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68153,7 +68233,7 @@ tronco_inclinacion_sagital_contacto_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68192,7 +68272,7 @@ velocidad_balon_ms
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68231,7 +68311,7 @@ cadera_golpeo_extension_max_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68270,7 +68350,7 @@ cadera_golpeo_rango_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68309,7 +68389,7 @@ contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -68387,7 +68467,7 @@ fps
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -68406,16 +68486,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+120.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+120.000
 </td>
 <td style="text-align:right;">
-NA
+120.000
 </td>
 </tr>
 <tr>
@@ -68426,7 +68506,7 @@ lado
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -68465,7 +68545,7 @@ rodilla_apoyo_flexion_contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68504,7 +68584,7 @@ rodilla_golpeo_flexion_max_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68543,7 +68623,7 @@ tronco_inclinacion_lateral_contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68582,7 +68662,7 @@ tronco_inclinacion_sagital_contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68669,7 +68749,7 @@ cadera_golpeo_extension_max_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68708,7 +68788,7 @@ cadera_golpeo_extension_max_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -68727,16 +68807,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -68747,7 +68827,7 @@ cadera_golpeo_rango_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68805,16 +68885,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+-0.123
 </td>
 <td style="text-align:right;">
-NA
+0.274
 </td>
 <td style="text-align:right;">
-NA
+-0.613
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -68825,7 +68905,7 @@ contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68864,7 +68944,7 @@ diferencia_ms
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68903,7 +68983,7 @@ rodilla_apoyo_flexion_contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68942,7 +69022,7 @@ rodilla_apoyo_flexion_contacto_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -68981,7 +69061,7 @@ rodilla_golpeo_flexion_max_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69020,7 +69100,7 @@ rodilla_golpeo_flexion_max_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -69039,16 +69119,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -69059,7 +69139,7 @@ tronco_inclinacion_lateral_contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69098,7 +69178,7 @@ tronco_inclinacion_lateral_contacto_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69137,7 +69217,7 @@ tronco_inclinacion_sagital_contacto_balon
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69176,7 +69256,7 @@ tronco_inclinacion_sagital_contacto_dif
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69215,7 +69295,7 @@ velocidad_balon_ms
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69254,7 +69334,7 @@ cadera_golpeo_extension_max_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69293,7 +69373,7 @@ cadera_golpeo_rango_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69332,7 +69412,7 @@ contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -69410,7 +69490,7 @@ fps
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -69429,16 +69509,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+120.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+120.000
 </td>
 <td style="text-align:right;">
-NA
+120.000
 </td>
 </tr>
 <tr>
@@ -69449,7 +69529,7 @@ lado
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -69488,7 +69568,7 @@ rodilla_apoyo_flexion_contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69527,7 +69607,7 @@ rodilla_golpeo_flexion_max_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69566,7 +69646,7 @@ tronco_inclinacion_lateral_contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69605,7 +69685,7 @@ tronco_inclinacion_sagital_contacto_tobillo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69693,7 +69773,7 @@ altura_px
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69732,7 +69812,7 @@ disparo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69771,7 +69851,7 @@ err_j1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69810,7 +69890,7 @@ err_j11
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69849,7 +69929,7 @@ err_j12
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69888,7 +69968,7 @@ err_j13
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69927,7 +70007,7 @@ err_j14
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -69966,7 +70046,7 @@ err_j15
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70005,7 +70085,7 @@ err_j16
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70044,7 +70124,7 @@ err_j2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70083,7 +70163,7 @@ err_j3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70122,7 +70202,7 @@ err_j4
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70161,7 +70241,7 @@ err_j5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70200,7 +70280,7 @@ err_j6
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70239,7 +70319,7 @@ error_medio_cruzado_px
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70278,7 +70358,7 @@ error_medio_px
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70317,7 +70397,7 @@ escala
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70356,12 +70436,12 @@ fotograma
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -70395,7 +70475,7 @@ sigma_eje_px
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70434,7 +70514,7 @@ x_j0
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70473,7 +70553,7 @@ x_j1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70512,7 +70592,7 @@ x_j10
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70551,7 +70631,7 @@ x_j11
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70590,7 +70670,7 @@ x_j12
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70629,7 +70709,7 @@ x_j13
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70668,7 +70748,7 @@ x_j14
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70707,7 +70787,7 @@ x_j15
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70746,7 +70826,7 @@ x_j16
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70785,7 +70865,7 @@ x_j2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70824,7 +70904,7 @@ x_j3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70863,7 +70943,7 @@ x_j4
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70902,7 +70982,7 @@ x_j5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70941,7 +71021,7 @@ x_j6
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70980,7 +71060,7 @@ x_j7
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71019,7 +71099,7 @@ x_j8
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71058,7 +71138,7 @@ x_j9
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71097,7 +71177,7 @@ y_j0
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71136,7 +71216,7 @@ y_j1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71175,7 +71255,7 @@ y_j10
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71214,7 +71294,7 @@ y_j11
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71253,7 +71333,7 @@ y_j12
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71292,7 +71372,7 @@ y_j13
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71331,7 +71411,7 @@ y_j14
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71370,7 +71450,7 @@ y_j15
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71409,7 +71489,7 @@ y_j16
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71448,7 +71528,7 @@ y_j2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71487,7 +71567,7 @@ y_j3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71526,7 +71606,7 @@ y_j4
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71565,7 +71645,7 @@ y_j5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71604,7 +71684,7 @@ y_j6
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71643,7 +71723,7 @@ y_j7
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71682,7 +71762,7 @@ y_j8
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71721,7 +71801,7 @@ y_j9
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71810,7 +71890,7 @@ altura_px
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71849,7 +71929,7 @@ disparo
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71888,7 +71968,7 @@ err_j1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71927,7 +72007,7 @@ err_j11
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -71966,7 +72046,7 @@ err_j12
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72005,7 +72085,7 @@ err_j13
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72044,7 +72124,7 @@ err_j14
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72083,7 +72163,7 @@ err_j15
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72122,7 +72202,7 @@ err_j16
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72161,7 +72241,7 @@ err_j2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72200,7 +72280,7 @@ err_j3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72239,7 +72319,7 @@ err_j4
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72278,7 +72358,7 @@ err_j5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72317,7 +72397,7 @@ err_j6
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72356,7 +72436,7 @@ error_medio_cruzado_px
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72395,7 +72475,7 @@ error_medio_px
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72434,7 +72514,7 @@ escala
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72473,12 +72553,12 @@ fotograma
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -72512,7 +72592,7 @@ sigma_eje_px
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72551,7 +72631,7 @@ x_j0
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72590,7 +72670,7 @@ x_j1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72629,7 +72709,7 @@ x_j10
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72668,7 +72748,7 @@ x_j11
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72707,7 +72787,7 @@ x_j12
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72746,7 +72826,7 @@ x_j13
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72785,7 +72865,7 @@ x_j14
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72824,7 +72904,7 @@ x_j15
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72863,7 +72943,7 @@ x_j16
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72902,7 +72982,7 @@ x_j2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72941,7 +73021,7 @@ x_j3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -72980,7 +73060,7 @@ x_j4
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73019,7 +73099,7 @@ x_j5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73058,7 +73138,7 @@ x_j6
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73097,7 +73177,7 @@ x_j7
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73136,7 +73216,7 @@ x_j8
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73175,7 +73255,7 @@ x_j9
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73214,7 +73294,7 @@ y_j0
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73253,7 +73333,7 @@ y_j1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73292,7 +73372,7 @@ y_j10
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73331,7 +73411,7 @@ y_j11
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73370,7 +73450,7 @@ y_j12
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73409,7 +73489,7 @@ y_j13
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73448,7 +73528,7 @@ y_j14
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73487,7 +73567,7 @@ y_j15
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73526,7 +73606,7 @@ y_j16
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73565,7 +73645,7 @@ y_j2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73604,7 +73684,7 @@ y_j3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73643,7 +73723,7 @@ y_j4
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73682,7 +73762,7 @@ y_j5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73721,7 +73801,7 @@ y_j6
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73760,7 +73840,7 @@ y_j7
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73799,7 +73879,7 @@ y_j8
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73838,7 +73918,7 @@ y_j9
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -73926,7 +74006,7 @@ azimuth
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -73965,7 +74045,7 @@ cadera_golpeo_extension_max
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74004,7 +74084,7 @@ cadera_golpeo_rango
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74043,7 +74123,7 @@ contact_frame
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -74082,7 +74162,7 @@ fps
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74121,7 +74201,7 @@ h_native_px
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74199,7 +74279,7 @@ kli_z
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74238,7 +74318,7 @@ momento_cadera_flexor_max
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74277,7 +74357,7 @@ momento_rodilla_extensor_max
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74316,7 +74396,7 @@ momento_rodilla_flexor_max
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74355,7 +74435,7 @@ order
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -74394,7 +74474,7 @@ peak_ankle_speed
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74438,7 +74518,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -74472,7 +74552,7 @@ rodilla_apoyo_flexion_contacto
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74511,7 +74591,7 @@ rodilla_golpeo_flexion_max
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74550,7 +74630,7 @@ side
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -74589,7 +74669,7 @@ swapped_frames
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -74628,7 +74708,7 @@ tronco_inclinacion_lateral_contacto
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74667,7 +74747,7 @@ tronco_inclinacion_sagital_contacto
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74832,7 +74912,7 @@ azimuth
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -74871,7 +74951,7 @@ cadera_golpeo_extension_max
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74910,7 +74990,7 @@ cadera_golpeo_rango
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -74949,7 +75029,7 @@ contact_frame
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -74988,7 +75068,7 @@ fps
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75027,7 +75107,7 @@ h_native_px
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75105,7 +75185,7 @@ kli_z
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75144,7 +75224,7 @@ momento_cadera_flexor_max
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75183,7 +75263,7 @@ momento_rodilla_extensor_max
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75222,7 +75302,7 @@ momento_rodilla_flexor_max
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75261,7 +75341,7 @@ order
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -75300,7 +75380,7 @@ peak_ankle_speed
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75344,7 +75424,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -75378,7 +75458,7 @@ rodilla_apoyo_flexion_contacto
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75417,7 +75497,7 @@ rodilla_golpeo_flexion_max
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75456,7 +75536,7 @@ side
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -75495,7 +75575,7 @@ swapped_frames
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -75534,7 +75614,7 @@ tronco_inclinacion_lateral_contacto
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75573,7 +75653,7 @@ tronco_inclinacion_sagital_contacto
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75738,7 +75818,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75777,7 +75857,7 @@ calib_slope
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75894,7 +75974,7 @@ gt_mean
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75933,7 +76013,7 @@ gt_sd
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -75972,7 +76052,7 @@ icc21
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76011,7 +76091,7 @@ icc_ci_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76050,7 +76130,7 @@ icc_ci_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76167,7 +76247,7 @@ loa_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76206,7 +76286,7 @@ loa_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76245,7 +76325,7 @@ mae
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76284,7 +76364,7 @@ mae_ci_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76323,7 +76403,7 @@ mae_ci_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76362,12 +76442,12 @@ n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -76401,7 +76481,7 @@ r
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76440,7 +76520,7 @@ rmse
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76479,7 +76559,7 @@ sdd
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76644,7 +76724,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76683,7 +76763,7 @@ calib_slope
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76722,11 +76802,12 @@ height
 text
 </td>
 <td style="text-align:left;">
+unknown
 </td>
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -76760,7 +76841,7 @@ icc21
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76799,7 +76880,7 @@ loa_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76838,7 +76919,7 @@ loa_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76877,7 +76958,7 @@ mae
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76916,7 +76997,7 @@ n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -76935,16 +77016,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+162.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+162.000
 </td>
 <td style="text-align:right;">
-NA
+162.000
 </td>
 </tr>
 <tr>
@@ -76955,7 +77036,7 @@ r
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -76999,7 +77080,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -77033,7 +77114,7 @@ rmse
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77072,7 +77153,7 @@ sdd
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77159,7 +77240,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77198,7 +77279,7 @@ calib_slope
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77242,7 +77323,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -77276,7 +77357,7 @@ icc21
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77359,7 +77440,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -77393,7 +77474,7 @@ loa_high
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77432,7 +77513,7 @@ loa_low
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77471,7 +77552,7 @@ mae
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77510,7 +77591,7 @@ n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -77549,7 +77630,7 @@ r
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77588,7 +77669,7 @@ rmse
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77627,7 +77708,7 @@ sdd
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77671,7 +77752,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -77753,7 +77834,7 @@ bias
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77792,7 +77873,7 @@ icc21
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77831,7 +77912,7 @@ mae
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77875,7 +77956,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -77909,7 +77990,7 @@ r
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -77953,7 +78034,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -78767,8 +78848,9 @@ several sheets; a sheet of notes or a codebook is treated as
 documentation when the file has another table. Following DDI, a column
 is described by orthogonal facets rather than a single type:
 <code>representation</code> (numeric/text/datetime/code — how it is
-stored), <code>measurement_level</code> (Stevens:
-nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
 reaction_time/age/gender/likert/id/…), <code>role</code>
 (identifier/measure/condition/timestamp), <code>unit</code>, and a
 <code>quality</code> state (ok/empty/constant). Concepts are detected by
@@ -79100,21 +79182,30 @@ How Replication Check works
 studies for which replication or reproduction studies exist in the FLoRA
 database.</p>
 <p>The Replication Check module compares the reference list against
-studies in the FLoRA (FORRT Library of Replication Attempts) database
-based on the DOI. If a study in the database is found, a reminder is
-provided that a replication or reproduction of the original study
-exists, and should be cited. No reminder is given when the paper already
-cites that replication or reproduction (matched by its DOI).</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
 <p>It is possible the original study was cited for other reasons than
 the empirical claim tested, or that the replication/reproduction in the
 FLoRA database is for only one of the studies in the paper, and not the
 study the authors discuss.</p>
 <p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
 <p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
 Wallrich</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
