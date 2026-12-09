@@ -3,6 +3,7 @@
  "module": "repo_check",
  "looked_at": [
   "1059_v1",
+  "1065_v1",
   "1066_v1",
   "1067_v2",
   "1068_v1",
@@ -335,6 +336,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1 file in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 1 file naming problem to fix.",
+   "findings": []
+  },
+  {
+   "id": "1065_v1",
+   "title": "Reliability and precision of the myoelectric fatigue signature: a variance-component decomposition across a sustained isometric contraction held to task failure: Reliability and precision of the myoelectric fatigue signature",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1065",
+   "published": "2026-09-15",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://osf.io/t8g6w (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]

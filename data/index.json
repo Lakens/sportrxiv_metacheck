@@ -2768,6 +2768,37 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "1065_v1",
+   "base_id": "1065",
+   "version": 1,
+   "title": "Reliability and precision of the myoelectric fatigue signature: a variance-component decomposition across a sustained isometric contraction held to task failure: Reliability and precision of the myoelectric fatigue signature",
+   "authors": [
+    "Brian Benitez"
+   ],
+   "published": "2026-09-15",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1065",
+   "checked": "2026-12-09T23:06:12+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
