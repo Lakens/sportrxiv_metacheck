@@ -197,7 +197,7 @@ When the Clock Is Wrong: Event-Tracking Timing Errors and Their Effect
 on Event-Level External Load Monitoring in Elite Football
 </p>
 <p class="meta">
-2026-12-07 · Metacheck 0.5.2.3
+2026-12-09 · Metacheck 0.5.2.29
 </p>
 </header>
 <div class="mc-main">
@@ -2938,8 +2938,8 @@ use; it is not a script to run on its own.</td>
 <tr class="odd">
 <td>coeff_sweep.py</td>
 <td>Stopped with an error</td>
-<td><code>FileNotFoundError: [Errno 2] No such file or directory:
-‘data/sportec/metadata’</code></td>
+<td><code>FileNotFoundError:
+benchmark/unsynced/J03WMX.parquet</code></td>
 </tr>
 <tr class="even">
 <td>config.py</td>
@@ -3017,8 +3017,8 @@ use; it is not a script to run on its own.</td>
 <tr class="odd">
 <td>score_sweep.py</td>
 <td>Stopped with an error</td>
-<td><code>FileNotFoundError: [Errno 2] No such file or directory:
-‘data/sportec/metadata’</code></td>
+<td><code>FileNotFoundError:
+benchmark/unsynced/J03WMX.parquet</code></td>
 </tr>
 <tr class="even">
 <td>sportec_data.py</td>
@@ -3066,9 +3066,9 @@ the ones below it.</p>
 <ul>
 <li><code>benchmark.py</code> reads <code>event_corrected</code>.</li>
 <li><code>cand_sweep.py</code> reads <code>metadata</code>.</li>
-<li><code>coeff_sweep.py</code> reads <code>metadata</code>.</li>
+<li><code>coeff_sweep.py</code> reads <code>J03WMX.parquet</code>.</li>
 <li><code>main.py</code> reads <code>event</code>.</li>
-<li><code>score_sweep.py</code> reads <code>metadata</code>.</li>
+<li><code>score_sweep.py</code> reads <code>J03WMX.parquet</code>.</li>
 <li><code>tutorial.ipynb</code> reads <code>metadata</code>.</li>
 </ul>
 <p>The script stops at the line that reads the file.</p>
@@ -3728,27 +3728,17 @@ sportec_data.py (by benchmark.py, evaluate.py, main.py, animator.py,
 tutorial.ipynb, paper1_reproduce.ipynb); figstyle.py (by make_fig2.py,
 make_graphical_abstract_525.py). Running against current package
 versions: a break can reflect version drift, which argues for pinning
-versions (e.g. in a <code>requirements.txt</code>). <strong>3 scripts
-stopped on a file another script writes</strong>, so they were run once
-more after the other scripts: <code>cand_sweep.py</code>
-(J03WMX.parquet); <code>coeff_sweep.py</code> (J03WMX.parquet);
-<code>score_sweep.py</code> (J03WMX.parquet). One file was written in
-another folder than where the script looked, so before that run we
-copied it there:
-<code>experiments/benchmark/unsynced/J03WMX.parquet</code> to
-<code>experiments/benchmark/gt/J03WMX.parquet</code> for
-<code>cand_sweep.py</code>. The scripts assume they all run from one
-folder; saying which, or building paths from the top of the project (as
-with <code>here::here()</code>), solves this. Which script must run
-first can be stated in a README, or shown by numbering the file names
-(01_, 02_). <strong>A script looked for a file in another folder than
-the deposit has it</strong>, so before running it once more we copied it
-there: <code>benchmark/unsynced/J03WMX.parquet</code> to
+versions (e.g. in a <code>requirements.txt</code>). <strong>A script
+looked for a file in another folder than the deposit has it</strong>, so
+before running it once more we copied it there:
+<code>benchmark/unsynced/J03WMX.parquet</code> to
 <code>experiments/benchmark/unsynced/J03WMX.parquet</code> for
-<code>cand_sweep.py</code>. Building paths from the top of the project
-(as with <code>here::here()</code>), or keeping the folders the code
-expects, solves this. <strong>2 scripts need a person</strong> to answer
-a question or use an app, which cannot be reproduced without one:
+<code>cand_sweep.py</code>; the folder <code>benchmark/</code> to
+<code>experiments/benchmark/</code> for <code>cand_sweep.py</code>.
+Building paths from the top of the project (as with
+<code>here::here()</code>), or keeping the folders the code expects,
+solves this. <strong>2 scripts need a person</strong> to answer a
+question or use an app, which cannot be reproduced without one:
 animator.py, evaluate.py. Reading the answer from a file or an argument,
 with a default, solves this.</p>
 <div style="max-height:40em;overflow:auto;">
@@ -3780,7 +3770,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-3.0
+5.1
 </td>
 </tr>
 <tr>
@@ -3793,7 +3783,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-3.1
+3.5
 </td>
 </tr>
 <tr>
@@ -3806,7 +3796,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.8
+2.0
 </td>
 </tr>
 <tr>
@@ -3819,7 +3809,7 @@ needs_a_person
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-4.5
+4.7
 </td>
 </tr>
 <tr>
@@ -3833,7 +3823,7 @@ errored
 FileNotFoundError
 </td>
 <td style="text-align:right;">
-2.3
+2.4
 </td>
 </tr>
 <tr>
@@ -3847,7 +3837,7 @@ errored
 FileNotFoundError
 </td>
 <td style="text-align:right;">
-2.3
+2.8
 </td>
 </tr>
 <tr>
@@ -3861,7 +3851,7 @@ errored
 FileNotFoundError
 </td>
 <td style="text-align:right;">
-2.2
+3.0
 </td>
 </tr>
 <tr>
@@ -3874,7 +3864,7 @@ needs_a_person
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.4
+1.7
 </td>
 </tr>
 <tr>
@@ -3888,7 +3878,7 @@ errored
 ModuleNotFoundError
 </td>
 <td style="text-align:right;">
-0.5
+1.3
 </td>
 </tr>
 <tr>
@@ -3902,7 +3892,7 @@ errored
 FileNotFoundError
 </td>
 <td style="text-align:right;">
-2.3
+2.9
 </td>
 </tr>
 <tr>
@@ -3915,7 +3905,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-4.4
+4.9
 </td>
 </tr>
 <tr>
@@ -3928,7 +3918,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-2.2
+2.7
 </td>
 </tr>
 <tr>
@@ -3942,7 +3932,7 @@ errored
 FileNotFoundError
 </td>
 <td style="text-align:right;">
-2.4
+2.7
 </td>
 </tr>
 <tr>
@@ -3955,7 +3945,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.7
+2.3
 </td>
 </tr>
 <tr>
@@ -3969,7 +3959,7 @@ errored
 FileNotFoundError
 </td>
 <td style="text-align:right;">
-3.1
+3.0
 </td>
 </tr>
 <tr>
@@ -4360,13 +4350,30 @@ Traceback (most recent call last):
   File &quot;/sandbox/experiments/coeff_sweep.py&quot;, line 81, in main
     cache = load_data()
             ^^^^^^^^^^^
-  File &quot;/sandbox/experiments/evaluate.py&quot;, line 59, in load_data
-    &quot;tracking&quot;: SportecData(mid).format_tracking_for_syncer(margin),
-                ^^^^^^^^^^^^^^^^
-  File &quot;/sandbox/tools/sportec_data.py&quot;, line 51, in __init__
-    meta_files = [f for f in os.listdir(META_DIR) if &quot;matchinformation&quot; in f and match_id in f]
-                             ^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: &#39;data/sportec/metadata&#39;</code></pre>
+  File &quot;/sandbox/experiments/evaluate.py&quot;, line 54, in load_data
+    input_events = pd.read_parquet(f&quot;{UNSYNCED_DIR}/{mid}.parquet&quot;)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parquet.py&quot;, line 760, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parquet.py&quot;, line 296, in read
+    pa_table = self.api.parquet.read_table(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pyarrow/parquet/core.py&quot;, line 1915, in read_table
+    dataset = ParquetDataset(
+              ^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pyarrow/parquet/core.py&quot;, line 1491, in __init__
+    self._dataset = ds.dataset(path_or_paths, filesystem=filesystem,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pyarrow/dataset.py&quot;, line 790, in dataset
+    return _filesystem_dataset(source, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pyarrow/dataset.py&quot;, line 472, in _filesystem_dataset
+    fs, paths_or_selector = _ensure_single_source(source, filesystem)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pyarrow/dataset.py&quot;, line 437, in _ensure_single_source
+    raise FileNotFoundError(path)
+FileNotFoundError: benchmark/unsynced/J03WMX.parquet</code></pre>
 </div>
 <div class="callout-tip" title="Output — evaluate.py (needs_a_person)" collapse="true">
 <p><strong>Messages / errors (stderr):</strong></p>
@@ -4486,13 +4493,30 @@ Traceback (most recent call last):
   File &quot;/sandbox/experiments/score_sweep.py&quot;, line 138, in main
     cache = load_data()
             ^^^^^^^^^^^
-  File &quot;/sandbox/experiments/evaluate.py&quot;, line 59, in load_data
-    &quot;tracking&quot;: SportecData(mid).format_tracking_for_syncer(margin),
-                ^^^^^^^^^^^^^^^^
-  File &quot;/sandbox/tools/sportec_data.py&quot;, line 51, in __init__
-    meta_files = [f for f in os.listdir(META_DIR) if &quot;matchinformation&quot; in f and match_id in f]
-                             ^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: &#39;data/sportec/metadata&#39;</code></pre>
+  File &quot;/sandbox/experiments/evaluate.py&quot;, line 54, in load_data
+    input_events = pd.read_parquet(f&quot;{UNSYNCED_DIR}/{mid}.parquet&quot;)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parquet.py&quot;, line 760, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parquet.py&quot;, line 296, in read
+    pa_table = self.api.parquet.read_table(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pyarrow/parquet/core.py&quot;, line 1915, in read_table
+    dataset = ParquetDataset(
+              ^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pyarrow/parquet/core.py&quot;, line 1491, in __init__
+    self._dataset = ds.dataset(path_or_paths, filesystem=filesystem,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pyarrow/dataset.py&quot;, line 790, in dataset
+    return _filesystem_dataset(source, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pyarrow/dataset.py&quot;, line 472, in _filesystem_dataset
+    fs, paths_or_selector = _ensure_single_source(source, filesystem)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pyarrow/dataset.py&quot;, line 437, in _ensure_single_source
+    raise FileNotFoundError(path)
+FileNotFoundError: benchmark/unsynced/J03WMX.parquet</code></pre>
 </div>
 <div class="callout-tip" title="Output — tutorial.ipynb (errored)" collapse="true">
 <p><strong>Messages / errors (stderr):</strong></p>
@@ -7480,7 +7504,7 @@ ETSY
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -7519,7 +7543,7 @@ ELASTIC
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -7558,7 +7582,7 @@ Constant shift
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -7597,7 +7621,7 @@ Raw feed
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -7636,7 +7660,7 @@ event_idx
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -8495,8 +8519,9 @@ several sheets; a sheet of notes or a codebook is treated as
 documentation when the file has another table. Following DDI, a column
 is described by orthogonal facets rather than a single type:
 <code>representation</code> (numeric/text/datetime/code — how it is
-stored), <code>measurement_level</code> (Stevens:
-nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
 reaction_time/age/gender/likert/id/…), <code>role</code>
 (identifier/measure/condition/timestamp), <code>unit</code>, and a
 <code>quality</code> state (ok/empty/constant). Concepts are detected by
@@ -8828,21 +8853,30 @@ How Replication Check works
 studies for which replication or reproduction studies exist in the FLoRA
 database.</p>
 <p>The Replication Check module compares the reference list against
-studies in the FLoRA (FORRT Library of Replication Attempts) database
-based on the DOI. If a study in the database is found, a reminder is
-provided that a replication or reproduction of the original study
-exists, and should be cited. No reminder is given when the paper already
-cites that replication or reproduction (matched by its DOI).</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
 <p>It is possible the original study was cited for other reasons than
 the empirical claim tested, or that the replication/reproduction in the
 FLoRA database is for only one of the studies in the paper, and not the
 study the authors discuss.</p>
 <p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
 <p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
 Wallrich</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck

@@ -342,7 +342,7 @@
      "file": "coeff_sweep.py",
      "outcome": "errored",
      "reason": "file",
-     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'data/sportec/metadata'",
+     "message": "FileNotFoundError: benchmark/unsynced/J03WMX.parquet",
      "missing_files": null
     },
     {
@@ -356,7 +356,7 @@
      "file": "score_sweep.py",
      "outcome": "errored",
      "reason": "file",
-     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'data/sportec/metadata'",
+     "message": "FileNotFoundError: benchmark/unsynced/J03WMX.parquet",
      "missing_files": null
     },
     {
