@@ -3022,6 +3022,37 @@
    }
   },
   {
+   "id": "1042_v2",
+   "base_id": "1042",
+   "version": 2,
+   "title": "The capacity profile of hybrid athletes is a constitutive trait: A 62,000-race compositional panel with two natural experiments",
+   "authors": [
+    "Mauricio Figueroa"
+   ],
+   "published": "2026-09-05",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1042",
+   "checked": "2026-12-10T15:47:13+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "green",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1055_v1",
    "base_id": "1055",
    "version": 1,

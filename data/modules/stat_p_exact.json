@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_exact",
  "looked_at": [
+  "1042_v2",
   "1044_v2",
   "1045_v1",
   "1047_v2",
@@ -893,6 +894,37 @@
     {
      "sentence": "Comparing sexes formally: at family level the interaction is null (p=0.26; bound ±0.018 log/decade -sex-indistinguishable rates of profile remodelling); at plane level the female between-gradient is ~55% of the male (p≈0.03).",
      "mark": "p≈0.03",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1042_v2",
+   "title": "The capacity profile of hybrid athletes is a constitutive trait: A 62,000-race compositional panel with two natural experiments",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1042",
+   "published": "2026-09-05",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 imprecise *p* values out of 14 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Dynamics: within-athlete variograms (bias-free; the leave-pair-out estimator's constant bias is documented), mover detection by χ²(2) against measured noise (frozen p<0.01), hysteresis by projection on the change vector with a trend-selection calibration cohort.",
+     "mark": "p<0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The variogram (γ: 0.48 to 0.62 to 0.88 across gap bins) confirms the shape and closes a variance budget across independent estimators: the mixed model's random-slope dispersion (SD 1.97 units/decade, p≈1e-108) predicts a quadratic drift coefficient of 0.019/y²; the variogram measures 0.022-0.023.",
+     "mark": "p≈1e-108",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The heterogeneity, however, is excursions, not destinies: interleaved split-half slopes cohere (r≈0.19, p≈1e-14) while temporally disjoint career halves show zero slope persistence (-0.003/-0.019; attenuation cannot explain it).",
+     "mark": "p≈1e-14",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Debut ability predicts multi-year retention in a sealed confirmatory test (frozen 2018-22, confirmed 2023: β -0.758 to -0.765, p≈5e-40; bottom-decile debutants return at 33% vs 51% top-decile; β per unit of debut percentile in a logistic model).",
+     "mark": "p≈5e-40",
      "note": "imprecise"
     }
    ]
