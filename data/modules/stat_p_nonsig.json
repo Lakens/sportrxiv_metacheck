@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1050_v3",
   "1052_v1",
   "1053_v1",
   "1055_v1",
@@ -474,6 +475,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 22 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1050_v3",
+   "title": "Perceived Exercise Barriers and Motivational Functioning Among Sustained Users of Digital Exercise Platform",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1050",
+   "published": "2026-08-27",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
