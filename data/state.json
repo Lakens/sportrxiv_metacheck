@@ -1,8 +1,14 @@
 {
- "newest": "2026-12-10T10:26:48Z",
- "backfill_day": "2026-08-25",
+ "newest": "2026-12-10T11:09:47Z",
+ "backfill_day": "2026-08-24",
  "backfill_sent": 92,
- "queue": [],
+ "queue": [
+  {
+   "id": "1047_v2",
+   "published": null,
+   "source": "older"
+  }
+ ],
  "tries": {},
  "skipped": {
   "1202_v1": "not the newest version"
