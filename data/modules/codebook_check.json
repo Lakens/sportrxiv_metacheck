@@ -3,6 +3,7 @@
  "module": "codebook_check",
  "looked_at": [
   "1059_v1",
+  "1060_v1",
   "1061_v1",
   "1062_v1",
   "1064_v1",
@@ -349,6 +350,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 10 variable definitions from codebook/README files.\n-  0 of 149 data columns (0%) are documented in a codebook; 149 are not.\n-  A codebook was found and parsed (10 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 0% of columns matched). For example, the codebook documents ``year``, ``venue``, ``par`` while the data has `year`, `venue`, `par`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
+   "findings": []
+  },
+  {
+   "id": "1060_v1",
+   "title": "Deterministic Human Structural-Health Monitoring Under Bounded-Telemetry Release: A simulated multi-cohort pathway evaluation of retained time, burden reallocation, and evidence-governed safety inference",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1060",
+   "published": "2026-09-09",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 100 extracted data columns.",
    "findings": []
   }
  ]
