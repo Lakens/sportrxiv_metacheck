@@ -3122,6 +3122,40 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "1045_v1",
+   "base_id": "1045",
+   "version": 1,
+   "title": "‘Strength training is something that I always wanted to do:’ A realist-informed theory generation for STRONGER with AGE in community settings for women experiencing perimenopause",
+   "authors": [
+    "Ashley Gluchowski",
+    "Gabrielle Humphreys",
+    "John Downey",
+    "Marlena Klaic"
+   ],
+   "published": "2026-08-25",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1045",
+   "checked": "2026-12-10T12:35:37+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
