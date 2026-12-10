@@ -2991,6 +2991,37 @@
    }
   },
   {
+   "id": "1044_v2",
+   "base_id": "1044",
+   "version": 2,
+   "title": "The hybrid athlete's capacity profile is the same trait in women: A pre-registered thirteen-prediction replication with a natural cross-sex load experiment",
+   "authors": [
+    "Mauricio Figueroa"
+   ],
+   "published": "2026-09-05",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1044",
+   "checked": "2026-12-10T14:14:13+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "green",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1055_v1",
    "base_id": "1055",
    "version": 1,

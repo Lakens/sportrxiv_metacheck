@@ -2,6 +2,7 @@
  "format": 2,
  "module": "codebook_check",
  "looked_at": [
+  "1044_v2",
   "1045_v1",
   "1047_v2",
   "1050_v3",
@@ -367,6 +368,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 100 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "1044_v2",
+   "title": "The hybrid athlete's capacity profile is the same trait in women: A pre-registered thirteen-prediction replication with a natural cross-sex load experiment",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1044",
+   "published": "2026-09-05",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 422 extracted data columns.",
    "findings": []
   }
  ]

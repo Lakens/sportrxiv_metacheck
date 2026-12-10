@@ -2,6 +2,7 @@
  "format": 2,
  "module": "reproducibility_check",
  "looked_at": [
+  "1044_v2",
   "1045_v1",
   "1047_v2",
   "1050_v3",
@@ -1022,6 +1023,86 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "1044_v2",
+   "title": "The hybrid athlete's capacity profile is the same trait in women: A pre-registered thirteen-prediction replication with a natural cross-sex load experiment",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1044",
+   "published": "2026-09-05",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "hyrox_longitudinal_ALD.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "hyrox_longitudinal_ALD.py: error: the following arguments are required: mode",
+     "missing_files": null
+    },
+    {
+     "file": "hyrox_ranking_indexer.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "hyrox_ranking_indexer.py: error: the following arguments are required: mode",
+     "missing_files": null
+    },
+    {
+     "file": "hyrox_splits_cohort.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "hyrox_splits_cohort.py: error: the following arguments are required: mode",
+     "missing_files": null
+    },
+    {
+     "file": "emparelhamento_M_d.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'hyrox_out/cohort_splits_long_E2full.csv'",
+     "missing_files": "cohort_splits_long_e2full.csv"
+    },
+    {
+     "file": "p1_p2_continuum_trait.py",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "piloto_F_analise.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'hyrox_out/women_E2_targets_splits_long.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "qf2_forma_comparada.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'hyrox_out/cohort_splits_long_E2full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "saltos_B.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'cohort_splits_long.csv'",
+     "missing_files": "cohort_splits_long.csv"
+    },
+    {
+     "file": "saltos_C.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'cohort_splits_long.csv'",
+     "missing_files": "cohort_splits_long.csv"
+    },
+    {
+     "file": "cascata_T4.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'hyrox_out/cohort_splits_long.csv'",
+     "missing_files": "cohort_splits_long.csv"
+    }
+   ],
+   "scripts": 42
   }
  ]
 }

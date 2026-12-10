@@ -2,6 +2,7 @@
  "format": 2,
  "module": "power",
  "looked_at": [
+  "1044_v2",
   "1045_v1",
   "1047_v2",
   "1050_v3",
@@ -356,6 +357,29 @@
     {
      "sentence": "Table 2. Weather models, PGA Championship 2010-2026 (n = 17).Note. ERA5 reanalysis at venue coordinates via the Open-Meteo Historical Weather API, 68 championship play days. Model 2 R² is inflated by 11 venue indicators on 17 observations and should not be interpreted as explanatory power. Power to detect an effect of +0.298 strokes per mph in Model 3 is approximately 39%.",
      "note": "Not found: the alpha level, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "1044_v2",
+   "title": "The hybrid athlete's capacity profile is the same trait in women: A pre-registered thirteen-prediction replication with a natural cross-sex load experiment",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1044",
+   "published": "2026-09-05",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 3 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "Before any longitudinal outcome was computed, a blind power simulation using only the cohort's structure (575 athletes; noise measured blind to age) showed power 0.21 to detect half the male cross-sectional ageing magnitude (0.48 at full magnitude). By the frozen gate rule, every longitudinal analysis in the women's cohort is capped at exploratory; the between-athlete and structural analyses, and everything on the fullfield pilot and transition corpora, carry their own (higher) ceilings.",
+     "note": "Not found: the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "-including the predicted failure). ✓ ✓ Cross-family gradients replicate: power is the family age punishes (+0.028 log/decade [+0.018; +0.039]; male +0.034-0.041), robust to the position-in-race adversarial check. The sealed withinathlete fit was run once and is non-informative exactly as predicted: the pre-declared negative control failed (PC1-within -2.51 where ≈0 was required; male -1.45), diagnosing age-period-cohort confounding in a 2021-26 window -the methodological prediction (P6) that the model would fail in this specific way is itself a replication. The between-athlete slope (+0.103/d…",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "For 9,630 OpenPro pairs from 4,216 athletes -three times the male study -the load penalty is +0.338 log [+0.334; +0.343] (~40%; male +0.290, consistent with the larger female mean dose of +0.44 log). Three male findings replicate at higher power. (i) The penalty is equivalent across profiles: TOST establishes ±2%/SD (p=1.5e-4) and ±3%/SD (p<1e-5); at n=4,216 the coefficients are no longer statistical zeros (strength +0.8%/SD, p=0.02) but the magnitude is minuscule against a 40% shift -and the sign is opposite to the folk hypothesis: if anything, aerobic-leaning athletes absorb load marginall…",
+     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
     }
    ]
   }

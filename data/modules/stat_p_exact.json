@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_exact",
  "looked_at": [
+  "1044_v2",
   "1045_v1",
   "1047_v2",
   "1050_v3",
@@ -871,6 +872,27 @@
     {
      "sentence": "Figure 4. Championship yardage against difficulty, by championship. Solid fit lines indicate p < 0.10; dashed indicate non-significance. The negative association reported for the Open Championship and, more weakly, the U.S. Open does not replicate in the PGA Championship, where the coefficient is positive but not significantly different from zero.",
      "mark": "p < 0.10",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1044_v2",
+   "title": "The hybrid athlete's capacity profile is the same trait in women: A pre-registered thirteen-prediction replication with a natural cross-sex load experiment",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1044",
+   "published": "2026-09-05",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 12 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Trajectory heterogeneity replicates: random-slope dispersion 1.90 SD/decade (male 1.97; p≈1e-23).",
+     "mark": "p≈1e-23",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Comparing sexes formally: at family level the interaction is null (p=0.26; bound ±0.018 log/decade -sex-indistinguishable rates of profile remodelling); at plane level the female between-gradient is ~55% of the male (p≈0.03).",
+     "mark": "p≈0.03",
      "note": "imprecise"
     }
    ]

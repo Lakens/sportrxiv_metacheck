@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "1044_v2",
   "1045_v1",
   "1047_v2",
   "1050_v3",
@@ -579,6 +580,22 @@
      "reference": "Hoffmann, T. C., Glasziou, P. P., Boutron, I., Milne, R., Perera, R., Moher, D., Altman, D. G., Barbour, V., Macdonald, H., Johnston, M., Lamb, S. E., Dixon-Woods, M., McCulloch, P., Wyatt, J. C., Chan, A.-W., & Michie, S. (2014). Better reporting of interventions: Template for intervention description and replication (TIDieR) checklist and guide. BMJ, 348, g1687. https://doi.org/10.1136/bmj.g1687",
      "link": "https://pubpeer.com/publications/8E1047223E9E5CAD3738C488D794D6",
      "note": "2 comments on PubPeer (by Polistes nimpha PMC: Paul Glasziou)"
+    }
+   ]
+  },
+  {
+   "id": "1044_v2",
+   "title": "The hybrid athlete's capacity profile is the same trait in women: A pre-registered thirteen-prediction replication with a natural cross-sex load experiment",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1044",
+   "published": "2026-09-05",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Longitudinal performance development in PRO and ELITE HYROX competitions across the first seven competitive seasons. Front Physiol. 2026;17:1847569. doi:10.3389/fphys.2026.1847569",
+     "link": "https://pubpeer.com/publications/D1E92E40BB5698C5093F00FEC61101",
+     "note": "2 comments on PubPeer (by Sorastrum americanum, Frontiers)"
     }
    ]
   }
