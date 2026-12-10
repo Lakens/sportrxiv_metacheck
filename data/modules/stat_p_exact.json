@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_exact",
  "looked_at": [
+  "1047_v2",
   "1050_v3",
   "1052_v1",
   "1053_v1",
@@ -97,6 +98,27 @@
   "1214_v1"
  ],
  "papers": [
+  {
+   "id": "1047_v2",
+   "title": "TransMTR: A Foundation Transformer Encoder for Wearable Sensor Time Series in Football",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1047",
+   "published": "2026-12-07",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 9 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Averaging the TransMTR embeddings over ±2.5 s instead of reading the centre embedding lowers kick F1 by 0.035-0.039 at all three budgets (bootstrap 95% intervals within [0.027, 0.051]; TransMTR's centre embedding wins on 40-45 of 51 sessions) and raises the match-speed MAE by 0.12-0.17 m/s (bootstrap p ≤ 0.015; Wilcoxon p = 0.03 at 10% and 0.11-0.18 at 1% and 100%, 7-9 of 12 matches).",
+     "mark": "p ≤ 0.015",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Table 3: TransMTR minus each baseline, on the pooled test metric: difference, sessionlevel bootstrap 95% confidence interval, and number of test sessions on which TransMTR is better. Kick: F1, 51 sessions (positive favours TransMTR). Speed: MAE on the 12 heldout matches, in m/s (negative favours TransMTR). All bootstrap p ≤ 10 -4 ; Wilcoxon p < 10 -8 for kick and p ≤ 0.009 for speed.",
+     "mark": "p ≤ 0.009",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "1204_v1",
    "title": "Game-related statistics discriminating winning and successful teams in British professional basketball: A comparison of the British Basketball League and Super League Basketball eras",
