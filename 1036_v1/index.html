@@ -1,0 +1,1826 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Experiences Conducting Randomised Controlled
+Trials in Sport &amp; Exercise Science as an Early Career Researcher. An
+Opinion Paper</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Experiences Conducting Randomised Controlled Trials in Sport &amp; Exercise Science as an Early Career Researcher: An Opinion Paper">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/sportrxiv_metacheck/1036_v1/">
+<meta property="og:image" content="https://lakens.github.io/sportrxiv_metacheck/1036_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Experiences Conducting Randomised Controlled Trials in Sport &amp; Exercise Science as an Early Career Researcher: An Opinion Paper">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Experiences Conducting Randomised Controlled Trials in Sport &amp;
+Exercise Science as an Early Career Researcher. An Opinion Paper
+</p>
+<p class="meta">
+2026-12-10 · Metacheck 0.5.2.32
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>13</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Power Analysis Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We detected 2 potential power analyses.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We used the LLM model ‘vllm/qwen3.5:4b’ to check the contents of 7
+paragraphs that contained words suggesting they might contain power
+analyses.</p>
+<p>Some essential information could not be detected: statistical_test,
+alpha_level, power, effect_size, effect_size_metric, software</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th class="dt-right">power_<wbr>id</th><th>power_<wbr>type</th><th>statistical_<wbr>test</th><th class="dt-right">sample_<wbr>size</th><th class="dt-right">alpha_<wbr>level</th><th class="dt-right">power</th><th class="dt-right">effect_<wbr>size</th><th>effect_<wbr>size_<wbr>metric</th><th>software</th></tr></thead><tbody><tr><td class="dt-right">1</td><td>apriori</td><td data-na="1"></td><td class="dt-right">23</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td data-na="1"></td><td data-na="1"></td></tr><tr><td class="dt-right">2</td><td>apriori</td><td data-na="1"></td><td class="dt-right">21</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td data-na="1"></td><td data-na="1"></td></tr></tbody></table></div>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>power_<wbr>id</th><th>text</th></tr></thead><tbody><tr><td>1</td><td>In Case Study 1, an <strong>a priori</strong> <strong>power</strong> analysis calculated that a minimum sample size of 23 per group was required. Based on an anticipated retention rate of 80%, the recruitment target was increased to 30 participants per group, for a total goal of 60 participants. Rec…</td></tr><tr><td>2</td><td>Recruitment was more successful in Case Study 3. An <strong>a priori</strong> <strong>power</strong> analysis indicated that 21 participants were required, and the recruitment target was increased to 27 to account for an anticipated attrition rate of approximately 20%. As the study recruited healthy…</td></tr></tbody></table></div>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+</div>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 1 reference with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="fine">Fine <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>All papers that appeared to report data about people or animals that
+need an ethics statement contained one.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(13)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper appears to report data that the authors collected from
+people or animals, and it has an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Despite considerable efforts allocated to recruiting, more than a
+quarter of RCTs fail to reach their planned sample sizes, leading to
+premature termination and other consequences including unpublished
+research (potentially contributing to publication bias), the wasting of
+researchers’ time and resources, low morale for researchers, and
+research questions remaining unaddressed because conducted research is
+not able to answer the research question it was designed to explore
+(Bernardez-Pereira et al., 2014; Briel et al., 2016; 2019; Kasenda et
+al., 2014).</p>
+</blockquote>
+<blockquote>
+<p>Thirty-seven expressions of interest were received, yet only 17
+individuals provided informed consent and continued on to perform their
+familiarisation sessions.</p>
+</blockquote>
+<blockquote>
+<p>From here, 14 participants completed pre-intervention testing and
+were randomised into either ‘Control’ or ‘Intervention’ groups.</p>
+</blockquote>
+<p>Ethics statement:</p>
+<blockquote>
+<p>Improving the feasibility and quality of RCTs in ssport and exercise
+science will require shared responsibility among researchers,
+supervisors, universities, sporting organisations, ethics committees,
+and funding bodies.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 51 references with DOIs. You cited 1 reference with
+comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Button, K. S., Ioannidis, J. P. A., Mokrysz, C., Nosek, B. A., Flint, J., Robinson, E. S. J., &amp; Munafò, M. R. (2013). Power failure: Why small sample size undermines the reliability of neuroscience. Nature Reviews Neuroscience, 14(5), 365-376. https://doi.org/10.1038/nrn3475</td><td class="dt-right">5</td><td>Peer 1, Peer 2, Unregistered Submission, Peer 4, Epilachna gedeensis</td><td><a href="https://pubpeer.com/publications/1A49C6B369AF016708117C098A0E52" target="_blank">link</a></td></tr></tbody></table></div>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 51 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 51 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Experiences conducting randomised controlled trials in sport &amp; exercise science as an early career researcher. An opinion paper. SportRχiv.</p>
+<h3>PRE-PRINT (not peer-reviewed)</h3>
+<p>Early career researchers (ECRs), defined here as researchers within five years of PhD conferral in accordance with the Australian Research Council definition (Australian Research Council, 2024), are particularly vulnerable to the challenges of conducting sufficiently powered RCTs (Beato, 2022). This career stage is often characterised by limited research independence, funding, professional networks, and institutional support, which, together with competing teaching and candidature responsibilities and relatively limited experience managing complex intervention studies, can make the successful delivery of adequately powered RCTs especially difficult (Beato, 2022). While practical recommendations for improving recruitment and retention exist, relatively little has been written about how these challenges are experienced by ECRs or how they influence the feasibility of conducting intervention research in sport and exercise science. Drawing on four contrasting RCTs undertaken by ECRs, together with the existing methodological literature, this current opinion explores the practical realities of recruitment, retention and statistical power, identifies common themes across these experiences, and offers recommendations for researchers, supervisors and institutions seeking to improve the feasibility and quality of future RCTs. By examining studies that differed substantially in their participant populations, intervention demands and recruitment approaches, this paper seeks to identify practical lessons that extend beyond any single research context.</p>
+<h3>Recruitment</h3>
+<p>Recruiting an adequate sample is fundamental to the successful conduct of RCTs. Effective recruitment strategies help researchers build a sufficiently large and representative participant pool to achieve the desired statistical power while maintaining methodological rigour. Recruitment (i.e. the process from study advertisement through to participant enrolment) plays a pivotal role in the success of clinical trials. It involves communication between researchers and potential participants to ensure representation of the target population and to minimise sampling error by maximising sample size and statistical power (Gul &amp; Ali, 2010; Hulley et al., 2013; Keith, 2001). Despite its importance, recruitment remains a significant challenge for researchers, ranking as the second most common obstacle for the conduct of adequately-powered RCTs, behind acquiring funding PRE-PRINT (not peer-reviewed) (Duley et al., 2018). Numerous studies highlight the complexities of recruitment. For example, a systematic review by Harris et al. (2021) revealed an average recruitment rate (i.e. the proportion of eligible participants who consent to participate in a study) of 74% across exercise therapy RCTs, with notable challenges in meeting recruitment goals such as limited participant availability, strict inclusion criteria, and lack of participant motivation. A review of UK-based trials indicated that nearly one-third encountered significant recruitment hurdles, necessitating modifications to study goals or extended enrolment periods (Jacques et al., 2022). Despite considerable efforts allocated to recruiting, more than a quarter of RCTs fail to reach their planned sample sizes, leading to premature termination and other consequences including unpublished research (potentially contributing to publication bias), the wasting of researchers&#x27; time and resources, low morale for researchers, and research questions remaining unaddressed because conducted research is not able to answer the research question it was designed to explore (Bernardez-Pereira et al., 2014; Briel et al., 2016; 2019; Kasenda et al., 2014).</p>
+<p>Qualitative studies provide a detailed and nuanced perspective on some of the reasons behind poor recruitment. RCTs with recruitment challenges often have narrower eligibility criteria, are investigator-sponsored, and may lack appeal to patients or recruiters due to burdensome protocols or outdated interventions (Briel et al., 2019). Recruitment challenges are particularly daunting for inexperienced researchers, who may overestimate volunteer availability and suitability (Gul &amp; Ali, 2010; Khatamian Far, 2018). Recognising these obstacles is crucial, but it is equally important to identify and implement ways to overcome them. Strategies to mitigate recruitment difficulties include offering flexible participation hours, assisting with transport, compensation for participants, and conducting assessments at convenient locations (Gross &amp; Fogg, 2001; Corrigan &amp; Salzer, 2003).</p>
+<p>Effective recruitment strategies must consider the diverse motivations and constraints of potential participants while maintaining methodological rigour. Anastasi et al. (2024) identified altruism, personal benefit, and perceived suitability for the study as primary motivators in prospective research participants. These approaches, though rooted in qualitative research, can also be applied to quantitative PRE-PRINT (not peer-reviewed) studies, emphasising the importance of understanding and addressing the diverse motivations and constraints of potential participants while ensuring the methodological rigour of the study.</p>
+<p>One commonly used strategy among early career researchers is to recruit from university student populations because they are relatively accessible and can provide a convenient source of participants with demographic diversity (Khatamian Far, 2018). However, this convenience must be balanced against several challenges unique to student recruitment and retention including competing commitments and potential lack of interest in research topics (Khatamian Far, 2018). Recruitment can thus be facilitated by conducting the assessment procedures and training at opportune times, such as after the participants&#x27; work or study hours, on weekends, and in places close to where the participants live or work (Gross &amp; Fogg 2001 , Corrigan &amp; Salzer, 2003). It is suggested that effective recruitment strategies should acknowledge participants&#x27; competing priorities and offer appropriate incentives, such as monetary compensation or course credit, to encourage participation rates (Anastasi et al., 2024). For undergraduate students who often face demanding academic schedules, including coursework, exams, and extracurricular activities such as work and sport, balancing research participation with academic commitments poses a significant challenge with potential to affect recruitment rates and participant retention over the study duration (Jacques et al., 2022). Tailoring recruitment strategies to accommodate participant schedules and interests can enhance participation rates and prevent drop-out (Fook et al., 2013). Therefore, researchers should be able to organise research sessions at places near where students study and have flexible hours for participation to enhance recruitment and prevent drop-off (Fook et al., 2013). However, this flexibility often comes at a significant human cost to the researcher with extended working hours, logistical challenges, increased project administration, and the emotional toll of maintaining engagement amidst high dropout placing additional burden on the researcher&#x27;s time and resources. For early career researchers, this can lead to burnout, especially if they are juggling these responsibilities with other academic duties and life demands. PRE-PRINT (not peer-reviewed) Retention Retention (i.e. the process of maintaining participant engagement throughout the study duration) is essential for the integrity and success of RCTs. It involves developing and sustaining relationships with participants to encourage continued participation (Gul &amp; Ali, 2010; Patel et al., 2003). Attrition (i.e. the inability to retain participants in the study) threatens the conduct of clinical research (Cooley et al. 2003; Siddiqui et al.1996) with participants prone to withdrawing prior to commencement or during participation (Given et al., 1990 , Marcellus 2004). Some degree of missing data due to participant attrition is common in applied research (Kneipp &amp; McIntosh 2001) with attrition rates as high as 70% reported in some studies (Gamble et al., 2023; Marcellus, 2004; Poongothai et al., 2023).</p>
+<p>In addition to reducing sample size and statistical power, attrition may introduce bias, particularly when loss to follow-up exceeds 20%, posing significant challenges to trial continuity and validity (Dumville et al., 2006; Schulz &amp; Grimes, 2002).</p>
+<p>Intention-to-treat (ITT) analyses help address this issue by incorporating attrition into the study outcomes, reflecting the real-world challenges of applying interventions outside controlled environments. In sport and exercise science, where interventions are often complex and require sustained engagement, ITT analysis provides a more realistic estimate of treatment effectiveness in practice. ITT helps account for missing data by analysing all participants as initially assigned. However, ITT analyses cannot fully overcome the consequences of substantial participant loss, as high attrition still reduces statistical power and may lead to unreliable estimates of treatment effects. Additionally, missingness of data as a result of drop-out may not be &#x27;missing completely at random&#x27; and require further mitigation strategies (Borg et al., 2022). High dropout rates may therefore introduce biases, particularly if the reasons for attrition are related to the intervention itself, as this can skew the results, limiting generalisability and threatening the internal validity of the study (Bell et al., 2013; Gul &amp; Ali, 2010; Gupta, 2011). Beyond the statistical implications, participant loss also has practical and emotional consequences for the research team contributing to increased administrative workload, reduced team morale, and feelings of frustration or inadequacy among researchers (Hadidi et al., 2013).</p>
+<h3>PRE-PRINT (not peer-reviewed)</h3>
+<p>Understanding the reasons behind participant withdrawal is critical for retention efforts because it allows researchers to pre-empt potential issues and implement strategies to mitigate them. By identifying common factors that lead to dropouts, such as time constraints, lack of interest, or perceived burden, researchers can tailor their approaches to better support and retain participants throughout the study. Participant preferences for trial structures that prioritise convenience and flexibility are crucial considerations for retention (Cheung et al., 2020; Kadam et al., 2016), meaning that retention rates may vary between intervention and comparator groups within the same study, potentially impacting both internal and external validity (Bricca et al., 2021). Such imbalances can introduce bias into the study outcomes, as reduced sample sizes in one group may underrepresent the full effects of the intervention and limits the generalisability of findings, as they may no longer be applicable to real-world settings where participants are similarly burdened. High study demands, including excessive contact, cumbersome procedures, and extended study duration, are cited as key factors contributing to participant attrition (Khatamian Far, 2018; Zweben et al., 2009). For instance, if participants in the intervention group perceive the intervention as particularly demanding or less beneficial, they might be more likely to withdraw compared to those in the comparator group. This differential dropout or withdrawal can lead to biased results, as the remaining participants may no longer be representative of the original sample and any sampling procedures based on participant matching (e.g. stratified random allocation) may be affected. This mismatch affects the internal validity, as the differences between groups may be attributed to factors other than the intervention itself. Furthermore, the external validity, or the generalisability of the findings, is compromised when the study sample does not accurately reflect the larger population due to selective retention. To address retention challenges, trial designs should prioritise participant convenience and flexibility, without sacrificing methodological rigour. Mixed approaches, offering participants greater choice, flexibility in appointment times, and the integration of trial follow-up with routine care visits, are favoured by participants (Anastasi et al., 2024).</p>
+<h3>Recruitment, Retention, and Statistical Power</h3>
+<p>A consequence of under-recruitment or poor retention is reduced statistical power of a study, defined as the probability of detecting a true effect when one exists (Cohen, 1962). Compared to under-PRE-PRINT (not peer-reviewed) powered studies, adequately powered studies are more likely to detect genuine intervention effects, avoid type II errors (i.e. failing to reject the null hypothesis when it is actually false), and produce findings that can be replicated by other researchers (Beato, 2022; Fraley &amp; Vazire, 2014). Conversely, underpowered studies increase the likelihood that meaningful intervention effects remain undetected, limiting scientific progress which might be critical for evaluating competing theories or developing potential interventions (Fraley &amp; Vazire, 2014).</p>
+<p>The use of inadequate sample sizes remains a common limitation within sport and exercise science research (Abt et al., 2020; Fraley &amp; Vazire, 2014; Heneghan et al., 2012; Sainani &amp; Chamari, 2022). For example, in an editorial examining 120 manuscripts submitted to the Journal of Sports Sciences, Abt et al. (2020) reported a median sample size of just 19 participants, highlighting the continued reliance on small samples despite widespread recognition of the importance of statistical power. Moreover, only 12 studies included a formal a priori sample size calculation, and only one estimated sample size using a precision-based approach, highlighting that inadequate sample size planning remains common within the discipline. Consequently, many studies are unlikely to achieve adequate power to detect practically meaningful intervention effects. As demonstrated by Mesquida et al. (2023) a within-participant design with a sample size of 20 participants and an effect size of 0.5 achieves only 56% statistical power for a two-sided test with an alpha of 5%. Conversely, a betweenparticipant design with a sample size of 10 in each condition and the same effect size would have only 19% power under the same assumptions. These examples illustrate that substantially larger samples than are commonly recruited are often required to achieve conventional levels of statistical power.</p>
+<p>While increasing sample size is often presented as the obvious solution to underpowered research (Abt et al., 2020), doing so is frequently constrained by practical challenges associated with recruiting, retaining, and assessing sufficiently large samples.</p>
+<p>Our collective experiences provide a practical explanation for why underpowered studies remain common in sport and exercise science. Recruiting participants from athletic populations is inherently difficult because eligible participants often represent a small subset of the general population.</p>
+<p>Restrictive inclusion criteria based on sport, playing level or training history further reduce the pool of PRE-PRINT (not peer-reviewed) eligible participants, while competition schedules, academic commitments and concerns that research participation may interfere with training or performance can reduce willingness to participate. These challenges were consistently observed across the case studies presented in this paper and demonstrate that many issues surrounding statistical power originate well before statistical analysis begins.</p>
+<h3>Personal Experiences &amp; Practical Insights</h3>
+<p>In our attempts to conduct RCTs, we encountered a range of recruitment and retention challenges that are common among early career researchers in sport and exercise science. These challenges included difficulties accessing sufficiently large and appropriate participant populations, maintaining participant engagement throughout demanding study protocols, managing attrition and non-compliance, and recruiting samples large enough to provide adequate statistical power. While these obstacles do not affect all researchers in the same way, they are common issues in the field. Despite these differences, several common themes emerged regarding participant recruitment, retention, intervention feasibility, and the practical challenges of conducting adequately powered RCTs.</p>
+<p>The following sections synthesise these experiences to highlight recurring issues and potential strategies for improving the feasibility of future intervention research.</p>
+<h3>Recruitment</h3>
+<h3>The target population strongly influences recruitment success</h3>
+<p>Across the four case studies, the accessibility and specificity of the target population had a substantial influence on recruitment success. Studies that recruited from broad university or generalpopulation samples had access to larger pools of potentially eligible participants. In contrast, studies requiring participants from a specific sport, competitive level or demographic group experienced considerably greater difficulty meeting their recruitment targets.</p>
+<p>In Case Study 1, an a priori power analysis calculated that a minimum sample size of 23 per group was required. Based on an anticipated retention rate of 80%, the recruitment target was increased to 30 participants per group, for a total goal of 60 participants. Recruitment was directed towards an undergraduate sport and exercise science cohort, where the primary researcher attended tutorial classes, posted on student learning sites, and displayed posters around the campus with the details of the study and a QR code linked to an expression-of-interest form. However, inclusion eligibility was restricted to participants 18 years or older, who had over 5 years of football experience, were currently active in competitive football, and did not have any existing medical conditions contraindicating their participation. Although recruiting from an accessible university cohort PRE-PRINT (not peer-reviewed) facilitated initial contact, these sport-specific eligibility requirements substantially narrowed the pool of suitable participants.</p>
+<p>Thirty-seven expressions of interest were received, yet only 17 individuals provided informed consent and continued on to perform their familiarisation sessions. From here, 14 participants completed pre-intervention testing and were randomised into either &#x27;Control&#x27; or &#x27;Intervention&#x27; groups.</p>
+<p>Reasons for non-participation included injury (n=3), scheduling conflicts (n=1), and an inability to commit to the study duration (n=1), while many individuals did not respond to follow-up communication (n=15). This experience demonstrated that access to a convenient student cohort does not necessarily translate to successful recruitment when restrictive sport-specific eligibility criteria are applied. Despite an encouraging number of initial expressions of interest, only 37.8% of initial respondents ultimately progressed to randomisation, highlighting the importance of a robust follow-up strategy and being prepared for a high dropout rate during the recruitment phase.</p>
+<p>For Case Study 2, a priori sample size calculations indicated that 79 participants were required (27 per group). Allowing for 10% attrition (due to the lower risk of drop-out for lab-based studies with limited participant burden), the recruitment target was set at 90 participants (30 per group). Participants were initially recruited from an undergraduate sport and exercise science cohort utilising the same recruitment strategies as Case Study 1, however recruitment was later expanded to the wider university population, university sporting clubs and the general public. Supplementary recruitment strategies included Open Day advertisements, Higher Degree Research student announcements, emails to university sporting clubs and snowball sampling. Unlike the football-specific intervention, eligibility criteria were comparatively broad. Participants were required to be aged 18 years or older, recreationally active, free from recent lower-extremity injury and without medical conditions that would limit participation.</p>
+<p>Across four recruitment phases spanning 18 months, 143 individuals expressed interest in the study, of whom 74 provided consent, were randomised to one of three intervention groups and commenced the intervention. Although the recruitment target was not achieved, the final sample exceeded those reported in previous augmented feedback RCTs (Petancevski et al., 2022), illustrating PRE-PRINT (not peer-reviewed) the substantial effort required to recruit comparatively large samples even under favourable recruitment conditions. The most common reasons for non-participation were non-response following initial contact and follow-up attempts (n=34) and scheduling or availability constraints (n=24). Other reasons included injury or medical conditions (n=6), concurrent participation in another study (n=2), loss of interest (n=2) and personal reasons (n=1). The broader eligibility criteria maximised the number of potentially eligible participants and produced a substantially larger sample than was achieved in the more sport-specific intervention. Access to an additional data-collection site at the university&#x27;s main campus was also important, contributing approximately 40% of the final sample.</p>
+<p>Recruitment was more successful in Case Study 3. An a priori power analysis indicated that 21 participants were required, and the recruitment target was increased to 27 to account for an anticipated attrition rate of approximately 20%. As the study recruited healthy males aged 18-40 years rather than a specific athletic population, recruitment could be directed towards the general community through paid social media advertising and posters displayed across the Australian Catholic University Brisbane campus.</p>
+<p>Although participants were required to be regular caffeine consumers, maintain a regular sleepwake schedule and be free from diagnosed medical or sleep disorders, these criteria were less restrictive than those commonly used in athlete-specific research. The topic likely had broad appeal because sleep and caffeine are behaviours relevant to almost all adults, potentially increasing willingness to participate compared with more specialised sport-performance interventions. A total of 386 individuals were screened, and 30 participants were enrolled and randomised, exceeding the recruitment target. This experience illustrates the recruitment advantages associated with studying a broadly relevant topic in a relatively accessible general-population sample.</p>
+<p>In contrast, both planned RCTs described in Case Study 4 experienced considerable recruitment difficulties. The first study was initially designed as a five-week RCT training intervention with a target sample of 30 participants. Recruitment was conducted through undergraduate classes, social media, campus posters, personal networks and snowball sampling. Despite these efforts, only 15 participants PRE-PRINT (not peer-reviewed) were recruited. The study was consequently changed from an RCT to a single-group pre-post design, substantially weakening the ability to attribute any observed changes to the intervention.</p>
+<p>A subsequent three-group RCT involving Australian footballers required 48 participants but recruited only 28. Recruitment was somewhat improved by the researcher&#x27;s expanded professional network within the Australian football community, but the study still fell well short of its target. In both studies, restricting the population to healthy, uninjured male athletes from one sport significantly reduced the eligible participant pool. Recruitment was further complicated by athlete concerns that study participation could interfere with training, increase injury risk or negatively affect match performance. Coaches also acted as important gatekeepers, with some discouraging athlete participation because of concerns that involvement could increase injury risk, interfere with training quality or negatively influence match preparation. Consequently, successful recruitment depended not only on athlete willingness but also on obtaining support from coaches and sporting organisations. Seasonal timing was also problematic: athletes were difficult to recruit during the competitive season because of training and competition demands, but off-season recruitment was also challenging because players prioritised rest and recovery. The regional location of the research facilities created an additional travel burden for potential participants.</p>
+<p>Collectively, these experiences, while not exhaustive, demonstrate that the characteristics of the target population may have exerted a greater influence on recruitment success than the recruitment strategies themselves. Recruitment was generally more successful when eligibility criteria were broad and participants could be drawn from large university or community populations. Conversely, recruitment became progressively more difficult as the target population became more specialised, particularly when studies required uninjured competitive athletes from a single sport. These case studies suggest that researchers should therefore critically evaluate whether every eligibility criterion is essential to answering the research question. Where scientifically appropriate, broader inclusion criteria may improve recruitment feasibility and increase the generalisability of study findings without compromising the integrity of the research design.</p>
+<h3>PRE-PRINT (not peer-reviewed)</h3>
+<h3>Recruitment requires substantial researcher time, resources, and institutional support</h3>
+<p>Recruitment success was also influenced by the resources available to each research team.</p>
+<p>Financial support, researcher networks, access to multiple data-collection sites, participant incentives and the amount of time that could be dedicated to recruitment all affected the number of participants enrolled.</p>
+<p>Case Study 2 obtained a comparatively large final sample, but this required 18 months of recruitment across four phases. Recruitment and data collection were primarily undertaken by one researcher, creating substantial demands on time and limiting the researcher&#x27;s capacity to undertake other academic and research activities. The addition of another data-collection site was highly beneficial but also increased logistical and personnel requirements. Reproducing this approach may therefore be difficult without additional staffing, funding and institutional support.</p>
+<p>Researcher networks also influenced recruitment outcomes. In Case Study 4, the researcher had limited experience and few established contacts within the sport, reducing access to potential participants and relevant gatekeepers. Recruitment improved somewhat in the second study after the researcher had developed stronger connections within the football community. However, even an expanded network was insufficient to achieve the required sample size. This insufficiency suggests that professional networks can facilitate athlete recruitment but cannot entirely overcome the limitations of a small or difficult-to-access target population.</p>
+<p>Financial incentives also appeared to assist recruitment. Participants in Case Study 3 received financial reimbursement, which likely helped compensate for the substantial commitment associated with completing seven experimental conditions. Participants in Case Study 2 were offered a $20 gift card following completion and were entered into a draw to win a $200 gift card, with some reporting that the incentive influenced their decision to participate. In contrast, access to incentives differed between the two trials in Case Study 4. In the first trial, a request to use part of the Australian football project budget for participant incentives was denied, removing a potentially useful strategy for recognising participants&#x27; time, travel and effort. In the second trial, participants were entered into a PRE-PRINT (not peer-reviewed) draw to win a $50 gift voucher.</p>
+<p>Participant reimbursement may be particularly valuable in studies requiring repeated laboratory visits, substantial travel, lengthy monitoring periods or disruption to normal training and daily activities. This approach is consistent with Australian research ethics guidance, which recognises reimbursement for expenses associated with participation, such as travel, accommodation and parking, as generally appropriate and allows remuneration for participants&#x27; time and inconvenience, provided that payments are proportionate to the burden of participation (National Health and Medical Research Council substantially affect whether a study reaches its required sample size. Sample-size calculations and study timelines should therefore be accompanied by realistic assessments of the practical resources needed to recruit that sample.</p>
+<p>PRE-PRINT (not peer-reviewed)</p>
+<h3>Retention</h3>
+<h3>Minimising participant burden is central to retention</h3>
+<p>Across the four case studies, participant burden emerged as a major determinant of retention.</p>
+<p>Studies that provided flexible, individualised or home-based participation generally maintained higher retention, whereas interventions requiring repeated travel, coordinated group attendance or participation alongside existing sporting commitments experienced greater challenges.</p>
+<p>In Case Study 1, participants were required to attend two short training sessions each week. To minimise burden, sessions were scheduled around participants&#x27; existing time on campus, several session options were offered, and make-up sessions were available. Participants were informed that sessions would take approximately 20-30 minutes and that the total intervention commitment would not exceed approximately six hours across the semester.</p>
+<p>Despite these efforts, attendance was poor from the first week. No participants attended both required sessions during the opening week, and attendance declined further over subsequent weeks.</p>
+<p>Several participants formally withdrew because of timetable changes and other commitments, and the intervention was discontinued after the third week because there were no longer enough participants to conduct the soccer-specific group drills. Reasons for missed sessions included unwillingness to travel to campus solely for a short research session, transport difficulties, assessment deadlines, examination preparation, holidays, changing casual-work schedules and minor injuries. These experiences demonstrate that a session may be relatively short in isolation while still creating considerable burden once travel, scheduling and competing responsibilities are considered.</p>
+<p>The group-based nature of this intervention created an additional challenge. Soccer-specific activities required a minimum number of participants to attend simultaneously, especially when maintaining a high degree of ecological validity (i.e. soccer is played with multiple players, therefore assessments should reflect, at least in part, the social dynamics of soccer match play). Consequently, accommodating one participant&#x27;s availability was insufficient; several participants with different university, employment and personal schedules needed to be available at the same time. This made the PRE-PRINT (not peer-reviewed) intervention substantially less flexible than individual training and increased the effect of each missed session. In practice, sessions were often scheduled at the &quot;least-worst&quot; time rather than a genuinely convenient time. Although participants had indicated they were available, competing priorities such as assessment deadlines, work shifts, adverse weather or simply avoiding an additional trip to campus often resulted in poor attendance. This illustrates the challenge of distinguishing between nominal availability and genuine willingness to participate. Group-based interventions may therefore be particularly vulnerable to declining attendance, even when the required training duration appears modest.</p>
+<p>In contrast, Case Study 2 achieved a retention rate of 92%, with 68 of the 74 participants Case Study 3 also attempted to minimise participant burden by collecting a large proportion of the data within participants&#x27; homes. This was important because the study involved seven conditions separated by 48-hour washout periods. Allowing participants to complete substantial components of the protocol in their usual environment reduced interference with work, travel and social commitments.</p>
+<p>Only three participants withdrew following the baseline monitoring period, and no additional withdrawals occurred during the intervention. Participants&#x27; interest in the research topic and the provision of financial reimbursement may have further supported retention. However, reducing participant burden by moving data collection into the home environment also reduced direct researcher oversight, increasing reliance on participant compliance and remote monitoring strategies.</p>
+<h3>PRE-PRINT (not peer-reviewed)</h3>
+<p>Case Study 4 similarly attempted to improve retention through flexible scheduling, make-up sessions and relatively short intervention periods. In the second study, the intervention was scheduled after the regular football season in an effort to reduce clashes with training and competition. However, this timing may have created a different challenge, as some athletes appeared to prioritise rest and recovery after the season. This example illustrates that timing an intervention around the competitive calendar requires careful consideration of both in-season demands and athletes&#x27; willingness to continue structured training during the off-season.</p>
+<p>Collectively, these experiences suggest that participant burden should be evaluated more broadly than the duration of each testing or training session. Travel, disruption to normal routines, coordination with other participants, the total number of study contacts and the timing of the intervention relative to academic, work or sporting commitments all contribute to the perceived burden of participation.</p>
+<h3>Participant flexibility can substantially increase researcher burden</h3>
+<p>In Case Study 2, sessions were regularly scheduled consecutively across the week to maximise the number of participants who could attend. While this flexibility contributed to high retention, it reduced the time available for data processing, writing and other research activities. Despite offering a wide range of appointment times, some potential participants still could not be accommodated. The individualised scheduling model was therefore beneficial to participants but difficult to sustain for a single researcher.</p>
+<p>Case Study 1 similarly involved several session times and make-up opportunities. However, the group-based protocol meant that substantial scheduling effort did not necessarily produce viable sessions. Researchers were required to coordinate multiple timetables, communicate changes, and repeatedly reorganise sessions when participants became unavailable. The logistical burden was therefore considerable even though the intervention itself was ultimately discontinued.</p>
+<p>Case Study 3 reduced face-to-face demands through home-based monitoring but required alternative systems to support adherence. Reminder text messages were sent, participants were required PRE-PRINT (not peer-reviewed) to respond to confirm compliance, and activity-monitoring devices were used to assess sleep and wake schedules. While these approaches reduced participant burden, they increased the need for remote monitoring, repeated communication and subsequent review of compliance data by the researcher.</p>
+<p>Regular and personalised contact may also contribute to retention by strengthening the researcher-participant relationship. In Case Study 2, individual sessions facilitated the development of professional but friendly relationships between participants and the lead researcher. This regular interaction may have increased accountability, participant engagement and willingness to complete the study. However, maintaining this level of communication across a large sample requires substantial time and emotional labour.</p>
+<p>These experiences demonstrate an important trade-off in participant-centred research design.</p>
+<p>Strategies that minimise participant burden can increase researcher burden through longer working hours, fragmented schedules, repeated communication, additional administration, and reduced time for other research tasks. This burden may be especially difficult for ECRs who are conducting data collection with limited personnel support while also managing teaching, writing, administrative responsibilities, and fixed candidature timelines. Researchers and institutions should therefore account for the workload required to provide flexible, participant-centred protocols rather than assuming that short intervention sessions necessarily equate to a low-resource study.</p>
+<h3>Retention extends beyond participant withdrawal</h3>
+<p>Retention is often reported solely as the number or proportion of participants who complete a study. However, the experiences across these case studies demonstrate that withdrawal rates alone do not capture all threats to study completion and data quality. Protocol non-compliance, injuries, missed sessions, incomplete data, and insufficient group attendance can all compromise a study even when participants have not formally withdrawn. This distinction demonstrates that successfully retaining participants is not synonymous with obtaining analysable data, and that oversampling should account for both attrition and protocol non-compliance.</p>
+<h3>PRE-PRINT (not peer-reviewed)</h3>
+<p>In Case Study 3, three participants withdrew following baseline monitoring because of the time commitment. A further four participants remained enrolled but were excluded from the final dataset because of protocol non-compliance. Home-based data collection reduced participant burden but also limited direct researcher oversight, increasing reliance on self-management, reminder systems, and wearable monitoring. The exclusion of these participants demonstrates that recruitment targets should account not only for anticipated withdrawal but also for the possibility that some completed datasets may not be suitable for analysis.</p>
+<p>In Case Study 1, declining attendance made the group-based training protocol infeasible before all participants had formally withdrawn. The study therefore illustrates that an intervention can fail operationally even when some participants technically remain enrolled. For group-based research, the number of participants attending each session may be as important as the overall proportion retained at the end of the study.</p>
+<p>In Case Study 4, several participants withdrew because of injuries sustained outside the intervention. Although these injuries were unrelated to the research, they reduced already small samples and further weakened statistical power. This highlights an inherent challenge when working with athletic populations, in whom injury, competition selection, travel, and changes in training demands may affect participation independently of the intervention. Even modest attrition can have a substantial effect when the initial sample is already below the calculated requirement.</p>
+<p>Case Study 2 achieved high retention, but the reasons for withdrawal similarly reflected factors outside the direct control of the research team, including unrelated injuries and overseas sporting travel.</p>
+<p>Oversampling is therefore necessary even when protocols are designed to minimise participant burden and early retention appears strong.</p>
+<p>Collectively, these examples demonstrate that participant withdrawal represents only one source of data loss. Attendance, protocol compliance, injuries, and operational feasibility should all be considered when determining recruitment targets and interpreting trial outcomes.</p>
+<p>PRE-PRINT (not peer-reviewed) Discussion Recruitment success depends on more than recruitment strategies Our collective experiences, in line with the research literature, demonstrate that conducting adequately powered RCTs, including in sport and exercise science, is not simply a matter of selecting a rigorous design and calculating an appropriate sample size. The feasibility of a trial is also determined by whether researchers can access, recruit and retain enough suitable participants to implement the study as intended. Across the case studies presented in this paper, recruitment success was influenced by the specificity of the target population, the perceived relevance and burden of the study, the timing and location of participation, the resources available to the research team, and the capacity of researchers to accommodate participants&#x27; competing priorities. These factors are particularly consequential for ECRs, who commonly conducted recruitment and data collection with limited funding, personnel, established networks and prior experience managing intervention trials.</p>
+<p>The recruitment difficulties experienced across these case studies align with previous qualitative research demonstrating that restrictive eligibility criteria and burdensome study protocols substantially increase recruitment difficulties (Briel et al., 2019), and that exercise-based RCTs frequently fail to achieve their planned recruitment targets (Harris et al., 2021). However, our experiences extend these observations by illustrating how these challenges may be amplified in sport However, incentives such as financial reimbursement or individual performance feedback are unlikely to compensate for a protocol that participants perceive as overly demanding or insufficiently worthwhile. Recruitment strategies should therefore begin with a thorough understanding of the target population&#x27;s motivations, concerns, and competing priorities, rather than relying solely on increased advertising or broader recruitment efforts.</p>
+<h3>Balancing feasibility with ecological validity</h3>
+<p>Our experiences also provide practical insight into why many skill acquisition interventions are of relatively short duration. Choo et al. (2024) reported that many interventions examining sportsrelated skill acquisition were completed within a single day or incorporated only immediate retention tests, with relatively few studies examining longer-term adaptations. While these shorter interventions PRE-PRINT (not peer-reviewed) reduce participant burden and improve study feasibility, our experiences suggest that this trend may also reflect the practical realities of conducting intervention research rather than purely theoretical or methodological considerations. Maintaining participant engagement over weeks or months proved challenging across several of the case studies presented in this paper, particularly where repeated attendance, coordinated group sessions, or substantial time commitments were required.</p>
+<p>Participant burden extends beyond the duration of an individual testing or training session.</p>
+<p>While a 20-or 30-minute session may appear manageable in isolation, participation may also require travel, changing clothes, waiting between classes, altering work commitments, or attending campus on a day when the participant would otherwise remain at home. For student athletes, these demands compete with lectures, assessment deadlines, employment, training, and competition schedules.</p>
+<p>Consequently, the cumulative burden associated with repeated participation may be substantially greater than the duration of the intervention itself would suggest. These hidden demands were consistently identified across our experiences and frequently contributed to participant withdrawal or reluctance to enrol.</p>
+<p>Consequently, this creates an inherent tension for researchers between designing interventions that are sufficiently feasible to recruit for and complete, yet sufficiently representative of real-world practice to answer meaningful research questions. Reducing intervention duration may improve feasibility, but if the intervention no longer reflects the dosage, duration, or progression typically required to produce meaningful improvements in motor learning or sporting performance, its practical relevance may be diminished. Trial design should therefore seek to minimise unnecessary participant burden without compromising the ecological validity and representativeness required to evaluate an intervention credibly. Rather than viewing feasibility and ecological validity as competing priorities, researchers should seek to minimise unnecessary participant burden while preserving the essential characteristics of the intervention. This approach may involve simplifying logistical demands, improving scheduling flexibility, integrating interventions within existing training environments where possible, or reconsidering aspects of trial delivery that do not directly contribute to answering the PRE-PRINT (not peer-reviewed) research question. Such approaches have the potential to improve participant engagement without compromising the scientific credibility or practical relevance of intervention studies.</p>
+<h3>The hidden cost of participant-centred research</h3>
+<p>The existing literature consistently advocates participant-centred approaches to improve recruitment and retention, including flexible scheduling, convenient testing locations, financial incentives, reduced participant burden, and integrating study procedures into participants&#x27; existing routines (Anastasi et al., 2024; Cheung et al., 2020; Gross &amp; Fogg, 2001). Our experiences support these recommendations but also reveal an important trade-off that is rarely acknowledged: many of the strategies designed to reduce participant burden simultaneously increase the demands placed on researchers. Rather than eliminating burden, participant-centred trial designs frequently redistribute it from participants to the research team.</p>
+<p>Across the case studies presented in this paper, accommodating participant availability often required researchers to work outside standard hours, coordinate multiple individual schedules, repeatedly rearrange testing sessions, travel between data collection sites, and maintain ongoing communication with participants over extended periods. Group-based interventions created additional complexity because sessions could only proceed when sufficient participants were available simultaneously. Consequently, researchers often selected the &quot;least-worst&quot; time rather than a genuinely convenient time for everyone involved, resulting in fragmented schedules that remained vulnerable to cancellations, injuries and competing commitments.</p>
+<p>Scheduling demands are particularly pronounced for ECRs, who commonly undertake participant recruitment, scheduling, intervention delivery, data collection and project administration with limited staffing support. Flexible scheduling, while beneficial for participants, frequently resulted in extended working days, increased administrative workload, and reduced opportunities to undertake other essential academic activities such as manuscript preparation, teaching responsibilities or grant writing. Home-based monitoring reduced travel demands for participants but shifted responsibility for PRE-PRINT (not peer-reviewed) maintaining engagement and monitoring compliance onto researchers through frequent reminders, troubleshooting, and review of participant-submitted data.</p>
+<p>Importantly, the hidden costs of researcher burden are seldom recognised within discussions of trial feasibility. Recommendations to &quot;be flexible&quot; or &quot;reduce participant burden&quot; are often presented as straightforward solutions without acknowledging the additional resources required to implement them successfully. For ECRs in particular, this transfer of burden may contribute to fatigue, reduced research productivity, and burnout, especially when combined with teaching responsibilities, candidature milestones, and insecure employment. The feasibility of participant-centred trial designs should therefore be considered not only from the perspective of participants, but also from that of the researchers responsible for delivering them.</p>
+<p>Our observations suggest that improving recruitment and retention requires more than modifying participant-facing aspects of trial design. Universities, supervisors, and funding bodies should also recognise the additional staffing, time, and administrative support required to implement participant-centred research effectively. Without such support, the burden of delivering flexible, highquality intervention studies will continue to fall disproportionately on ECRs, potentially limiting both researcher wellbeing and the feasibility of conducting adequately powered RCTs.</p>
+<h3>Retention is more than participant withdrawal</h3>
+<p>Although participant retention is commonly reported as the proportion of participants who complete a study, our experiences suggest that retention is more complex than a simple completedversus-withdrew outcome. Across the case studies presented in this paper, participant engagement existed along a continuum. Some participants formally withdrew before completing the intervention, whereas others remained enrolled but missed sessions, attended inconsistently, failed to comply with study protocols, or became unable to continue because of injury or competing commitments. While these participants may still contribute data under intention-to-treat analyses, their reduced engagement can influence intervention fidelity, increase missing data, and complicate interpretation of study findings.</p>
+<p>PRE-PRINT (not peer-reviewed)</p>
+<p>Our observations highlight an important distinction between participant retention and study retention. A participant who remains enrolled does not necessarily contribute complete or meaningful data, and a study may experience substantial operational challenges even when formal withdrawal rates are relatively low. Missed intervention sessions, poor compliance with home-based protocols, difficulties coordinating group-based activities, and disruptions caused by injury or scheduling conflicts all reduced the effective delivery of interventions across the studies presented in this paper.</p>
+<p>Consequently, evaluating retention solely through participant withdrawal rates may underestimate the true challenges of conducting intervention research.</p>
+<p>Intention-to-treat analyses remain essential for preserving the benefits of randomisation and estimating intervention effectiveness under real-world conditions. However, they cannot fully address the practical consequences of reduced participant engagement. High levels of missed sessions or poor protocol adherence may diminish intervention fidelity, reduce the likelihood of detecting meaningful effects, and limit the conclusions that can be drawn regarding intervention efficacy. These challenges reinforce the importance of considering retention throughout study design rather than viewing it solely as an analytical issue addressed after data collection.</p>
+<p>Our experiences therefore suggest that researchers should broaden their definition of retention beyond participant withdrawal alone. Monitoring attendance, intervention compliance, reasons for missed sessions, and the practical feasibility of intervention delivery may provide a more comprehensive understanding of study success and identify potential threats to validity before they compromise the trial. Such information may also improve the interpretation and reporting of intervention studies, allowing future researchers to better understand the practical challenges that influence trial outcomes.</p>
+<h3>Rethinking statistical power and research ethics</h3>
+<p>Our experiences provide a practical explanation for why concerns regarding statistical power continue to persist within sport and exercise science (McKay et al., 2023; Mesquida et al., 2023). While there is widespread agreement that intervention studies should be sufficiently powered to answer the 29 PRE-PRINT (not peer-reviewed) research questions they are designed to investigate, achieving adequately powered RCTs remains challenging in practice. Underpowered studies risk producing inconclusive findings, contributing to research waste, and exposing participants to research that may be unable to generate meaningful knowledge (Lakens, 2022; Sainani &amp; Chamari, 2022). However, our experiences suggest that the relationship between statistical power and research quality is more nuanced than simply achieving a predetermined sample size.</p>
+<p>Across the case studies presented in this paper, recruitment shortfalls often occurred despite careful planning, a priori sample size calculations, multiple recruitment strategies, and considerable researcher effort. These observations suggest that underpowered studies do not necessarily arise from poor methodological planning but may instead reflect the practical realities of conducting intervention research within specialised athletic populations. This distinction is important: a study that is inadequately planned from the outset differs fundamentally from one that is well designed but encounters unavoidable recruitment or retention challenges during implementation. Recognising this difference encourages a more balanced interpretation of underpowered research while reinforcing the importance of transparent reporting of recruitment processes, attrition, and deviations from the original study design.</p>
+<p>Our findings also highlight the value of feasibility and pilot studies within sport and exercise science. Not every intervention should progress immediately to a large-scale efficacy trial. Smaller preliminary studies can establish recruitment feasibility, estimate attrition rates, refine intervention protocols, evaluate outcome measures and identify unforeseen logistical challenges before substantial resources are invested in definitive RCTs. Such studies should not be interpreted as providing conclusive evidence of intervention efficacy, but rather as an essential step in developing more robust and adequately powered future research. This perspective is increasingly recognised within the field, with Science and Medicine in Football recently introducing a dedicated &quot;Preliminary Report&quot; article type that provides an appropriate publication pathway for small-sample intervention studies whose primary purpose is to establish feasibility rather than estimate treatment effects (Impellizzeri et al., 2026). Transparent reporting of preliminary studies is essential regardless of whether feasibility PRE-PRINT (not peer-reviewed) outcomes are favourable, as reporting both successful and unsuccessful aspects of study implementation can reduce selective reporting and ensure that methodological and logistical challenges inform subsequent definitive trials.</p>
+<p>Ultimately, improving statistical power requires more than larger sample sizes. It requires realistic recruitment targets, interventions that participants are willing and able to complete, transparent reporting of recruitment and retention outcomes, and adequate institutional support throughout the research process. Statistical power should therefore be viewed not simply as a statistical consideration, but as the culmination of decisions made throughout study design, recruitment, intervention delivery, and participant retention. Addressing these practical challenges is likely to have a greater impact on the quality of sport and exercise science research than focusing solely on post hoc statistical considerations.</p>
+<p>Collectively, these findings suggest that improving statistical power requires more than accurate sample size calculations or greater awareness of methodological recommendations. Our experiences suggest that many of these concerns originate long before statistical analyses are undertaken, arising instead from practical challenges associated with recruitment, participant retention, intervention delivery, and researcher capacity. Addressing these barriers may therefore have a greater impact on improving the quality of intervention research than focusing solely on statistical methodology.</p>
+<h3>Supporting early career researchers</h3>
+<p>The experiences presented throughout this paper suggest that many of the challenges associated with conducting adequately powered RCTs are not simply individual shortcomings but reflect broader structural constraints faced by ECRs. Recruitment and retention difficulties were consistently compounded by limited funding, restricted access to participant populations, small professional networks, competing teaching or candidature responsibilities, and the practical reality that many ECRs conduct recruitment, intervention delivery, data collection and project administration with minimal staffing support. Consequently, the feasibility of conducting large, adequately powered intervention studies is often constrained long before participant recruitment begins.</p>
+<h3>PRE-PRINT (not peer-reviewed)</h3>
+<p>Our observations highlight the importance of recognising RCTs as resource-intensive research projects rather than simply more rigorous study designs. Successfully conducting a high-quality intervention study requires substantial investment in participant recruitment, scheduling, communication, intervention delivery, data management, and follow-up. However, these activities are rarely acknowledged within traditional measures of research productivity despite representing a considerable proportion of the work involved in delivering experimental research. Institutions and supervisors should therefore ensure that ECRs are provided with realistic timelines, appropriate mentorship, and access to the logistical, administrative, and financial support required to undertake complex intervention studies successfully.</p>
+<p>Institutional research environments may also inadvertently discourage large-scale, adequately powered RCTs. Research performance metrics frequently reward publication output without distinguishing between the time and resources required to complete a large intervention trial and those required for smaller observational studies. As a result, ECRs may feel pressure to prioritise multiple short-term publications over a single, methodologically rigorous RCT that may require several years to complete. While publication productivity remains an important component of academic progression, evaluation systems should also recognise the substantial scientific value of conducting fewer, higherquality intervention studies capable of generating robust and clinically meaningful evidence.</p>
+<p>Importantly, the challenges described throughout this paper should not discourage ECRs from undertaking intervention research. Rather, they emphasise the importance of realistic planning, appropriate supervision, and institutional support. Conducting an RCT develops valuable competencies that extend well beyond the generation of research findings, including project management, stakeholder engagement, participant communication, problem-solving, adaptability, and resilience. Even when studies do not proceed exactly as planned, the knowledge gained from navigating recruitment challenges, refining study protocols, and responding to unforeseen logistical issues represents an important component of research training and may ultimately improve the design and feasibility of future intervention studies.</p>
+<h3>PRE-PRINT (not peer-reviewed)</h3>
+<h3>Practical recommendations</h3>
+<p>The experiences presented in this paper suggest that improving the quality and feasibility of RCTs in sport and exercise science requires changes at both the individual researcher and institutional levels. Many of the barriers encountered during recruitment and retention cannot be overcome solely through greater researcher effort. Instead, they require realistic study planning, adequate resourcing, and research environments that recognise the substantial logistical demands associated with conducting intervention studies.</p>
+<p>For researchers, recruitment feasibility should be considered alongside scientific merit during study design. Eligibility criteria should be critically evaluated to ensure that each criterion is essential to answering the research question, while recruitment targets should account for anticipated participant attrition, missed sessions, and protocol non-compliance rather than participant withdrawal alone. Where possible, interventions should minimise unnecessary participant burden by reducing logistical demands, integrating study procedures within existing training environments, and providing flexible scheduling without compromising the intervention dosage or ecological validity required to answer meaningful research questions. Feasibility or pilot studies should also be viewed as an important step in intervention development, allowing researchers to evaluate recruitment strategies, participant burden, and study procedures before undertaking large-scale efficacy trials.</p>
+<p>At the institutional level, universities, supervisors, and funding bodies should recognise that high-quality RCTs require considerably greater investment than many other study designs. Adequately powered intervention trials demand substantial time for participant recruitment, intervention delivery, scheduling, communication, data collection, and follow-up, much of which is not reflected in conventional measures of academic productivity. Consequently, institutions should provide realistic timelines, administrative support, mentorship, and appropriate funding to enable ECRs to conduct complex intervention research successfully. Greater recognition should also be given to the scientific value of fewer, well-designed RCTs rather than incentivising multiple smaller studies that may ultimately lack sufficient statistical power to provide robust evidence. PRE-PRINT (not peer-reviewed) Finally, greater transparency in reporting recruitment and retention processes would strengthen the interpretation and reproducibility of intervention research. Reporting not only participant numbers, but also recruitment pathways, reasons for non-participation, participant burden, intervention adherence, scheduling challenges and researcher workload would allow future researchers to better understand the practical factors influencing trial feasibility. Sharing these experiences, including studies that fail to achieve their intended sample size or require substantial protocol modifications, may ultimately be as valuable as reporting successful trials alone. Such transparency would help build a more realistic evidence base for designing future RCTs and better support the next generation of sport and exercise science researchers.</p>
+<h3>Conclusion</h3>
+<p>Recruitment and retention are not peripheral administrative tasks but central determinants of whether an RCT can produce credible and useful evidence. Across our experiences, recruitment success was shaped by the accessibility and specificity of the target population, the perceived relevance and burden of participation, researcher networks, study location, incentives, and available institutional resources. Retention was similarly influenced by scheduling demands, travel, intervention duration, sporting and academic commitments, injury, protocol compliance, and the quality of researcherparticipant relationships.</p>
+<p>Although participant-centred flexibility can improve recruitment and retention, it often transfers substantial logistical, administrative, and emotional burden to the researcher. This burden is particularly consequential for ECRs working with limited funding, personnel and time. Adequately supporting ECR-led RCTs therefore requires more than methodological training. It requires realistic project timelines, experienced mentorship, access to appropriate participant populations, administrative and staffing support, and institutional recognition of the time and resources required to conduct rigorous experimental research.</p>
+<p>Not every ECR-led study must be a large definitive trial. Smaller studies can provide valuable feasibility evidence and researcher development when their aims and limitations are clearly defined. PRE-PRINT (not peer-reviewed) However, studies should not be presented as adequately powered efficacy trials when they cannot provide sufficiently precise or robust estimates. The scientific and educational benefits of conducting a trial must be balanced against participants&#x27; contributions and the risk of generating inconclusive evidence.</p>
+<p>Improving the feasibility and quality of RCTs in ssport and exercise science will require shared responsibility among researchers, supervisors, universities, sporting organisations, ethics committees, and funding bodies. By treating recruitment and retention as core elements of trial design, supporting ECRs with appropriate resources and valuing methodological quality over publication quantity, the field will be better positioned to produce rigorous, replicable, and practically relevant evidence for sport and exercise practice.</p>
+<h3>References</h3>
+<p>Abt, G., Boreham, C., Davison, G., Jackson, R., Nevill, A., Wallace, E., &amp; Williams, M. (2020). Power, precision, and sample size estimation in sport and exercise science research. Journal of Sports Sciences, 38(17), 1933-1935. https://doi.org/10.1080/02640414.2020.1776002</p>
+<p>Anastasi, J. K., Capili, B., Norton, M., McMahon, D. J., &amp; Marder, K. (2024). Recruitment and retention of clinical trial participants: Understanding motivations of patients with chronic pain and other populations. Frontiers in Pain Research, 4, 1330937. https://doi.org/10.3389/fpain.2023.1330937</p>
+<p>Arora, N. K., Roehrken, G., Crumbach, S., Phatak, A., Labott, B. K., Nicklas, A., Wicker, P., &amp; Donath, L. (2023). Good scientific practice and ethics in sports and exercise science: A brief and comprehensive hands-on appraisal for sports research. Sports, 11(2), 47. https://doi.org/10.3390/sports11020047</p>
+<p>Australian Research Council. (2024). Eligibility and career interruptions statement. https://www.arc.gov.au/eligibility-and-career-interruptions-statement</p>
+<p>Australian Research Council. (2026). Selection report: Discovery Early Career Researcher Award for funding commencing in 2026. https://www.arc.gov.au/selection-report-discovery-early-career- researcher-award-funding-commencing-2026</p>
+<p>Beato, M. (2022). Recommendations for the design of randomized controlled trials in strength and conditioning: Common design and data interpretation. Frontiers in Sports and Active Living, 4, 981836. https://doi.org/10.3389/fspor.2022.981836</p>
+<p>Beato, M., Marto-Izquierdo, S., Turner, A. N., &amp; Bishop, C. (2021). Implementing strength training strategies for injury prevention in soccer: Scientific rationale and methodological recommendations. International Journal of Sports Physiology and Performance, 16, 456-461. https://doi.org/10.1123/ijspp.2020-0862</p>
+<p>PRE-PRINT (not peer-reviewed)</p>
+<p>Bell, M. L., Kenward, M. G., Fairclough, D. L., &amp; Horton, N. J. (2013). Differential dropout and bias in randomised controlled trials: When it matters and when it may not. BMJ, 346, e8668. https://doi.org/10.1136/bmj.e8668</p>
+<p>Bernardez-Pereira, S., Lopes, R. D., Carrion, M. J., Santucci, E. V., Soares, R. M., de Oliveira, A. M., Laranjeira, L. N., Ikeoka, D. T., Zazula, A. D., &amp; Moreira, F. R. (2014). Prevalence, characteristics, and predictors of early termination of cardiovascular clinical trials due to low recruitment: Insights from the ClinicalTrials.gov registry. American Heart Journal, 168(2), 213-219.e1. https://doi.org/10.1016/j.ahj.2014.04.013</p>
+<p>Borg, D. N., Nguyen, R., &amp; Tierney, N. J. (2022). Missing data: Current practice in football research and recommendations for improvement. Science and Medicine in Football, 6(2), 262-267. https://doi.org/10.1080/24733938.2021.1922739</p>
+<p>Bricca, A., Swithenbank, Z., Scott, N., Treweek, S., Johnston, M., Black, N., Hartmann-Boyce, J., West, R., Michie, S., &amp; de Bruin, M. (2021). Predictors of recruitment and retention in randomized controlled trials of behavioural smoking cessation interventions: A systematic review and meta-regression analysis. Addiction, 117(2), 299-311. https://doi.org/10.1111/add.15614</p>
+<p>Briel, M., Olu, K. K., von Elm, E., Kasenda, B., Alturki, R., Agarwal, A., Bhatnagar, N., &amp; Schandelmaier, S. (2016). A systematic review of discontinued trials suggested that most reasons for recruitment failure were preventable. Journal of Clinical Epidemiology, 80, 8-15. https://doi.org/10.1016/j.jclinepi.2016.07.016</p>
+<p>Briel, M., Speich, B., von Elm, E., &amp; Gloy, V. (2019). Comparison of randomized controlled trials discontinued or revised for poor recruitment and completed trials with the same research question: A matched qualitative study. Trials, 20, 800. https://doi.org/10.1186/s13063-019-3957-4 37</p>
+<p>PRE-PRINT (not peer-reviewed)</p>
+<p>Butcher, C., O&#x27;Brien-Smith, J., Fransen, J., &amp; Smith, M. (2026). Reducing the influence of biological maturity on talent selection and development in youth team sports -A systematic review of interventions. International Journal of Sports Science &amp; Coaching. https://doi.org/10.1177/17479541261466494</p>
+<p>Button, K. S., Ioannidis, J. P. A., Mokrysz, C., Nosek, B. A., Flint, J., Robinson, E. S. J., &amp; Munafò, M. R. (2013). Power failure: Why small sample size undermines the reliability of neuroscience. Nature Reviews Neuroscience, 14(5), 365-376. https://doi.org/10.1038/nrn3475</p>
+<p>Cheung, Y. K., Wood, D., Zhang, K., Ridenour, T. A., Derby, L., St. Onge, T., Duan, N., Duer- Hefele, J., Davidson, K. W., Kronish, I., &amp; Moise, N. (2020). Personal preferences for personalised trials among patients with chronic diseases: An empirical Bayesian analysis of a conjoint survey. BMJ Open, 10(6), e036056. https://doi.org/10.1136/bmjopen-2019-036056</p>
+<p>Choo, L., Novak, A., Impellizzeri, F. M., Porter, C., &amp; Fransen, J. (2024). Skill acquisition interventions for the learning of sports-related skills: A scoping review of randomised controlled trials. Psychology of Sport &amp; Exercise, 72, 102615. https://doi.org/10.1016/j.psychsport.2024.102615</p>
+<p>Cohen, J. (1962). The statistical power of abnormal-social psychological research: A review. The Journal of Abnormal and Social Psychology, 65(3), 145- 153. https://doi.org/10.1037/h0045186</p>
+<p>Cooley, M. E., Sarna, L., Brown, J. K., Williams, R. D., Chernecky, C., Padilla, G., &amp; Danao, L. L. (2003). Challenges of recruitment and retention in multisite clinical research. Cancer Nursing, 26(5), 376-386. https://doi.org/10.1097/00002820-200310000-00006</p>
+<p>Corrigan, P. W., &amp; Salzer, M. S. (2003). The conflict between random assignment and treatment preference: Implications for internal validity. Evaluation and Program Planning, 26(2), 109- 121. https://doi.org/10.1016/S0149-7189(03)00014-4</p>
+<p>PRE-PRINT (not peer-reviewed)</p>
+<p>Duley, L., Gillman, A., Duggan, M., Belson, S., Knox, J., &amp; McDonald, A., Rawcliffe, C., Simon, J., Sprosen, T., Watson, J., &amp; Wood, W. (2018). What are the main inefficiencies in trial conduct: A survey of UKCRC registered clinical trials units in the UK. Trials, 19, 15. https://doi.org/10.1186/s13063-017-2378-5</p>
+<p>Dumville, J. C., Torgerson, D. J., &amp; Hewitt, C. E. (2006). Reporting attrition in randomised controlled trials. BMJ, 332(7547), 969-971. https://doi.org/10.1136/bmj.332.7547.969</p>
+<p>Fook, J., d&#x27;Avray, L., Norrie, C., Psoinos, M., Lamb, B., &amp; Ross, F. (2013). Taking the long view: Exploring the development of interprofessional education. Journal of Interprofessional Care, 27(4), 286-291. https://doi.org/10.3109/13561820.2012.759911</p>
+<p>Fraley, R. C., &amp; Vazire, S. (2014). The N-pact factor: Evaluating the quality of empirical journals with respect to sample size and statistical power. PLoS ONE, 9(10), e109019. https://doi.org/10.1371/journal.pone.0109019</p>
+<p>Gamble, E., Linehan, C., &amp; Heavin, C. (2023). Establishing requirements for technology to support clinical trial retention: Systematic scoping review and analysis using self-determination theory. Journal of Medical Internet Research, 25, e38159. https://doi.org/10.2196/38159</p>
+<p>Given, B., Keilman, L. J., Collins, C., &amp; Given, C. W. (1990). Strategies to minimize attrition in longitudinal studies. Nursing Research, 39(3), 184-187. https://doi.org/10.1097/00006199-199005000-00018</p>
+<p>Gross, D., &amp; Fogg, L. (2001). Clinical trials in the 21st century: The case for participant-centered research. Research in Nursing &amp; Health, 24(6), 530-539. https://doi.org/10.1002/nur.10010</p>
+<p>Gul, R. B., &amp; Ali, P. A. (2010). Clinical trials: The challenge of recruitment and retention of participants. Journal of Clinical Nursing, 19(1-2), 227-233. https://doi.org/10.1111/j.1365-2702.2009.03041.x PRE-PRINT (not peer-reviewed)</p>
+<p>Gupta, S. K. (2011). Intention-to-treat concept: A review. Perspectives in Clinical Research, 2(3), 109-112. https://doi.org/10.4103/2229-3485.83221</p>
+<p>Hadidi, N., Lindquist, R., Treat-Jacobson, D., &amp; Swanson, P. (2013). Participant withdrawal: Challenges and practical solutions for recruitment and retention in clinical trials. Creative Nursing, 19(1), 37-41. https://doi.org/10.1891/1078-4535.19.1.37</p>
+<p>Harris, L. K., Skou, S. T., Juhl, C. B., Jäger, M., &amp; Bricca, A. (2021). Recruitment and retention rates in randomised controlled trials of exercise therapy in people with multimorbidity: A systematic review and meta-analysis. Trials, 22(1), 396. https://doi.org/10.1186/s13063-021- 05346-x Heneghan, C., Perera, R., Nunan, D., Mahtani, K., &amp; Gill, P. (2012). Forty years of sports performance research and little insight gained. BMJ, 345, e4797. https://doi.org/10.1136/bmj.e4797</p>
+<p>Hulley, S. B., Cummings, S. R., Browner, W. S., Grady, D. G., &amp; Newman, T. B. (2013). Designing clinical research (4th ed.). Lippincott Williams &amp; Wilkins. https://apn.lwwhealthlibrary.com/book.aspx?bookid=1278&amp;sectionid=0</p>
+<p>Impellizzeri, F. M., Murphy, J., Mesquida, C., Warne, J., Hecksteden, A., Batomen, B., Wang, C., Meyer, T., &amp; Lakens, D. (2026). Introducing a new &quot;Preliminary Report&quot; submission category for small-sample intervention studies: Rationale and instructions. Science and Medicine in Football, 10(1), 1-11. https://doi.org/10.1080/24733938.2025.2580319</p>
+<p>Jacques, R. M., Ahmed, R., Harper, J., Ranjan, A., Saeed, I., &amp; Simpson, R. M., &amp; Walters, S. J. (2022). Recruitment, consent and retention of participants in randomised controlled trials: A review of trials published in the national institute for health research (NIHR) journals library (1997-2020). BMJ Open, 12(2), e059230. https://doi.org/10.1136/bmjopen-2021-059230 PRE-PRINT (not peer-reviewed)</p>
+<p>Kadam, R. A., Borde, S. U., Madas, S. A., Salvi, S. S., &amp; Limaye, S. S. (2016). Challenges in recruitment and retention of clinical trial subjects. Perspectives in Clinical Research, 7(3), 137-143. https://doi.org/10.4103/2229-3485.184820</p>
+<p>Kasenda, B., von Elm, E., You, J., Blümle, A., Tomonaga, Y., Saccilotto, R., Amstutz, A., Bengough, T., Meerpohl, J. J., Stegert, M., Tikkinen, K. A. O., Neumann, I., Carrasco-Labra, A., Faulhaber, M., Mulla, S. M., Mertz, D., Akl, E. A., Bassler, D., Busse, J. W., … Briel, M. (2014). Prevalence, characteristics, and publication of discontinued randomized trials. JAMA, 311(10), 1045-1052. https://doi.org/10.1001/jama.2014.1361</p>
+<p>Keith, S. J. (2001). Evaluating characteristics of patient selection and dropout rates. The Journal of Clinical Psychiatry, 62(9), 11-16.</p>
+<p>Khatamian Far, P. (2018). Challenges of recruitment and retention of university students as research participants: Lessons learned from a pilot study. Journal of the Australian Library and Information Association, 67(3), 278-292. https://doi.org/10.1080/24750158.2018.1500436</p>
+<p>Kneipp, S. M., &amp; McIntosh, M. (2001). Handling missing data in nursing research with multiple imputation. Nursing Research, 50(6), 384-389. https://doi.org/10.1097/00006199-200111000-00010</p>
+<p>Lakens, D. (2022). Sample size justification. Collabra: Psychology, 8(1), Article 33267. https://doi.org/10.1525/collabra.33267</p>
+<p>Lohse, K., Buchanan, T., &amp; Miller, M. (2016). Underpowered and overworked: Problems with data analysis in motor learning studies. Journal of Motor Learning and Development, 4(1), 37-58. https://doi.org/10.1123/jmld.2015-0010</p>
+<p>Makaruk, H., Starzak, M., Płaszewski, M., &amp; Winchester, J. B. (2022). Internal validity in resistance training research: A systematic review. Journal of Sports Science &amp; Medicine, 21(2), 308- 331. https://doi.org/10.52082/jssm.2022.308</p>
+<p>PRE-PRINT (not peer-reviewed)</p>
+<p>Marcellus, L. (2004). Are we missing anything? Pursuing research on attrition. Canadian Journal of Nursing Research, 36(3), 82-98.</p>
+<p>Marvin, L., Read, P., McLean, B., Palmer, S., &amp; Fransen, J. (2024). Training interventions for improved deceleration ability in adult team-based field sports athletes. International Journal of Strength and Conditioning, 4(1). https://doi.org/10.47206/ijsc.v4i1.313</p>
+<p>McKay, B., Bacelar, M. F. B., &amp; Carter, M. J. (2023). On the reproducibility of power analyses in motor behavior research. Journal of Motor Learning and Development, 11(1), 29-44. https://doi.org/10.1123/jmld.2022-0061</p>
+<p>Mesquida, C., Murphy, J., Lakens, D., &amp; Warne, J. (2022). Replication concerns in sports and exercise science: A narrative review of selected methodological issues in the field. Royal Society Open Science, 9, 220946. https://doi.org/10.1098/rsos.220946</p>
+<p>Mesquida, C., Murphy, J., Lakens, D., &amp; Warne, J. (2023). Publication bias, statistical power, and reporting practices in the Journal of Sports Sciences: Potential barriers to replicability. Journal of Sports Sciences, 41(16), 1507-1517. https://doi.org/10.1080/02640414.2023.2269357</p>
+<p>National Health and Medical Research Council, Australian Research Council, &amp; Universities Australia. (2019). Payment of participants in research: Information for researchers, HRECs and other ethics review bodies. https://www.nhmrc.gov.au/about-us/publications/payment- participants-research-information-researchers-hrecs-and-other-ethics-review-bodies National Health and Medical Research Council, Australian Research Council, &amp; Universities Australia. (2025). National statement on ethical conduct in human research. National Health and Medical Research Council. https://www.nhmrc.gov.au/about-us/publications/national- statement-ethical-conduct-human-research-2025</p>
+<p>PRE-PRINT (not peer-reviewed)</p>
+<p>Patel, M. X., Doku, V., &amp; Tennakoon, L. (2003). Challenges in recruitment of research participants. Advances in Psychiatric Treatment, 9(3), 229-238. https://doi.org/10.1192/apt.9.3.229</p>
+<p>Petancevski, E. L., Inns, J., Fransen, J., &amp; Impellizzeri, F. (2022). The effect of augmented feedback on the performance and learning of gross motor and sport-specific skills: A systematic review. Psychology of Sport and Exercise, 63, 102277. https://doi.org/10.1016/j.psychsport.2022.102277</p>
+<p>Poongothai, S., Anjana, R. M., Aarthy, R., Unnikrishnan, R., Narayan, K. M. V., Ali, M., Karkuzhali, K., &amp; Mohan, V. (2023). Strategies for participant retention in long-term clinical trials: A participant-centric approach. Perspectives in Clinical Research, 14(1), 3-9. https://doi.org/10.4103/picr.picr_161_21</p>
+<p>Sackett, D. L., Rosenberg, W. M. C., Gray, J. A. M., Haynes, R. B., &amp; Richardson, W. S. (1996). Evidence based medicine: What it is and what it isn&#x27;t. BMJ, 312(7023), 71-72. https://doi.org/10.1136/bmj.312.7023.71</p>
+<p>Sainani, K., &amp; Chamari, K. (2022). Wish list for improving the quality of statistics in sport science. International Journal of Sports Physiology and Performance, 17(5), 673-674. https://doi.org/10.1123/ijspp.2022-0023</p>
+<p>Schulz, K. F., &amp; Grimes, D. A. (2002). Sample size slippages in randomised trials: Exclusions and the lost and wayward. The Lancet, 359(9308), 781-785. https://doi.org/10.1016/S0140-6736(02)07882-0</p>
+<p>Siddiqui, O., Flay, B. R., &amp; Hu, F. B. (1996). Factors affecting attrition in a longitudinal smoking prevention study. Preventive Medicine, 25(5), 554-560. https://doi.org/10.1006/pmed.1996.0089</p>
+<p>PRE-PRINT (not peer-reviewed)</p>
+<p>Turner, R. M., Bird, S. M., &amp; Higgins, J. P. T. (2013). The impact of study size on meta-analyses: Examination of underpowered studies in Cochrane Reviews. PlOS One, 8(3), e59202. https://doi.org/10.1371/journal.pone.0059202</p>
+<p>Zweben, A., Fucito, L. M., &amp; O&#x27;Malley, S. S. (2009). Effective strategies for maintaining research participation in clinical trials. Drug Information Journal, 43(4), 459-467. https://doi.org/10.1177/009286150904300411</p>
+<p>The following reflections draw on the experiences of four early career researchers (LM, EP, CG and RR), each of whom independently conducted an RCT investigating different sport and exercise science interventions. Although the studies differed substantially in their designs, participant populations and intervention requirements, they collectively provide insight into the practical realities of conducting intervention research as an ECR. In Case Study 1 LM conducted a six-week RCT investigating whether a representative learning design intervention could improve planned and unplanned deceleration performance in experienced football players. Recruitment was restricted to participants with extensive football experience who were required to attend twice-weekly group training sessions and multiple testing sessions. In Case Study 2 EP conducted a three-arm superiority RCT investigating the effects of augmented feedback on drop jump performance in recreationally active adults. Recruitment drew primarily from the university student population, supplemented by the wider community, with data collection occurring over four recruitment phases spanning 18 months. In Case Study 3, CG conducted a placebo-controlled, doubleblind, repeated-measures crossover trial investigating the effects of caffeine on sleep in healthy adult males. Recruitment targeted the general population using paid social media advertising and university-PRE-PRINT (not peer-reviewed) based recruitment, allowing access to a substantially broader participant pool than is typically available in athlete-based research. In Case Study 4 RR contributed experiences from two RCTs investigating training interventions in community-level Australian football players. Both studies recruited from a highly specific athletic population and required participants to complete multi-week interventions within the context of ongoing sporting commitments.</p>
+<p>[ NHMRC], 2019, 2025). However, access to funding for incentives is uneven and competitive research funding for early career researchers is highly constrained. For example, only 17.9% of applications to the Australian Research Council Discovery Early Career Researcher Award scheme were funded in 2025 and 13.1% in 2026(Australian Research Council, 2026), meaning many ECR-led projects are unlikely to have the financial resources required to offer meaningful participant compensation. This lack of funding creates the possibility that recruitment success is partly determined by institutional and financial resources rather than the scientific merit of the study alone.Persistent follow-up was another resource-intensive component of recruitment. Across several case studies, many individuals expressed interest but did not respond to subsequent contact or failed to provide consent. Maintaining engagement required repeated emails, messages and individual communication. Although such follow-up can increase enrolment, it also creates administrative and emotional demands for researchers, particularly when there is no response after repeated attempts.Collectively, these examples demonstrate that recruitment success depends not only on participant availability but also on researcher capacity. Dedicated recruitment time, sufficient funding, established networks, administrative assistance and access to convenient research locations can</p>
+<p>completing the intervention and outcome assessments. The intervention required two individual sessions per week, each lasting approximately 15-30 minutes, and sessions were offered from Monday to Friday. Because participants completed the sessions individually, they could select times around their classes and reschedule when necessary. This flexibility reduced the scheduling barriers associated with coordinating multiple participants and likely contributed to the high retention rate. Conducting sessions individually also facilitated regular interaction between participants and the lead researcher, allowing supportive researcher-participant relationships to develop. Although maintaining this level of personalised communication required considerable effort, it may have contributed to participants&#x27; ongoing engagement throughout the intervention.</p>
+<p>and exercise science, where researchers often seek highly specific populations such as competitive athletes or university students participating in a particular sport. Rather than recruitment strategies alone determining recruitment success, our experiences suggest the characteristics of the target population may exert a greater influence. One of the clearest observations across these case studies was the contrast between recruiting from the general population and recruiting athlete-specific cohorts. Studies recruiting from the general population successfully exceeded recruitment targets through broad eligibility criteria and research questions with widespread relevance, whereas studies targeting competitive football players consistently struggled despite employing multiple recruitment strategies, including classroom presentations, social media advertising, snowball recruitment, additional recruitment sites, and engagement with sporting organisations. These findings suggest that recruitment PRE-PRINT (not peer-reviewed) success is determined not only by how researchers recruit participants, but fundamentally by who they are trying to recruit.Importantly, our experiences do not imply that athlete-specific eligibility criteria should be abandoned. Restrictive criteria are often essential to answer sport-specific research questions and ensure the applicability of findings. Rather, researchers should critically evaluate whether each eligibility criterion is scientifically necessary and consider where inclusion criteria can be broadened without compromising the primary research question. Explicit consideration of this balance during study design may substantially improve recruitment feasibility while maintaining methodological rigour.The contrast between general-population and athlete-specific recruitment also raises questions about participant motivation. Health-related interventions may offer benefits that are immediately meaningful to a broad population, whereas the perceived value of improving a specialised performance outcome, such as jump height or deceleration ability, may be limited to a relatively small group. Even when athletes recognise the relevance of the research, concerns around disrupting their training, additional physical loading, injury risk, alterations to training schedules, or complying with study restrictions may discourage participation. Researchers must therefore clearly communicate the value of the research, the potential benefits of participation, and minimise unnecessary participant burden.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>

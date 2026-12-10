@@ -2,6 +2,7 @@
  "format": 2,
  "module": "power",
  "looked_at": [
+  "1036_v1",
   "1039_v1",
   "1040_v1",
   "1042_v2",
@@ -407,6 +408,25 @@
     {
      "sentence": "(i) The penalty is equivalent across profiles: 1 SD of Open strength shifts it by -0.2% [-2.1;+1.3]; TOST establishes equivalence within ±2%/SD (p=0.036) and ±3%/SD (p=0.0017). The folk hypothesis that heavier favours the strong finds no room at this resolution (selection attenuates; lower bound). (ii) Identity survives: division-centred profiles correlate 0.550/0.510; disattenuated 0.73/0.74. (iii) No dose-response: station elasticities span 1.33 (sled push) to 0.39 (sandbag lunges), uncorrelated with imposed dose (r=-0.09) -conversion between divisions requires perstation coefficients. Tran…",
      "note": "Not found: the alpha level, the power, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "1036_v1",
+   "title": "Experiences Conducting Randomised Controlled Trials in Sport & Exercise Science as an Early Career Researcher: An Opinion Paper",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1036",
+   "published": "2026-08-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "In Case Study 1, an a priori power analysis calculated that a minimum sample size of 23 per group was required. Based on an anticipated retention rate of 80%, the recruitment target was increased to 30 participants per group, for a total goal of 60 participants. Recruitment was directed towards an undergraduate sport and exercise science cohort, where the primary researcher attended tutorial classes, posted on student learning sites, and displayed posters around the campus with the details of the study and a QR code linked to an expression-of-interest form. However, inclusion eligibility was …",
+     "note": "Not found: the statistical test, the alpha level, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Recruitment was more successful in Case Study 3. An a priori power analysis indicated that 21 participants were required, and the recruitment target was increased to 27 to account for an anticipated attrition rate of approximately 20%. As the study recruited healthy males aged 18-40 years rather than a specific athletic population, recruitment could be directed towards the general community through paid social media advertising and posters displayed across the Australian Catholic University Brisbane campus.",
+     "note": "Not found: the statistical test, the alpha level, the power, the effect size, the effect size metric, the software."
     }
    ]
   }

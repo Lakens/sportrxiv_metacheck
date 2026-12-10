@@ -3319,6 +3319,41 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "1036_v1",
+   "base_id": "1036",
+   "version": 1,
+   "title": "Experiences Conducting Randomised Controlled Trials in Sport & Exercise Science as an Early Career Researcher: An Opinion Paper",
+   "authors": [
+    "Louise Marvin",
+    "Russell Rayner",
+    "Carissa Gardiner",
+    "Emma Petancevski",
+    "Job Fransen"
+   ],
+   "published": "2026-08-21",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1036",
+   "checked": "2026-12-10T19:53:13+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
