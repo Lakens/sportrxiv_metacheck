@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1039_v1",
   "1040_v1",
   "1042_v2",
   "1044_v2",
@@ -510,6 +511,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1039_v1",
+   "title": "From CARIFTA to the Senior International Stage: Junior-Pathway Characteristics and Senior Transition among Trinidad and Tobago World U20 Athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1039",
+   "published": "2026-08-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 29 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
