@@ -1,5 +1,5 @@
 {
- "newest": "2026-12-10T10:18:01Z",
+ "newest": "2026-12-10T10:24:43Z",
  "backfill_day": "2026-08-25",
  "backfill_sent": 91,
  "queue": [
@@ -18,13 +18,7 @@
  },
  "listed": {},
  "rerun_failed": {},
- "again": {
-  "1061_v1": {
-   "tries": 0,
-   "checked": "2026-12-10T03:39:40+00:00",
-   "why": "We found 1 OSF link, but no accessible registrations. 1 OSF link could not be checked, because the OSF did not answer."
-  }
- },
+ "again": {},
  "again_search": 2,
  "older_sent_at": "2026-12-10T09:26:04+00:00",
  "not_stored": {},
