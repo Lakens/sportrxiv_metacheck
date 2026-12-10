@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_exact",
  "looked_at": [
+  "1055_v1",
   "1056_v2",
   "1059_v1",
   "1060_v1",
@@ -844,6 +845,22 @@
     {
      "sentence": "Figure 4. Championship yardage against difficulty, by championship. Solid fit lines indicate p < 0.10; dashed indicate non-significance. The negative association reported for the Open Championship and, more weakly, the U.S. Open does not replicate in the PGA Championship, where the coefficient is positive but not significantly different from zero.",
      "mark": "p < 0.10",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1055_v1",
+   "title": "Training-induced hypertrophy and strength gains do not differ between dynamic co- contraction training and traditional resistance training",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1055",
+   "published": "2026-09-04",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 36 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Figure 3. Violin and box plots showing elbow extensor and flexor muscle torque (N.m) before (Pre) and after (Post) co-contraction training (CCT) and traditional resistance training (TRT). Individual participant data are shown as points connected by lines. A significant main effect of moment was observed (p<.001), indicating an overall increase in muscle torque from Pre to Post irrespective of muscle or training condition. No significant muscle x moment, moment x training, or muscle x moment x training interactions were observed (p>.05).",
+     "mark": "p>.05",
      "note": "imprecise"
     }
    ]

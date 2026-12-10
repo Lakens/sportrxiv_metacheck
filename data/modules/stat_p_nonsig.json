@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1055_v1",
   "1056_v2",
   "1059_v1",
   "1060_v1",
@@ -461,6 +462,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 24 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1055_v1",
+   "title": "Training-induced hypertrophy and strength gains do not differ between dynamic co- contraction training and traditional resistance training",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1055",
+   "published": "2026-09-04",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 22 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
