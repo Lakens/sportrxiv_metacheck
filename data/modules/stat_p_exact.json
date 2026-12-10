@@ -100,7 +100,8 @@
   "1202_v1",
   "1204_v1",
   "1206_v1",
-  "1214_v1"
+  "1214_v1",
+  "902_v1"
  ],
  "papers": [
   {
@@ -943,6 +944,82 @@
     {
      "sentence": "Figure 3. Violin and box plots showing elbow extensor and flexor muscle torque (N.m) before (Pre) and after (Post) co-contraction training (CCT) and traditional resistance training (TRT). Individual participant data are shown as points connected by lines. A significant main effect of moment was observed (p<.001), indicating an overall increase in muscle torque from Pre to Post irrespective of muscle or training condition. No significant muscle x moment, moment x training, or muscle x moment x training interactions were observed (p>.05).",
      "mark": "p>.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "902_v1",
+   "title": "Factors Related to Weighted Pull-Up Performance in Canadian Recreational to Competitive Calisthenics Athletes: Factors Related to Weighted Pull-Up Performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/902",
+   "published": "2026-08-24",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 13 imprecise *p* values out of 76 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Interestingly, significant negative relationships were found between UAL and start time in senior (r = -.58, p < .05, n = 13) and junior (r = -.74, p < .05, n = 9) national lugers. 15 A luge start involves multiple rapid arm pulling movements called \"paddling\" to accelerate the sled onto the track.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Interestingly, significant negative relationships were found between UAL and start time in senior (r = -.58, p < .05, n = 13) and junior (r = -.74, p < .05, n = 9) national lugers. 15 A luge start involves multiple rapid arm pulling movements called \"paddling\" to accelerate the sled onto the track.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The high MVatBW group (n=15) had significantly lower (p < .05) body fat percentage, sum of skinfolds, chest skinfold, and abdominal skinfold (p < .01), while having a greater BI (p = .08), flexed upper arm to thigh girth ratio (p = .051) that approached significance, and significantly greater measures of pull-up performance than the low MVatBW load group (n=15).",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The high MVatBW group (n=15) had significantly lower (p < .05) body fat percentage, sum of skinfolds, chest skinfold, and abdominal skinfold (p < .01), while having a greater BI (p = .08), flexed upper arm to thigh girth ratio (p = .051) that approached significance, and significantly greater measures of pull-up performance than the low MVatBW load group (n=15).",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The high MVat80% load group (n=15) had greater (p < .10), FAL, TAL, which approached significance, and significantly greater (p < 0.01) MV1RM, and MVatBW than the low MVat80% load group (n=15).",
+     "mark": "p < .10",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The high MVat80% load group (n=15) had greater (p < .10), FAL, TAL, which approached significance, and significantly greater (p < 0.01) MV1RM, and MVatBW than the low MVat80% load group (n=15).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The high total 1RM strength group (n=15) had significantly greater (p < 0.05) BM, LBM, BMI, takai's equation, brugsch index, girths; including flexed upper arm, forearm (p < 0.1), chest, and thigh, as well as corrected girths; including bicep, waist, and thigh compared to the low total 1RM strength group (n=15).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The high total 1RM strength group (n=15) had significantly greater (p < 0.05) BM, LBM, BMI, takai's equation, brugsch index, girths; including flexed upper arm, forearm (p < 0.1), chest, and thigh, as well as corrected girths; including bicep, waist, and thigh compared to the low total 1RM strength group (n=15).",
+     "mark": "p < 0.1",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "However, the high pull-up 1RM load group (n =14) had significantly lower (p < .05) chest skinfolds, abdominal skinfolds, and sum of skinfolds while having significantly greater (p < .05) lean mass, flexed upper arm to thigh girth ratio, and biceps corrected-girth (p < .01) than the low pull-up 1RM load group (n =16).",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "However, the high pull-up 1RM load group (n =14) had significantly lower (p < .05) chest skinfolds, abdominal skinfolds, and sum of skinfolds while having significantly greater (p < .05) lean mass, flexed upper arm to thigh girth ratio, and biceps corrected-girth (p < .01) than the low pull-up 1RM load group (n =16).",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "However, the high pull-up 1RM load group (n =14) had significantly lower (p < .05) chest skinfolds, abdominal skinfolds, and sum of skinfolds while having significantly greater (p < .05) lean mass, flexed upper arm to thigh girth ratio, and biceps corrected-girth (p < .01) than the low pull-up 1RM load group (n =16).",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 7. Significantly lower (p < .05) body fat percentage in the high MVatBW group (x̄ = 12.1% ± 5.13, n =15 ) compared to low MVatBW group (x̄ = 16.3% ± 6.79, n =15).",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 8. Significant medium positive correlation (r = +.424, p < .05, n = 30) between",
+     "mark": "p < .05",
      "note": "imprecise"
     }
    ]

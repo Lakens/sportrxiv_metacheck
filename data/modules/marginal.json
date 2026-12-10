@@ -100,7 +100,8 @@
   "1202_v1",
   "1204_v1",
   "1206_v1",
-  "1214_v1"
+  "1214_v1",
+  "902_v1"
  ],
  "papers": [
   {
@@ -204,6 +205,23 @@
    "findings": [
     {
      "sentence": "For somatic anxiety, the interaction reached marginal significance, F(2, 91) = 3.10, p = .050."
+    }
+   ]
+  },
+  {
+   "id": "902_v1",
+   "title": "Factors Related to Weighted Pull-Up Performance in Canadian Recreational to Competitive Calisthenics Athletes: Factors Related to Weighted Pull-Up Performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/902",
+   "published": "2026-08-24",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 2 effects with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "The high MVatBW group (n=15) had significantly lower (p < .05) body fat percentage, sum of skinfolds, chest skinfold, and abdominal skinfold (p < .01), while having a greater BI (p = .08), flexed upper arm to thigh girth ratio (p = .051) that approached significance, and significantly greater measures of pull-up performance than the low MVatBW load group (n=15)."
+    },
+    {
+     "sentence": "The high MVat80% load group (n=15) had greater (p < .10), FAL, TAL, which approached significance, and significantly greater (p < 0.01) MV1RM, and MVatBW than the low MVat80% load group (n=15)."
     }
    ]
   }

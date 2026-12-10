@@ -100,7 +100,8 @@
   "1202_v1",
   "1204_v1",
   "1206_v1",
-  "1214_v1"
+  "1214_v1",
+  "902_v1"
  ],
  "papers": [
   {
@@ -511,6 +512,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "902_v1",
+   "title": "Factors Related to Weighted Pull-Up Performance in Canadian Recreational to Competitive Calisthenics Athletes: Factors Related to Weighted Pull-Up Performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/902",
+   "published": "2026-08-24",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 44 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
