@@ -1,14 +1,8 @@
 {
- "newest": "2026-12-10T08:37:43Z",
+ "newest": "2026-12-10T09:25:12Z",
  "backfill_day": "2026-08-29",
- "backfill_sent": 90,
- "queue": [
-  {
-   "id": "1052_v1",
-   "published": null,
-   "source": "older"
-  }
- ],
+ "backfill_sent": 91,
+ "queue": [],
  "tries": {},
  "skipped": {
   "1202_v1": "not the newest version"
@@ -26,7 +20,7 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-10T08:25:32+00:00",
+ "older_sent_at": "2026-12-10T09:26:04+00:00",
  "not_stored": {},
  "restarts": {
   "1082_v1": 2
