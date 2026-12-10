@@ -55,6 +55,8 @@ import urllib.request
 import uuid
 
 from test_surf_jobs import post_job, SERVER
+import report_card
+import report_posts
 
 # SportRxiv runs on Open Preprint Systems (PKP's software for preprint servers),
 # not on the OSF. Its preprints are listed with its OAI-PMH list (no key),
@@ -1234,6 +1236,8 @@ def save_result(osf_id, result, preprint, stored, index, papers_dir, site_dir, e
     html = result.pop("report_html", "") or ""
     if html:
         save_page(html, site_dir, osf_id, result.get("paper"))
+        # the picture of the page's top for its preview card (report_card.py)
+        report_card.make(site_dir, osf_id, preprint["title"])
     modules = result.get("modules", {})
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     paper = {
@@ -1734,7 +1738,7 @@ def git(*args, check=True):
 def stage():
     # True when there is something to commit
     git("add", "-A", "data")
-    git("add", "-A", "--", "*_v*/index.html")
+    git("add", "-A", "--", "*_v*/index.html", "*_v*/card.jpg")
     return git("diff", "--cached", "--quiet", check=False).returncode != 0
 
 
@@ -1788,6 +1792,23 @@ def store(osf_id, state, index, state_path, index_path):
             raise NotStored("GitHub refused the commit that lists the refused preprint")
 
 
+def post_reports(args, index):
+    # the new reports whose page is on the website by now (the previous run's
+    # pages were published when it ended) are posted on Mastodon and Bluesky
+    # by the Metacheck accounts (report_posts.py). What was posted
+    # (data/posted.json) is committed and pushed right away, so a run that is
+    # stopped later cannot post it a second time; when GitHub cannot be
+    # reached, it goes with the next commit.
+    if not (report_posts.run(args.data_dir, index) and args.push):
+        return
+    try:
+        if stage():
+            git("commit", "-q", "-m", "Record the posts on Mastodon and Bluesky")
+            push()
+    except NotStored as e:
+        print("The posts on Mastodon and Bluesky could not be stored yet; they go with the next commit:", e, flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--minutes", type=float, default=50,
@@ -1825,6 +1846,7 @@ def main():
     n = refresh_pages(args.site_dir, args.data_dir)
     if n:
         print(f"Brought {n} report pages up to date with this script's changes.")
+    post_reports(args, index)
     global CURRENT_JOB
     CURRENT_JOB = os.path.join(args.data_dir, "current_job.json")
     sent = 0
