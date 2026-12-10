@@ -2799,6 +2799,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "1064_v1",
+   "base_id": "1064",
+   "version": 1,
+   "title": "Convergence and Reproducibility in Championship Venue Difficulty: Evidence from the PGA Championship, 2010–2026",
+   "authors": [
+    "Junaid Mohiuddin"
+   ],
+   "published": "2026-09-11",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1064",
+   "checked": "2026-12-10T01:09:38+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "yellow",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "yellow",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "green",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

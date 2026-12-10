@@ -3,6 +3,7 @@
  "module": "stat_effect_size",
  "looked_at": [
   "1059_v1",
+  "1064_v1",
   "1065_v1",
   "1066_v1",
   "1067_v2",
@@ -587,6 +588,67 @@
     {
      "sentence": "M = 2.17, SD = 0.67; t(554.8) = 2.09, p = .037), the opposite direction to the attitude imbalance.",
      "mark": "t(554.8) = 2.09",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "1064_v1",
+   "title": "Convergence and Reproducibility in Championship Venue Difficulty: Evidence from the PGA Championship, 2010–2026",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1064",
+   "published": "2026-09-11",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 10 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "A supplementary window covering the ten PGA Championships from 2000 to 2009 returns a mean FSA+/-of +2.143 (SD = 1.266) against +1.273 for the seventeen from 2010 to 2026 -a reduction of 0.87 strokes, which does not reach conventional significance (Welch t = 1.853, p = 0.083).",
+     "mark": "t = 1.853",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Adding venue fixed effects leaves the wind coefficient at -0.024 strokes per mph (partial F(1,4) = 0.031, p = 0.870), and the within-venue specification restricted to the five repeat venues returns the same estimate (t(4) = -0.175, p = 0.870).",
+     "mark": "F(1,4) = 0.031",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Adding venue fixed effects leaves the wind coefficient at -0.024 strokes per mph (partial F(1,4) = 0.031, p = 0.870), and the within-venue specification restricted to the five repeat venues returns the same estimate (t(4) = -0.175, p = 0.870).",
+     "mark": "t(4) = -0.175",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "May championships averaged +1.641 against +1.015 for those played in July or August (t = 1.220, p = 0.249), in conditions that were cooler (19.5 °C versus 23.9 °C), marginally windier (7.87 versus 6.66 mph) and drier (9.6 versus 17.1 mm).",
+     "mark": "t = 1.220",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The comparison rests on two championships, which supports description and not inference: Welch's test returns t = 3.13, p = 0.061, and the 95% confidence interval on the premium runs from -0.12 to +2.70 strokes, comfortably containing zero.",
+     "mark": "t = 3.13",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "PGA t(31.9) = 4.700 < 0.001 1.61 very large U.S. Open vs.",
+     "mark": "t(31.9) = 4.700",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Open t(30.0) = 4.291 < 0.001 1.50 very large Open vs.",
+     "mark": "t(30.0) = 4.291",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "PGA t(29.4) = -0.075 0.941 -0.026 negligible TOST, Open vs.",
+     "mark": "t(29.4) = -0.075",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Figure 5. PGA Championship difficulty by year, 2000-2026. Horizontal bars mark era means. The championship averaged 0.87 strokes easier after 2010 than before (Welch t = 1.853, p = 0.083); the two hardest championships in the series, Oakland Hills 2008 and Oak Hill 2003, would rank among the five hardest U.S. Opens of the modern era.",
+     "mark": "t = 1.853",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Table 3. Quail Hollow Club: major setup against tour setup, post-reconfiguration.Tour scoring averages from Data Golf past-results, PGA Tour event 480, retrieved September 2026. The tour event was not played at Quail Hollow in 2017 (Eagle Point), 2022 (TPC Potomac) or 2025 (Philadelphia Cricket Club), and was not held in 2020. The course was reconfigured before the 2017 championship and the tour event moved to par 71 in 2018; the post-2018 window is the like-for-like comparison. With two championships the difference is descriptive rather than inferential: Welch t = 3.13, p = 0.061, 95% CI on the premium [-0.118, +2.702].",
+     "mark": "t = 3.13",
      "note": "No effect size reported with this test."
     }
    ]

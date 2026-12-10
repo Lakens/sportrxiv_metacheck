@@ -3,6 +3,7 @@
  "module": "power",
  "looked_at": [
   "1059_v1",
+  "1064_v1",
   "1065_v1",
   "1066_v1",
   "1067_v2",
@@ -322,6 +323,29 @@
     {
      "sentence": "Given the exploratory nature of the study, no a priori sample-size calculation was performed. Instead, a simulation-based sensitivity analysis was conducted using the fitted statistical models (Ditroilo et al., 2025). For each outcome, the analysis estimated the minimum interaction magnitude associated with 80% power at α = 0.05. The sensitivity analysis targeted the Group × Pole interaction in double stance and the Group × Beam × Pole interaction in single stance. Because the models used a log link, minimum detectable effects were expressed as interaction ratios on the response scale, with 1…",
      "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "1064_v1",
+   "title": "Convergence and Reproducibility in Championship Venue Difficulty: Evidence from the PGA Championship, 2010–2026",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1064",
+   "published": "2026-09-11",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 3 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "The pooled model finds no relationship between mean championship wind and FSA+/-(+0.080 strokes per mph, R² = 0.047, p = 0.402). Unlike the equivalent null in the Open Championship analysis, this one does not resolve when venue is held constant. Adding venue fixed effects leaves the wind coefficient at -0.024 strokes per mph (partial F(1,4) = 0.031, p = 0.870), and the within-venue specification restricted to the five repeat venues returns the same estimate (t(4) = -0.175, p = 0.870). Precipitation (r = -0.099), temperature (r = -0.170) and maximum gust (r = +0.291) were likewise non-signific…",
+     "note": "Not found: the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Six constraints bound these conclusions. Two of them concern statistical power, and both warrant a prior remark: the within-venue designs used in §3.7 and §3.8 are exhaustive rather than sampled. Quail Hollow is the only venue staging both a major championship and an annual tour event on the same architecture, and the five repeat venues are every venue the PGA Championship has visited more than once since 2010. A larger sample is not withheld here; it does not exist. What can be said about the Quail Hollow estimate is narrower than replication but not nothing. The Bethpage Black comparison is…",
+     "note": "Not found: the statistical test, the alpha level, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Table 2. Weather models, PGA Championship 2010-2026 (n = 17).Note. ERA5 reanalysis at venue coordinates via the Open-Meteo Historical Weather API, 68 championship play days. Model 2 R² is inflated by 11 venue indicators on 17 observations and should not be interpreted as explanatory power. Power to detect an effect of +0.298 strokes per mph in Model 3 is approximately 39%.",
+     "note": "Not found: the alpha level, the effect size, the effect size metric, the software."
     }
    ]
   }

@@ -3,6 +3,7 @@
  "module": "code_check",
  "looked_at": [
   "1059_v1",
+  "1064_v1",
   "1065_v1",
   "1066_v1",
   "1067_v2",
@@ -346,6 +347,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/t8g6w (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "1064_v1",
+   "title": "Convergence and Reproducibility in Championship Venue Difficulty: Evidence from the PGA Championship, 2010–2026",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1064",
+   "published": "2026-09-11",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 7 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (make_fig3.py) had no comments.\n-  Libraries/imports were loaded in multiple places in make_fig8.py, statistical_analysis.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]
