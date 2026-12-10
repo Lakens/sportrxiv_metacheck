@@ -2925,6 +2925,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "1056_v2",
+   "base_id": "1056",
+   "version": 2,
+   "title": "\"Once You Get a Taste of Greatness, It's an Unquenchable Desire\": A Reflexive Thematic Analysis of Elite Champion Mindset in Digital Sports Media Discourse",
+   "authors": [
+    "Marlon Melville"
+   ],
+   "published": "2026-09-07",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1056",
+   "checked": "2026-12-10T06:06:16+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
