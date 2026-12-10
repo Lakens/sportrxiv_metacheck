@@ -3,6 +3,7 @@
  "module": "stat_p_nonsig",
  "looked_at": [
   "1059_v1",
+  "1061_v1",
   "1062_v1",
   "1064_v1",
   "1065_v1",
@@ -438,6 +439,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 12 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1061_v1",
+   "title": "Patellar Tendon Imaging and Mechanical Measures in High-Load Athletes: A Construct-Specific Systematic Review and Multilevel Meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1061",
+   "published": "2026-09-17",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
