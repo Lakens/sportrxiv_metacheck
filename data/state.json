@@ -1,8 +1,514 @@
 {
- "newest": "2026-12-16T05:38:42Z",
+ "newest": "2026-12-16T06:01:43Z",
  "backfill_day": "2026-08-19",
  "backfill_sent": 100,
- "queue": [],
+ "queue": [
+  {
+   "id": "1214_v1",
+   "published": "2026-12-08T07:32:36Z",
+   "source": "rerun"
+  },
+  {
+   "id": "1047_v2",
+   "published": "2026-12-07",
+   "source": "rerun"
+  },
+  {
+   "id": "1204_v1",
+   "published": "2026-12-04",
+   "source": "rerun"
+  },
+  {
+   "id": "1202_v1",
+   "published": "2026-12-04",
+   "source": "rerun"
+  },
+  {
+   "id": "1198_v1",
+   "published": "2026-12-04",
+   "source": "rerun"
+  },
+  {
+   "id": "1190_v2",
+   "published": "2026-12-04",
+   "source": "rerun"
+  },
+  {
+   "id": "1163_v1",
+   "published": "2026-12-04",
+   "source": "rerun"
+  },
+  {
+   "id": "1206_v1",
+   "published": "2026-12-04",
+   "source": "rerun"
+  },
+  {
+   "id": "1168_v1",
+   "published": "2026-11-30",
+   "source": "rerun"
+  },
+  {
+   "id": "1185_v1",
+   "published": "2026-11-27",
+   "source": "rerun"
+  },
+  {
+   "id": "1175_v2",
+   "published": "2026-11-27",
+   "source": "rerun"
+  },
+  {
+   "id": "1067_v2",
+   "published": "2026-11-27",
+   "source": "rerun"
+  },
+  {
+   "id": "1186_v1",
+   "published": "2026-11-26",
+   "source": "rerun"
+  },
+  {
+   "id": "1187_v1",
+   "published": "2026-11-23",
+   "source": "rerun"
+  },
+  {
+   "id": "1184_v1",
+   "published": "2026-11-20",
+   "source": "rerun"
+  },
+  {
+   "id": "1182_v1",
+   "published": "2026-11-20",
+   "source": "rerun"
+  },
+  {
+   "id": "1181_v1",
+   "published": "2026-11-20",
+   "source": "rerun"
+  },
+  {
+   "id": "1179_v1",
+   "published": "2026-11-20",
+   "source": "rerun"
+  },
+  {
+   "id": "1172_v1",
+   "published": "2026-11-20",
+   "source": "rerun"
+  },
+  {
+   "id": "1180_v1",
+   "published": "2026-11-19",
+   "source": "rerun"
+  },
+  {
+   "id": "1178_v1",
+   "published": "2026-11-19",
+   "source": "rerun"
+  },
+  {
+   "id": "1165_v1",
+   "published": "2026-11-19",
+   "source": "rerun"
+  },
+  {
+   "id": "1128_v1",
+   "published": "2026-11-18",
+   "source": "rerun"
+  },
+  {
+   "id": "1166_v1",
+   "published": "2026-11-17",
+   "source": "rerun"
+  },
+  {
+   "id": "1164_v1",
+   "published": "2026-11-17",
+   "source": "rerun"
+  },
+  {
+   "id": "1147_v1",
+   "published": "2026-11-17",
+   "source": "rerun"
+  },
+  {
+   "id": "1170_v1",
+   "published": "2026-11-15",
+   "source": "rerun"
+  },
+  {
+   "id": "1167_v1",
+   "published": "2026-11-14",
+   "source": "rerun"
+  },
+  {
+   "id": "1169_v1",
+   "published": "2026-11-13",
+   "source": "rerun"
+  },
+  {
+   "id": "1132_v1",
+   "published": "2026-11-10",
+   "source": "rerun"
+  },
+  {
+   "id": "1102_v3",
+   "published": "2026-11-09",
+   "source": "rerun"
+  },
+  {
+   "id": "1158_v1",
+   "published": "2026-11-05",
+   "source": "rerun"
+  },
+  {
+   "id": "1157_v1",
+   "published": "2026-11-05",
+   "source": "rerun"
+  },
+  {
+   "id": "1154_v2",
+   "published": "2026-11-05",
+   "source": "rerun"
+  },
+  {
+   "id": "1152_v1",
+   "published": "2026-11-05",
+   "source": "rerun"
+  },
+  {
+   "id": "1121_v3",
+   "published": "2026-11-05",
+   "source": "rerun"
+  },
+  {
+   "id": "1129_v2",
+   "published": "2026-11-04",
+   "source": "rerun"
+  },
+  {
+   "id": "1155_v1",
+   "published": "2026-11-04",
+   "source": "rerun"
+  },
+  {
+   "id": "1145_v1",
+   "published": "2026-11-03",
+   "source": "rerun"
+  },
+  {
+   "id": "1153_v1",
+   "published": "2026-11-03",
+   "source": "rerun"
+  },
+  {
+   "id": "1146_v1",
+   "published": "2026-11-03",
+   "source": "rerun"
+  },
+  {
+   "id": "1084_v2",
+   "published": "2026-11-03",
+   "source": "rerun"
+  },
+  {
+   "id": "1133_v1",
+   "published": "2026-11-02",
+   "source": "rerun"
+  },
+  {
+   "id": "1150_v1",
+   "published": "2026-10-30",
+   "source": "rerun"
+  },
+  {
+   "id": "1148_v1",
+   "published": "2026-10-30",
+   "source": "rerun"
+  },
+  {
+   "id": "1141_v3",
+   "published": "2026-10-29",
+   "source": "rerun"
+  },
+  {
+   "id": "1100_v2",
+   "published": "2026-10-28",
+   "source": "rerun"
+  },
+  {
+   "id": "1143_v1",
+   "published": "2026-10-27",
+   "source": "rerun"
+  },
+  {
+   "id": "1140_v1",
+   "published": "2026-10-26",
+   "source": "rerun"
+  },
+  {
+   "id": "1131_v1",
+   "published": "2026-10-26",
+   "source": "rerun"
+  },
+  {
+   "id": "1134_v1",
+   "published": "2026-10-23",
+   "source": "rerun"
+  },
+  {
+   "id": "1136_v1",
+   "published": "2026-10-23",
+   "source": "rerun"
+  },
+  {
+   "id": "1137_v1",
+   "published": "2026-10-23",
+   "source": "rerun"
+  },
+  {
+   "id": "1125_v1",
+   "published": "2026-10-21",
+   "source": "rerun"
+  },
+  {
+   "id": "1113_v1",
+   "published": "2026-10-21",
+   "source": "rerun"
+  },
+  {
+   "id": "1122_v1",
+   "published": "2026-10-20",
+   "source": "rerun"
+  },
+  {
+   "id": "1108_v1",
+   "published": "2026-10-20",
+   "source": "rerun"
+  },
+  {
+   "id": "1127_v1",
+   "published": "2026-10-19",
+   "source": "rerun"
+  },
+  {
+   "id": "1126_v1",
+   "published": "2026-10-19",
+   "source": "rerun"
+  },
+  {
+   "id": "1118_v1",
+   "published": "2026-10-19",
+   "source": "rerun"
+  },
+  {
+   "id": "1117_v1",
+   "published": "2026-10-19",
+   "source": "rerun"
+  },
+  {
+   "id": "1114_v1",
+   "published": "2026-10-19",
+   "source": "rerun"
+  },
+  {
+   "id": "1119_v1",
+   "published": "2026-10-16",
+   "source": "rerun"
+  },
+  {
+   "id": "1092_v2",
+   "published": "2026-10-14",
+   "source": "rerun"
+  },
+  {
+   "id": "1111_v1",
+   "published": "2026-10-13",
+   "source": "rerun"
+  },
+  {
+   "id": "1107_v1",
+   "published": "2026-10-13",
+   "source": "rerun"
+  },
+  {
+   "id": "1106_v1",
+   "published": "2026-10-08",
+   "source": "rerun"
+  },
+  {
+   "id": "1105_v1",
+   "published": "2026-10-07",
+   "source": "rerun"
+  },
+  {
+   "id": "1096_v1",
+   "published": "2026-10-07",
+   "source": "rerun"
+  },
+  {
+   "id": "1093_v1",
+   "published": "2026-10-02",
+   "source": "rerun"
+  },
+  {
+   "id": "1095_v1",
+   "published": "2026-10-01",
+   "source": "rerun"
+  },
+  {
+   "id": "1083_v1",
+   "published": "2026-09-30",
+   "source": "rerun"
+  },
+  {
+   "id": "1091_v1",
+   "published": "2026-09-29",
+   "source": "rerun"
+  },
+  {
+   "id": "1088_v1",
+   "published": "2026-09-29",
+   "source": "rerun"
+  },
+  {
+   "id": "1090_v1",
+   "published": "2026-09-28",
+   "source": "rerun"
+  },
+  {
+   "id": "1087_v1",
+   "published": "2026-09-28",
+   "source": "rerun"
+  },
+  {
+   "id": "1085_v1",
+   "published": "2026-09-24",
+   "source": "rerun"
+  },
+  {
+   "id": "1081_v1",
+   "published": "2026-09-23",
+   "source": "rerun"
+  },
+  {
+   "id": "1070_v1",
+   "published": "2026-09-22",
+   "source": "rerun"
+  },
+  {
+   "id": "1059_v1",
+   "published": "2026-09-22",
+   "source": "rerun"
+  },
+  {
+   "id": "1080_v1",
+   "published": "2026-09-21",
+   "source": "rerun"
+  },
+  {
+   "id": "1079_v1",
+   "published": "2026-09-21",
+   "source": "rerun"
+  },
+  {
+   "id": "1068_v1",
+   "published": "2026-09-21",
+   "source": "rerun"
+  },
+  {
+   "id": "1061_v1",
+   "published": "2026-09-17",
+   "source": "rerun"
+  },
+  {
+   "id": "1066_v1",
+   "published": "2026-09-16",
+   "source": "rerun"
+  },
+  {
+   "id": "1065_v1",
+   "published": "2026-09-15",
+   "source": "rerun"
+  },
+  {
+   "id": "1062_v1",
+   "published": "2026-09-15",
+   "source": "rerun"
+  },
+  {
+   "id": "1064_v1",
+   "published": "2026-09-11",
+   "source": "rerun"
+  },
+  {
+   "id": "1060_v1",
+   "published": "2026-09-09",
+   "source": "rerun"
+  },
+  {
+   "id": "1056_v2",
+   "published": "2026-09-07",
+   "source": "rerun"
+  },
+  {
+   "id": "1044_v2",
+   "published": "2026-09-05",
+   "source": "rerun"
+  },
+  {
+   "id": "1042_v2",
+   "published": "2026-09-05",
+   "source": "rerun"
+  },
+  {
+   "id": "1055_v1",
+   "published": "2026-09-04",
+   "source": "rerun"
+  },
+  {
+   "id": "1053_v1",
+   "published": "2026-09-01",
+   "source": "rerun"
+  },
+  {
+   "id": "1052_v1",
+   "published": "2026-08-31",
+   "source": "rerun"
+  },
+  {
+   "id": "1050_v3",
+   "published": "2026-08-27",
+   "source": "rerun"
+  },
+  {
+   "id": "1045_v1",
+   "published": "2026-08-25",
+   "source": "rerun"
+  },
+  {
+   "id": "1040_v1",
+   "published": "2026-08-25",
+   "source": "rerun"
+  },
+  {
+   "id": "902_v1",
+   "published": "2026-08-24",
+   "source": "rerun"
+  },
+  {
+   "id": "1039_v1",
+   "published": "2026-08-21",
+   "source": "rerun"
+  },
+  {
+   "id": "1036_v1",
+   "published": "2026-08-21",
+   "source": "rerun"
+  }
+ ],
  "tries": {},
  "skipped": {
   "1202_v1": "not the newest version"
