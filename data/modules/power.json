@@ -123,13 +123,8 @@
    "published": "2026-11-27",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 2 potential power analyses.",
-   "findings": [
-    {
-     "sentence": "Several limitations should be considered. First, the sampling frequency of the devices used to measure LVP/FVP during the sprint (T-APEX, 100 Hz) and LVP in the free-weight squat (Enode, 65 Hz) was comparatively low. In the case of the sprint FVP, a fixed temporal sampling rate yields more data points per metre at low speeds, so the initial acceleration phase may have exerted a disproportionate influence on the mono-exponential fit, contributing to the low and variable fit accuracy observed for this model. Second, the sample consisted of strength-trained sport students rather than specialised…",
-     "note": "Not found: the alpha level, the power, the effect size, the effect size metric, the software."
-    }
-   ]
+   "summary": "No power analyses were detected. 2 of 3 paragraphs could not be checked by the LLM, so power analyses in them are not counted. Re-run the check, or check them manually.",
+   "findings": []
   },
   {
    "id": "1166_v1",
