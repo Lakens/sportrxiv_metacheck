@@ -1,13 +1,8 @@
 {
- "newest": "2026-12-16T09:09:14Z",
+ "newest": "2026-12-16T09:11:51Z",
  "backfill_day": "2026-08-19",
  "backfill_sent": 100,
  "queue": [
-  {
-   "id": "1198_v1",
-   "published": "2026-12-04",
-   "source": "rerun"
-  },
   {
    "id": "1190_v2",
    "published": "2026-12-04",
