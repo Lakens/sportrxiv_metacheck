@@ -105,5 +105,16 @@
   "1219_v1",
   "902_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "1169_v1",
+   "title": "Limb-differential fatigue-associated changes in early-landing peak vertical ground-reaction force during unilateral jump landings: a preregistered estimation-first secondary analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1169",
+   "published": "2026-11-13",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 3 sets of columns that we could not name.",
+   "findings": []
+  }
+ ]
 }
