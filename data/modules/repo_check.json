@@ -213,7 +213,7 @@
    "published": "2026-11-04",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We found 3 files in 3 repositories.\n-  We found 0 README files and 3 repositories without READMEs.\n-  We found 3 files with a naming suggestion.",
+   "summary": "-  We found 3 files in 3 repositories.\n-  We found 0 README files and 3 repositories without READMEs.",
    "findings": []
   },
   {
