@@ -25049,7 +25049,7 @@
    "published": "2026-10-28",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We classified 135 files: 87 data, 13 code, 10 documentation, 24 materials, 1 output.\n-  We found 87 tabular data files and extracted 971 columns from 85 of them.\n-  We grouped the files into 1 study group (ex0), plus 3 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 971 columns; 11 columns have at least one potential issue (9 columns with inconsistent category casing; 2 columns with numeric values stored as text).",
+   "summary": "-  We classified 136 files: 87 data, 13 code, 11 documentation, 24 materials, 1 output.\n-  We found 87 tabular data files and extracted 971 columns from 85 of them.\n-  We grouped the files into 1 study group (ex0), plus 3 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 971 columns; 11 columns have at least one potential issue (9 columns with inconsistent category casing; 2 columns with numeric values stored as text).",
    "findings": [
     {
      "file": "modality_code.csv",

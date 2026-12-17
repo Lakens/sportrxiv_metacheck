@@ -198,14 +198,10 @@
    "published": "2026-10-28",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 4 potential power analyses.",
+   "summary": "We detected 3 potential power analyses. 1 of 5 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
    "findings": [
     {
      "sentence": "The prescription descriptors (Section 2.5) and body region entered as main effects and as interactions with ln(per-session + 1) and with ln frequency at fixed weekly volume; the partitioning coefficient was also estimated in the upper tertiles of weekly (14 or more sets) and per-session (8 or more sets) volume, and the per-session slope by inter-set rest (under or at least 2 min) and body region (Section 3.9). Small-study effects were examined with multilevel Eggertype regressions (Egger et al., 1997) on the standard error and on a sample-size-based precision term (1/√n; Pustejovsky & Rodgers…",
-     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
-    },
-    {
-     "sentence": "Table 9. Minimum detectable effect sizes (MDES; 80% power, two-sided α = 0.05), computed as (t0.975,df + t0.80,df) × SE from the CR2 (bias-reduced cluster-robust) standard error (SE) and Satterthwaite degrees of freedom (df), for selected models, including those on which conclusions of no detectable effect rest. CI, confidence interval. Analysis SE df MDES 95% CI half-width Partitioning, exact log (per unit ln frequency) 0.054 13.5 0.163 0.116 Partitioning, log(x + 1) 0.061 8.3 0.192 0.139 Partitioning, within study 0.057 9.2 0.179 0.128 Partitioning × body region 0.107 10.7 0.331 0.237 Per-s…",
      "note": "Not found: the sample size, the effect size, the effect size metric, the software."
     },
     {
