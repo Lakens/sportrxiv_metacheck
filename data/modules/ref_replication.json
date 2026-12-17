@@ -103,9 +103,26 @@
   "1206_v1",
   "1214_v1",
   "1219_v1",
+  "1223_v1",
   "902_v1"
  ],
  "papers": [
+  {
+   "id": "1223_v1",
+   "title": "Functional Asymmetry in Competitive Indoor Volleyball: Performance, Musculoskeletal Health, and Practical Interpretation — A Critical Narrative Review",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1223",
+   "published": "2026-12-16T08:05:32Z",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "K. Sinsurin, S. Srisangboriboon, R. Vachalathiti. (2017). Side-to-Side Differences in Lower Extremity Biomechanics during Multi-Directional Jump Landing in Volleyball Athletes. European Journal of Sport Science, 17(6), 699-709. https://doi.org/10.1080/17461391.2017.1308560",
+     "link": "https://doi.org/10.1007/s40279-025-02201-w",
+     "note": "Replication, outcome: successful. Murphy, J., Caldwell, A. R., Mesquida, C., Ladell, A. J. M., Encarnación-Martínez, A., Tual, A., Denys, A., Cameron, B., Van Hooren, B., Parr, B., DeLucia, B., Mason, B. R. J., Clark, B., Egan, B., Brown, C., Ade, C., Sforza, C., Taber, C. B., Kirk, C., … Warne, J. P. (2025). Estimating the Replicability of Sports and Exercise Science Research. Sports Medicine, 55(10), 2659–2679."
+    }
+   ]
+  },
   {
    "id": "1168_v1",
    "title": "AI-powered exercise and health apps among physical education and sport science students: Protocol for a scoping review and a cross-sectional survey",
