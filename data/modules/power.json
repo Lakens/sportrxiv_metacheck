@@ -266,11 +266,27 @@
    "published": "2026-10-26",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 1 potential power analysis.",
+   "summary": "We detected 5 potential power analyses.",
    "findings": [
     {
      "sentence": "Following Ditroilo et al. (2025), a sensitivity analysis was conducted instead. With a one-sided exact binomial test at α = 0.025 and 80% power, and treating new alerts as independent, the smallest PPV that could be distinguished from the baseline was about 2.5% for ACWR (450 new alerts; RR about 2.9), 1.6% for the weekly-load rule (2,033; RR 1.8), 2.6% for the wellness rule (436; RR 3.1), 2.5% for monotony (500; RR 2.7) and 1.6% for any rule (2,256; RR 1.7). Because alerts from the same player are not independent, these values are optimistic. The study could therefore detect only a strong in…",
-     "note": "Not found: the effect size, the effect size metric, the software."
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "Following Ditroilo et al. (2025), a sensitivity analysis was conducted instead. With a one-sided exact binomial test at α = 0.025 and 80% power, and treating new alerts as independent, the smallest PPV that could be distinguished from the baseline was about 2.5% for ACWR (450 new alerts; RR about 2.9), 1.6% for the weekly-load rule (2,033; RR 1.8), 2.6% for the wellness rule (436; RR 3.1), 2.5% for monotony (500; RR 2.7) and 1.6% for any rule (2,256; RR 1.7). Because alerts from the same player are not independent, these values are optimistic. The study could therefore detect only a strong in…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "Following Ditroilo et al. (2025), a sensitivity analysis was conducted instead. With a one-sided exact binomial test at α = 0.025 and 80% power, and treating new alerts as independent, the smallest PPV that could be distinguished from the baseline was about 2.5% for ACWR (450 new alerts; RR about 2.9), 1.6% for the weekly-load rule (2,033; RR 1.8), 2.6% for the wellness rule (436; RR 3.1), 2.5% for monotony (500; RR 2.7) and 1.6% for any rule (2,256; RR 1.7). Because alerts from the same player are not independent, these values are optimistic. The study could therefore detect only a strong in…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "Following Ditroilo et al. (2025), a sensitivity analysis was conducted instead. With a one-sided exact binomial test at α = 0.025 and 80% power, and treating new alerts as independent, the smallest PPV that could be distinguished from the baseline was about 2.5% for ACWR (450 new alerts; RR about 2.9), 1.6% for the weekly-load rule (2,033; RR 1.8), 2.6% for the wellness rule (436; RR 3.1), 2.5% for monotony (500; RR 2.7) and 1.6% for any rule (2,256; RR 1.7). Because alerts from the same player are not independent, these values are optimistic. The study could therefore detect only a strong in…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "Following Ditroilo et al. (2025), a sensitivity analysis was conducted instead. With a one-sided exact binomial test at α = 0.025 and 80% power, and treating new alerts as independent, the smallest PPV that could be distinguished from the baseline was about 2.5% for ACWR (450 new alerts; RR about 2.9), 1.6% for the weekly-load rule (2,033; RR 1.8), 2.6% for the wellness rule (436; RR 3.1), 2.5% for monotony (500; RR 2.7) and 1.6% for any rule (2,256; RR 1.7). Because alerts from the same player are not independent, these values are optimistic. The study could therefore detect only a strong in…",
+     "note": "Not found: the software."
     }
    ]
   },
@@ -285,7 +301,7 @@
    "findings": [
     {
      "sentence": "Measurement error can attenuate an exposure-outcome association (Hutcheon et al. 2010). For an illustrative univariable proportional-hazards setting with a standardised exposure, a two-sided alpha of 0.05 and 80% power, Schoenfeld's event-count approximation (Schoenfeld 1983) gives 𝐷 = (𝑧 0.975 + 𝑧 0.8 ) 2 /(𝑞 ln 2 (HR)), where q is an independently justified information fraction. Under classical additive, nondifferential exposure error, q corresponds to reliability and to squared exposure-surrogate correlation. For a hypothesised HR of 1.5, q = 1, 0.5, 0.2 and 0.1 gives approximately 48, 96,…",
-     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+     "note": "Not found: the sample size, the software."
     }
    ]
   },

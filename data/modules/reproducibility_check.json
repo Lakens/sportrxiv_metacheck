@@ -581,7 +581,7 @@
      "file": "crear_zip.py",
      "outcome": "errored",
      "reason": "other",
-     "message": "OSError: [Errno 30] Read-only file system: '/proyecto_golpeo_laliga_2026-12-17.zip'",
+     "message": "OSError: [Errno 30] Read-only file system: '/proyecto_golpeo_laliga_2026-12-18.zip'",
      "missing_files": null
     },
     {
