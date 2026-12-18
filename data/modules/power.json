@@ -129,8 +129,13 @@
    "published": "2026-11-27",
    "report_page": true,
    "light": "yellow",
-   "summary": "No power analyses were detected. 2 of 3 paragraphs could not be checked by the LLM, so power analyses in them are not counted. Re-run the check, or check them manually.",
-   "findings": []
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "Several limitations should be considered. First, the sampling frequency of the devices used to measure LVP/FVP during the sprint (T-APEX, 100 Hz) and LVP in the free-weight squat (Enode, 65 Hz) was comparatively low. In the case of the sprint FVP, a fixed temporal sampling rate yields more data points per metre at low speeds, so the initial acceleration phase may have exerted a disproportionate influence on the mono-exponential fit, contributing to the low and variable fit accuracy observed for this model. Second, the sample consisted of strength-trained sport students rather than specialised…",
+     "note": "Not found: the alpha level, the power, the effect size, the software."
+    }
+   ]
   },
   {
    "id": "1166_v1",
@@ -190,7 +195,7 @@
    "findings": [
     {
      "sentence": "Following Ditroilo et al. (2025), a sensitivity analysis was conducted instead. For the primary outcome (the proportion of true flags missed, compared between paired conditions with an exact McNemar test at the Bonferroni-adjusted α of 0.0042 and 80% power), the minimum detectable difference was estimated with the normal approximation for paired proportions (Connor, 1987), assuming that up to 1% of true flags could be missed by the comparison condition but not by the raw feed. With 238 true sprint flags, 808 high-speed-running flags, 952 sustained-acceleration (2.5 m s -2 ) flags and 603 sust…",
-     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+     "note": "Not found: the effect size, the software."
     }
    ]
   },
@@ -228,11 +233,11 @@
    "published": "2026-11-04",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 1 potential power analysis. 1 of 6 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
+   "summary": "We detected 2 potential power analyses. 1 of 6 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
    "findings": [
     {
-     "sentence": "Sample size estimation followed previous recommendations for repeated measures designs that account for individual differences, with the athlete specified as a random effect to account for repeated observations (Abt et al., 2025). Our primary estimand was the between-test difference in running speed during the final 20% of test completion (test × phase interaction; Segment 3: 80-100%). Based on our observed effects, the mean difference between tests in this phase was 0.8 km•h⁻¹ per 10% segment, with a within-athlete standard deviation (SD) of the paired difference ≈ 1.0 km•h⁻¹. Power analysis…",
-     "note": "Not found: the effect size, the effect size metric."
+     "sentence": "The primary aim of this study was to explore the pacing profiles during a 6-minute distance trial (6minDT) and an 1800-m time trial (1800mTT) used to estimate maximal aerobic speed (MAS) in highly-trained male academy soccer players. Reflecting the primary aim of the study, sample size estimation and power analysis combined multiple justifications, including supporting statistics, study design and previous research. R",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
     }
    ]
   },
@@ -243,19 +248,31 @@
    "published": "2026-10-28",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 3 potential power analyses. 1 of 5 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
+   "summary": "We detected 6 potential power analyses.",
    "findings": [
     {
      "sentence": "The prescription descriptors (Section 2.5) and body region entered as main effects and as interactions with ln(per-session + 1) and with ln frequency at fixed weekly volume; the partitioning coefficient was also estimated in the upper tertiles of weekly (14 or more sets) and per-session (8 or more sets) volume, and the per-session slope by inter-set rest (under or at least 2 min) and body region (Section 3.9). Small-study effects were examined with multilevel Eggertype regressions (Egger et al., 1997) on the standard error and on a sample-size-based precision term (1/√n; Pustejovsky & Rodgers…",
-     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+     "note": "Not found: the statistical test, the sample size, the effect size, the software."
+    },
+    {
+     "sentence": "Table 9. Minimum detectable effect sizes (MDES; 80% power, two-sided α = 0.05), computed as (t0.975,df + t0.80,df) × SE from the CR2 (bias-reduced cluster-robust) standard error (SE) and Satterthwaite degrees of freedom (df), for selected models, including those on which conclusions of no detectable effect rest. CI, confidence interval. Analysis SE df MDES 95% CI half-width Partitioning, exact log (per unit ln frequency) 0.054 13.5 0.163 0.116 Partitioning, log(x + 1) 0.061 8.3 0.192 0.139 Partitioning, within study 0.057 9.2 0.179 0.128 Partitioning × body region 0.107 10.7 0.331 0.237 Per-s…",
+     "note": "Not found: the sample size, the effect size, the software."
     },
     {
      "sentence": "The most direct test would randomize a fixed weekly volume to different splits (for example 12 weekly sets as two sessions of six or four of three). It would include direct hypertrophy imaging and within-session fatigue measures such as velocity loss. To detect a 0.10 SMCR difference with 80% power (two-sided α = 0.05, change scores in pre-intervention standard-deviation units, pre-post correlation 0.7), a parallel-group trial would need about 950 participants per arm. Analysis of covariance on the pre-intervention value would reduce this to about 800. A trial powered for the 0.03 benefit bou…",
-     "note": "Not found: the effect size, the effect size metric, the software."
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "The most direct test would randomize a fixed weekly volume to different splits (for example 12 weekly sets as two sessions of six or four of three). It would include direct hypertrophy imaging and within-session fatigue measures such as velocity loss. To detect a 0.10 SMCR difference with 80% power (two-sided α = 0.05, change scores in pre-intervention standard-deviation units, pre-post correlation 0.7), a parallel-group trial would need about 950 participants per arm. Analysis of covariance on the pre-intervention value would reduce this to about 800. A trial powered for the 0.03 benefit bou…",
+     "note": "Not found: the software."
     },
     {
      "sentence": "Neither inter-set rest nor proximity to failure was detectably associated with hypertrophy as a main effect, and both intervals admit effects larger than the per-session slope (Table 8). None of rest, proximity to failure, the percentage of sets to failure, repetitions per set or the heavy-set fraction detectably modified the per-session slope. The partitioning coefficient did not vary detectably with weekly volume (Table 8) or body region (upper minus lower body -0.055, 95% CI -0.292 to 0.181). Nor did it vary detectably with proximity to failure (0.103 per category, 95% CI -0.113 to 0.319),…",
-     "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric, the software."
+     "note": "Not found: the sample size, the alpha level, the effect size, the software."
+    },
+    {
+     "sentence": "Table 8. Prescription descriptors and other moderators: main effects, interactions with ln(persession + 1) or ln frequency, and stratified slopes. b, coefficient in SMCR (standardized mean change using the raw pre-intervention standard deviation); CI, confidence interval. Interaction coefficients with per-session volume are SMCR per unit ln(per-session + 1) per unit of the descriptor (per minute of rest, per proximity-to-failure category, per percentage point of sets to failure, per repetition, per unit heavy-set fraction); the two partitioning interactions are per unit ln frequency per unit …",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the effect size, the software."
     }
    ]
   },
