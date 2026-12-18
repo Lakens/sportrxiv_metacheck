@@ -294,21 +294,6 @@
    ]
   },
   {
-   "id": "1106_v1",
-   "title": "Variability in Countermovement Jump Force-Time Characteristics During Plyometric-Accentuated Eccentric and Loaded Conditions",
-   "url": "https://sportrxiv.org/index.php/server/preprint/view/1106",
-   "published": "2026-10-08",
-   "report_page": true,
-   "light": "yellow",
-   "summary": "We detected 1 potential power analysis.",
-   "findings": [
-    {
-     "sentence": "The present study was a secondary analysis of an existing dataset, and the available sample size was therefore fixed by the original data collection. The sample size for the parent study (approximately 40 participants) was determined by combining a Bayesian simulation approach with pragmatic constraints, with repeated assessment of each participant across six condition × load combinations and three trials per load expected to provide substantial information for estimating mean responses and within-participant variability across the loading range. No separate a priori sample-size calculation w…",
-     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
-    }
-   ]
-  },
-  {
    "id": "1105_v1",
    "title": "Comparative Analysis of Postural Control in Competitive Cross-Country Skiers and Non-Skiers",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/1105",
@@ -319,7 +304,22 @@
    "findings": [
     {
      "sentence": "Given the exploratory nature of the study, no a priori sample-size calculation was performed. Instead, a simulation-based sensitivity analysis was conducted using the fitted statistical models (Ditroilo et al., 2025). For each outcome, the analysis estimated the minimum interaction magnitude associated with 80% power at α = 0.05. The sensitivity analysis targeted the Group × Pole interaction in double stance and the Group × Beam × Pole interaction in single stance. Because the models used a log link, minimum detectable effects were expressed as interaction ratios on the response scale, with 1…",
-     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+     "note": "Not found: the sample size, the effect size, the software."
+    }
+   ]
+  },
+  {
+   "id": "1080_v1",
+   "title": "Strengthening Students’ Attitudes Toward Disability Inclusion : A Cluster Nonrandomized Controlled Pretest–Posttest Evaluation of a School-Based Intervention",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1080",
+   "published": "2026-09-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Three-level mixed-effect models. The primary model was a covariate-free difference-in-differences specification, refitted with each secondary construct as the outcome to test whether the effect extended beyond attitudes. Previous contact, baseline competitiveness, and attitude subdimension were examined as prespecified moderators in secondary models of the same form (Model 2 adds covariates; Model 3 the Time × Environment × Contact interaction; Model 4 a continuous competitiveness score and its interactions; subdimension in a parallel stacked model), specified in full in Supplementary Methods…",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the software."
     }
    ]
   },
@@ -399,7 +399,7 @@
    "published": "2026-08-21",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 2 potential power analyses.",
+   "summary": "We detected 4 potential power analyses.",
    "findings": [
     {
      "sentence": "In Case Study 1, an a priori power analysis calculated that a minimum sample size of 23 per group was required. Based on an anticipated retention rate of 80%, the recruitment target was increased to 30 participants per group, for a total goal of 60 participants. Recruitment was directed towards an undergraduate sport and exercise science cohort, where the primary researcher attended tutorial classes, posted on student learning sites, and displayed posters around the campus with the details of the study and a QR code linked to an expression-of-interest form. However, inclusion eligibility was …",
@@ -408,6 +408,14 @@
     {
      "sentence": "Recruitment was more successful in Case Study 3. An a priori power analysis indicated that 21 participants were required, and the recruitment target was increased to 27 to account for an anticipated attrition rate of approximately 20%. As the study recruited healthy males aged 18-40 years rather than a specific athletic population, recruitment could be directed towards the general community through paid social media advertising and posters displayed across the Australian Catholic University Brisbane campus.",
      "note": "Not found: the statistical test, the alpha level, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "The use of inadequate sample sizes remains a common limitation within sport and exercise science research (Abt et al., 2020; Fraley & Vazire, 2014; Heneghan et al., 2012; Sainani & Chamari, 2022). For example, in an editorial examining 120 manuscripts submitted to the Journal of Sports Sciences, Abt et al. (2020) reported a median sample size of just 19 participants, highlighting the continued reliance on small samples despite widespread recognition of the importance of statistical power. Moreover, only 12 studies included a formal a priori sample size calculation, and only one estimated samp…",
+     "note": "Not found: the effect size metric, the software."
+    },
+    {
+     "sentence": "The use of inadequate sample sizes remains a common limitation within sport and exercise science research (Abt et al., 2020; Fraley & Vazire, 2014; Heneghan et al., 2012; Sainani & Chamari, 2022). For example, in an editorial examining 120 manuscripts submitted to the Journal of Sports Sciences, Abt et al. (2020) reported a median sample size of just 19 participants, highlighting the continued reliance on small samples despite widespread recognition of the importance of statistical power. Moreover, only 12 studies included a formal a priori sample size calculation, and only one estimated samp…",
+     "note": "Not found: the effect size metric, the software."
     }
    ]
   }
