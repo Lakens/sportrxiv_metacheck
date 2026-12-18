@@ -1,5 +1,5 @@
 {
- "newest": "2026-12-18T00:06:05Z",
+ "newest": "2026-12-18T00:57:33Z",
  "backfill_day": "2026-08-19",
  "backfill_sent": 100,
  "queue": [],
@@ -10,9 +10,7 @@
  "failed": {
   "1082_v1": "The service restarted while the job was running."
  },
- "listed": {
-  "1223": "2026-12-16T08:05:32Z"
- },
+ "listed": {},
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
