@@ -134,8 +134,45 @@
    "published": "2026-11-17",
    "report_page": true,
    "light": "yellow",
-   "summary": "No power analyses were detected. 1 of 2 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
-   "findings": []
+   "summary": "We detected 9 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "This review both inherits strengths from the previous review of Nunes et al. 15 and adds several new strengths in comparison with that and other previous evidence syntheses. The evidence base was expanded to include studies published since the previous review, and data extraction and modelling were expanded to include more data than previously used from the included studies; compared with the previous review, the updated dataset contained approximately five times as many whole-body lean/fat free mass or measures of muscle measures of muscle size or mass, and strength among the primary RT esti…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "This review both inherits strengths from the previous review of Nunes et al. 15 and adds several new strengths in comparison with that and other previous evidence syntheses. The evidence base was expanded to include studies published since the previous review, and data extraction and modelling were expanded to include more data than previously used from the included studies; compared with the previous review, the updated dataset contained approximately five times as many whole-body lean/fat free mass or measures of muscle measures of muscle size or mass, and strength among the primary RT esti…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "This review both inherits strengths from the previous review of Nunes et al. 15 and adds several new strengths in comparison with that and other previous evidence syntheses. The evidence base was expanded to include studies published since the previous review, and data extraction and modelling were expanded to include more data than previously used from the included studies; compared with the previous review, the updated dataset contained approximately five times as many whole-body lean/fat free mass or measures of muscle measures of muscle size or mass, and strength among the primary RT esti…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "This review both inherits strengths from the previous review of Nunes et al. 15 and adds several new strengths in comparison with that and other previous evidence syntheses. The evidence base was expanded to include studies published since the previous review, and data extraction and modelling were expanded to include more data than previously used from the included studies; compared with the previous review, the updated dataset contained approximately five times as many whole-body lean/fat free mass or measures of muscle measures of muscle size or mass, and strength among the primary RT esti…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "This review both inherits strengths from the previous review of Nunes et al. 15 and adds several new strengths in comparison with that and other previous evidence syntheses. The evidence base was expanded to include studies published since the previous review, and data extraction and modelling were expanded to include more data than previously used from the included studies; compared with the previous review, the updated dataset contained approximately five times as many whole-body lean/fat free mass or measures of muscle measures of muscle size or mass, and strength among the primary RT esti…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "This review both inherits strengths from the previous review of Nunes et al. 15 and adds several new strengths in comparison with that and other previous evidence syntheses. The evidence base was expanded to include studies published since the previous review, and data extraction and modelling were expanded to include more data than previously used from the included studies; compared with the previous review, the updated dataset contained approximately five times as many whole-body lean/fat free mass or measures of muscle measures of muscle size or mass, and strength among the primary RT esti…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "This review both inherits strengths from the previous review of Nunes et al. 15 and adds several new strengths in comparison with that and other previous evidence syntheses. The evidence base was expanded to include studies published since the previous review, and data extraction and modelling were expanded to include more data than previously used from the included studies; compared with the previous review, the updated dataset contained approximately five times as many whole-body lean/fat free mass or measures of muscle measures of muscle size or mass, and strength among the primary RT esti…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "This review both inherits strengths from the previous review of Nunes et al. 15 and adds several new strengths in comparison with that and other previous evidence syntheses. The evidence base was expanded to include studies published since the previous review, and data extraction and modelling were expanded to include more data than previously used from the included studies; compared with the previous review, the updated dataset contained approximately five times as many whole-body lean/fat free mass or measures of muscle measures of muscle size or mass, and strength among the primary RT esti…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "This review both inherits strengths from the previous review of Nunes et al. 15 and adds several new strengths in comparison with that and other previous evidence syntheses. The evidence base was expanded to include studies published since the previous review, and data extraction and modelling were expanded to include more data than previously used from the included studies; compared with the previous review, the updated dataset contained approximately five times as many whole-body lean/fat free mass or measures of muscle measures of muscle size or mass, and strength among the primary RT esti…",
+     "note": "Not found: the software."
+    }
+   ]
   },
   {
    "id": "1132_v1",
@@ -159,8 +196,25 @@
    "published": "2026-11-09",
    "report_page": true,
    "light": "yellow",
-   "summary": "No power analyses were detected. 1 of 3 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
-   "findings": []
+   "summary": "We detected 4 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "existing trial is that of Cribb et al.[31]. Repeating its protein comparison with much larger groups would be a stronger test, and the size of the groups decides what the test can show. With 50 per group, a two-arm trial has about 80% power to detect a standardized difference of roughly 0.55, which is larger than any pooled effect of protein on lean mass in Nunes et al.[4] (0.17 to 0.30 standard deviations across the intake groups, 0.22 overall).Detecting 0.3 standard deviations takes about 175 per group, 0.2 about 390, and 0.1, near the smallest difference anyone would call worth having, abo…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "existing trial is that of Cribb et al.[31]. Repeating its protein comparison with much larger groups would be a stronger test, and the size of the groups decides what the test can show. With 50 per group, a two-arm trial has about 80% power to detect a standardized difference of roughly 0.55, which is larger than any pooled effect of protein on lean mass in Nunes et al.[4] (0.17 to 0.30 standard deviations across the intake groups, 0.22 overall).Detecting 0.3 standard deviations takes about 175 per group, 0.2 about 390, and 0.1, near the smallest difference anyone would call worth having, abo…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "existing trial is that of Cribb et al.[31]. Repeating its protein comparison with much larger groups would be a stronger test, and the size of the groups decides what the test can show. With 50 per group, a two-arm trial has about 80% power to detect a standardized difference of roughly 0.55, which is larger than any pooled effect of protein on lean mass in Nunes et al.[4] (0.17 to 0.30 standard deviations across the intake groups, 0.22 overall).Detecting 0.3 standard deviations takes about 175 per group, 0.2 about 390, and 0.1, near the smallest difference anyone would call worth having, abo…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "existing trial is that of Cribb et al.[31]. Repeating its protein comparison with much larger groups would be a stronger test, and the size of the groups decides what the test can show. With 50 per group, a two-arm trial has about 80% power to detect a standardized difference of roughly 0.55, which is larger than any pooled effect of protein on lean mass in Nunes et al.[4] (0.17 to 0.30 standard deviations across the intake groups, 0.22 overall).Detecting 0.3 standard deviations takes about 175 per group, 0.2 about 390, and 0.1, near the smallest difference anyone would call worth having, abo…",
+     "note": "Not found: the software."
+    }
+   ]
   },
   {
    "id": "1129_v2",
