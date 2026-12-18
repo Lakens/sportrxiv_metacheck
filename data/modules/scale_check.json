@@ -126,6 +126,16 @@
    "light": "yellow",
    "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 1 set of columns that we could not name.",
    "findings": []
+  },
+  {
+   "id": "1127_v1",
+   "title": "Framing Running Difficulty: Effects on Exertion Prediction Error and Pleasure",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1127",
+   "published": "2026-10-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 1 set of columns that we could not name, 1 file with rating columns in no scale.",
+   "findings": []
   }
  ]
 }

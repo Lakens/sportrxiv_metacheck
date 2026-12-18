@@ -1147,6 +1147,13 @@
      "missing_files": "cohort_splits_long_e2full.csv"
     },
     {
+     "file": "p1_p2_continuum_trait.py",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
      "file": "piloto_F_analise.py",
      "outcome": "errored",
      "reason": "file",
