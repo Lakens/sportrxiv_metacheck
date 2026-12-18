@@ -104,9 +104,20 @@
   "1214_v1",
   "1219_v1",
   "1223_v1",
+  "1235_v1",
   "902_v1"
  ],
  "papers": [
+  {
+   "id": "1235_v1",
+   "title": "Quality of physical activity information on websites, YouTube, TikTok and Instagram: a cross-sectional content analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1235",
+   "published": "2026-12-18T14:57:48Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 11 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
   {
    "id": "1047_v2",
    "title": "TransMTR: A Foundation Transformer Encoder for Wearable Sensor Time Series in Football",

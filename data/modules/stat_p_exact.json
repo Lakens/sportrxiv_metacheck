@@ -104,9 +104,26 @@
   "1214_v1",
   "1219_v1",
   "1223_v1",
+  "1235_v1",
   "902_v1"
  ],
  "papers": [
+  {
+   "id": "1235_v1",
+   "title": "Quality of physical activity information on websites, YouTube, TikTok and Instagram: a cross-sectional content analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1235",
+   "published": "2026-12-18T14:57:48Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 30 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Within platforms, no engagement metric was significantly associated with quality on TikTok or Instagram (all |ρ| ≤ 0.17, p ≥ .22).",
+     "mark": "p ≥ .22",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "1047_v2",
    "title": "TransMTR: A Foundation Transformer Encoder for Wearable Sensor Time Series in Football",
