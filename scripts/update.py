@@ -121,8 +121,8 @@ SOURCE_DOWN_MIN = 3
 # not count as a try; later ones do, as the job itself may be their cause
 RESTART_FREE = 2
 RESTARTED = "The service restarted while the job was running"
-BACKFILL_LIMIT = 100            # older preprints sent to the server, at most (Daniel,
-                                # 6 December 2026; it was 0 at first: only new ones)
+BACKFILL_LIMIT = 1000           # older preprints sent to the server, at most (Daniel,
+                                # 21 December 2026; 100 since 6 December, 0 at first: only new ones)
 OLDER_GAP_MINUTES = 60          # an older preprint is sent at most once in this time
                                 # (Daniel, 6 December 2026: the SURF server's OSF key
                                 # reached the OSF's limit while five sites sent older
