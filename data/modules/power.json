@@ -2,6 +2,7 @@
  "format": 2,
  "module": "power",
  "looked_at": [
+  "1027_v1",
   "1035_v1",
   "1036_v1",
   "1039_v1",
@@ -439,6 +440,21 @@
     {
      "sentence": "A written protocol (adopted after three early interpretive errors) governs all analyses: exact quantities named before computation; results with 95% intervals before interpretation; labels confirmed (pre-registered+held-out+magnitude), robust (multi-method+adversarial), suggestive, exploratory; verbs matched to labels; all forking paths reported. Multiplicity policy: we do not apply a single global correction across the ~30 analyses; instead each study pre-registers its primary quantity and declared forks, negative results are published, and labels -not stars -carry the strength of evidence. …",
      "note": "Not found: the statistical test, the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "1027_v1",
+   "title": "Acrobatic Gymnastics: Effects of task and experience on interpersonal coordination and somersault performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1027",
+   "published": "2026-08-24",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Since this sample included high-performance gymnasts, a priori sample size analysis indicated that the required number of pairs would exceed the available participants. Therefore, each pair performed ten repetitions of each task to improve the characterization of performance and capture trial-to-trial variability, which is expected in gymnastics tasks (Hiley et al., 2013). Repeated measurements were incorporated to account for natural performance fluctuations and increase the representativeness of each pair's movement behavior. Because repeated observations were obtained from the same pairs, …",
+     "note": "Not found: the alpha level, the effect size metric."
     }
    ]
   },
