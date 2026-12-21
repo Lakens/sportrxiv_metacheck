@@ -39,6 +39,19 @@
     "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4xis6kgmp25",
     "at": "2026-12-18T17:17:54+00:00"
    }
+  },
+  "1242_v1": {
+   "mastodon": {
+    "id": "117826026439030184",
+    "url": "https://mastodon.social/@metacheck/117826026439030184",
+    "at": "2026-12-21T19:48:04+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n57cljbfrk2a",
+    "cid": "bafyreicfevvarghq4lb3uv54s5usnqpefxlfnfulfndvl5ggcnkbqju6ku",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n57cljbfrk2a",
+    "at": "2026-12-21T19:48:06+00:00"
+   }
   }
  },
  "mastodon_problem": null,
