@@ -105,9 +105,20 @@
   "1219_v1",
   "1223_v1",
   "1235_v1",
+  "1242_v1",
   "902_v1"
  ],
  "papers": [
+  {
+   "id": "1242_v1",
+   "title": "Independent Associations of Organized Sport Participation Versus Non-Sport Extracurricular Activities With Emotional Control, Task Persistence, and Mental Health Among U.S. School-Aged Children With and Without ADHD: A Cross-Sectional Analysis of the 2023–2025 NSCH",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1242",
+   "published": "2026-12-21T05:15:36Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/wj6c8 (could not be listed: private).",
+   "findings": []
+  },
   {
    "id": "1175_v2",
    "title": "Energy System Contributions During a Pad-Based Simulation of Full Contact Kickboxing in Highly Trained to World Class Athletes",

@@ -105,9 +105,20 @@
   "1219_v1",
   "1223_v1",
   "1235_v1",
+  "1242_v1",
   "902_v1"
  ],
  "papers": [
+  {
+   "id": "1242_v1",
+   "title": "Independent Associations of Organized Sport Participation Versus Non-Sport Extracurricular Activities With Emotional Control, Task Persistence, and Mental Health Among U.S. School-Aged Children With and Without ADHD: A Cross-Sectional Analysis of the 2023–2025 NSCH",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1242",
+   "published": "2026-12-21T05:15:36Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 40 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
   {
    "id": "1235_v1",
    "title": "Quality of physical activity information on websites, YouTube, TikTok and Instagram: a cross-sectional content analysis",

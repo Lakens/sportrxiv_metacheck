@@ -105,9 +105,24 @@
   "1219_v1",
   "1223_v1",
   "1235_v1",
+  "1242_v1",
   "902_v1"
  ],
  "papers": [
+  {
+   "id": "1242_v1",
+   "title": "Independent Associations of Organized Sport Participation Versus Non-Sport Extracurricular Activities With Emotional Control, Task Persistence, and Mental Health Among U.S. School-Aged Children With and Without ADHD: A Cross-Sectional Analysis of the 2023–2025 NSCH",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1242",
+   "published": "2026-12-21T05:15:36Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 1 effect with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "For emotional control, Organized Sport Only was positively associated in Model 2 (aOR = 1.25, 95% CI: 1.13-1.38) before attenuating to borderline non-significance after movement adjustment in Model 3 (aOR = 1.10, 95% CI: 0.99-1.22, p FDR = 0.098), whereas Non-Sport Only remained significant (aOR = 1.15, 95% CI: 1.04-1.27, p FDR = 0.010)."
+    }
+   ]
+  },
   {
    "id": "1204_v1",
    "title": "Game-related statistics discriminating winning and successful teams in British professional basketball: A comparison of the British Basketball League and Super League Basketball eras",

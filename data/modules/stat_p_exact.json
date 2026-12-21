@@ -105,9 +105,31 @@
   "1219_v1",
   "1223_v1",
   "1235_v1",
+  "1242_v1",
   "902_v1"
  ],
  "papers": [
+  {
+   "id": "1242_v1",
+   "title": "Independent Associations of Organized Sport Participation Versus Non-Sport Extracurricular Activities With Emotional Control, Task Persistence, and Mental Health Among U.S. School-Aged Children With and Without ADHD: A Cross-Sectional Analysis of the 2023–2025 NSCH",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1242",
+   "published": "2026-12-21T05:15:36Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 111 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "By developmental stage, inverse internalizing associations concentrated in adolescents aged 12-17 years (Organized Sport Only anxiety aOR = 0.63; depression aOR = 0.60; both p < 0.001) and attenuated among children aged 6-11 years (p ≥ 0.207; Supplementary Table S5).",
+     "mark": "p ≥ 0.207",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Table 4. Preregistered Sensitivity Analyses (Model 3, Reference = Neither) Note. Boldface indicates unadjusted p < 0.05. Sensitivity 1 adjusted for all Model 3 covariates (including ADHD severity: mild vs. moderate/severe) plus current ADHD medication use (78 cases missing medication status excluded from n = 15,835). Sensitivity 2 re-estimated Model 3 in the 2025 wave alone using single-year NSCH weights. Additional sensitivity analyses (6-implicate FPL Rubin's rules, Moderate/Severe ADHD medication-adjusted, Age-band × Sex + comorbidities, sex/age-stage stratification, and E-values) are reported in Supplementary Tables",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "1235_v1",
    "title": "Quality of physical activity information on websites, YouTube, TikTok and Instagram: a cross-sectional content analysis",
