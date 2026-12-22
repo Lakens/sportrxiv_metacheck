@@ -3,6 +3,7 @@
  "module": "ethics_check",
  "looked_at": [
   "1006_v1",
+  "1013_v1",
   "1015_v1",
   "1016_v2",
   "1017_v1",
@@ -270,6 +271,16 @@
    "title": "A full-body musculoskeletal model with an anatomically informed iliotibial band",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/1017",
    "published": "2026-08-12",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "1013_v1",
+   "title": "Race Dose: A Multiyear Implementation Study of a Coordination-Gated Programming Architecture in Tier 4 Collegiate Swimming",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1013",
+   "published": "2026-08-11",
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",

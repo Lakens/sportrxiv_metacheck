@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1006_v1",
+  "1013_v1",
   "1015_v1",
   "1016_v2",
   "1017_v1",
@@ -737,6 +738,22 @@
      "reference": "Horak, F. B. (2006). Postural orientation and equilibrium: what do we need to know about neural control of balance to prevent falls? Age and Ageing, 35(suppl-2), ii7-ii11. https://doi.org/10.1093/ageing/afl077",
      "link": "https://pubpeer.com/publications/31AE7ABAD004E3D73329530E2035E5",
      "note": "1 comment on PubPeer (by Actinoplanes ianthinogenes)"
+    }
+   ]
+  },
+  {
+   "id": "1013_v1",
+   "title": "Race Dose: A Multiyear Implementation Study of a Coordination-Gated Programming Architecture in Tier 4 Collegiate Swimming",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1013",
+   "published": "2026-08-11",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Guadagnoli, M. A., & Lee, T. D. (2004). Challenge point: A framework for conceptualizing the effects of various practice conditions in motor learning. Journal of Motor Behavior, 36(2), 212-224. https://doi.org/10.3200/JMBR.36.2.212-224",
+     "link": "https://pubpeer.com/publications/F5C556E41E42A9C136BE6669422599",
+     "note": "1 comment on PubPeer (by Rajiv Ranganathan)"
     }
    ]
   }

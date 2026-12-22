@@ -1,0 +1,2078 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: (no title found in the file)</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Race Dose: A Multiyear Implementation Study of a Coordination-Gated Programming Architecture in Tier 4 Collegiate Swimming">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/1013_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/1013_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Race Dose: A Multiyear Implementation Study of a Coordination-Gated Programming Architecture in Tier 4 Collegiate Swimming">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+(no title found in the file)
+</p>
+<p class="meta">
+2026-12-22 · Metacheck 0.6.1.16
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>15</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Ethics Approval Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>1 of 1 paper appeared to report data about people or animals that
+need an ethics statement, and lacked one.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>The paper appears to report data that the authors collected from
+people or animals, but we found no ethics statement. Such data need one:
+approval by an ethics committee, or a reason why none was needed. We
+based this on the sentences below. A paper can describe someone else’s
+study in the same words; if these data are not the authors’ own, no
+statement is needed.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>It reports age range, competitive level, weekly organization, group
+constraints, and evidence sources, while withholding exact times, dates,
+diagnoses, institutional labels, and searchable meet details.</p>
+</blockquote>
+<blockquote>
+<p>The archive records prescriptions rather than complete execution, and
+gate decisions were reconstructed from contemporaneous records and a
+semistructured interview.</p>
+</blockquote>
+<blockquote>
+<p>Written informed consent was obtained from the two identifiable
+participants, the responsible coach and the focal athlete (Athlete A),
+both adults, for the use of training records, competition data, and
+interview material, and for publication of the resulting analysis.</p>
+</blockquote>
+</div>
+</details>
+</div>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 1 reference with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(15)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 51 of 58 references; 7 had no DOI. You cited 1 reference
+with comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Guadagnoli, M. A., &amp; Lee, T. D. (2004). Challenge point: A framework for conceptualizing the effects of various practice conditions in motor learning. Journal of Motor Behavior, 36(2), 212-224. https://doi.org/10.3200/JMBR.36.2.212-224</td><td class="dt-right">1</td><td>Rajiv Ranganathan</td><td><a href="https://pubpeer.com/publications/F5C556E41E42A9C136BE6669422599" target="_blank">link</a></td></tr></tbody></table></div>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 51 of 58 references; 7 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 51 of 58 references; 7 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped. The notes below a table are read as well;
+the module tries to leave them out (see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Race-Dose is an expert-mediated, recovery-governed, coordination-gated architecture for developing race-specific performance durability in trained athletes competing in fixed-distance, technique-sensitive endurance events. It derives from a task-specific control-to-adaptation hypothesis: neural organization and motor-unit recruitment help determine which movement 1 patterns and tissues receive training stress. The model introduces a future race solution through decomposed, recoverable components, then builds coverage, consolidation, expansion, and compression only while coordination and recovery remain within a bounded functional range. The architecture uses three decision axes, two gates, one competition feedback loop, and the last stable comparable dose as its default return state. The core logic was documented before implementation in 2022-23. This retrospective instrumental case analyzes 925 training-session records across 116 weeks, 219 qualifying sessions, 35 split profiles, group records, and a coach interview. The case supports prospective implementation, operational usability, adaptability, and performance compatibility, but not causal superiority, gate reliability, transportability, or a specific neural mechanism.</p>
+<h3>1. The Race-Specific Performance and Planning Problem</h3>
+<p>&gt;The Race-Specific Performance and Planning Problem</p>
+<h3>1.1 Capacity and Race-Specific Expression</h3>
+<p>Performance in fixed-distance endurance events depends on both physiological capacity and the ability to express that capacity through the movement, pacing, and technical demands of the race. Maximal oxygen uptake (VO2max), lactate threshold, cardiac output, and skeletal muscle oxidative capacity remain central. They do not fully explain how the athlete organizes the task as fatigue and competitive pressure rise. Athletes with similar preparation can therefore produce different race shapes because they express their available capacity through different task solutions (Joyner &amp; Coyle, 2008; Lundby et al., 2017; Sandbakk &amp; Holmberg, 2017). This distinction matters in high-performance populations. McKay et al. (2022) classify National Collegiate Athletic Association (NCAA) Division I athletes as Tier 4 because they compete internationally and train within advanced sport systems. The label establishes competitive caliber and shows why large controlled studies are difficult. It does not mean that every Tier 4 athlete is near an individual ceiling, has the same training age, or can expect only small gains.</p>
+<p>Race-Dose treats capacity and race-specific expression as linked rather than competing explanations. Capacity is the set of resources available to the athlete. Race-specific expression is how those resources are organized through the target race solution. Metabolic fatigue can change movement, and a changed movement solution can raise mechanical or energetic cost.</p>
+<p>Cross-country skiing illustrates the gap. World-class skiers now race much faster than earlier generations, yet reported maximal oxygen uptake has changed only marginally.</p>
+<p>Improved equipment and track preparation explain part of that gain, but changes in efficiency, technique, power, pacing, and the ability to express capacity through the task must also contribute (Holmberg, 2015; Sandbakk &amp; Holmberg, 2014).</p>
+<p>The framework does not require the coach to identify one dominant limiter before acting. It asks how the race task should be introduced, progressed, held, or regressed while broader physiological development continues.</p>
+<p>Final time and segment pace are necessary but incomplete. In technique-sensitive events, breathing, rhythm, stroke count, posture, or turn timing may move outside the athlete&#x27;s recent successful range before the split slows. These signs do not identify a neural, metabolic, or mechanical cause. They show that the athlete is producing the same external speed through a different task solution. Race-Dose treats that change as a programming signal, not a diagnosis.</p>
+<h3>1.2 Planning Under Uncertainty</h3>
+<p>The practical problem is not only how to design an ideal plan. It is how to keep the plan moving toward the same goal when the athlete, calendar, or training environment changes.</p>
+<p>Competition, travel, illness, injury, academic demands, group logistics, and uneven adaptation can alter what is possible within days. A plan that specifies only the intended sequence may still depend on exceptional improvisation when those conditions change.</p>
+<p>Established periodization models provide useful ways to organize seasons, mesocycles, and microcycles. Their formal structure, however, has usually focused on the planned sequence and concentration of training. It has offered less guidance on how to recognize a changed state, choose among several responses, and reconnect a revised route to the original competition goal. Kiely (2012 Kiely ( , 2018) ) identified this gap and argued for planning systems that respond more directly to context, individual history, and nonlinear adaptation. Skilled coaches have always adjusted plans, but those adjustments have often remained part of coaching judgment rather than the programming model itself.</p>
+<p>Race-Dose addresses this gap through bounded adaptability. It defines the competition goal, the variables that can change, the evidence needed to change them, and the state to which the athlete can return when progression fails. The system allows several routes, but not every route is valid. Each decision must remain tied to the event, target performance, demonstrated mastery, recent dose history, and time remaining.</p>
+<h3>1.3 Scope and Contribution</h3>
+<p>Race-Dose is a competition-directed, expert-mediated architecture for trained athletes in fixed-distance, technique-sensitive endurance events. In this paper, trained does not mean physiologically complete. It refers to an athlete with an established skill and training history to reproduce the target race solution in short, stable components. Its distinct contribution is a planned and reversible way to change race-specific demand. The individual practices are familiar. The novelty lies in separating coverage, consolidation, expansion, and compression, then linking them through two gates, a competition feedback loop, and a task-specific return state. In plain terms:  build coverage;  consolidate components;  expand or compress;  use coordination and recovery gates;  return to the last stable dose;  update through competition.</p>
+<p>It grew from a control-to-adaptation hypothesis. Voluntary movement is organized through neural drive, rate coding, motor-unit recruitment, timing, sequencing, and sensory feedback. These processes do not replace mechanical or metabolic stress. They help determine which fibers and coordination patterns receive that stress and which movement solution is repeatedly reinforced. Race-Dose translates this logic into programming rules: expose the future race solution early, increase its continuity and density only while the intended solution remains stable, and return to the last stable dose before compensation becomes the practiced response (Adkins et al., 2006; Dayan &amp; Cohen, 2011; Dudley et al., 1982; Hawley et al., 2018; Henneman et al., 1965; Sale, 1988).</p>
+<p>The supporting ideas have precedents in task specificity, motor learning, recruitmentdependent adaptation, fatigue-related coordination change, periodization, autoregulation, and race analysis. The claim is their formal organization. Swimming provides the focal case because the task is standardized, repeated, and observable. Extension to other fixed-distance sports remains hypothetical. The case examines implementation, operational use, adaptability, and performance compatibility, not causal superiority or a specific neural mechanism</p>
+<h3>2. An Integrative Kinesiology Rationale</h3>
+<p>Race-Dose rests on a demand-first chain of reasoning. The race task shapes neural control and motor-unit recruitment. Recruitment helps determine which tissues and movement patterns receive mechanical and metabolic stress. Repeated exposure then adapts the recruited tissues and stabilizes the practiced solution. Training design therefore affects not only how much stress is delivered, but where that stress lands and which solution is learned under it.</p>
+<h3>2.1 Task Specificity and Transfer Limits</h3>
+<p>Evidential status: established consensus.</p>
+<p>Motor learning is specific to the conditions of practice. Transfer between related tasks is possible, but it is partial and depends on how closely the practiced task matches the target task. A movement solution is learned in relation to a task, environment, speed, force demand, sensory context, and feedback structure. Henry&#x27;s specificity hypothesis established the basic problem, and later work on motor learning and sensory reweighting developed the same principle in greater detail (Henry, 1958; Proteau, 1992; Proteau et al., 1992; Schmidt &amp; Lee, 2011).</p>
+<p>The practical implication for middle-distance swimming and similar fixed-distance events is direct. An athlete who spends most of the year below race speed becomes highly practiced at solving a below-race-speed problem. That work may build broad capacity, but it does not fully rehearse the timing, rhythm, recruitment, breathing, and fatigue profile required at race speed. Race speed then becomes a late addition rather than a problem the athlete has solved throughout the season.</p>
+<p>When training and competition differ, the transfer gap is not only metabolic. It also concerns task-specific expression. Cross-country skiing provides a useful example. In a sixmonth talent-transfer program, trained endurance athletes improved ski-specific performance after sport-specific training, while running peak speed and several peak oxygen uptake measures did not improve. Elite skiers also express different aerobic values in running and roller-ski skating. These studies do not isolate coordination as the only mechanism. They show that physiological capacity is expressed through the movement demands of the task, so the race solution can remain under-rehearsed even when broad capacity is present (Losnegard &amp; Hallén, 2014; Talsnes et al., 2020).</p>
+<p>Repeated practice shapes task-specific neural maps, improves control of practiced patterns, and changes how movement is organized under familiar conditions. An athlete may therefore be fit while the movement solution required at race speed remains under-rehearsed (Adkins et al., 2006; Dayan &amp; Cohen, 2011; Schmidt &amp; Lee, 2011).</p>
+<h3>2.2 Task-Specific Recruitment and Adaptation</h3>
+<h3>Evidential status: well-supported.</h3>
+<p>Adaptation is not global in the way coaching language sometimes implies. Training stress becomes adaptive only when it reaches the tissues, fibers, and neural pathways that are recruited. Motor units are recruited according to task demand, and that pattern determines which fibers receive the contraction-linked stimulus for adaptation (Henneman et al., 1965; Sale, 1988). Recruitment therefore helps determine where the adaptive signal lands.</p>
+<p>Henneman&#x27;s size principle describes the orderly recruitment of motor units from smaller, lower-threshold units toward larger, higher-threshold units as force demand rises (Henneman et al., 1965). In sport, recruitment is also shaped by speed, joint position, contraction type, fatigue, and task context. The nervous system does not simply activate muscle. It organizes recruitment around the problem being solved, which affects both mechanical output and physiological stress.</p>
+<p>The adaptation literature supports this task-specific view. Mitochondrial, enzymatic, and structural changes are linked to the fibers that are repeatedly recruited and sufficiently stressed (Dudley et al., 1982; Hawley et al., 2018). Neural adaptations are also task-specific and can appear before measurable muscular changes during strength and power development (Sale, 1988). Two sessions can therefore create similar fatigue while sending different adaptive signals. A long aerobic set and a race-speed fragment may both be demanding, but they do not use the same motor pattern, timing, or coordinative demand.</p>
+<p>A physiology-first model becomes incomplete when training is planned mainly through volume, intensity zones, or metabolic load. The athlete may complete substantial work without repeatedly practicing the pattern needed in competition. The work, fatigue, and adaptation may all be real, but they may not address the limiting race solution. Race-Dose therefore asks not only how much stress the athlete can tolerate, but which motor units, fibers, and coordination patterns receive that stress.</p>
+<h3>2.3 Fatigue and Task-Level Behavioral Change</h3>
+<p>Evidential status: established neural and fatigue mechanisms; applied inference at the behavioral gate.</p>
+<p>Race-Dose does not require a new hidden neural construct. Its neural basis is narrower: the nervous system organizes task-specific recruitment, timing, sequencing, and sensory feedback around the movement problem. Practice produces use-dependent changes in those control patterns, so speed, force, posture, and sensory context shape what is recruited and learned (Adkins et al., 2006; Dayan &amp; Cohen, 2011; Sale, 1988).</p>
+<p>Fatigue can reduce force and destabilize control. Neuromuscular fatigue includes changes in voluntary activation, spinal and supraspinal processes, feedback regulation, and the ability to sustain coordinated output (Enoka &amp; Duchateau, 2008; Gandevia, 2001; Millet &amp; Lepers, 2004). In swimming, exhaustive or maximal efforts have been linked to changes in arm coordination, stroke length, stroke rate, within-cycle velocity, efficiency, and energy cost (Alberty et al., 2005 (Alberty et al., , 2009;; Figueiredo et al., 2013; Laffite et al., 2004). These findings support the practical idea that athletes may begin solving the task differently before final performance fully collapses.</p>
+<p>Skilled movement is not the exact repetition of one ideal pattern. Bernstein described coordination as the organization of many degrees of freedom under changing task and environmental constraints. In swimming, velocity depends on interacting changes in stroke rate, distance per stroke, and inter-arm coordination, and those relationships change with speed, fatigue, and task constraints (Bernstein, 1967; Chollet et al., 2000; Craig &amp; Pendergast, 1979; Craig et al., 1985; Seifert et al., 2007). Some movement variability is therefore functional because it helps the athlete preserve the task outcome as conditions change.</p>
+<p>The gate is concerned with loss of a viable task solution, not every visible change from a technical template. Stroke count, rhythm, breathing location, body line, and turn timing show how the swimmer organizes the task at a given speed. One change may reflect useful adaptation, noise, or an unfamiliar but effective solution. Concern rises when changes repeat, appear across several markers, preserve pace only through clear compensation, or match patterns previously linked to race breakdown. The cause may be neural, metabolic, mechanical, perceptual, or mixed. Race-Dose uses the combined behavioral evidence to guide the next decision rather than trying to diagnose the cause in real time.</p>
+<h3>2.4 From Mechanisms to an Applied Hypothesis</h3>
+<p>Evidential status: plausible applied inference from motor specificity and recruitmentdependent adaptation.</p>
+<p>The central applied inference is not that general fitness work lacks value. It is that, in trained athletes, general work may be less likely to solve a specific expression problem unless enough training demand overlaps with the race task. Race-specific exposure can stress physiological systems while rehearsing the coordination needed in competition. General work can build broad capacity, but it may not rehearse the speed, rhythm, breathing, timing, and recruitment pattern needed to express that capacity in the target event.</p>
+<p>This inference follows from the previous sections. If motor learning and recruitment are task-specific, training design should consider not only how much stress is delivered, but which task solution receives it. High-intensity interval training and running-economy research support the narrower point that endurance adaptation depends on the demand imposed, not only on total volume or low-intensity accumulation (Barnes &amp; Kilding, 2015; Gibala et al., 2006; MacInnis &amp; Gibala, 2017; Paavolainen et al., 1999).</p>
+<p>The limit is important. Matched longitudinal studies have not established the size of this directional bias in elite swimmers or other trained endurance athletes. Broad aerobic work remains useful, especially for developing athletes and events dominated by long-duration metabolic demands. Directional bias is therefore a working applied inference, not a settled causal fact. Its value depends on whether it produces coherent training decisions and testable competition signals in real sport settings.</p>
+<p>Race-Dose&#x27;s coverage-first order is a framework-specific hypothesis, not a direct requirement of the preceding mechanisms. Challenge-point logic supports starting with a version of the task the athlete can solve and increasing difficulty as stability improves, but it does not uniquely require the Race-Dose sequence (Guadagnoli &amp; Lee, 2004). A continuity-first progression that starts with longer components at a slower pace and sharpens toward goal pace also fits task-specificity theory. Comparative work must test whether coverage-first progression gives earlier access to goal speed, more stable coordination, or a different competition-transfer pattern.</p>
+<p>Consolidation is not simply a different way of writing the same total distance. At the same target pace and coverage, moving from 25s to 50s and then 75s increases uninterrupted work, reduces opportunities to reset, and requires the athlete to maintain pacing, breathing, rhythm, recruitment, and turn execution for longer. It also changes the accumulation of physiological stress and the perceptual demand of sustaining the task before relief. The case did not measure each metabolic, neural, or psychological mechanism directly. The narrower claim is that larger components create a more continuous and complete version of the race problem (Alberty et al., 2005 (Alberty et al., , 2009;; Chollet et al., 2000; Craig et al., 1985; MacInnis &amp; Gibala, 2017; Seifert et al., 2007).</p>
+<p>Race-Dose uses established mechanisms to support a new applied architecture. Task specificity, recruitment-dependent adaptation, use-dependent neural plasticity, intensitysensitive physiological adaptation, and fatigue-related loss of control explain why the race task and its organization matter. They do not dictate one planning sequence. The applied hypothesis is that observable task-level markers can guide programming and that recoverable race-solution exposure may improve durable race expression in trained athletes. Section 3 turns that hypothesis into a bounded adaptive system that links the season to the current dose. The case then examines prospective implementation, sustained use, operational application, adaptability, and performance compatibility. It does not establish causal superiority, inter-observer reliability, or a specific neural mechanism.</p>
+<h3>2.5 From Synthesis to Prediction</h3>
+<p>Race-Dose therefore predicts that, compared with matched race-speed exposure organized through a continuity-first progression, coverage-first progression will provide earlier repeated access to target speed and delay the point at which larger components produce compensatory changes. This prediction remains untested.</p>
+<h3>3. Race-Dose as a Bounded Adaptive Architecture</h3>
+<p>&gt;Race-Dose as a Bounded Adaptive Architecture</p>
+<h3>3.1 Boundaries and Operating Logic</h3>
+<p>Race-Dose is a bounded adaptive architecture. Planning begins with a priority competition, but the next step depends on the athlete&#x27;s current state, recent path, and response to the last comparable dose. The calendar sets direction without forcing progress that the athlete has not earned.</p>
+<p>The hypothesis is that durable race expression can be built by increasing race-specific amount, continuity, and density while coordination and recovery remain stable. The working dose is the smallest exposure demanding enough to advance the race solution without making compensation the practiced response.</p>
+<p>Six boundaries preserve the core: race distance and event type, goal time, intended race solution, the decomposition-recomposition task family, available time, and the last stable comparable dose.</p>
+<p>Within those boundaries, the axes classify the decision, the levers change the task, the gates test whether change is supported, competition updates the plan, and the last stable dose provides memory. The axes locate the athlete&#x27;s dose state, define the block operation, and set the next direction. The levers are the variables the coach can actually change, while the gates govern whether those changes are supported now or at the next exposure. This permits several options but requires each change to follow from the race task, mastered state, block purpose, gate evidence, and recent precedent. Race-Dose is not a workout list or a license to justify any response after the fact.</p>
+<h3>3.2 The Three Decision Axes</h3>
+<p>The three axes answer different questions.</p>
+<p>Dose state describes what the athlete can currently complete, dose operation states what the block is designed to change, and decision direction states what happens after the gates are checked. Table 1 defines the terms and gives simple 500-yard examples.</p>
+<p>Axis 1, dose state, contains coverage and consolidation. Coverage is the total race-pace distance in the dose and rises as components are added toward the target, commonly one race distance in the focal 500-yard application. Consolidation is the component size used to deliver that coverage and rises as smaller components are replaced by larger ones while total coverage stays broadly stable.</p>
+<p>Axis 2, dose operation, contains expansion and compression. Expansion increases the work completed before extended recovery, often by grouping more repetitions within a block while component length and short recovery stay unchanged. Compression reduces recovery around components or blocks the athlete has already stabilized.</p>
+<p>Axis 3, decision direction, contains progression, holding, and regression. Progression adds justified demand through coverage, consolidation, expansion, or compression. Holding repeats the current structure because recovery or task stability does not support more demand. Regression returns to the last stable comparable dose to preserve a useful stimulus or restart progression from control.</p>
+<p>The axes can combine, but they keep distinct sources of demand from collapsing into one generic progression. The levers carry out the decision.</p>
+<h3>3.3 Adjustable Levers, Decomposition, and Recomposition</h3>
+<p>Coverage changes through race-pace repetitions or volume, consolidation through component length, expansion through work completed before extended recovery, and compression through recovery duration. Other levers include starts, turns, breathing, underwaters, transitions, linked race segments, dose frequency, spacing, and support load.</p>
+<p>A dose is the full session of race-specific exposure, not one set line. The same target pace creates a different task when component length, repetitions, recovery, or task composition changes. Decomposition uses components small enough for the athlete to access the intended speed and organization without practicing compensation. Coverage grows by adding those components, while consolidation progressively replaces them with larger ones.</p>
+<p>Once target coverage is stable in a manageable component, larger components progressively replace smaller ones while total race-specific exposure remains broadly stable.</p>
+<p>The sequence is individualized rather than fixed.</p>
+<p>During progression, one primary dose variable should change whenever possible. This keeps the athlete within a challenge range where the race solution can be preserved and learned. If component distance, block size, and density rise together, the athlete may hold pace by adding breaths, increasing stroke count, lifting the head, rushing turns, or losing rhythm.</p>
+<p>The session then rehearses compensation rather than a more durable solution (Guadagnoli &amp; Lee, 2004; Schmidt &amp; Lee, 2011).</p>
+<p>Linked mathematical changes may follow from one primary progression. For example, a longer component may alter repetition count or recovery distribution even when component length is the intended source of added demand. The source of difficulty should still remain clear. Restoration follows a similar logic; however several constraints may be reduced together because the goal is to recover a known solution, not isolate one cause.</p>
+<h3>3.4 The Two Gates, Expert Judgment, and System Memory</h3>
+<p>The coordination gate governs the current exposure. It asks whether the athlete remains within a viable range of solutions for the intended race task. Repetitions do not need to be mechanically identical. Functional variability is expected as the athlete adapts to speed, fatigue, recovery, and local task demands. The question is whether the solution remains effective, repeatable, and race-compatible, or is being replaced by growing compensation.</p>
+<p>The coordination gate is the behavioral expression of the control-to-adaptation hypothesis. It asks whether the current demand is still reinforcing the intended task-specific solution or whether the athlete is preserving output through a different and increasingly compensatory pattern.</p>
+<p>To make the gate testable, it must use a small set of observable markers rather than a general impression of form. Table 2 summarizes them. In swimming, the main markers are stroke count, stroke rate or rhythm, breathing count and location, and turn-linked timing. The coach compares them with the athlete&#x27;s recent baseline at the same target pace and component structure. Body line, hip position, head lift, and visible compensation remain useful secondary signs, but they do not prove that the gate has closed. Inter-observer reliability has not yet been established.</p>
+<p>Gate interpretation depends on repeated or convergent deviations from the athlete&#x27;s recent functional range rather than a universal numerical threshold. The resulting decision may progress, hold, modify, or regress the planned dose. This assessment depends on expertise. Race-Dose does not make an inexperienced observer technically competent and is not a copy-and-paste protocol. The coach must understand the event, know the athlete&#x27;s normal range, and distinguish useful variation from deterioration. The architecture then limits how that judgment becomes a programming decision through the current state, intended operation, decision direction, recent precedent, and available levers.</p>
+<p>The recovery gate governs the next exposure. The coach combines athlete communication, warm-up behavior, the recent dose response, and a short controlled pre-set before confirming the main prescription. Clear readiness supports the planned dose. Mixed evidence may lead to repeating the previous structure, restoring recovery, reducing density, or delaying progression. Several concerns together may replace the dose with recovery or a lower-cost task.</p>
+<p>The last stable comparable dose is the system&#x27;s memory and default return point. A new pace, component, or block is exploratory because no identical baseline exists. It becomes a provisional baseline only after the athlete reproduces it. If the new demand becomes unstable, the coach changes the smallest necessary variable during normal progression. After broader disruption, the coach may reduce several constraints together, restore a mastered state, and rebuild from there.</p>
+<p>Important gate decisions should be auditable. A useful record states the expected solution, observed change, relevant quantitative evidence, coach interpretation, lever changed, resulting prescription, and whether the solution returned. The record does not remove judgment, but it makes that judgment visible and open to review.</p>
+<h3>3.5 The Competition Feedback Loop</h3>
+<p>Training feedback is local. It shows whether today&#x27;s dose remains stable and whether the next exposure is supportable. Competition feedback is system-level. It presents the full event at race speed and under pressure, with the actual pacing, turns, arousal, psychological stress, and fatigue sequence. It tests whether the accumulated training decisions produced a race solution that remains available when the task is no longer broken into parts.</p>
+<p>Post-race review considers final performance, opening speed, late-race drift, where the race shape changes, video or direct observation, and athlete report. Split data can show where performance changed, but they cannot identify a breathing, turn, coordination, metabolic, or pacing cause on their own. The conceptual competition breakpoint and the later split-profile breakpoint are therefore related but not the same.</p>
+<p>Competition can extend the current mesocycle, redirect the next component family, restore a smaller task, change the balance between expansion and compression, or revise the target race solution. The loop closes when race information changes the next macrocycle, mesocycle, microcycle, or dose decision.</p>
+<h3>3.6 Macrocycle: Destination and Available Time</h3>
+<p>Race-Dose uses the familiar macrocycle, mesocycle, and microcycle hierarchy as a planning scaffold. Backward planning is not novel. The distinct logic lies in how race-specific demand changes within the calendar and how the plan responds when progression is not supported.</p>
+<p>The macrocycle defines the priority competition, event, goal time, intended race solution, athlete history, and available preparation period. It also fixes the main calendar constraints before the mesocycles are assigned. In swimming, the destination may include opening control, rhythm, breathing, stroke count, body line, turns, underwater distance, middle-race stability, and closing execution.</p>
+<p>The focal program often set an initial target faster than the athlete&#x27;s lifetime best. This was a local planning heuristic, not a predicted improvement rate, validated threshold, or universal rule. The target could change when preparation, competition results, health, or the remaining calendar made the original solution unrealistic.</p>
+<p>Priority and secondary competitions, travel, examinations, and expected recovery demands are placed on the calendar before mesocycles are assigned. The macrocycle sets the intended route and available time. It does not guarantee that every planned step will be earned. The calendar sets intention, not entitlement.</p>
+<h3>3.7 Mesocycle: Planned Developmental Direction</h3>
+<p>Mesocycles identify the main way race-specific demand will change. In Race-Dose, expansion and compression are planned as distinct operations rather than treated as interchangeable forms of harder training. Expansion mesocycles increase the amount of racepace work completed before extended recovery. Compression mesocycles reduce recovery around a structure the athlete has already shown they can organize.</p>
+<p>The focal program commonly alternated these operations. An expansion block first required the athlete to carry the established component structure through larger blocks. A later compression block reduced recovery around that stable structure. The sequence was planned, but it was not automatic. Stabilization, recovery, holding, or regression could interrupt the alternation when the coordination or recovery gate did not support the next step.</p>
+<p>Expansion increases the amount of established race-specific work completed before extended recovery without changing the primary component. Compression then reduces recovery around an already stable structure. Consolidation remains a separate change to component length.</p>
+<p>A mesocycle could be shortened to about two weeks when the calendar or athlete response required a faster change, or extended to six to eight weeks when the task needed more time to stabilize. A recovery microcycle could follow multi-day competition, travel, group illness, examinations, or another disruption likely to reduce readiness. Periodization literature supports context-dependent block length but does not establish this range as optimal (Issurin, 2010; Kiely, 2012).</p>
+<h3>3.8 Microcycle: Dose Placement and Recovery Protection</h3>
+<p>The microcycle turns the mesocycle purpose into a weekly structure. In the focal program, a common week included two main race-specific dose sessions, recovery-oriented sessions between them, a separate intensity-skill exposure, and a conditional third dose or other intensity session. A general microcycle is shown in Table 3. Weekdays could change around competition, travel, or facility demands, but the session functions stayed distinct.</p>
+<p>A dose session is not simply a hard practice. It advances a defined race-solution lineage. Recovery days are neither throwaway volume nor hidden hard days. They protect readiness for the next specific exposure while allowing low-intensity aerobic, technical, kick, pull, or general work that does not distort that dose. Intensity-skill sessions rehearse starts, turns, underwaters, or other discrete tasks but do not automatically advance focal-event coverage or consolidation.</p>
+<p>Each recurring dose develops through its own lineage. The right comparison is the most recent functionally comparable stable exposure for the same event and purpose, not necessarily the same weekday. Athletes can share a microcycle while using different component distances, repetitions, recovery, and largest attempted blocks. This supports group individualization, but observation capacity, lane space, and staffing limit how many lineages can be managed equally well.</p>
+<h3>3.9 Dose: Today&#x27;s Decision</h3>
+<p>Today&#x27;s dose follows a fixed order. The coach identifies current coverage and consolidation, the planned expansion or compression operation, and the last stable dose. One main source of added demand is selected, then the gates determine whether the dose progresses, holds, or regresses. The written workout is an option, not an entitlement, because the coordination gate can change the current task and the recovery gate can change the next one.</p>
+<p>If the athlete can complete only 150 yards of stable work at the target demand, that is the current coverage even if the macrocycle eventually requires 500 yards. If a planned 75 changes breathing, rhythm, or body position, the coach can add rest, return to a 50 or 25, divide the block, or stop the race-specific work. The goal is not to rescue the written set. It is to preserve useful exposure to the intended race solution.</p>
+<p>A strong day does not justify extra volume or several progressions at once. The coach must show how the dose relates to recent precedent and which demand changed. A poor day also does not require a full redesign. The first step is to find the last stable state and change the smallest defensible lever, unless broader disruption requires several constraints to be restored together.</p>
+<p>Fidelity depends on preserving this chain. It fails when pace becomes the only gate, recovery becomes another hard day, several demands rise together, or the calendar is forced after the athlete diverges from it. Athletes may follow different paths, but every decision must remain tied to the race solution, current state, and recorded reason.</p>
+<h3>4. Prospective Implementation and Retrospective Instrumental Case</h3>
+<p>&gt;Prospective Implementation and Retrospective Instrumental Case</p>
+<h3>4.1 Case Purpose, Design, and Author Position</h3>
+<p>This study is a retrospective longitudinal instrumental case with a descriptive baselineto-implementation structure and a within-implementation perturbation episode. The repeated races come from one athlete and are serially dependent, not independent trials. The case documents an innovative programming method, refines its operating logic, and develops testable questions in an area where explicit adaptive planning systems remain underdeveloped. It does not estimate a population treatment effect (Mujika et al., 2025). The author co-developed the framework, educated the coaches, consulted during implementation, and later analyzed the records. The coaching staff retained responsibility for daily prescription and immediate decisions. This insider access made the decision logic recoverable but creates confirmation risk. Contemporaneous records, complete archive screening, explicit coding rules, member checking, and rival explanations were used to limit that risk (Abt et al., 2022; Bishop, 2008; Mujika et al., 2025).</p>
+<p>The program description is structural rather than fully identifying. It reports age range, competitive level, weekly organization, group constraints, and evidence sources, while withholding exact times, dates, diagnoses, institutional labels, and searchable meet details. This protects participants but reduces the thick description readers usually use to judge typicality and transferability (Morse &amp; McEvoy, 2014). All 35 unique profiles were kept as the complete audit record. Figure 1 shows this over time. The main longitudinal comparison, shown in Figure 2a, used the four Conference championship finals because they offered the most consistent repeated context across seasons. National championship races were treated as secondary observations. The 2025-26 mid-season invitational final was analyzed separately within the perturbation and restoration episode rather than pooled with the championship series.</p>
+<p>The conceptual dose is the full race-specific training session because one training day could contain multiple sessions. A session was included only when event-specific intent was explicit, such as race pace, race intent, take-out, broken event work, event-specific fragments, or named event speed. Generic aerobic, threshold, drill, pull, kick, or unspecified fast work was excluded unless the log linked it to the race task. Component distance was the repeated racespecific unit. Largest continuous block was the longest uninterrupted race-specific segment, not total set yardage.</p>
+<p>The archive was analyzed at two levels. Corpus-level summaries described exposure, component-distance distribution, persistence, reach, and subgroup differences. Selected episodes were reconstructed to examine progression, holding, restoration, recovery bracketing, and re-entry. The written records directly show prescription and structure, but not complete execution quality or every behavioral marker. The interview supplies decision logic, observed gate sequences, and in-session changes that were not recorded marker by marker.</p>
+<p>All 35 race profiles were converted from cumulative to 50-yard segments and checked against the final time. The early reference excluded the start and used the 50-200-yard segments. Primary late-race drift used the 250-450-yard window, while the sensitivity analysis used all six post-200 segments. Faster-than-reference segments kept negative values. The 0.60-second breakpoint remained secondary because it was defined after the fact and was not based on typical error or a minimal meaningful difference. Race-analysis literature supports examining pace structure and segment stability, but it does not validate this drift threshold (Gonjo &amp; Olstad, 2021; Morais et al., 2019; Robertson et al., 2009). The case has no matched comparison group, direct physiological testing, electromyography, systematic kinematic analysis, independently coded video, or complete contemporaneous gate sheet for every dose. Conclusions are therefore classified as documentary implementation evidence, interview-supported operational evidence, behavioral inference, or framework-level hypothesis. Tables 5 and 6 summarize the coding rules, audit trail, and architecture-to-evidence map.</p>
+<h3>4.3 Evidence of Implementation Across Scales</h3>
+<p>The archive supports implementation at the macrocycle, mesocycle, microcycle, and dose levels. Before Race-Dose, the group used a more conventional high-volume, thresholdheavy structure built around sustained sets, repeated middle-intensity work, and frequent high-heart-rate exposure. The change was not simply adding race pace. Threshold-heavy work was reduced so event-specific speed and the recovery needed to express it could organize the week.</p>
+<p>At the macrocycle and mesocycle levels, expansion and compression were planned before the focal seasons rather than inferred later. The three-plus-one pattern provided a flexible starting point, while cycle length and recovery blocks could change with competition, travel, illness, examinations, and athlete response. The records do not label every mesocycle prospectively, but planning materials and the coach account show that the directional structure preceded the outcomes. At the microcycle level, the coach identified the main implementation error as turning recovery days into extra hard sessions, especially through demanding kick or threshold work.</p>
+<p>At the dose level, the logs include 10-, 15-, 20-, and 25-yard fragments, 50s and 75s at event pace, dive take-outs, broken 100s and 200s, mixed replacement structures, and longer pace ladders. This range does not show one fixed ladder. It shows a family of tasks bounded by the target event and adjusted through component distance, repetitions, recovery, total racespecific exposure, and task composition.</p>
+<p>As shown in Table 7, the framework was used across the group, not only with Athlete A.</p>
+<p>Common practices included subgroup labels, different event paces, and alternatives such as a 75, a 50, or repeated 25s at the same demand. Athletes could share the mesocycle purpose while occupying different dose states. The coach described this as a mastery model: each athlete progressed according to stable component length, repetition count, recovery, and largest attempted block. Dose lineages were not forced to move together. One swimmer could attempt a larger component, return to the previous distance, add recovery, skip repetitions, or stop while another continued. The coach described changing 75s to 50s or 25s when output and movement deteriorated even if the target time remained acceptable. The common sequence began with altered breathing near the turn, followed by changes in stroke count, head or body position, rhythm, and eventually time.</p>
+<p>A planned dose could be shortened, interrupted by additional recovery, divided into smaller blocks, or stopped when task stability deteriorated. The aim was not to preserve the written set, but to preserve useful exposure to the intended race solution.</p>
+<p>The recovery gate could confirm, hold, reduce, or replace the planned dose based on athlete report, warm-up behavior, and a controlled pre-set. Together, the archive and interview support sustained delivery, subgroup scaling, reversible progression, and coach-led use.</p>
+<p>Scalability remained limited by group size, lane space, observation demands, and incomplete athlete-level records. The architecture is portable across athletes and events, but not selfexecuting; it depends on skilled observation, protected recovery, and record keeping. The November invitational-final profile was not durable. Athlete A showed 1.37 seconds of primary late-race drift and 1.21 seconds of full post-200 sensitivity drift above the early reference. The retrospective breakpoint first appeared at 300 yards. The coach also described a broader group pattern: swimmers appeared better able to sustain 200-yard performance than to access 100-yard speed. He interpreted the issue as insufficient access to race-relevant speed rather than as a reason to add more general load. This remains a retrospective coaching interpretation, not evidence that broad capacity was absent or that one limiter had been identified.</p>
+<p>Table 8 provides contextual support. Both fall blocks were dominated by 25-, 50-, and 75-yard work, but a small 100-to 150-yard layer appeared in late October 2025 during the injury-constrained rebuild. The records cannot establish that larger components, density, injury, or support volume caused that profile. The actionable feature was that the framework offered a defined response without requiring causal certainty. The athletes could return to a previously stable component family while retaining the race target.</p>
+<p>From late November to mid-December, the coach returned the focal work to 20-and 25-yard components, rebuilt more slowly, delayed heavier use of 75s and 100s, and reduced low-intensity support volume. Long recovery-oriented sessions were generally capped near 6,000 yards and 90 minutes rather than the 7,500-yard, two-hour sessions used earlier.</p>
+<p>Several constraints changed at once, but this did not break the one-variable progression rule. That rule governs added demand when the goal is to identify whether a new stressor can be mastered. This episode involved restoration. The goal was to return the athlete to a stable state, so several demands could be reduced together without claiming that one reduction caused the later change.</p>
+<p>The response was still bounded. It followed the event, target pace, prior stable components, observed movement, recovery, and time remaining. The coach did not add missed volume, force the original progression, or abandon the race solution. The program restored access through a smaller known structure and moved forward more slowly.</p>
+<p>The later race trace was consistent with better durability, but it cannot establish cause.</p>
+<p>In the 2026 Conference final, Athlete A was slower than the 2025 peak but 6.7 seconds faster than the 2022 final. Primary drift was 0.42 seconds and sensitivity drift was 0.16 seconds, compared with 1.37 and 1.21 seconds in the November final. No split-profile breakpoint appeared before 450 yards. The episode supports one faithful restoration sequence, not proof that the response was optimal or causal.</p>
+<h3>4.5 Competition Record and Race-Shape Findings</h3>
+<p>All 35 profiles were retained in the audit record, but the primary longitudinal comparison followed the context-based selection rule defined in Section 4.2: the four Conference finals formed the repeated series, national championship races supplied secondary context, and the 2025-26 invitational remained part of the perturbation episode.</p>
+<p>Tables 9 and 10 report these comparisons.</p>
+<p>Across the Conference-final series, Athlete A was 6.3 seconds faster as a sophomore, 9.2 seconds faster as a junior, and 6.7 seconds faster as a senior than in the freshman anchor.</p>
+<p>The junior final was fastest. The senior final did not match that peak, but it remained well ahead of the pre-implementation anchor despite the injury-constrained preparation.</p>
+<p>The early reference became faster across the first three finals, moving from 25.54 seconds per 50 yards as a freshman to 25.30 as a sophomore and 25.04 as a junior. It was 25.13 as a senior. Primary late-race drift was 0.84, 0.03, 0.09, and 0.42 seconds across the four finals. Full post-200 sensitivity drift was 0.53, -0.03, -0.04, and 0.16 seconds. Figure 2b shows this pattern. The negative sophomore and junior values mean that average pace across the six post-200 segments was slightly faster than the early reference. These values describe race shape and are not judged against a validated meaningful-change threshold.</p>
+<p>National championship races provided secondary context rather than a pooled series.</p>
+<p>Total performance generally improved from the freshman anchor, but race shape varied by season and round. The sophomore national preliminary, for example, was faster than the freshman Conference-final anchor but showed more late-race drift than the sophomore Conference final. The senior national preliminary was also faster than the anchor but showed more sensitivity drift than the senior Conference final. These differences show why split profiles must be read within preparation, competition stage, and tactical purpose rather than through one cross-race average. The full 35-race record was non-monotonic. Some slower in-season races had flat or negative drift because Athlete A opened conservatively, while some faster championship races showed more segment variation. The finding is therefore contextual. Across repeated Conference finals, total performance improved and later profiles showed numerically less central late-race drift than the freshman final. National championship races broadly fit the longer performance trend but did not reproduce the Conference-final race shape in every season.</p>
+<p>Official splits can describe pace structure, segment stability, and where a race profile changes. They cannot show whether breathing, stroke count, body position, pacing judgment, fatigue, or another factor caused that change. Timing analysis therefore supports rather than replaces direct coaching observation and athlete report (Gonjo &amp; Olstad, 2021; Morais et al., 2019; Robertson et al., 2009).</p>
+<h3>4.6 Evidence Summary</h3>
+<p>The case combines four evidence levels. Planning materials establish the preimplementation logic. The archive shows sustained prescription, group reach, subgroup differences, recovery-supported organization, and returns to smaller work. The interview explains how the decision rules were understood and used. The race history provides a complete, non-monotonic performance trace.</p>
+<p>The strongest operational evidence is the perturbation response, where prior mastery constrained the available options and restoration supplied a defined route. Evidence is less complete for full dose-session coverage, systematic gate decisions, and corpus-wide expansion and compression. The case therefore supports implementation and operational use, not causal superiority, a unique mechanism, inter-observer reliability, or independent transportability.</p>
+<h3>5. Integrative Discussion</h3>
+<p>&gt;Integrative Discussion</p>
+<h3>5.1 What Race-Dose Contributes</h3>
+<p>Race-Dose operationalizes a control-to-adaptation hypothesis through a planned and reversible method for changing race-specific demand. It builds target coverage in manageable components, consolidates that coverage into larger components, separates expansion from compression, and uses two gates to decide whether the plan progresses, holds, or returns to the last stable dose. The architecture therefore separates changes that are often collapsed into a single idea of doing more race-pace work. This matters because equal total distance and pace can still create different tasks. Coverage asks how much race pace is represented, consolidation how long each component lasts, expansion how much work is linked before extended recovery, and compression how much recovery is removed. That sequence is not arbitrary. It is intended to direct training stress through the race solution while preventing compensation from becoming the repeated stimulus.</p>
+<p>None of these actions is individually new. The contribution is their formal separation and sequence. Within Race-Dose, fidelity requires the full chain: a defined race solution, target coverage, consolidation into larger components, planned expansion and compression, coordination and recovery gating, and a return to the last stable comparable dose. Race-pace sets or flexible adjustment alone do not constitute the architecture. The minimum architecture is therefore more demanding than a collection of familiar coaching practices, because each decision must remain linked to its place in the sequence. If expansion is stable but compression fails, for example, the coach can preserve the component and block structure while restoring recovery rather than rebuilding the entire task.</p>
+<p>Race-Dose structures expert judgment rather than replacing it. The coach must decide whether a change in breathing, rhythm, or stroke pattern is useful. The architecture constrains what follows: compare the change with the athlete&#x27;s stable range, combine qualitative and quantitative evidence, identify the current operation, change the smallest defensible lever during progression, and return to the last stable dose when the solution is lost. This reduces the chance that one observation produces an unrelated increase in volume, a wholesale technical change, or another large correction.</p>
+<p>Race-Dose also supports state-based individualization within a shared group structure.</p>
+<p>Athletes may share one session and mesocycle purpose while occupying different dose states and using different component lengths, block sizes, recovery, or decision directions. The individualized variable is therefore not only target pace, but the athlete&#x27;s current position within the architecture. This permits meaningful differentiation under shared lane, staffing, and calendar constraints, although the case does not quantify how consistently every athlete received that level of individualization.</p>
+<h3>5.2 Relationship to Planning and Adjacent Models</h3>
+<p>Race-Dose does not claim that other coaches or systems never adapt. The question is whether adaptation is built into the programming architecture. Traditional and block periodization mainly organize the planned sequence and concentration of training. Coaches may alter those plans, but the formal models often give less guidance on choosing a taskspecific return point, preserving the destination, and reconnecting the route after disruption.</p>
+<p>Periodization scholars have identified this limitation (Issurin, 2010; Kiely, 2012 Kiely, , 2018)).</p>
+<p>Broken swims and race-pace work divided into shorter components are established swimming practices. Race-Dose does not claim novelty for decomposing a race, using broken race-pace work, varying component structure, or manipulating recovery. Its contribution lies in formally separating coverage, consolidation, expansion, and compression, then governing those operations through two gates, a task-specific return state, and competition feedback (Maglischo, 1993 (Maglischo, , 2003;; Sweetenham &amp; Atkinson, 2003).</p>
+<p>Explicitly adaptive models exist. Flexible nonlinear periodization changes the session emphasis according to immediate readiness (McNamara &amp; Stearne, 2010). Heart rate variability-guided endurance training changes whether or when intensity is used based on a physiological signal (Kiviniemi et al., 2007). Autoregulated resistance training changes load, volume, or effort from current performance and perceived capability (Greig et al., 2020). These models show that adaptability is not unique to Race-Dose. They usually regulate fewer variables, a narrower signal, or a shorter timescale.</p>
+<p>Race-Dose also overlaps with reverse periodization because both place higher-intensity, lower-volume work early rather than reserving it for the final preparation phase. Reverse periodization mainly reverses the traditional order of volume and intensity emphases. Race-Dose differs organizationally by keeping the future race solution as the planning reference and governing its decomposition, recomposition, recovery, and task-specific return state across the season (González-Ravé et al., 2022).</p>
+<p>Race-Dose applies adaptive logic to the competition task itself. It changes the athlete&#x27;s position within a decomposition-recomposition space while preserving the event, target solution, dose lineage, and return point. The relevant comparison is the full chain of coverage, consolidation, planned expansion and compression, two-gate control, and task-specific return, not adaptability alone. Race-Dose does not claim that no coach has used these actions. It claims that the actions have been separated, ordered, and linked as one decision architecture.</p>
+<p>Ultra-Short Race-Pace Training (USRPT) is the closest named swimming comparator because it also uses individualized race pace, short repetitions, technical instruction, recovery, and autoregulation. Its published logic keeps short race-pace repetitions central and ends work through pace-failure and repeated-failure rules. Race-Dose treats the short component as an entry state that can be replaced by larger and more complete race structures while target coverage remains bounded. The question is therefore not only how many short repetitions can be completed at pace, but how much of the full race solution can be linked before the athlete leaves a viable range (Nugent et al., 2019; Rushall, 2018).</p>
+<p>Race-Dose can also close the coordination gate before pace failure, use the recovery gate to govern the next dose, plan expansion and compression at the mesocycle level, and return the athlete to the last stable task-specific structure after disruption. Table 11 compares the systems as decision architectures. The claim is not that USRPT lacks technique or adjustment. It is that Race-Dose formalizes a broader architecture of recomposition, gating, and return.</p>
+<p>Race-Dose may resemble polarized training at the weekly surface because race-specific dose days are protected by substantial low-intensity support and recovery work. That resemblance is real, and polarized training has a stronger empirical base as a general endurance-distribution model. The difference is organizational. Polarized training begins with intensity distribution across the week or season. Race-Dose begins with the race solution. A polarized-looking distribution may result, but it is an output of the architecture rather than its main target (Seiler &amp; Kjerland, 2006; Seiler, 2010; Stöggl &amp; Sperlich, 2014).</p>
+<h3>5.3 What the Case Establishes</h3>
+<p>The case shows that the core programming logic was documented before outcome analysis and remained in use across four seasons in a Tier 4 program. The case does not document every element equally. Evidence is strongest for decomposed exposure, sustained use, subgroup scaling, weekly recovery structure, and selected progression and restoration episodes. Complete dose-session coverage, corpus-wide expansion and compression, and systematic marker-level gate decisions remain partly reconstructed. The coordination gate is the architecture&#x27;s most distinctive element and the least completely documented in this case.</p>
+<p>Its use is supported by the coach interview and selected episodes, but not by systematic records or independent reliability testing.</p>
+<p>Performance evidence supports compatibility, not efficacy. Athlete A improved from the 2022 championship anchor, later championship profiles showed faster early speed with numerically lower drift, and the complete record remained non-monotonic. Together, the sources show that the framework existed, was used, and guided adjustments; they do not prove causal efficacy.</p>
+<h3>5.4 Limitations and Rival Explanations</h3>
+<p>The study is a developer-involved retrospective analysis of practical implementation.</p>
+<p>The author helped develop the framework, educate coaches, consult during use, assemble the data, and interpret the results. The archive records prescriptions rather than complete execution, and gate decisions were reconstructed from contemporaneous records and a semistructured interview. No standardized fidelity tool captured every progression or gate decision prospectively. The interview supports implementation logic but remains open to memory error and rationalization; it is not independent evidence of efficacy.</p>
+<p>There is no matched counterfactual. Similar outcomes could have come from skilled coaching, athlete quality, maturation, team culture, high-level competition, taper, general physiological development, or another coherent race-pace system. Pacing-skill development is a direct rival because Race-Dose deliberately rehearses race shape and opening control (McGibbon et al., 2018 (McGibbon et al., , 2020)). A matched public-data comparison was not added because it would require a separate sampling and matching protocol and could increase re-identification risk without creating causal control.</p>
+<p>The longitudinal record should not be judged against an assumed NCAA development norm. Collegiate class and age provide context, but detailed pre-collegiate training age is unavailable and this dataset does not establish Division I career-progression norms. Tier 4 therefore describes caliber, not proximity to an individual ceiling or the expected size of improvement.</p>
+<p>The framework also has practical limits. It requires coaches who can observe task-level behavior, combine qualitative and quantitative evidence, protect recovery, manage parallel dose lineages, and keep records. It is an independent programming architecture, but not a turnkey protocol for an unskilled user. Group size, lane space, staffing, and event diversity can reduce fidelity. The case shows internal coherence in one program, not that experienced coaches elsewhere will interpret the same evidence and choose similar responses.</p>
+<p>Anonymization also limits transferability. Exact times, dates, diagnoses, institutional labels, and meet details are withheld, which reduces the detail readers can use to judge typicality. The trade-off is deliberate because combining athlete history, public results, and detailed training records could permit re-identification.</p>
+<p>Flexibility creates a scientific risk if implementation can be redefined after outcomes are known. Race-Dose addresses that risk only when the intended race solution, prior stable dose, changed lever, gate evidence, and coaching decision are recorded prospectively. A poor outcome after a faithful cycle must count against the current hypothesis rather than being dismissed as incorrect implementation.</p>
+<h3>5.5 Falsification and Research Program</h3>
+<p>A prospective implementation should count as Race-Dose only when it records a defined race solution, current coverage and consolidation, the planned expansion or compression operation, the last stable comparable dose, the principal lever changed, coordination and recovery evidence, and the resulting progress, hold, or regression decision.</p>
+<p>Fidelity should be classified before competition outcomes are reviewed.</p>
+<p>The first research priority is agreement among experienced coaches. Independent coaches should code standardized, outcome-blinded footage with prespecified quantitative and qualitative markers, judge whether the athlete remains within a viable solution range, and choose progress, hold, or regress. Agreement, disagreement, and their reasons should be analyzed. The recovery gate needs a parallel test using athlete report, warm-up behavior, and controlled pre-set information.</p>
+<p>The second priority is prospective decision logging across full cycles. Each record should state the expected race solution, current dose state, mesocycle operation, last stable comparable dose, primary lever changed, observed quantitative and qualitative evidence, coach interpretation, decision, and whether the solution returned. This would test whether the architecture constrains judgment consistently rather than only explaining successful examples later.</p>
+<p>Prospective studies should classify fidelity before performance outcomes are reviewed.</p>
+<p>Preseason records should state the intended macrocycle and mesocycle direction. Session records should capture the state estimate, available options, chosen action, and reason.</p>
+<p>Competition review should then record whether the next cycle was extended, redirected, restored, or reset. This sequence would test Race-Dose as a decision system rather than only through final performance.</p>
+<p>The third priority is comparative testing. Race-speed exposure should be kept as similar as possible while the decision architecture changes. Race-Dose would be weakened if matched race-specific work without coverage and consolidation logic, pre-pace-failure gating, structural restoration, recovery governance, or competition-led redirection produced similar durability and performance. Within-athlete studies should combine split profiles with stroke count, breathing, turns, kinematics, electromyography, and recovery measures.</p>
+<p>The framework would also be weakened if faithful cycles repeatedly failed to improve race-solution durability after early speed and race context were considered, if lower drift appeared only through slower openings, if experienced coaches could not use the gates with useful agreement, or if task-level changes consistently followed rather than preceded pace decline. Replication across programs and sports is needed before broader transportability is claimed.</p>
+<h3>6. Conclusion</h3>
+<p>Race-Dose is a bounded adaptive architecture that separates coverage, consolidation, expansion, and compression within a gated and reversible decision system. Competition updates the plan, and the last stable comparable dose provides the return point after disruption.</p>
+<p>The framework does not replace coaching expertise. It constrains how an experienced coach combines qualitative and quantitative evidence, changes demand, and avoids overcorrection.</p>
+<p>The case supports pre-implementation development, sustained group use, coach-led application, reversible adjustment, and performance compatibility. Causal superiority, mechanism, inter-observer reliability, and independent transportability require prospective and comparative testing.</p>
+<p>Talsnes, R. K., Hetland, T.-A., Cai, X., &amp; Sandbakk, Ø. (2020). Development of performance, physiological and technical capacities during a six-month cross-country skiing talent transfer program in endurance athletes. Frontiers in Sports and Active Living, 2, Article 103. https://doi.org/10.3389/fspor.2020.00103 Figures and Tables</p>
+<h3>Expansion Mesocycle operation</h3>
+<p>The race-pace work completed before the athlete receives extended recovery.</p>
+<h3>Compression Mesocycle operation</h3>
+<p>The recovery provided around components or blocks that are already stable.</p>
+<h3>Progression Decision direction</h3>
+<p>A justified increase in demand through coverage, consolidation, expansion, or compression.</p>
+<h3>Hold Decision direction</h3>
+<p>Repeat the current structure because recovery or task stability does not support more demand.</p>
+<h3>Regression Decision direction</h3>
+<p>Return to the last stable comparable dose to preserve a useful stimulus or restart from control.</p>
+<p>Note. Coverage and consolidation describe the current dose state. Expansion and compression describe the planned developmental operation. Progression, holding, and regression describe the next decision after the coordination and recovery gates are checked. Examples are illustrative rather than fixed prescriptions.</p>
+<p>Table 2 Operational Coordination and Recovery Gates Modified for pre-print Gate or input How it is assessed Coordination: stroke count Count strokes per length or component Coordination: stroke rate or rhythm Stopwatch, tempo count, or video when available Coordination: breathing count and location Count breaths and note timing relative to turns Coordination: turnlinked timing Observe approach rhythm, breakout timing, and underwater distance Recovery: athlete communication Brief pre-session discussion of readiness, residual fatigue, pain, illness, and other constraints Recovery: warm-up response Observe movement ease, rhythm, breathing, and the athlete&#x27;s usual task-level markers Recovery: pre-set response Short race-relevant exposure before the main dose Recovery: athlete recheck Follow-up discussion after the warm-up and pre-set Note. The coordination gate combines quantitative outputs and qualitative movement evidence relative to the athlete&#x27;s recent functional range. No single deviation automatically closes the gate. The assessment requires event-specific coaching expertise and is intended to constrain programming response rather than replace technical judgment.</p>
+<p>Table 3 Withheld from the public preprint because it contains operational know-how. Note. Percentages are approximate and reflect de-duplicated training-log entries coded only from explicit racedose sessions. Note. The complete source history contained 35 unique races with verified split profiles. Panel A contains the primary longitudinal comparison because Conference finals provided the most consistent repeated competition context. Panel B contains the most advanced national championship round completed in each season. These observations are reported separately and are not pooled with the Conference-final series because round, tactical purpose, and preparation status differed. All performance changes use the freshman Conference final as the same suppressed anchor. Exact official times, dates, institutions, and named competition labels are withheld. Percentage changes are not reported alongside relative seconds because the two values together would permit back-calculation of the suppressed anchor time. The early reference is the mean of the 50-100, 100-150, and 150-200-yard segments. Primary drift is the mean signed difference between the early reference and the 250-300, 300-350, 350-400, and 400-450-yard segments. Sensitivity drift uses all six post-200 segments. Negative values indicate that the mean post-200 pace was faster than the early reference. The retrospectively defined 0.60-second breakpoint remains available in the complete audit record but is omitted here because it is secondary and is not a validated meaningful-change threshold.</p>
+<h3>Acknowledgments</h3>
+<p>The author used OpenAI ChatGPT (GPT-5.6 Thinking; OpenAI, https://chatgpt.com) to assist with language refinement, document structuring, formatting recommendations, and figure drafting or editing. The author reviewed and verified all AI-assisted content, including factual claims, references, calculations, and figure content. All content decisions, interpretations, theoretical claims, and final manuscript language are solely the author&#x27;s responsibility. No generative artificial intelligence system is listed as an author because such tools cannot take responsibility for the work or meet authorship criteria.</p>
+<h3>Funding</h3>
+<p>This research received no funding from any agency in the public, commercial, or notfor-profit sectors.</p>
+<h3>Data Availability Statement</h3>
+<p>The controlled audit package contains the 35-record race source history, the exact duplicate, raw official times and split ladders, derived calculations for all 35 unique profiles, the 219 qualifying Race-Dose sessions, the group-record audit, the interview transcript, and the interview guide. Because some fields could enable athlete re-identification, the complete package is retained for controlled review rather than public posting. Requests for controlled access may be directed to the corresponding author.</p>
+<h3>Conflict of Interest</h3>
+<p>The author co-developed the Race-Dose framework, delivered coach education, and provided performance-planning consultation to the program during the implementation period. The author held no employment, contract, or appointment with the program or its institution. The author subsequently assembled and analyzed the records and is therefore both the framework&#x27;s developer and its evaluator. This is disclosed so that the case is read as insider implementation research rather than as an independent evaluation. The manuscript addresses the resulting confirmation risk through contemporaneous records, complete inclusion of all qualifying sessions and all focal race profiles, explicit classification of evidentiary status, member checking, and the separation of rival explanations. The author provides performance-planning consulting services through an independent practice. Race-Dose is not currently offered as a commercial product or service, but the framework may inform that practice, and this potential competing interest is disclosed. No other commercial or financial relationships are declared.</p>
+<h3>Author Contributions</h3>
+<p>The author co-developed the Race-Dose framework, delivered coach education, and provided uncompensated consultation during the implementation period; conceived the study; compiled the datasets; conducted the retrospective analysis; interpreted the results; and wrote the manuscript. The coaching staff retained responsibility for daily prescription, athlete observation, and immediate training decisions, and had no role in the design, analysis, or writing of this report.</p>
+<h3>Ethics Statement</h3>
+<p>This study is a retrospective analysis of a coaching framework that was introduced prospectively as part of routine athletic preparation at a National Collegiate Athletic Association Division I program in the United States. It involved no research-assigned intervention, experimental manipulation, or clinical procedure. All training was planned and delivered for performance purposes before any research analysis began, and the archive screening, splitprofile coding, group-level implementation analysis, and coach interview were conducted after the focal seasons had concluded.</p>
+<p>Written informed consent was obtained from the two identifiable participants, the responsible coach and the focal athlete (Athlete A), both adults, for the use of training records, competition data, and interview material, and for publication of the resulting analysis. The coach participated as an interview subject and as a member-checker of the reconstructed implementation summary; he had no role in the design, analysis, or writing of this report. The interview was minimal risk, addressed program logic rather than personal or clinical information, and is reported in paraphrased form. Competition split data were obtained from publicly available results. Group-level implementation evidence was coded from prescribed session structures rather than from athlete-level records, and no non-focal athlete is named, coded, or linked to any performance in this report.</p>
+<p>Reporting is pseudonymized and identifying detail has been minimized: exact official race times, dates, institutional labels, and named meet labels are withheld from the main text, and health information is generalized, with the 2025-26 season described as injuryconstrained and without reference to a specific diagnosis. Both participants were informed in writing that, because the case is highly specific, protection against deductive identification cannot be guaranteed.</p>
+<p>Detailed session templates, progression examples, and implementation materials are not included in the public preprint because they contain operational know-how beyond what is required to evaluate the framework&#x27;s conceptual architecture and reported case. Complete materials remain available for confidential editorial or peer-review purposes where required. Note. Provenance refers to the earliest verifiable form of each element in coach-education and planning materials produced before the 2022-23 implementation. &quot;Pre-implementation&quot; means that the operating idea was explicit, not that its current wording and detail were fixed. &quot;Concept,&quot; &quot;distinction,&quot; &quot;logic,&quot; or &quot;principle earlier&quot; means that the operating idea preceded implementation while the current term, boundary, or procedure was formalized later. Race-profile measures were developed retrospectively. Group implementation and the perturbation episode are evidence of later use.</p>
+<h3>Supplementary Materials</h3>
+<p>Withheld from the public preprint because it contains operational know-how.</p>
+<h3>References</h3>
+<p>Abt, G., Jobson, S. A., Morin, J.-B., Passfield, L., Sampaio, J., Sunderland, C., &amp; Twist, C. (2022). Raising the bar in sports performance research. Journal of Sports Sciences, 40(2), 125- 129. https://doi.org/10.1080/02640414.2021.2024334</p>
+<p>Adkins, D. L., Boychuk, J., Remple, M. S., &amp; Kleim, J. A. (2006). Motor training induces experience- specific patterns of plasticity across motor cortex and spinal cord. Journal of Applied Physiology, 101(6), 1776-1782. https://doi.org/10.1152/japplphysiol.00515.2006</p>
+<p>Alberty, M., Sidney, M., Huot-Marchand, F., Hespel, J.-M., &amp; Pelayo, P. (2005). Intracyclic velocity variations and arm coordination during exhaustive exercise in front crawl stroke. International Journal of Sports Medicine, 26(6), 471-475. https://doi.org/10.1055/s-2004-821110</p>
+<p>Alberty, M., Sidney, M., Pelayo, P., &amp; Toussaint, H. M. (2009). Stroking characteristics during time to exhaustion tests. Medicine &amp; Science in Sports &amp; Exercise, 41(3), 637-644. https://doi.org/10.1249/MSS.0b013e31818acfba</p>
+<p>Barnes, K. R., &amp; Kilding, A. E. (2015). Running economy: Measurement, norms, and determining factors. Sports Medicine -Open, 1, Article 8. https://doi.org/10.1186/s40798-015-0007-y</p>
+<p>Bernstein, N. A. (1967). The co-ordination and regulation of movements. Pergamon Press.</p>
+<p>Bishop, D. (2008). An applied research model for the sport sciences. Sports Medicine, 38(3), 253-263. https://doi.org/10.2165/00007256-200838030-00005</p>
+<p>Chollet, D., Chalies, S., &amp; Chatard, J.-C. (2000). A new index of coordination for the crawl: Description and usefulness. International Journal of Sports Medicine, 21(1), 54-59.</p>
+<p>Craig, A. B., &amp; Pendergast, D. R. (1979). Relationships of stroke rate, distance per stroke, and velocity in competitive swimming. Medicine and Science in Sports, 11(3), 278-283.</p>
+<p>Craig, A. B., Skehan, P. L., Pawelczyk, J. A., &amp; Boomer, W. L. (1985). Velocity, stroke rate, and distance per stroke during elite swimming competition. Medicine &amp; Science in Sports &amp; Exercise, 17(6), 625-634.</p>
+<p>Dayan, E., &amp; Cohen, L. G. (2011). Neuroplasticity subserving motor skill learning. Neuron, 72(3), 443-454. https://doi.org/10.1016/j.neuron.2011.10.008</p>
+<p>Dudley, G. A., Abraham, W. M., &amp; Terjung, R. L. (1982). Influence of exercise intensity and duration on biochemical adaptations in skeletal muscle. Journal of Applied Physiology, 53(4), 844-850. https://doi.org/10.1152/jappl.1982.53.4.844</p>
+<p>Enoka, R. M., &amp; Duchateau, J. (2008). Muscle fatigue: What, why and how it influences muscle function. Journal of Physiology, 586(1), 11-23. https://doi.org/10.1113/jphysiol.2007.139477</p>
+<p>Figueiredo, P., Toussaint, H. M., Vilas-Boas, J. P., &amp; Fernandes, R. J. (2013). Relation between efficiency and energy cost with coordination in aquatic locomotion. European Journal of Applied Physiology, 113(3), 651-659. https://doi.org/10.1007/s00421-012-2468-8</p>
+<p>Gandevia, S. C. (2001). Spinal and supraspinal factors in human muscle fatigue. Physiological Reviews, 81(4), 1725-1789. https://doi.org/10.1152/physrev.2001.81.4.1725</p>
+<p>Gibala, M. J., Little, J. P., van Essen, M., Wilkin, G. P., Burgomaster, K. A., Safdar, A., Raha, S., &amp; Tarnopolsky, M. A. (2006). Short-term sprint interval versus traditional endurance training: Similar initial adaptations in human skeletal muscle and exercise performance. Journal of Physiology, 575(3), 901-911. https://doi.org/10.1113/jphysiol.2006.112094</p>
+<p>Gonjo, T., &amp; Olstad, B. H. (2021). Race analysis in competitive swimming: A narrative review. International Journal of Environmental Research and Public Health, 18(1), Article 69. https://doi.org/10.3390/ijerph18010069</p>
+<p>González-Ravé, J. M., González-Mohíno, F., Rodrigo-Carranza, V., &amp; Pyne, D. B. (2022). Reverse periodization for improving sports performance: A systematic review. Sports Medicine - Open, 8, Article 56. https://doi.org/10.1186/s40798-022-00445-8</p>
+<p>Greig, L., Stephens Hemingway, B. H., Aspe, R. R., Cooper, K., Comfort, P., &amp; Swinton, P. A. (2020). Autoregulation in resistance training: Addressing the inconsistencies. Sports Medicine, 50(11), 1873-1887. https://doi.org/10.1007/s40279-020-01330-8</p>
+<p>Guadagnoli, M. A., &amp; Lee, T. D. (2004). Challenge point: A framework for conceptualizing the effects of various practice conditions in motor learning. Journal of Motor Behavior, 36(2), 212-224. https://doi.org/10.3200/JMBR.36.2.212-224</p>
+<p>Hawley, J. A., Lundby, C., Cotter, J. D., &amp; Burke, L. M. (2018). Maximizing cellular adaptation to endurance exercise in skeletal muscle. Cell Metabolism, 27(5), 962-976. https://doi.org/10.1016/j.cmet.2018.04.014</p>
+<p>Henneman, E., Somjen, G., &amp; Carpenter, D. O. (1965). Functional significance of cell size in spinal motoneurons. Journal of Neurophysiology, 28(3), 560-580. https://doi.org/10.1152/jn.1965.28.3.560</p>
+<p>Henry, F. M. (1958). Specificity vs. generality in learning motor skill. ASHPER Proceedings, 126- 128.</p>
+<p>Holmberg, H.-C. (2015). The elite cross-country skier provides unique insights into human exercise physiology. Scandinavian Journal of Medicine &amp; Science in Sports, 25(S4), 100- 109. https://doi.org/10.1111/sms.12601</p>
+<p>Issurin, V. B. (2010). New horizons for the methodology and physiology of training periodization. Sports Medicine, 40(3), 189-206. https://doi.org/10.2165/11319770- 000000000-00000</p>
+<p>Joyner, M. J., &amp; Coyle, E. F. (2008). Endurance exercise performance: The physiology of champions. Journal of Physiology, 586(1), 35-44. https://doi.org/10.1113/jphysiol.2007.143834</p>
+<p>Kiely, J. (2012). Periodization paradigms in the 21st century: Evidence-led or tradition-driven? International Journal of Sports Physiology and Performance, 7(3), 242-250. https://doi.org/10.1123/ijspp.7.3.242</p>
+<p>Kiely, J. (2018). Periodization theory: Confronting an inconvenient truth. Sports Medicine, 48(4), 753-764. https://doi.org/10.1007/s40279-017-0823-y</p>
+<p>Kiviniemi, A. M., Hautala, A. J., Kinnunen, H., &amp; Tulppo, M. P. (2007). Endurance training guided individually by daily heart rate variability measurements. European Journal of Applied Physiology, 101(6), 743-751. https://doi.org/10.1007/s00421-007-0552-2</p>
+<p>Laffite, L. P., Vilas-Boas, J. P., Demarle, A., Silva, J., Fernandes, R., &amp; Billat, V. L. (2004). Changes in physiological and stroke parameters during a maximal 400-m free swimming test in elite swimmers. Canadian Journal of Applied Physiology, 29(S1), S17-S31. https://doi.org/10.1139/h2004-055</p>
+<p>Losnegard, T., &amp; Hallén, J. (2014). Elite cross-country skiers do not reach their running VO2max during roller ski skating. Journal of Sports Medicine and Physical Fitness, 54(4), 389-393.</p>
+<p>Lundby, C., Montero, D., &amp; Joyner, M. (2017). Biology of VO2 max: Looking under the physiology lamp. Acta Physiologica, 220(2), 218-228. https://doi.org/10.1111/apha.12827</p>
+<p>MacInnis, M. J., &amp; Gibala, M. J. (2017). Physiological adaptations to interval training and the role of exercise intensity. Journal of Physiology, 595(9), 2915-2930. https://doi.org/10.1113/JP273196</p>
+<p>Maglischo, E. W. (1993). Swimming even faster. Mayfield Publishing.</p>
+<p>Maglischo, E. W. (2003). Swimming fastest: The essential reference on technique, training, and program design. Human Kinetics.</p>
+<p>McGibbon, K. E., Pyne, D. B., Shephard, M. E., &amp; Thompson, K. G. (2018). Pacing in swimming: A systematic review. Sports Medicine, 48(7), 1621-1633. https://doi.org/10.1007/s40279-018-0901-9</p>
+<p>McGibbon, K. E., Pyne, D. B., Shephard, M. E., Osborne, M. A., &amp; Thompson, K. G. (2020). Contemporary practices of high-performance swimming coaches on pacing skill development and competition preparation. International Journal of Sports Science &amp; Coaching, 15(4), 495-505. https://doi.org/10.1177/1747954120926643</p>
+<p>McKay, A. K. A., Stellingwerff, T., Smith, E. S., Martin, D. T., Mujika, I., Goosey-Tolfrey, V., Sheppard, J., &amp; Burke, L. M. (2022). Defining training and performance caliber: A participant classification framework. International Journal of Sports Physiology and Performance, 17(2), 317-331. https://doi.org/10.1123/ijspp.2021-0451</p>
+<p>McNamara, J. M., &amp; Stearne, D. J. (2010). Flexible nonlinear periodization in a beginner college weight training class. Journal of Strength and Conditioning Research, 24(1), 17-22. https://doi.org/10.1519/JSC.0b013e3181bc177b</p>
+<p>Millet, G. Y., &amp; Lepers, R. (2004). Alterations of neuromuscular function after prolonged running, cycling and skiing exercises. Sports Medicine, 34(2), 105-116. https://doi.org/10.2165/00007256-200434020-00004</p>
+<p>Morais, J. E., Barbosa, T. M., Neiva, H. P., &amp; Marinho, D. A. (2019). Stability of pace and turn parameters of elite long-distance swimmers. Human Movement Science, 63, 108-119. https://doi.org/10.1016/j.humov.2018.11.013</p>
+<p>Morse, A. L., &amp; McEvoy, C. D. (2014). Qualitative research in sport management: Case study as a methodological approach. The Qualitative Report, 19(How To Article 17), 1-13.</p>
+<p>Mujika, I., Yamashita, D., &amp; Solli, G. S. (2025). Writing high-quality case studies in sport science. International Journal of Sports Physiology and Performance, 20(12), 1768-1771. https://doi.org/10.1123/ijspp.2025-0025</p>
+<p>Nugent, F., Comyns, T., Kearney, P., &amp; Warrington, G. (2019). Ultra-short race-pace training (USRPT) in swimming: Current perspectives. Open Access Journal of Sports Medicine, 10, 133-144. https://doi.org/10.2147/OAJSM.S180598</p>
+<p>Paavolainen, L., Häkkinen, K., Hämäläinen, I., Nummela, A., &amp; Rusko, H. (1999). Explosive- strength training improves 5-km running time by improving running economy and muscle power. Journal of Applied Physiology, 86(5), 1527-1533. https://doi.org/10.1152/jappl.1999.86.5.1527</p>
+<p>Proteau, L. (1992). On the specificity of learning and the role of visual information for movement control. In L. Proteau &amp; D. Elliott (Eds.), Vision and motor control (pp. 67- 103). Elsevier.</p>
+<p>Proteau, L., Marteniuk, R. G., &amp; Lévesque, L. (1992). A sensorimotor basis for motor learning: Evidence indicating specificity of practice. Quarterly Journal of Experimental Psychology, 44A(3), 557-575. https://doi.org/10.1080/14640749208401298</p>
+<p>Robertson, E., Pyne, D., Hopkins, W., &amp; Anson, J. (2009). Analysis of lap times in international swimming competitions. Journal of Sports Sciences, 27(4), 387-395. https://doi.org/10.1080/02640410802641400</p>
+<p>Rushall, B. S. (2018). Step-by-step USRPT planning and decision-making processes and examples of USRPT training sessions, microcycles, macrocycles, and technique instruction (Version 3.1, Swimming Science Bulletin No. 47). San Diego State University. https://coachsci.sdsu.edu/swim/bullets/47GUIDE.pdf</p>
+<p>Sale, D. G. (1988). Neural adaptation to resistance training. Medicine &amp; Science in Sports &amp; Exercise, 20(5 Suppl), S135-S145. https://doi.org/10.1249/00005768-198810001-00009</p>
+<p>Sandbakk, Ø., &amp; Holmberg, H.-C. (2014). A reappraisal of success factors for Olympic cross- country skiing. International Journal of Sports Physiology and Performance, 9(1), 117-121. https://doi.org/10.1123/ijspp.2013-0373</p>
+<p>Sandbakk, Ø., &amp; Holmberg, H.-C. (2017). Physiological capacity and training routines of elite cross-country skiers: Approaching the upper limits of human endurance. International Journal of Sports Physiology and Performance, 12(8), 1003-1011. https://doi.org/10.1123/ijspp.2016-0749</p>
+<p>Schmidt, R. A., &amp; Lee, T. D. (2011). Motor control and learning: A behavioral emphasis (5th ed.). Human Kinetics.</p>
+<p>Seifert, L., Chollet, D., &amp; Rouard, A. (2007). Swimming constraints and arm coordination. Human Movement Science, 26(1), 68-86. https://doi.org/10.1016/j.humov.2006.09.003</p>
+<p>Seiler, S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? International Journal of Sports Physiology and Performance, 5(3), 276-291.</p>
+<p>Seiler, S., &amp; Kjerland, G. Ø. (2006). Quantifying training intensity distribution in elite endurance athletes: Is there evidence for an &quot;optimal&quot; distribution? Scandinavian Journal of Medicine &amp; Science in Sports, 16(1), 49-56.</p>
+<p>Stöggl, T. L., &amp; Sperlich, B. (2014). Polarized training has greater impact on key endurance variables than threshold, high intensity, or high volume training. Frontiers in Physiology, 5, Article 33. https://doi.org/10.3389/fphys.2014.00033</p>
+<p>Sweetenham, B., &amp; Atkinson, J. (2003). Championship swim training. Human Kinetics.</p>
+<p>Different dose lineages can use different operations within the same mesocycle. One may expand while another holds or compresses. The block purpose states what the program is trying to change. The gates determine whether the next dose progresses, holds, extends the block, or returns to an earlier state.</p>
+<p>The main questions are whether the core architecture existed before the outcome analysis, whether it guided real programming across the macrocycle, mesocycle, microcycle, and dose, whether its adjustment rules remained useful under disruption, and whether performance remained compatible with continued high-level development. The case was selected for the method and the literature gap, not because Athlete A is treated as a singular physiological specimen. Athlete A is examined separately because of consistent elite performance and NCAA Championship qualification in each available study year.The core programming logic was documented and taught before formal implementation. Before 2022-23, planning meetings and coach education covered the future race solution, decomposed exposure, planned expansion and compression mesocycles, progression and regression, recovery protection, and competition-led adjustment. Mesocycles were planned in advance, usually around a flexible three-plus-one pattern, with options to shorten, extend, or add recovery blocks. The staff used the framework across four seasons. Table4separates these pre-implementation principles from later terminology, operating detail, and retrospective race-profile measures.The case covers an NCAA Division I men&#x27;s middle-distance swimming program. Athletes were 18 to 23 years old and differed in collegiate class, event profile, and prior development. Division I participation meets a Tier 4 criterion, but the label describes competitive caliber and research context only. It does not mean that every athlete was near an individual ceiling (McKay et al., 2022). The 2021-22 season provides the pre-implementation race history, and formal Race-Dose use began in 2022-23. Athlete A is pseudonymized, health information is generalized, and exact times and meet names are withheld.</p>
+<p>4.2 Data Sources and Analytic Boundary Four evidence sources served different purposes: (1) pre-implementation coacheducation materials documenting the core programming logic; (2) contemporaneous workout records showing what was prescribed; (3) a semistructured coach interview reconstructing decisions rarely written in daily plans; and (4) competition records showing implementationcompatible outcomes. The logs document prescription, while the interview explains progression, regression, coordination, and recovery decisions not recorded directly. The evidence includes about 925 training-session records across 116 weeks, all 219 written sessions that met the Race-Dose inclusion rule, official competition records, 35 unique complete 500-yard freestyle split profiles, aggregated group records, planning materials, and a 64-minute coach interview. Eight complete profiles came from the 2021-22 preimplementation season. Detailed focal logs cover the baseline and three Race-Dose seasons. Program records and the coach account also show continued group use during 2023-24, when Athlete A was away from the program.</p>
+<p>The coach interview was conducted in May 2026, audio-recorded, and transcribed. The guide covered implementation history, season and mesocycle planning, dose progression, holding, regression, recovery, gate markers, competition review, and the 2025-26 perturbation season. The author organized the transcript against the guide and predefined architecture, compared it with contemporaneous records, and used it to explain decisions not recorded marker by marker. The coach reviewed the reconstructed implementation summary and decision sequence, and factual corrections were incorporated. The guide is included in the supplementary audit package. The interview is insider evidence of what the coach understood and did, not independent proof that Race-Dose caused the outcomes.</p>
+<p>4.4 Worked Implementation Episode: The 2025-26 Perturbation SeasonThe 2025-26 season provides the clearest test of the architecture under disruption. A successful season can fit many explanations. A perturbation season is more informative for programming logic because it shows whether the system still offers a coherent route when preparation, athlete state, and planned progression diverge.Athlete A entered the season under injury-related constraints after a summer with less training and high-level competition exposure than the year before. Early fall still used short race-speed fragments, including 10s, 15s, 20s, 25s, dive take-outs, and 50s. The group also completed substantial low-intensity support work, including sessions of about 7,500 yards and two hours. By late October, some subgroup prescriptions included larger 75-, 100-, and 150yard elements and greater density.</p>
+<p>Figure 1. Athlete A 500-yard freestyle season map using relative performance change from the 2022 Conference championship final. Symbols distinguish loaded dual and tri meets, mid-season invitational swims, championship prelims, and championship finals. Values are plotted in seconds relative to the 2022 Conference final, with lower values indicating faster performances.</p>
+<p>Figure 2A. Conference championship final split profiles. The 2022 pre-implementation final meets the exploratory split-profile breakpoint rule at 250 yards. The 2023, 2025, and 2026 Conference finals do not meet the rule at any race segment. The flag is descriptive and threshold-dependent; it is not a direct measure of coordination failure.</p>
+<p>Figure 2B. Change from 2022 Conference final baseline for early-race reference and primary late-race drift. Negative values indicate a faster early-race reference or reduced late-race drift. Data labels show raw seconds per 50 yards for the early reference and mean signed drift across the 250-450 yard window for each Conference final.</p>
+<p>Table 1 Core Race-Dose terms and examples</p>
+<p>Table 5 Training-log coding and episode-classification rules</p>
+<p>Table 6 Case Assembly, Coding and Audit Trail</p>
+<p>Table 9 Athlete A longitudinal performance anchors by collegiate classNote. All relative performance values use the 2022 Conference final as the same anchor. Exact official times are suppressed to reduce re-identification risk. Percent changes are not reported alongside relative seconds because the combination would permit approximate back-calculation of the suppressed anchor time. Values are rounded to the nearest tenth of a second.</p>
+<p>Table 10 Selected championship race profiles across collegiate classPanel A. Primary repeated comparison: Conference championship finals</p>
+<p>Table 4 Architecture provenance and evidence map for the instrumental implementation case</p>
+<p>Table 7 Group-level Race-Dose implementation evidenceNote. The table summarizes sustained within-program delivery, operational use, reach, differentiation, adaptability, focal-athleteindependent continuity, and performance compatibility. It does not quantify fidelity for every swimmer, establish external transportability, or support group-level efficacy.</p>
+<p>Table 11 Ultra-Short Race-Pace Training and Race-Dose compared as decision architectures</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
