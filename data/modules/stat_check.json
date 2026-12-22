@@ -3,6 +3,7 @@
  "module": "stat_check",
  "looked_at": [
   "1006_v1",
+  "1007_v3",
   "1008_v1",
   "1010_v1",
   "1012_v1",
@@ -194,6 +195,25 @@
      "decision_error": false,
      "one_tailed_in_text": false,
      "section": "Preregistered Model 5: State-Anxiety Change (Difference Score) Table"
+    }
+   ]
+  },
+  {
+   "id": "1007_v3",
+   "title": "MEASURING VENUE DIFFICULTY IN THE OPEN CHAMPIONSHIP: A Cross-Dataset Analysis Using Adjusted Field Scoring Average, Formal Inferential Tests, ThreeCourse Rotation Natural Experiments, and Amateur Stroke Play Data",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1007",
+   "published": "2026-09-27",
+   "report_page": true,
+   "findings": [
+    {
+     "test": "t(3.6) = -2.886, p = 0.050",
+     "sentence": "Welch's t-test against the thirteen observations at all other venues (mean 1.555) sits at the conventional significance boundary with a very large effect: t(3.6) = -2.886, p = 0.050, d = -1.60.",
+     "reported_p": 0.05,
+     "p_comp": "=",
+     "computed_p": 0.0507718280576168,
+     "decision_error": true,
+     "one_tailed_in_text": false,
+     "section": "4.2.5 St Andrews Contrast"
     }
    ]
   }

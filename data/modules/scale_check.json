@@ -3,6 +3,7 @@
  "module": "scale_check",
  "looked_at": [
   "1006_v1",
+  "1007_v3",
   "1008_v1",
   "1010_v1",
   "1012_v1",
@@ -157,6 +158,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 1 set of columns that we could not name, 1 file with rating columns in no scale.",
+   "findings": []
+  },
+  {
+   "id": "1007_v3",
+   "title": "MEASURING VENUE DIFFICULTY IN THE OPEN CHAMPIONSHIP: A Cross-Dataset Analysis Using Adjusted Field Scoring Average, Formal Inferential Tests, ThreeCourse Rotation Natural Experiments, and Amateur Stroke Play Data",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1007",
+   "published": "2026-09-27",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
    "findings": []
   },
   {

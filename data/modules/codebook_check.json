@@ -3,6 +3,7 @@
  "module": "codebook_check",
  "looked_at": [
   "1006_v1",
+  "1007_v3",
   "1008_v1",
   "1010_v1",
   "1012_v1",
@@ -347,6 +348,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 2375 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "1007_v3",
+   "title": "MEASURING VENUE DIFFICULTY IN THE OPEN CHAMPIONSHIP: A Cross-Dataset Analysis Using Adjusted Field Scoring Average, Formal Inferential Tests, ThreeCourse Rotation Natural Experiments, and Amateur Stroke Play Data",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1007",
+   "published": "2026-09-27",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 7 variable definitions from codebook/README files.\n-  0 of 71 data columns (0%) are documented in a codebook; 71 are not.\n-  A codebook was found and parsed (7 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 0% of columns matched). For example, the codebook documents ``year``, ``venue``, ``par`` while the data has `venue`, `tier`, `rated_tee`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
    "findings": []
   },
   {

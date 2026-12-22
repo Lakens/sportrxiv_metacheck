@@ -3,6 +3,7 @@
  "module": "stat_effect_size",
  "looked_at": [
   "1006_v1",
+  "1007_v3",
   "1008_v1",
   "1010_v1",
   "1012_v1",
@@ -608,6 +609,62 @@
      "sentence": "Similarly, there was no significant main effect of time (F(1, 13) = 0.63, p * (F(1, 13) = 3.33, p = .091, ηp² = .204).",
      "mark": "F(1, 13) = 0.63",
      "note": "The effect size ηp² = .204 does not fit the test. No match under partial eta-squared formula from F and dfs. Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
+    }
+   ]
+  },
+  {
+   "id": "1007_v3",
+   "title": "MEASURING VENUE DIFFICULTY IN THE OPEN CHAMPIONSHIP: A Cross-Dataset Analysis Using Adjusted Field Scoring Average, Formal Inferential Tests, ThreeCourse Rotation Natural Experiments, and Amateur Stroke Play Data",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1007",
+   "published": "2026-09-27",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 7 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "One-way ANOVA confirmed a significant difference in mean FSA+/-across the four tiers: F(3, 12) = 4.116, p = 0.0319.",
+     "mark": "F(3, 12) = 4.116",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Adding wind to the four-tier classification (Model 2) raises explained variance from R² = 0.507 to R² = 0.786, with a wind coefficient of +0.332 strokes per mph (partial F(1,11) = 14.37, p = 0.0030).",
+     "mark": "F(1,11) = 14.37",
+     "note": "The effect size R² = 0.507; R² = 0.786 does not fit the test. No match under R-squared of the whole model from F and dfs. Tolerance = 0.01. A no-match can occur when the R-squared belongs to another model, or when fewer than 2 decimal places are reported."
+    },
+    {
+     "sentence": "The venue fixed-effects specification (Model 3), estimated on the thirteen repeat-visit observations at six venues and free of any reliance on the tier assignments, yields a closely matching coefficient: +0.298 strokes per mph (SE = 0.099, t(6) = 3.03, p = 0.023, R² = 0.829).",
+     "mark": "t(6) = 3.03",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Weather Covariate Models -Mean Championship Wind (ERA5) and FSA+/-Model Specification n Wind coefficient (strokes/mph) Test R² 1 FSA+/-~ wind (pooled, no venue controls) 16 +0.152 (SE 0.138) p = 0.289 (n.s.) 0.080 2 FSA+/-~ tier + wind 16 +0.332 partial F(1,11) = 14.37, p = 0.0030** 0.786 (vs.",
+     "mark": "F(1,11) = 14.37",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "0.507 tieronly) 3 FSA+/-~ venue fixed effects + wind (repeat-visit venues) 13 +0.298 (SE 0.099) t(6) = 3.03, p = 0.023* 0.829 * p < 0.05; ** p < 0.01.",
+     "mark": "t(6) = 3.03",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Third, St Andrews (Old Course) is, by adjusted field average, the least difficult venue on the modern rota -the only venue with a sub-par modern mean (-0.107; t(3.8) = -2.958, p = 0.044), a pattern corroborated in the setup-free Dunhill data.",
+     "mark": "t(3.8) = -2.958",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Mean championship wind, taken from ERA5 reanalysis at each venue's coordinates, adds 28 points of explained variance to the tier model (R² = 0.507 → 0.786; partial F(1,11) = 14.37, p = 0.0030), and a venue fixedeffects specification -identified purely from within-venue variation and independent of the tier assignments -estimates the effect at +0.298 strokes of field average per mile per hour (t(6) = 3.03, p = 0.023).",
+     "mark": "F(1,11) = 14.37",
+     "note": "The effect size R² = 0.507 does not fit the test. No match under R-squared of the whole model from F and dfs. Tolerance = 0.01. A no-match can occur when the R-squared belongs to another model, or when fewer than 2 decimal places are reported."
+    },
+    {
+     "sentence": "Mean championship wind, taken from ERA5 reanalysis at each venue's coordinates, adds 28 points of explained variance to the tier model (R² = 0.507 → 0.786; partial F(1,11) = 14.37, p = 0.0030), and a venue fixedeffects specification -identified purely from within-venue variation and independent of the tier assignments -estimates the effect at +0.298 strokes of field average per mile per hour (t(6) = 3.03, p = 0.023).",
+     "mark": "t(6) = 3.03",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Consolidated Four-Tier Venue Classification -All Championship Venues, Both Studies Tier Venue Championship Mean FSA+/-Basis and qualifications Tier 1 Oakmont CC U.S. Open +3.58 Lowest U.S. variance (s² = 0.120); 2021 Amateur co-host natural experiment Tier 1 Winged Foot (West) U.S. Open +4.07 Three Opens at +4.07, +5.00, +6.99; Tillinghast angle premium Tier 1 Royal Troon Open +2.38 Every observation above era mean; lowest rota variance (s² = 0.101); women's cut +9 Tier 1 Carnoustie Open +1.35 Dunhill: +1.85 over Old Course, five consecutive editions (t = 9.00).",
+     "mark": "t = 9.00",
+     "note": "No effect size reported with this test."
     }
    ]
   },

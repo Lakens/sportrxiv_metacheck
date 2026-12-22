@@ -3,6 +3,7 @@
  "module": "marginal",
  "looked_at": [
   "1006_v1",
+  "1007_v3",
   "1008_v1",
   "1010_v1",
   "1012_v1",
@@ -244,6 +245,20 @@
    "findings": [
     {
      "sentence": "For somatic anxiety, the interaction reached marginal significance, F(2, 91) = 3.10, p = .050."
+    }
+   ]
+  },
+  {
+   "id": "1007_v3",
+   "title": "MEASURING VENUE DIFFICULTY IN THE OPEN CHAMPIONSHIP: A Cross-Dataset Analysis Using Adjusted Field Scoring Average, Formal Inferential Tests, ThreeCourse Rotation Natural Experiments, and Amateur Stroke Play Data",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1007",
+   "published": "2026-09-27",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 1 effect with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "The trend is marginally non-significant at n = 16, and it is confounded with rota sequencing -the venue mix of recent years differs from the early window, and venues differ in baseline wind exposure."
     }
    ]
   },

@@ -3,6 +3,7 @@
  "module": "repo_check",
  "looked_at": [
   "1006_v1",
+  "1007_v3",
   "1008_v1",
   "1010_v1",
   "1012_v1",
@@ -347,6 +348,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 247 files in 3 repositories.\n-  We found 3 README files and 0 repositories without READMEs.\n-  We found 2 archive files.\n-  We could not classify 2 files.",
+   "findings": []
+  },
+  {
+   "id": "1007_v3",
+   "title": "MEASURING VENUE DIFFICULTY IN THE OPEN CHAMPIONSHIP: A Cross-Dataset Analysis Using Adjusted Field Scoring Average, Formal Inferential Tests, ThreeCourse Rotation Natural Experiments, and Amateur Stroke Play Data",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1007",
+   "published": "2026-09-27",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 14 files in 1 repository.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 2 file naming problems to fix.",
    "findings": []
   },
   {
