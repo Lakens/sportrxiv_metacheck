@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1027_v1",
+  "1030_v1",
   "1032_v1",
   "1033_v1",
   "1035_v1",
@@ -641,6 +642,37 @@
      "reference": "Longitudinal performance development in PRO and ELITE HYROX competitions across the first seven competitive seasons. Front Physiol. 2026;17:1847569. doi:10.3389/fphys.2026.1847569",
      "link": "https://pubpeer.com/publications/D1E92E40BB5698C5093F00FEC61101",
      "note": "2 comments on PubPeer (by Sorastrum americanum, Frontiers)"
+    }
+   ]
+  },
+  {
+   "id": "1030_v1",
+   "title": "Karate as a Model for Lifelong Athlete Health and Wellness: Implications for Healthy Ageing and Sports Medicine",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1030",
+   "published": "2026-08-24",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 4 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Horak F. B., (2006) Postural orientation and equilibrium: what do we need to know about neural control of balance to prevent falls? Age Ageing. 35(suppl_2):ii7-11. doi:10.1093/ageing/afl077",
+     "link": "https://pubpeer.com/publications/31AE7ABAD004E3D73329530E2035E5",
+     "note": "1 comment on PubPeer (by Actinoplanes ianthinogenes)"
+    },
+    {
+     "reference": "Livingston G., Huntley J., Sommerlad A., Ames D., Ballard C., Banerjee S, Brayne C., Burns A., Cohen-Mansfield J., Cooper C., Costafreda S. G., Dias A., Fox N., Gitlin L. N., Howard R., Kales H. C., Kivimaki M., Larson E. B., Ogunniyi A., Orgeta V., Ritchie K., Rockwood K., Sampson E. L., Samus Q., Schneider L. S., Selbaek G., Teri L., Mukadam N., (2020) Dementia prevention, intervention, and care: 2020 report of the Lancet Commission. The Lancet. 396 (10248), 413-46. doi:10.1016/S0140-6736(20)30367-6",
+     "link": "https://pubpeer.com/publications/3723CE4E8D7151CDB900692913FB84",
+     "note": "3 comments on PubPeer (by Guillaume Cabanac, Gill Livingston)"
+    },
+    {
+     "reference": "Singh B., Olds T., Curtis R., Dumuid D., Virgara R., Watson A., Szeto K., O'Connor E., Ferguson T., Eglitis A. M., Simpson C. E., Maher C., (2023) EAectiveness of physical activity interventions for improving depression, anxiety and distress: an overview of systematic reviews. Br. J. Sports Med. 57 (18), 1203-9. doi:10.1136/bjsports-2022-106195",
+     "link": "https://pubpeer.com/publications/807BF96B513AF9D51B3CFC7134BB45",
+     "note": "1 comment on PubPeer (by Rosa donetzica)"
+    },
+    {
+     "reference": "Holt-Lunstad J., Smith T. B., Layton J. B., (2010) Social Relationships and Mortality Risk: A Meta-analytic Review. PLoS Med. 7 (7), e1000316. doi:10.1371/journal.pmed.1000316",
+     "link": "https://pubpeer.com/publications/5B4CFB2DA6C545C3ADD68008156DAC",
+     "note": "1 comment on PubPeer (by Adrian Barnett)"
     }
    ]
   },
