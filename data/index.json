@@ -3788,6 +3788,38 @@
    }
   },
   {
+   "id": "1022_v1",
+   "base_id": "1022",
+   "version": 1,
+   "title": "Sub-symptom-threshold aerobic exercise for concussion: from the Buffalo test to digital, clinician-supervised delivery — a Narrative Review",
+   "authors": [
+    "Zac Lewis"
+   ],
+   "published": "2026-08-19",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1022",
+   "checked": "2026-12-22T09:17:24+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "994_v1",
    "base_id": "994",
    "version": 1,
