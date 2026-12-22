@@ -2981,6 +2981,44 @@
    }
   },
   {
+   "id": "1020_v2",
+   "base_id": "1020",
+   "version": 2,
+   "title": "External and internal focus of attention via instructional self-talk lead to equivalent performance during motor skill practice",
+   "authors": [
+    "Jet Taylor",
+    "Juliana O. Parma",
+    "Thomas Simpson",
+    "Takehiro Iwatsuki",
+    "Eric M. Martin",
+    "Matthew W. Miller",
+    "Mariane F.B. Bacelar"
+   ],
+   "published": "2026-09-19",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1020",
+   "checked": "2026-12-22T10:20:00+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "yellow",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "red",
+    "repo_check": "red",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "scale_check": "yellow",
+    "reproducibility_check": "green",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1061_v1",
    "base_id": "1061",
    "version": 1,

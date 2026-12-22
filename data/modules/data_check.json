@@ -2,6 +2,7 @@
  "format": 2,
  "module": "data_check",
  "looked_at": [
+  "1020_v2",
   "1022_v1",
   "1024_v1",
   "1025_v1",
@@ -26347,6 +26348,83 @@
      "column": "carCoordinatesY",
      "label": "Geographic coordinates",
      "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "1020_v2",
+   "title": "External and internal focus of attention via instructional self-talk lead to equivalent performance during motor skill practice",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1020",
+   "published": "2026-09-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 22 files: 3 data, 6 code, 11 documentation, 2 materials.\n-  We found 3 tabular data files and extracted 74 columns from 3 of them.\n-  We grouped the files into 2 study groups (ex1, ex2). We ran automated data-quality checks on 74 columns; 8 columns have at least one potential issue (8 columns of free text that may contain personal detail; 1 column with leading/trailing whitespace). We detected demographic columns for Age, Gender. 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "thought-content-questionnaire-analysis-osf.xlsx",
+     "column": "foa_b1",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 103 characters, 100% distinct, 76% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "thought-content-questionnaire-analysis-osf.xlsx",
+     "column": "foa_b2",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 88 characters, 100% distinct, 79% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "thought-content-questionnaire-analysis-osf.xlsx",
+     "column": "foa_b3",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 86 characters, 100% distinct, 76% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "thought-content-questionnaire-analysis-osf.xlsx",
+     "column": "foa_b4",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 87 characters, 100% distinct, 79% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "master-self-talk-sheet.csv",
+     "column": "foa_b1",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 103 characters, 100% distinct, 76% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "master-self-talk-sheet.csv",
+     "column": "foa_b2",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"I was kind of thinking of my hoomeowrk that I still have to do this morning, but I made sure to say the phrase before every time. \""
+    },
+    {
+     "file": "master-self-talk-sheet.csv",
+     "column": "foa_b2",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 88 characters, 100% distinct, 79% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "master-self-talk-sheet.csv",
+     "column": "foa_b3",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 86 characters, 100% distinct, 76% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "master-self-talk-sheet.csv",
+     "column": "foa_b4",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 87 characters, 100% distinct, 79% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "thought-content-questionnaire-analysis-osf.xlsx",
+     "column": null,
+     "label": "Summary of results",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "thought-content-questionnaire-analysis-osf.xlsx",
+     "column": null,
+     "label": "Summary of results",
+     "detail": "2 columns are empty or have a blank header."
     }
    ]
   },

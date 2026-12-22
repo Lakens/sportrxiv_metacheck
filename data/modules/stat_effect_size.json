@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_effect_size",
  "looked_at": [
+  "1020_v2",
   "1022_v1",
   "1024_v1",
   "1025_v1",
@@ -620,6 +621,22 @@
      "sentence": "M = 2.17, SD = 0.67; t(554.8) = 2.09, p = .037), the opposite direction to the attitude imbalance.",
      "mark": "t(554.8) = 2.09",
      "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "1020_v2",
+   "title": "External and internal focus of attention via instructional self-talk lead to equivalent performance during motor skill practice",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1020",
+   "published": "2026-09-19",
+   "report_page": true,
+   "light": "red",
+   "summary": "All effect sizes were reported, but some appear inconsistent with the test statistic. This can be because the effect size is not clearly labeled (e.g., d, instead of d_rm), because the effect sizes is not reported with enough precisions (e.g., 0.3 instead of 0.32), or because the effect size is incorrectly reported.",
+   "findings": [
+    {
+     "sentence": "Results showed a significant equivalence test (t(33) = -2.62, p = .007), indicating that we can reject the hypothesis that the true effect is smaller than Cohen's dz = -0.5 or larger than Cohen's dz = 0.5.",
+     "mark": "t(33) = -2.62",
+     "note": "The effect size Cohen's dz = -0.5; Cohen's dz = 0.5 does not fit the test. No match under tested assumptions (paired dz, independent equal-n, independent unequal-n range, each also with Hedges' small-sample correction). Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
     }
    ]
   },

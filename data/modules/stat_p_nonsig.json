@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1020_v2",
   "1022_v1",
   "1024_v1",
   "1025_v1",
@@ -498,6 +499,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 12 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1020_v2",
+   "title": "External and internal focus of attention via instructional self-talk lead to equivalent performance during motor skill practice",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1020",
+   "published": "2026-09-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {

@@ -2,6 +2,7 @@
  "format": 2,
  "module": "repo_check",
  "looked_at": [
+  "1020_v2",
   "1022_v1",
   "1024_v1",
   "1025_v1",
@@ -378,6 +379,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1 file in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 1 file naming problem to fix.",
+   "findings": []
+  },
+  {
+   "id": "1020_v2",
+   "title": "External and internal focus of attention via instructional self-talk lead to equivalent performance during motor skill practice",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1020",
+   "published": "2026-09-19",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  The OSF project https://osf.io/twjz4 is private. Metacheck examined the files through the view_only link. As the preprint is public, and the OSF Files are accessible to anyone, consider making the OSF project public. The OSF project https://osf.io/9t7r6 is private. Metacheck examined the files through the view_only link. As the preprint is public, and the OSF Files are accessible to anyone, consider making the OSF project public.\n-  We found 22 files in 2 repositories.\n-  We found 0 README files and 2 repositories without READMEs.\n-  We found 6 file naming problems to fix.\n-  We left out 28 files that do not belong in a repository: R history (1), RStudio session files (27). Remove them from the repository.",
    "findings": []
   },
   {

@@ -2,6 +2,7 @@
  "format": 2,
  "module": "power",
  "looked_at": [
+  "1020_v2",
   "1022_v1",
   "1024_v1",
   "1025_v1",
@@ -396,6 +397,21 @@
     {
      "sentence": "Three-level mixed-effect models. The primary model was a covariate-free difference-in-differences specification, refitted with each secondary construct as the outcome to test whether the effect extended beyond attitudes. Previous contact, baseline competitiveness, and attitude subdimension were examined as prespecified moderators in secondary models of the same form (Model 2 adds covariates; Model 3 the Time × Environment × Contact interaction; Model 4 a continuous competitiveness score and its interactions; subdimension in a parallel stacked model), specified in full in Supplementary Methods…",
      "note": "Not found: the statistical test, the sample size, the alpha level, the software."
+    }
+   ]
+  },
+  {
+   "id": "1020_v2",
+   "title": "External and internal focus of attention via instructional self-talk lead to equivalent performance during motor skill practice",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1020",
+   "published": "2026-09-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "However, considering the small number of studies included in that analysis and the wide confidence interval, we decided to take a more conservative approach and power our study for the lower-end of the 95% confidence interval.",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
     }
    ]
   },
