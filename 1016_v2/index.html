@@ -210,7 +210,7 @@ Submaximal Fitness Testing in Female Football Players: An Exploratory
 Multi-Centre Study
 </p>
 <p class="meta">
-2026-12-22 · Metacheck 0.6.1.12
+2026-12-22 · Metacheck 0.6.1.16
 </p>
 </header>
 <div class="mc-main">
@@ -516,11 +516,10 @@ data-quality checks on 13 columns and found no issues.</li>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-3">Preregistration Check</a></p>
+<p>Preregistration Check</p>
 </div>
 <div class="d">
-<p>We found 6 OSF links, but no accessible registrations. 2 OSF links
-could not be checked, because the OSF did not answer.</p>
+<p>We found 6 OSF links, but no registrations.</p>
 </div>
 </div>
 <div class="done-row">
@@ -697,7 +696,7 @@ its own dependencies is unavailable, 0 did not parse, and 1 was run by
 another script with <code>source()</code>. Running against current
 package versions: a break can reflect version drift, which argues for
 pinning versions.</p>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Outcome</th><th>Detail</th><th class="dt-right">Time (s)</th></tr></thead><tbody><tr><td>assets.R</td><td>run_by_source</td><td></td><td class="dt-right">0</td></tr><tr><td>Figure1_script.R</td><td>errored</td><td>runtime</td><td class="dt-right">4.2</td></tr><tr><td>Figure2_script.R</td><td>errored</td><td>runtime</td><td class="dt-right">2.8</td></tr><tr><td>Figure3_script.R</td><td>errored</td><td>runtime</td><td class="dt-right">2.4</td></tr><tr><td>wbt_final_analysis.Rmd</td><td>ran_ok</td><td></td><td class="dt-right">117.8</td></tr></tbody></table></div>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Outcome</th><th>Detail</th><th class="dt-right">Time (s)</th></tr></thead><tbody><tr><td>assets.R</td><td>run_by_source</td><td></td><td class="dt-right">0</td></tr><tr><td>Figure1_script.R</td><td>errored</td><td>runtime</td><td class="dt-right">3</td></tr><tr><td>Figure2_script.R</td><td>errored</td><td>runtime</td><td class="dt-right">2.9</td></tr><tr><td>Figure3_script.R</td><td>errored</td><td>runtime</td><td class="dt-right">3.2</td></tr><tr><td>wbt_final_analysis.Rmd</td><td>ran_ok</td><td></td><td class="dt-right">119</td></tr></tbody></table></div>
 <p><strong>Run by another script</strong></p>
 <p>1 script is run by another script with <code>source()</code>, so it
 was not run on its own: each script runs in a fresh R process, and on
@@ -1864,17 +1863,6 @@ indicated that with 64 participants in each group, and an alpha level of
 </details>
 </div>
 </details>
-<details id="detail-3">
-<summary>
-Preregistration Check
-</summary>
-<div class="fold">
-<p>The OSF did not answer for the following links (no connection, a
-server error, or too many requests), so they could not be checked; it
-may be a registration. Run the check again later, or open the links: <a href="https://osf.io/jczb6/overview?view_only=83f0bd2821084668815d0c313c931519" class="uri">https://osf.io/jczb6/overview?view_only=83f0bd2821084668815d0c313c931519</a>,
-<a href="https://osf.io/jczb6" class="uri">https://osf.io/jczb6</a>.</p>
-</div>
-</details>
 <details id="detail-11">
 <summary>
 Data Check
@@ -2343,10 +2331,11 @@ its own row, also when the same one is written twice in a sentence.</p>
 how p-value thresholds were set. It can also miss an imprecise p-value
 that is reported against a threshold (“decreased at the p &lt; .05
 significance threshold”).</p>
-<p>This module only checks p-values reported in the running text of the
-manuscript. It cannot (yet) process p-values reported only in tables (as
-opposed to a table’s footnote text, which the module does see and tries
-to exclude — see above).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped. The notes below a table are read as well;
+the module tries to leave them out (see above).</p>
 <p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
 manual</a>.</p>
@@ -2386,9 +2375,10 @@ left out, as in stat_p_exact; the column <code>not_a_test</code> says
 why. A p-value next to words that state a threshold is kept, because
 such sentences often report a result against that level (“not
 significant at the conventional threshold (p = .054)”).</p>
-<p>This module only checks p-values reported in the running text of the
-manuscript. It cannot (yet) process p-values reported only in
-tables.</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped.</p>
 <p>This module was developed by Daniel Lakens</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
 manual</a>.</p>
