@@ -3,6 +3,7 @@
  "module": "code_check",
  "looked_at": [
   "1027_v1",
+  "1033_v1",
   "1035_v1",
   "1036_v1",
   "1039_v1",
@@ -419,6 +420,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 42 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in hyrox_longitudinal_ALD.py, hyrox_ranking_indexer.py, hyrox_splits_cohort.py, gate_design_E2F.py, p3_p4_nivel_elite.py, p7_p8_p9_dinamica.py, poco_t_calib_F.py, poco_t_main_F.py, poco_t_calib.py, poco_t_main.py, cascata_T6.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "1033_v1",
+   "title": "Same Load, Different Physics: Towards Acceleration-Based Training With Hybrid Resistance?",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1033",
+   "published": "2026-08-24",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 1 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

@@ -3557,6 +3557,39 @@
    }
   },
   {
+   "id": "1033_v1",
+   "base_id": "1033",
+   "version": 1,
+   "title": "Same Load, Different Physics: Towards Acceleration-Based Training With Hybrid Resistance?",
+   "authors": [
+    "Filippo Dolci",
+    "Virginia Dolci"
+   ],
+   "published": "2026-08-24",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1033",
+   "checked": "2026-12-22T00:23:22+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "green",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1039_v1",
    "base_id": "1039",
    "version": 1,
