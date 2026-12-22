@@ -2,6 +2,7 @@
  "format": 2,
  "module": "reproducibility_check",
  "looked_at": [
+  "1017_v1",
   "1020_v2",
   "1022_v1",
   "1024_v1",
@@ -1204,6 +1205,79 @@
     }
    ],
    "scripts": 42
+  },
+  {
+   "id": "1017_v1",
+   "title": "A full-body musculoskeletal model with an anatomically informed iliotibial band",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1017",
+   "published": "2026-08-12",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "01_scale.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'opensim-cmd'",
+     "missing_files": null
+    },
+    {
+     "file": "02_ik.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "AssertionError: missing /sandbox/pipeline-work/scale/Rajagopal2023_subject01_scaled.osim -- run 01_scale.py first",
+     "missing_files": null
+    },
+    {
+     "file": "03_rra.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "AssertionError: missing /sandbox/pipeline-work/scale/Rajagopal2023_subject01_scaled.osim -- run 01_scale.py and 02_ik.py first",
+     "missing_files": null
+    },
+    {
+     "file": "04_moco_inverse.py",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "06_hicks_report.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "compare_emg_moco.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "FileNotFoundError: no *EMG_RAW.sto in /sandbox/data/emg",
+     "missing_files": null
+    },
+    {
+     "file": "compare_tfl_cappellini.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Thrown at Storage.cpp:183 in Storage().",
+     "missing_files": null
+    },
+    {
+     "file": "compare_tfl_montgomery.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Thrown at Storage.cpp:183 in Storage().",
+     "missing_files": null
+    },
+    {
+     "file": "process_subject01.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: no *EMG_RAW.sto in /sandbox/data/emg",
+     "missing_files": null
+    }
+   ],
+   "scripts": 35
   }
  ]
 }

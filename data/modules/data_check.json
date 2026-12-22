@@ -2,6 +2,7 @@
  "format": 2,
  "module": "data_check",
  "looked_at": [
+  "1017_v1",
   "1020_v2",
   "1022_v1",
   "1024_v1",
@@ -26437,6 +26438,35 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/t8g6w (could not be listed: private).",
    "findings": []
+  },
+  {
+   "id": "1017_v1",
+   "title": "A full-body musculoskeletal model with an anatomically informed iliotibial band",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1017",
+   "published": "2026-08-12",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 170 files: 105 data, 41 code, 8 documentation, 2 materials, 14 unknown.\n-  We found 69 tabular data files and extracted 461 columns from 66 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 6 collection-level files (README/ro-crate metadata).\n-  3 files read as a table but are not a usable rectangular dataset (HAMNER_DATA_LICENSE.txt: the file has no data rows or columns; MANIFEST_paper1_input_data.txt: the file has no data rows or columns; MANIFEST_paper1_output_data.txt: 75% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: HAMNER_DATA_LICENSE.txt, MANIFEST_paper1_input_data.txt, MANIFEST_paper1_output_data.txt. We ran automated data-quality checks on 461 columns; 3 columns have at least one potential issue (2 columns that look like geographic coordinates; 1 column with numeric values stored as text).",
+   "findings": [
+    {
+     "file": "passive_moment_protocol.csv",
+     "column": "coordinate",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "passive_moment_protocol.csv",
+     "column": "value_deg_or_m",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"-15.0 to 37.0\", \"0.0 to 75.0\""
+    },
+    {
+     "file": "passive_moment_rmse.csv",
+     "column": "swept_coordinate",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
   }
  ]
 }
