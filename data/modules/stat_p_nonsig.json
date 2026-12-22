@@ -4,6 +4,7 @@
  "looked_at": [
   "1006_v1",
   "1008_v1",
+  "1010_v1",
   "1012_v1",
   "1013_v1",
   "1015_v1",
@@ -606,6 +607,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1010_v1",
+   "title": "Skilled pitching is not less joint variability but better-structured joint variability: a time-resolved uncontrolled-manifold analysis of the baseball pitching delivery",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1010",
+   "published": "2026-08-12",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

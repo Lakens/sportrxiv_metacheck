@@ -4,6 +4,7 @@
  "looked_at": [
   "1006_v1",
   "1008_v1",
+  "1010_v1",
   "1012_v1",
   "1013_v1",
   "1015_v1",
@@ -756,6 +757,22 @@
      "reference": "Baethge, C., Goldbeck-Wood, S., & Mertens, S. (2019). SANRA-a scale for the quality assessment of narrative review articles. Research Integrity and Peer Review, 4, 5. https://doi.org/10.1186/s41073-019-0064-8",
      "link": "https://pubpeer.com/publications/956F6F33DC0D40882C136395381883",
      "note": "4 comments on PubPeer (by Devosia psychrophila, Christopher Baethge)"
+    }
+   ]
+  },
+  {
+   "id": "1010_v1",
+   "title": "Skilled pitching is not less joint variability but better-structured joint variability: a time-resolved uncontrolled-manifold analysis of the baseball pitching delivery",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1010",
+   "published": "2026-08-12",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Nosek, Brian A., Charles R. Ebersole, Alexander C. DeHaven, and David T. Mellor. 2018. \"The Preregistration Revolution.\" Proceedings of the National Academy of Sciences 115 (11): 2600-2606. https://doi.org/10.1073/pnas.1708274114.",
+     "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
+     "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
     }
    ]
   },

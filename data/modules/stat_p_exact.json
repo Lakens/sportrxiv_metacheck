@@ -4,6 +4,7 @@
  "looked_at": [
   "1006_v1",
   "1008_v1",
+  "1010_v1",
   "1012_v1",
   "1013_v1",
   "1015_v1",
@@ -1140,6 +1141,22 @@
      "sentence": "Sampling adequacy for exploratory factor analysis was confirmed by Bartlett's test of sphericity (χ2 = 1066.21, p ≈ 3.5 × 10 -49 ), indicating that the 31 performance tests were sufficiently intercorrelated to support factor extraction.",
      "mark": "p ≈ 3.5 × 10 -49",
      "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1010_v1",
+   "title": "Skilled pitching is not less joint variability but better-structured joint variability: a time-resolved uncontrolled-manifold analysis of the baseball pitching delivery",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1010",
+   "published": "2026-08-12",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 *p* value reported as exactly zero out of 12 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Figure2b). Cluster-based permutation confirmed a family-wise-significant elite<developing difference spanning large contiguous portions of the delivery in all 15 signals (p_perm=0; peak |t| 15-22). The effect was broad across the whole kinematic chain rather than proximally dominant, contradicting H3, and it stayed broad under absolute-time alignment (mean ρ=-0.40 proximal vs. -0.39 distal over the 14 nondegenerate signals; Section 3.6). We therefore do not recover a proximal locus for the variability floor, and it should not be read as the time-resolved analogue of the trunk/pelvis complexity-reproducibility signature ofBloebaum (2026b); the two findings are compatible but distinct. The floor effect was not an artifact of treating repeated sessions as independent: in a linear mixed model with a random intercept per athlete, the velocity coefficient on SD_min remained negative and significant in all 15 signals (p from 8×10⁻⁵ to 4×10⁻¹¹⁶; Supplement). The one marginal case is elbow varus/valgus (the neardegenerate Y axis), where the coefficient is significant but effectively zero in magnitude; the other 14 signals are at p < 10⁻²⁷.",
+     "mark": "p_perm=0",
+     "note": "reported as zero"
     }
    ]
   }
