@@ -3249,6 +3249,41 @@
    }
   },
   {
+   "id": "1016_v2",
+   "base_id": "1016",
+   "version": 2,
+   "title": "Environmental Associations with Heart-Rate Responses During Field-Based Submaximal Fitness Testing in Female Football Players: An Exploratory Multi-Centre Study",
+   "authors": [
+    "Tzlil Shushan",
+    "Ric Lovell",
+    "Shaun J. McLaren",
+    "Martin Buchheit"
+   ],
+   "published": "2026-09-08",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1016",
+   "checked": "2026-12-22T14:26:19+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "green",
+    "codebook_check": "yellow",
+    "scale_check": "info",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1056_v2",
    "base_id": "1056",
    "version": 2,

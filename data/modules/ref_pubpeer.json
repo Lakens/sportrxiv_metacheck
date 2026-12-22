@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1006_v1",
+  "1016_v2",
   "1017_v1",
   "1020_v2",
   "1022_v1",
@@ -619,6 +620,22 @@
      "reference": "Hoffmann, T. C., Glasziou, P. P., Boutron, I., Milne, R., Perera, R., Moher, D., Altman, D. G., Barbour, V., Macdonald, H., Johnston, M., Lamb, S. E., Dixon-Woods, M., McCulloch, P., Wyatt, J. C., Chan, A.-W., & Michie, S. (2014). Better reporting of interventions: Template for intervention description and replication (TIDieR) checklist and guide. BMJ, 348, g1687. https://doi.org/10.1136/bmj.g1687",
      "link": "https://pubpeer.com/publications/8E1047223E9E5CAD3738C488D794D6",
      "note": "2 comments on PubPeer (by Polistes nimpha PMC: Paul Glasziou)"
+    }
+   ]
+  },
+  {
+   "id": "1016_v2",
+   "title": "Environmental Associations with Heart-Rate Responses During Field-Based Submaximal Fitness Testing in Female Football Players: An Exploratory Multi-Centre Study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1016",
+   "published": "2026-09-08",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Bailey, D. H. et al. Causal inference on human behaviour. Nature Human Behaviour 8, 1448- 1459 (2024). doi.org/10.1038/s41562-024-01939-z",
+     "link": "https://pubpeer.com/publications/CE040F12946BA3AFA90B72E0BD17C8",
+     "note": "1 comment on PubPeer (by Dunaliella minuta)"
     }
    ]
   },
