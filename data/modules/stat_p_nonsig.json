@@ -3,6 +3,7 @@
  "module": "stat_p_nonsig",
  "looked_at": [
   "1027_v1",
+  "1032_v1",
   "1033_v1",
   "1035_v1",
   "1036_v1",
@@ -560,6 +561,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 29 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1032_v1",
+   "title": "The Effect of Trunk and Lower Body Mechanics on Fastball Velocity",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1032",
+   "published": "2026-08-20",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

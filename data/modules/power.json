@@ -3,6 +3,7 @@
  "module": "power",
  "looked_at": [
   "1027_v1",
+  "1032_v1",
   "1033_v1",
   "1035_v1",
   "1036_v1",
@@ -483,6 +484,25 @@
     {
      "sentence": "The use of inadequate sample sizes remains a common limitation within sport and exercise science research (Abt et al., 2020; Fraley & Vazire, 2014; Heneghan et al., 2012; Sainani & Chamari, 2022). For example, in an editorial examining 120 manuscripts submitted to the Journal of Sports Sciences, Abt et al. (2020) reported a median sample size of just 19 participants, highlighting the continued reliance on small samples despite widespread recognition of the importance of statistical power. Moreover, only 12 studies included a formal a priori sample size calculation, and only one estimated samp…",
      "note": "Not found: the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "1032_v1",
+   "title": "The Effect of Trunk and Lower Body Mechanics on Fastball Velocity",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1032",
+   "published": "2026-08-20",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "Methods: This is a secondary analysis of prospectively collected observational data examining the effects of hip-shoulder separation, lead knee flexion, and stride length on pitch velocity in 39 competitive male high-school and collegiate pitchers (18.4 ± 2.2 y, 72.8 ± 2.3 in, 194.1 ± 28.8 lb). Recorded variables included fastball velocity (continuous), hip-shoulder separation (onedimensional continuous), lead knee flexion (continuous), and stride length (continuous). Pitchers were excluded if they were injured or unable to complete five maximal effort fastballs. Pitching mechanics were recor…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "Independent variables included hip-shoulder separation from peak lead knee height to 0.1 postrelease (one-dimensional continuous), lead knee flexion at initial contact (continuous), and stride length (continuous). The dependent variable was fastball velocity (continuous). Linear regression analyses were performed to examine the relationship between lead knee flexion at initial contact and stride length on velocity. Assumptions were checked and the residuals were normally distributed. A Statistical Parametric Mapping (SPM) linear regression was used to evaluate the relationship between hip-sho…",
+     "note": "Not found: the software."
     }
    ]
   }
