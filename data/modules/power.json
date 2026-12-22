@@ -2,6 +2,7 @@
  "format": 2,
  "module": "power",
  "looked_at": [
+  "1026_v1",
   "1027_v1",
   "1029_v2",
   "1030_v1",
@@ -505,6 +506,21 @@
     {
      "sentence": "Independent variables included hip-shoulder separation from peak lead knee height to 0.1 postrelease (one-dimensional continuous), lead knee flexion at initial contact (continuous), and stride length (continuous). The dependent variable was fastball velocity (continuous). Linear regression analyses were performed to examine the relationship between lead knee flexion at initial contact and stride length on velocity. Assumptions were checked and the residuals were normally distributed. A Statistical Parametric Mapping (SPM) linear regression was used to evaluate the relationship between hip-sho…",
      "note": "Not found: the software."
+    }
+   ]
+  },
+  {
+   "id": "1026_v1",
+   "title": "The Effect of Visual Biofeedback and Modality-Specific Cognitive Load on Postural Control and Performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1026",
+   "published": "2026-08-17",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Simulations indicated that more than six participants were sufficient to achieve 80% power for the expected main effects of visual biofeedback and cognitive task. Given the exploratory nature of the Vbf × cognitive-task interaction and the absence of a reliable prior estimate for its magnitude, the target sample was increased to 15 participants to improve sensitivity to potential interaction effects (7 males, 8 females; age: 21.6 ± 2.66 years; weight: 70.9 ±12.5 kg; height: 173.05 ± 9.15 cm). Sensitivity analysis further suggests that this sample size provided high power for moderateto-large …",
+     "note": "Not found: the alpha level, the effect size, the effect size metric, the software."
     }
    ]
   }

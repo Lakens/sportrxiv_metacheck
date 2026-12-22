@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_p_nonsig",
  "looked_at": [
+  "1026_v1",
   "1027_v1",
   "1029_v2",
   "1030_v1",
@@ -573,6 +574,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "1026_v1",
+   "title": "The Effect of Visual Biofeedback and Modality-Specific Cognitive Load on Postural Control and Performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1026",
+   "published": "2026-08-17",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
