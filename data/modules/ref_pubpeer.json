@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "1006_v1",
+  "1012_v1",
   "1013_v1",
   "1015_v1",
   "1016_v2",
@@ -738,6 +739,22 @@
      "reference": "Horak, F. B. (2006). Postural orientation and equilibrium: what do we need to know about neural control of balance to prevent falls? Age and Ageing, 35(suppl-2), ii7-ii11. https://doi.org/10.1093/ageing/afl077",
      "link": "https://pubpeer.com/publications/31AE7ABAD004E3D73329530E2035E5",
      "note": "1 comment on PubPeer (by Actinoplanes ianthinogenes)"
+    }
+   ]
+  },
+  {
+   "id": "1012_v1",
+   "title": "Cue Modality as a Training-Design Variable in Sports Performance: A Narrative Review of Visual, Auditory, and Audiovisual Cueing",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1012",
+   "published": "2026-08-14",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Baethge, C., Goldbeck-Wood, S., & Mertens, S. (2019). SANRA-a scale for the quality assessment of narrative review articles. Research Integrity and Peer Review, 4, 5. https://doi.org/10.1186/s41073-019-0064-8",
+     "link": "https://pubpeer.com/publications/956F6F33DC0D40882C136395381883",
+     "note": "4 comments on PubPeer (by Devosia psychrophila, Christopher Baethge)"
     }
    ]
   },
