@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_replication",
  "looked_at": [
+  "1003_v1",
   "1004_v1",
   "1006_v1",
   "1007_v3",
@@ -224,6 +225,22 @@
      "reference": "Marcora, S. M., Staiano, W., & Manning, V. (2009). Mental fatigue impairs physical performance in humans. Journal of Applied Physiology, 106(3), 857-864. https://doi.org/10.1152/japplphysiol.91324.2008",
      "link": "https://doi.org/10.1080/17461391.2020.1781265",
      "note": "Replication, outcome: failed. Holgado, D., Troya, E., Perales, J. C., Vadillo, M. A., & Sanabria, D. (2020). Does mental fatigue impair physical performance? A replication study. European Journal of Sport Science, 21(5), 762–770. Portico."
+    }
+   ]
+  },
+  {
+   "id": "1003_v1",
+   "title": "A taxonomy for the transfer of skills in sport",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1003",
+   "published": "2026-08-05",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Gick, M. L., & Holyoak, K. J. (1983). Schema induction and analogical transfer. Cognitive Psychology, 15(1), 1-38. https://doi.org/10.1016/0010-0285(83)90002-6",
+     "link": "https://doi.org/10.1098/rsos.231240",
+     "note": "Replication, outcome: successful. Boyce, V., Mathur, M., & Frank, M. C. (2023). Eleven years of student replication projects provide evidence on the correlates of replicability in psychology. Royal Society Open Science, 10(11). https://doi.org/10.1098/rsos.231240 Individual report available at https://rpubs.com/Greses88/449388"
     }
    ]
   }
