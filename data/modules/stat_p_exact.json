@@ -3,6 +3,7 @@
  "module": "stat_p_exact",
  "looked_at": [
   "1006_v1",
+  "1008_v1",
   "1012_v1",
   "1013_v1",
   "1015_v1",
@@ -1122,6 +1123,22 @@
     {
      "sentence": "There was no evidence of an effect of hip-shoulder separation (p > 0.05) on pitch velocity at any point during the motion from initial contact to ball release (Figure 3 and 4). fastball velocity (mph).",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "1008_v1",
+   "title": "Meezan: An AI-Assisted Coaching System for Greco-Roman Wrestling Using a Norm-Referenced, Factor-Based Elite-Distance Framework",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1008",
+   "published": "2026-08-12",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 1 detected *p* value.",
+   "findings": [
+    {
+     "sentence": "Sampling adequacy for exploratory factor analysis was confirmed by Bartlett's test of sphericity (χ2 = 1066.21, p ≈ 3.5 × 10 -49 ), indicating that the 31 performance tests were sufficiently intercorrelated to support factor extraction.",
+     "mark": "p ≈ 3.5 × 10 -49",
      "note": "imprecise"
     }
    ]
