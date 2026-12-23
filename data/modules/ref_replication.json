@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "985_v1",
   "986_v1",
   "988_v1",
   "989_v1",
@@ -294,6 +295,22 @@
      "reference": "Finucane, M. L., Alhakami, A., Slovic, P., & Johnson, S. M. (2000). The affect heuristic in judgments of risks and benefits. Journal of Behavioral Decision Making, 13(1), 1-17.",
      "link": "https://doi.org/10.1177/19485506211056761",
      "note": "Replication, outcome: successful. Efendić, E., Chandrashekar, S. P., Lee, C. S., Yeung, L. Y., Kim, M. J., Lee, C. Y., & Feldman, G. (2021). Risky Therefore Not Beneficial: Replication and Extension of Finucane et al.’s (2000) Affect Heuristic Experiment. Social Psychological and Personality Science, 13(7), 1173–1184."
+    }
+   ]
+  },
+  {
+   "id": "985_v1",
+   "title": "Understanding What May Shape Performance Concerns: Common Mechanisms, Vulnerabilities, and Contextual Factors: A Conceptual and Applied Resource for Performance Intake, Formulation, and Intervention Planning",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/985",
+   "published": "2026-07-21",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Marcora, S. M., Staiano, W., & Manning, V. (2009). Mental fatigue impairs physical performance in humans. Journal of Applied Physiology, 106(3), 857-864. https://doi.org/10.1152/japplphysiol.91324.2008",
+     "link": "https://doi.org/10.1080/17461391.2020.1781265",
+     "note": "Replication, outcome: failed. Holgado, D., Troya, E., Perales, J. C., Vadillo, M. A., & Sanabria, D. (2020). Does mental fatigue impair physical performance? A replication study. European Journal of Sport Science, 21(5), 762–770. Portico."
     }
    ]
   }
