@@ -4690,6 +4690,44 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "986_v1",
+   "base_id": "986",
+   "version": 1,
+   "title": "Evaluating vs. Choosing Sport Risk: The Role of Traits and Circadian Typology",
+   "authors": [
+    "Serena Ceccanti",
+    "Simone Bruno",
+    "Giuseppe Peretto",
+    "Matteo Meli",
+    "Andrea bazzani",
+    "Francy Cruz Sanabria",
+    "Ugo Faraguna"
+   ],
+   "published": "2026-07-21",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/986",
+   "checked": "2026-12-23T11:22:53+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
