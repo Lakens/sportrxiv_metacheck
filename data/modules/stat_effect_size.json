@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_effect_size",
  "looked_at": [
+  "1001_v1",
   "1002_v1",
   "1003_v1",
   "1004_v1",
@@ -826,6 +827,57 @@
     {
      "sentence": "No significant main effect of sex was observed (F(1, 33) = 3.27, p = 0.080).",
      "mark": "F(1, 33) = 3.27",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "1001_v1",
+   "title": "Immersive Virtual Reality and Self-Selected Music Enhance Maximal Cycle Ergometry Test Performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1001",
+   "published": "2026-08-06",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 8 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "There was a significant difference in absolute VO2peak between conditions, expressed in absolute terms [t(19) = 3.073, p = 0.006], and relative to body mass [t(19) = 3.084, p = 0.006].",
+     "mark": "t(19) = 3.073",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "There was a significant difference in absolute VO2peak between conditions, expressed in absolute terms [t(19) = 3.073, p = 0.006], and relative to body mass [t(19) = 3.084, p = 0.006].",
+     "mark": "t(19) = 3.084",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "There was a significant difference in total test time between conditions [t( 20) = 2.987, p = 0.004].",
+     "mark": "t( 20) = 2.987",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Similarly, there was a significant difference in the time at which VO2peak occurred between conditions [t(19) = 2.382, p = 0.028].",
+     "mark": "t(19) = 2.382",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "There was a significant difference in maximal power output between conditions [t(20) = 2.992, p = 0.004].",
+     "mark": "t(20) = 2.992",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "There was a significant difference in HRpeak between conditions, expressed in absolute terms [t(16) = 4.564, p < 0.001], and relative to age-predicted maximum [t(16) = 4.445, p < 0.001].",
+     "mark": "t(16) = 4.564",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "There was a significant difference in HRpeak between conditions, expressed in absolute terms [t(16) = 4.564, p < 0.001], and relative to age-predicted maximum [t(16) = 4.445, p < 0.001].",
+     "mark": "t(16) = 4.445",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "There was no significant difference in RERpeak between conditions, t(19) = 0.153, p = 0.880.",
+     "mark": "t(19) = 0.153",
      "note": "No effect size reported with this test."
     }
    ]

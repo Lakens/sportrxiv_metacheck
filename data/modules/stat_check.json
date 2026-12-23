@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_check",
  "looked_at": [
+  "1001_v1",
   "1002_v1",
   "1003_v1",
   "1004_v1",
@@ -236,6 +237,35 @@
      "decision_error": false,
      "one_tailed_in_text": false,
      "section": "Adaptation of 1RM and load-velocity parameters"
+    }
+   ]
+  },
+  {
+   "id": "1001_v1",
+   "title": "Immersive Virtual Reality and Self-Selected Music Enhance Maximal Cycle Ergometry Test Performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1001",
+   "published": "2026-08-06",
+   "report_page": true,
+   "findings": [
+    {
+     "test": "t( 20) = 2.987, p = 0.004",
+     "sentence": "There was a significant difference in total test time between conditions [t( 20) = 2.987, p = 0.004].",
+     "reported_p": 0.004,
+     "p_comp": "=",
+     "computed_p": 0.00728590713036962,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "3.2.2. Test time"
+    },
+    {
+     "test": "t(20) = 2.992, p = 0.004",
+     "sentence": "There was a significant difference in maximal power output between conditions [t(20) = 2.992, p = 0.004].",
+     "reported_p": 0.004,
+     "p_comp": "=",
+     "computed_p": 0.0072044326818866,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "3.2.3. Maximal power output"
     }
    ]
   }

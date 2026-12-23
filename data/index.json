@@ -4363,6 +4363,40 @@
    }
   },
   {
+   "id": "1001_v1",
+   "base_id": "1001",
+   "version": 1,
+   "title": "Immersive Virtual Reality and Self-Selected Music Enhance Maximal Cycle Ergometry Test Performance",
+   "authors": [
+    "Andrew Moore",
+    "Michael Bruneau",
+    "Steven Vitti"
+   ],
+   "published": "2026-08-06",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1001",
+   "checked": "2026-12-23T01:28:56+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "red",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "yellow",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "scale_check": "info",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
+  },
+  {
    "id": "1003_v1",
    "base_id": "1003",
    "version": 1,

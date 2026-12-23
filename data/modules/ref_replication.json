@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_replication",
  "looked_at": [
+  "1001_v1",
   "1002_v1",
   "1003_v1",
   "1004_v1",
@@ -218,6 +219,22 @@
    "title": "Toward an integrative model of exercise tolerance in ultra-trail running: development of the ETMUT",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/1066",
    "published": "2026-09-16",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Marcora, S. M., Staiano, W., & Manning, V. (2009). Mental fatigue impairs physical performance in humans. Journal of Applied Physiology, 106(3), 857-864. https://doi.org/10.1152/japplphysiol.91324.2008",
+     "link": "https://doi.org/10.1080/17461391.2020.1781265",
+     "note": "Replication, outcome: failed. Holgado, D., Troya, E., Perales, J. C., Vadillo, M. A., & Sanabria, D. (2020). Does mental fatigue impair physical performance? A replication study. European Journal of Sport Science, 21(5), 762–770. Portico."
+    }
+   ]
+  },
+  {
+   "id": "1001_v1",
+   "title": "Immersive Virtual Reality and Self-Selected Music Enhance Maximal Cycle Ergometry Test Performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1001",
+   "published": "2026-08-06",
    "report_page": true,
    "light": "info",
    "summary": "We found 1 replication for 1 original you cited.",
