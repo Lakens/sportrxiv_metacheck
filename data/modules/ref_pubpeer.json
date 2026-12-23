@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "980_v1",
   "982_v1",
   "985_v1",
   "986_v1",
@@ -756,6 +757,22 @@
      "reference": "Holt-Lunstad J., Smith T. B., Layton J. B., (2010) Social Relationships and Mortality Risk: A Meta-analytic Review. PLoS Med. 7 (7), e1000316. doi:10.1371/journal.pmed.1000316",
      "link": "https://pubpeer.com/publications/5B4CFB2DA6C545C3ADD68008156DAC",
      "note": "1 comment on PubPeer (by Adrian Barnett)"
+    }
+   ]
+  },
+  {
+   "id": "980_v1",
+   "title": "Indirect Estimation of the First Ventilatory Threshold in Beta-Blocked Cardiac Patients: A Diagnostic Accuracy Study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/980",
+   "published": "2026-08-24",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Scherr J, Wolfarth B, Christle JW, Pressler A, Wagenpfeil S, Halle M. Associations between Borg's rating of perceived exertion and physiological measures of exercise intensity. Eur J Appl Physiol. 2013;113(1):147-155. doi:10.1007/s00421-012-2421-x",
+     "link": "https://pubpeer.com/publications/B0993DECB52DEAC0A6606BEA483BB2",
+     "note": "1 comment on PubPeer (by Crassostrea rhizophorae)"
     }
    ]
   },

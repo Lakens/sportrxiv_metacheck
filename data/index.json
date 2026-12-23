@@ -3791,6 +3791,43 @@
    }
   },
   {
+   "id": "980_v1",
+   "base_id": "980",
+   "version": 1,
+   "title": "Indirect Estimation of the First Ventilatory Threshold in Beta-Blocked Cardiac Patients: A Diagnostic Accuracy Study",
+   "authors": [
+    "Martin CHEMINEAU",
+    "Jimmy Camboulives",
+    "Oxana Kunduzova",
+    "Jérôme Roncalli",
+    "Christophe Hédon",
+    "Alain Varray"
+   ],
+   "published": "2026-08-24",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/980",
+   "checked": "2026-12-23T14:27:34+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1039_v1",
    "base_id": "1039",
    "version": 1,
