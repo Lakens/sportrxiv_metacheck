@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "988_v1",
   "989_v1",
   "991_v1",
   "993_v2",
@@ -1220,6 +1221,42 @@
     {
      "sentence": "In the CS condition, pre-post differences in MPV were comparatively small and did not reach statistical significance across the loading spectrum (all p > 0.05), indicating a more stable relative L-V relationship over time.",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "988_v1",
+   "title": "Are Hand Morphometry, Digit Ratio and Handgrip Strength Associated with Juggling Performance in Novice Young Adults? A Cross-Sectional Study from the TuJuggling Trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/988",
+   "published": "2026-07-31",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 5 imprecise *p* values out of 405 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Results: neither handgrip strength, hand dimensions, nor 2D:4D ratio was significantly associated with any juggling outcome (all standardized |β| ≤ 0.14, p ≥ .267); furthermore, these associations were uniformly unmoderated by sex or surface stability.",
+     "mark": "p ≥ .267",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For Juggling Total: Sex (r = -.24, p < .01), Height (r = .18, p < .05), BMI (r = -.09, ns), Handgrip Peak (r = .14, ns), and Handgrip Relative (r = .15, p < .05) — all matching the corresponding Spearman estimates to two decimal places.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For Juggling Total: Sex (r = -.24, p < .01), Height (r = .18, p < .05), BMI (r = -.09, ns), Handgrip Peak (r = .14, ns), and Handgrip Relative (r = .15, p < .05) — all matching the corresponding Spearman estimates to two decimal places.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For Juggling Total: Sex (r = -.24, p < .01), Height (r = .18, p < .05), BMI (r = -.09, ns), Handgrip Peak (r = .14, ns), and Handgrip Relative (r = .15, p < .05) — all matching the corresponding Spearman estimates to two decimal places.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "A significant p-value (p < .05) indicates a statistically significant departure from residual normality.",
+     "mark": "p < .05",
      "note": "imprecise"
     }
    ]

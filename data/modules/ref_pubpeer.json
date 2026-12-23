@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "988_v1",
   "989_v1",
   "991_v1",
   "993_v2",
@@ -885,6 +886,22 @@
      "reference": "Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: a practical primer for t-tests and ANOVAs. Frontiers in Psychology, 4, 863.",
      "link": "https://pubpeer.com/publications/959075CB0244448DA48859A025357F",
      "note": "4 comments on PubPeer (by Unregistered Submission, Peer 2)"
+    }
+   ]
+  },
+  {
+   "id": "988_v1",
+   "title": "Are Hand Morphometry, Digit Ratio and Handgrip Strength Associated with Juggling Performance in Novice Young Adults? A Cross-Sectional Study from the TuJuggling Trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/988",
+   "published": "2026-07-31",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Terry K. Koo, Mae Y. Li. (2016). A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research. Journal of Chiropractic Medicine, 15(2), 155-163. https://doi.org/10.1016/j.jcm.2016.02.012",
+     "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
+     "note": "1 comment on PubPeer (by Adrian Barnett)"
     }
    ]
   }

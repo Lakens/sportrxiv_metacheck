@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "988_v1",
   "989_v1",
   "991_v1",
   "993_v2",
@@ -369,6 +370,16 @@
    "report_page": true,
    "light": "info",
    "summary": "No preregistration links were found.",
+   "findings": []
+  },
+  {
+   "id": "988_v1",
+   "title": "Are Hand Morphometry, Digit Ratio and Handgrip Strength Associated with Juggling Performance in Novice Young Adults? A Cross-Sectional Study from the TuJuggling Trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/988",
+   "published": "2026-07-31",
+   "report_page": true,
+   "light": "info",
+   "summary": "No OSF or AsPredicted preregistration links were found. We found 1 registration in other registries (ClinicalTrials.gov).",
    "findings": []
   }
  ]

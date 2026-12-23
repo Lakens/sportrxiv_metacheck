@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "988_v1",
   "989_v1",
   "991_v1",
   "993_v2",
@@ -580,6 +581,21 @@
     {
      "sentence": "VO2peak with an effect size of d = 0.716 (Sonmez et al., 2015). Though this estimated effect size does not reflect the use of VR and music together, it was deemed an appropriate, if conservative, estimate for the effect size to be encountered in this study. Using a pairedsamples t-test with an alpha level of 0.05 and power threshold of 0.80, an estimated 18 participants would be needed to observe a significant difference in VO2peak. An additional 20% increase in sample size (4 participants) was used to account for potential missing data and participant dropout, for a total of 22 participants.",
      "note": "Not found: the software."
+    }
+   ]
+  },
+  {
+   "id": "988_v1",
+   "title": "Are Hand Morphometry, Digit Ratio and Handgrip Strength Associated with Juggling Performance in Novice Young Adults? A Cross-Sectional Study from the TuJuggling Trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/988",
+   "published": "2026-07-31",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "This study has several notable strengths. First, the morphological domain was characterized comprehensively rather than through a single proxy, evaluating absolute and relative handgrip strength, five discrete hand dimensions, and the 2D:4D digit ratio. Second, hand laterality was treated rigorously by modeling right-hand, left-hand, and bilateral-mean estimates in parallel as built-in robustness checks. Third, a thorough battery of sensitivity analyses, adjusting for body height, cognitive performance, hand dominance, and multicollinearity, consistently converged, reinforcing confidence in t…",
+     "note": "Not found: the statistical test, the alpha level, the power, the effect size, the effect size metric, the software."
     }
    ]
   }
