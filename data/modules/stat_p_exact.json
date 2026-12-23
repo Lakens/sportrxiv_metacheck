@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "993_v2",
   "994_v1",
   "995_v2",
   "996_v1",
@@ -781,6 +782,22 @@
     },
     {
      "sentence": "Pole × Beam interactions [χ²(1) = 7.812, p < 0.05, R² = 0.012]. Post-hoc analysis revealed",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "993_v2",
+   "title": "Building Robustness and Openness in Movement and Sport Sciences",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/993",
+   "published": "2026-10-04",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 3 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "At the time, to me, scientific success boiled down to two numbers: p < 0.05 and the Journal Impact Factor.",
      "mark": "p < 0.05",
      "note": "imprecise"
     }
