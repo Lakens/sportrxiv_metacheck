@@ -2,6 +2,7 @@
  "format": 2,
  "module": "stat_effect_size",
  "looked_at": [
+  "1002_v1",
   "1003_v1",
   "1004_v1",
   "1006_v1",
@@ -764,6 +765,67 @@
     {
      "sentence": "Table 3. Quail Hollow Club: major setup against tour setup, post-reconfiguration.Tour scoring averages from Data Golf past-results, PGA Tour event 480, retrieved September 2026. The tour event was not played at Quail Hollow in 2017 (Eagle Point), 2022 (TPC Potomac) or 2025 (Philadelphia Cricket Club), and was not held in 2020. The course was reconfigured before the 2017 championship and the tour event moved to par 71 in 2018; the post-2018 window is the like-for-like comparison. With two championships the difference is descriptive rather than inferential: Welch t = 3.13, p = 0.061, 95% CI on the premium [-0.118, +2.702].",
      "mark": "t = 3.13",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "1002_v1",
+   "title": "Flattened Slopes and Drifting Velocity Thresholds: Longitudinal Instability of Load–Velocity Profiles in Maximal Strength Prediction",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1002",
+   "published": "2026-08-06",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 10 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "LMM analysis of 1RM revealed significant main effects of time and sex (Time: F(1, 35) = 82.12, p < 0.001; Sex: F(1, 33) = 95.14, p < 0.001).",
+     "mark": "F(1, 35) = 82.12",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "LMM analysis of 1RM revealed significant main effects of time and sex (Time: F(1, 35) = 82.12, p < 0.001; Sex: F(1, 33) = 95.14, p < 0.001).",
+     "mark": "F(1, 33) = 95.14",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "A significant main effect of time was found for MVT (F(1,105) = 4.30, p = 0.041).",
+     "mark": "F(1,105) = 4.30",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For absolute slope, LMM analysis showed a significant interaction of model type and time (F(3,209) = 4.72, p = 0.003) and a significant main effect of sex (F(1,34) = 40.43, p < 0.001).",
+     "mark": "F(3,209) = 4.72",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For absolute slope, LMM analysis showed a significant interaction of model type and time (F(3,209) = 4.72, p = 0.003) and a significant main effect of sex (F(1,34) = 40.43, p < 0.001).",
+     "mark": "F(1,34) = 40.43",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For intercept, a significant interaction between model type and time was observed (F(3,219) = 8.39, p < 0.001), along with a significant main effect of sex (F(1,33) = 5.55, p = 0.024) and group (F(1,33) = 8.89, p = 0.005).",
+     "mark": "F(3,219) = 8.39",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For intercept, a significant interaction between model type and time was observed (F(3,219) = 8.39, p < 0.001), along with a significant main effect of sex (F(1,33) = 5.55, p = 0.024) and group (F(1,33) = 8.89, p = 0.005).",
+     "mark": "F(1,33) = 5.55",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For intercept, a significant interaction between model type and time was observed (F(3,219) = 8.39, p < 0.001), along with a significant main effect of sex (F(1,33) = 5.55, p = 0.024) and group (F(1,33) = 8.89, p = 0.005).",
+     "mark": "F(1,33) = 8.89",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Regarding relative L-V profiles, a significant three-way interaction between relative load, time, and training group was detected (F(1, 1114) = 87.01, p < 0.001), indicating distinct load-dependent adaptation patterns between the CS and TS configurations.",
+     "mark": "F(1, 1114) = 87.01",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "No significant main effect of sex was observed (F(1, 33) = 3.27, p = 0.080).",
+     "mark": "F(1, 33) = 3.27",
      "note": "No effect size reported with this test."
     }
    ]

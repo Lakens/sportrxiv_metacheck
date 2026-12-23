@@ -2,6 +2,7 @@
  "format": 2,
  "module": "reproducibility_check",
  "looked_at": [
+  "1002_v1",
   "1003_v1",
   "1004_v1",
   "1006_v1",
@@ -1319,6 +1320,23 @@
     }
    ],
    "scripts": 35
+  },
+  {
+   "id": "1002_v1",
+   "title": "Flattened Slopes and Drifting Velocity Thresholds: Longitudinal Instability of Load–Velocity Profiles in Maximal Strength Prediction",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1002",
+   "published": "2026-08-06",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "VBT 1RM Valididty and Prediction two pred models.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `ggsave()`: ! Cannot find directory '~/Studium/Master SEHP Bochum/Module 6/Thesis/Writing/Abbildungen/Validity 1RM'. ℹ Please supply an existing directory or use `create.dir = TRUE`.",
+     "missing_files": null
+    }
+   ],
+   "scripts": 1
   }
  ]
 }

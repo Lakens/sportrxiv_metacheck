@@ -2,6 +2,7 @@
  "format": 2,
  "module": "scale_check",
  "looked_at": [
+  "1002_v1",
   "1003_v1",
   "1004_v1",
   "1006_v1",
@@ -197,6 +198,16 @@
    "title": "A full-body musculoskeletal model with an anatomically informed iliotibial band",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/1017",
    "published": "2026-08-12",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
+   "findings": []
+  },
+  {
+   "id": "1002_v1",
+   "title": "Flattened Slopes and Drifting Velocity Thresholds: Longitudinal Instability of Load–Velocity Profiles in Maximal Strength Prediction",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1002",
+   "published": "2026-08-06",
    "report_page": true,
    "light": "info",
    "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
