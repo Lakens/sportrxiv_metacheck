@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "975_v1",
   "976_v1",
   "977_v1",
   "978_v1",
@@ -26562,6 +26563,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "975_v1",
+   "title": "Freedom of Choice? Effects of Self-Selected Rest Intervals on Muscular Adaptations and Time-Efficiency",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/975",
+   "published": "2026-07-15",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/wjbnu/overview (could not be listed: private).",
    "findings": []
   }
  ]

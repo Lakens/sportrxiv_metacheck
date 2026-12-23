@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "975_v1",
   "976_v1",
   "977_v1",
   "978_v1",
@@ -358,6 +359,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "975_v1",
+   "title": "Freedom of Choice? Effects of Self-Selected Rest Intervals on Muscular Adaptations and Time-Efficiency",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/975",
+   "published": "2026-07-15",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   }
  ]
