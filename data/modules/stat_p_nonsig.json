@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "976_v1",
   "977_v1",
   "978_v1",
   "979_v1",
@@ -717,6 +718,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "976_v1",
+   "title": "Investigating the Impact of Different Strategies to Mitigate Maturity Bias On Talent Selection in Youth Basketball.",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/976",
+   "published": "2026-07-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

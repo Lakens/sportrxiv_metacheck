@@ -1,0 +1,2068 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Investigating the Impact of Different
+Strategies to Mitigate Maturity Bias On Talent Selection in Youth
+Basketball</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Investigating the Impact of Different Strategies to Mitigate Maturity Bias On Talent Selection in Youth Basketball.">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/976_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/976_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Investigating the Impact of Different Strategies to Mitigate Maturity Bias On Talent Selection in Youth Basketball.">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Investigating the Impact of Different Strategies to Mitigate Maturity
+Bias On Talent Selection in Youth Basketball
+</p>
+<p class="meta">
+2026-12-23 · Metacheck 0.6.1.23
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>5</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by
+hand</span></span><a class="count fine" href="#fine"><b>2</b><span>fine</span></a><a class="count na" href="#na"><b>10</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(5)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Power Analysis Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We detected 1 potential power analysis.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We used the LLM model ‘vllm/gpt-oss:120b-capped’ to check the
+contents of 1 paragraph that contained words suggesting they might
+contain power analyses.</p>
+<p>(The provider does not support structured outputs for this schema;
+used prompt-based extraction instead.)</p>
+<p>Some essential information could not be detected: power</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>power_<wbr>type</th><th>statistical_<wbr>test</th><th class="dt-right">sample_<wbr>size</th><th class="dt-right">alpha_<wbr>level</th><th>power</th><th class="dt-right">effect_<wbr>size</th><th>effect_<wbr>size_<wbr>metric</th><th>software</th></tr></thead><tbody><tr><td>apriori</td><td>other</td><td class="dt-right">20</td><td class="dt-right">0.05</td><td data-na="1"></td><td class="dt-right">2.5</td><td>other</td><td>simr</td></tr></tbody></table></div>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>text</th></tr></thead><tbody><tr><td>This study used a within-subjects, repeated-measures, counterbalanced design. A total of 20 Australian youth basketball coaches (experience 1.5-24 years, M = 8.85, SD = 6.63) participated in this study. The target sample size was informed by an <strong>a priori</strong> <strong>power</strong> analysis detailed in the pre-registered …</td></tr></tbody></table></div>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 9 non-significant p values that should be checked for
+appropriate interpretation.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Meta-scientific research has shown nonsignificant p values are
+commonly misinterpreted. It is incorrect to infer that there is ‘no
+effect’, ‘no difference’, or that groups are ‘the same’ after p &gt;
+0.05.</p>
+<p>It is possible that there is a true non-zero effect, but that the
+study did not detect it. Make sure your inference acknowledges that it
+is possible that there is a non-zero effect. It is correct to include
+the effect is ‘not significantly’ different, although this just restates
+that p &gt; 0.05.</p>
+<p>Metacheck does not yet analyze automatically whether sentences which
+include non-significant p-values are correct, but we recommend manually
+checking the sentences below for possible misinterpreted non-significant
+p values.</p>
+<div class="dt-static-wrap"><table class="dt-static"><colgroup><col style="width:10%" /><col style="width:90%" /></colgroup><thead><tr><th>Text</th><th>Sentence</th></tr></thead><tbody><tr><td>p = 0.931</td><td>Relative to the control condition, the estimated log odds of selection were -0.015 for biobanding (p = 0.931) and -0.045 for player labelling (p = 0.795).</td></tr><tr><td>p = 0.795</td><td>Relative to the control condition, the estimated log odds of selection were -0.015 for biobanding (p = 0.931) and -0.045 for player labelling (p = 0.795).</td></tr><tr><td>p = .863</td><td>Similarly, Model B (Table 3) showed no evidence that the order in which interventions were viewed influenced selection behaviour (estimate = -0.030, SE = 0.170, z = -0.173, p = .863).</td></tr><tr><td>p = 0.873</td><td>p = 0.873</td></tr><tr><td>p = 0.931</td><td>p = 0.931</td></tr><tr><td>p = 0.795</td><td>p = 0.795</td></tr><tr><td>p = 0.845</td><td>p = 0.845</td></tr><tr><td>p = 0.862</td><td>p = 0.862</td></tr><tr><td>p = 0.863</td><td>p = 0.863</td></tr></tbody></table></div>
+<details>
+<summary>
+Learn More
+</summary>
+<p>For metascientific articles demonstrating the rate of
+misinterpretations of non-significant results is high, see:</p>
+<p>Aczel B, Palfi B, Szollosi A, Kovacs M, Szaszi B, Szecsi P, Zrubka M,
+Gronau Q, van den Bergh D, Wagenmakers E (2018). “Quantifying Support
+for the Null Hypothesis in Psychology: An Empirical Investigation.”
+<em>Advances in Methods and Practices in Psychological Science</em>,
+<b>1</b>(3), 357–366.
+<a href="https://doi.org/10.1177/2515245918773742">doi:10.1177/2515245918773742</a>.</p>
+<p>Murphy S, Merz R, Reimann L, Fernández A (2025). “Nonsignificance
+misinterpreted as an effect’s absence in psychology: Prevalence and
+temporal analyses.” <em>Royal Society Open Science</em>, <b>12</b>(3),
+242167.
+<a href="https://doi.org/10.1098/rsos.242167">doi:10.1098/rsos.242167</a>.</p>
+<p>For educational material on preventing the misinterpretation of p
+values, see <a href="https://lakens.github.io/statistical_inferences/01-pvalue.html#sec-misconception1">Improving
+Your Statistical Inferences</a>.</p>
+</details>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Repository Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We could not check 1 repository: <a href="https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb" class="uri">https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb</a>
+(private).</li>
+<li>We found 0 files in 1 repository.</li>
+<li>We did not check 1 linked preregistration or protocol as a deposit
+of data and code: <a href="https://doi.org/10.17605/OSF.IO/RFVDN" class="uri">https://doi.org/10.17605/OSF.IO/RFVDN</a>.</li>
+<li>We found 0 README files and 0 repositories without READMEs.</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<h4 id="repositories-that-could-not-be-checked">Repositories that could
+not be checked</h4>
+<p>These repositories are linked in the paper, but their contents could
+not be retrieved, so nothing below describes them. When the reason is
+that the platform did not answer, running the check again later may
+work.</p>
+<ul>
+<li><a href="https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb" class="uri">https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb</a>:
+private</li>
+</ul>
+<h4 id="preregistrations-and-protocols">Preregistrations and
+protocols</h4>
+<p>The paper links these pages as a preregistration or a study protocol,
+and no data or code file was reached through them, so we did not check
+them as the paper’s repository (the table Whose Deposits gives the
+reason for each). The preregistration check reads preregistrations.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Link</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.17605/OSF.IO/RFVDN" target="_blank">doi.org/10.17605/OSF.IO/RFVDN</a></td><td>the sentence calls it a preregistration, registration or protocol, and no data or code file was reached through it</td></tr></tbody></table></div>
+<h4 id="whose-deposits">Whose Deposits</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.17605/OSF.IO/RFVDN" target="_blank">doi.org/10.17605/OSF.IO/RFVDN</a></td><td>text</td><td>a preregistration or protocol, not a deposit</td><td>the sentence calls it a preregistration, registration or protocol, and no data or code file was reached through it</td></tr><tr><td><a href="https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb" target="_blank">osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr></tbody></table></div>
+<h4 id="repositories">Repositories</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th>Error</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb" target="_blank">osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb</a></td><td>osf</td><td>private</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr></tbody></table></div>
+<p>README files were found in all repositories.</p>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Code Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</li>
+<li>We could not list every file of 1 repository, so the checks did not
+see all its files: <a href="https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb" class="uri">https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb</a>
+(could not be listed: private).</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div id="repositories-not-listed-in-full" class="fold">
+<h4>Repositories not listed in full</h4>
+<p>The checks below did not see every file of this repository, because
+it could not be listed in full:</p>
+<ul>
+<li><a href="https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb" class="uri">https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb</a>:
+could not be listed (private), so none of its files were checked.</li>
+</ul>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Data Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found no files to analyse.</li>
+<li>We could not list every file of 1 repository, so the checks did not
+see all its files: <a href="https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb" class="uri">https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb</a>
+(could not be listed: private).</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div id="repositories-not-listed-in-full-1" class="fold">
+<h4>Repositories not listed in full</h4>
+<p>The checks below did not see every file of this repository, because
+it could not be listed in full:</p>
+<ul>
+<li><a href="https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb" class="uri">https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb</a>:
+could not be listed (private), so none of its files were checked.</li>
+</ul>
+</div>
+</details>
+</div>
+<h2 id="fine">Fine <span class="n">(2)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>All papers that appeared to report data about people or animals that
+need an ethics statement contained one.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We found no imprecise <em>p</em> values, <em>p</em>-values of exactly
+zero or impossible <em>p</em> values out of 9 detected.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(10)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-3">Preregistration Check</a></p>
+</div>
+<div class="d">
+<p>We found 14 OSF links, but no accessible registrations. 4
+registration links could not be accessed (private, embargoed, or
+withdrawn).</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-5">StatCheck</a></p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests detected</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper appears to report data that the authors collected from
+people or animals, and it has an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Twenty Australian youth basketball coaches completed an online survey
+via QuestionPro in which they evaluated the performances of 20 male
+players aged 12-15 in pre-recorded games and selected a hypothetical
+team of 8-12 players.</p>
+</blockquote>
+<blockquote>
+<p>A convenience sample of 20 Year 7-8 male basketball players (aged
+12.3-15.03 years, M = 13.79, SD = 0.77) was recruited from a high school
+with an established basketball program to form the selection pool to be
+observed.</p>
+</blockquote>
+<blockquote>
+<p>Youth basketball coaches were recruited as study participants using
+purposive, criterion-based sampling.</p>
+</blockquote>
+<p>Ethics statement:</p>
+<blockquote>
+<p>The project was approved by New South Wales Department of Education
+(SERAP 1866), and the University of Newcastle’s Human Research Ethics
+Committee (Approval no.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-3">
+<summary>
+Preregistration Check
+</summary>
+<div class="fold">
+<p>The following registration links could not be accessed and may be
+private, embargoed, or withdrawn: <a href="https://doi.org/10.17605/OSF.IO/RFVDN" class="uri">https://doi.org/10.17605/OSF.IO/RFVDN</a>, <a href="https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb" class="uri">https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb</a>,
+OSF.IO/RFVDN, <a href="https://osf.io/nyvdw" class="uri">https://osf.io/nyvdw</a>.</p>
+</div>
+</details>
+<details id="detail-5">
+<summary>
+StatCheck
+</summary>
+<div class="fold">
+<p>No t-tests or F-tests detected.</p>
+<p>The accuracy of StatCheck has only been validated for
+<em>t</em>-tests and <em>F</em>-tests.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 31 of 34 references; 3 had no DOI. No references with
+comments in PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 31 of 34 references; 3 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 31 of 34 references; 3 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped. The notes below a table are read as well;
+the module tries to leave them out (see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>This study examined whether providing coaches with information about players&#x27; biological maturity through player labelling and modifying game composition through bio-banding, influenced coaches&#x27; selection decisions compared with those made in chronological age groups. Twenty Australian youth basketball coaches completed an online survey via QuestionPro in which they evaluated the performances of 20 male players aged 12-15 in pre-recorded games and selected a hypothetical team of 8-12 players. Generalised linear mixed effects models revealed that selections made under bio-banding and player labelling conditions did not significantly differ from those made in the chronological age condition. Descriptive analysis showed that the proportion of more and less mature players among those selected was relatively balanced across all conditions. Most participants reported that their selections in the chronological age condition influenced their decisions in subsequent conditions, while approximately half also indicated that they adjusted their selection approach after being informed about bio-banding and player labelling. Together, these results suggest that although participants were aware of and in some cases, responsive to maturity-related information, this did not translate into systematic changes in selection decisions. These findings provide a foundation for future research to further evaluate the practical implications of bio-banding and player labelling before their implementation can be confidently recommended.</p>
+<h3>1. Introduction</h3>
+<p>Entry into talent development programs often depends on coaches&#x27; subjective evaluations of youth athletes&#x27; potential during selection activities (Gál-Pottyondy et al., 2021; Larkin et al., 2023). In youth basketball, where physical qualities such as strength, speed, agility and body size strongly influence performance (Ramos et al., 2021; Torres-Unda et al., 2016), differences in biological maturity can make these judgements particularly challenging. Athletes who mature earlier may appear more capable, leading coaches to interpret maturity-related physical advantages as indicators of potential (Gray &amp; Plucker, 2010; Helsen et al., 2000). This tendency is reflected in selection outcomes, with more biologically mature basketball players being disproportionately chosen for elite and national level teams (Arede et al., 2019; Guimarães et al., 2019; Torres-Unda et al., 2016). Over time, such decisions can narrow the talent pool and limit opportunities for talented, later maturing athletes to progress or re-enter the talent pathway (Johnson et al., 2017; Unnithan et al., 2012).</p>
+<p>A contributing factor to these selection biases may be coaches&#x27; difficulty in accurately assessing biological maturity. Research in soccer and Gaelic football has reported that coaches tend to underestimate the maturity of early maturing players and overestimate that of late maturing players when compared with skeletal age assessments and non-invasive estimations (Fitzgerald et al., 2025; Ruf et al., 2022). Given the central role coaches have in identifying, developing and retaining youth athletes within talent development programs (Baker et al., 2018; Hill et al., 2023; Williams &amp; Reilly, 2000), this inaccuracy is concerning. Encouragingly, recent work has indicated that basketball practitioners recognise the relevance of biological maturity and are open to considering it during selections (Butcher et al., 2026a; Koopmann et al., 2025a Koopmann et al., , 2025b)). While education has been recommended to improve coaches&#x27; understanding of biological maturation (Ruf et al., 2022), there is also value in exploring practical strategies that help coaches account for maturity-related differences during selections.</p>
+<p>One such strategy is player labelling, which uses visual markers (e.g., numbered shirts) to indicate differences in biological maturity (Lüdin et al., 2022). Rather than relying on coaches to infer maturity from physical appearance, player labels are intended to make maturity status more transparent during evaluation. This concept is similar to age-ordered shirt numbering used to account for the relative age effect (Mann &amp; van Ginneken, 2017). The use of player labels in selection contexts has demonstrated they can influence how selectors evaluate performance, although several issues raised in the limited body of literature warrant further investigation. For instance, when players were individually labelled from most to least mature using non-invasive maturity estimations, scouts who were informed of these maturity classifications tended to favour later maturing players during small-sided soccer games, thereby creating a reversed selection bias (Lüdin et al., 2022). However, this may have been influenced by the homogeneity of the sample and the likelihood of misclassification, as many participants had not yet reached their age at peak height velocity. Given the known prediction errors associated with non-invasive maturity estimation methods (Fransen et al., 2021; Khamis &amp; Roche, 1994; Mirwald et al., 2002), broader group-based labels may offer a more reliable and practical alternative compared to the individual labels used in the Lüdin et al. (2022) study (Butcher et al., 2026b).</p>
+<p>Despite these limitations, player labelling remains a promising strategy for supporting more informed selection decisions, provided the labelling process is refined and its purpose is clearly communicated to avoid any unintended consequences of reversing selection bias.</p>
+<p>A second strategy that has received increasing attention is bio-banding, which groups athletes according to their estimated biological maturity rather than chronological age (Cumming et al., 2017).</p>
+<p>For example, the most mature half of the available players are grouped into teams and compete against each other, and vice versa for the least mature half. By reducing maturity-related variation within teams, bio-banding may create different opportunities for athletes to demonstrate their abilities in selection contexts. Research across several sports suggests that players and coaches perceive that bio-banded games offer new challenges, promoting teamwork and creating a more balanced competitive environment (Butcher et al., 2026a; Cumming et al., 2018; Lindholm et al., 2024). Despite these perceived benefits, most research has examined bio-banding within performance contexts rather than selections (Butcher et al., 2026b). To date, only one study has explored its influence on selection decisions, reporting that later maturing ice hockey players were selected more frequently in bio-banded formats (Lindholm et al., 2024). However, the authors noted that social desirability bias may have influenced coaches&#x27; decisions. Consequently, further research is required to determine whether biobanding can meaningfully reduce maturity bias in selection contexts in the absence of such bias.</p>
+<p>More broadly, the evidence base supporting both bio-banding and player labelling is still developing. Many studies have methodological constraints that reduce the overall strength of the conclusions that can currently be drawn (Butcher et al., 2026b). Practitioners have also expressed uncertainty about whether they would use these strategies in real-world settings (Butcher et al., 2026a).</p>
+<p>Collectively, these factors highlight the need for more robust experimental research to determine whether bio-banding or player labelling can meaningfully reduce maturity bias in selection contexts.</p>
+<p>Therefore, this study aims to investigate whether providing coaches with information about players&#x27; biological maturity through player labelling and modifying game composition through bio-banding, influences selection decisions (i.e., selected, not selected) compared with decisions made using chronological age groups when selecting a hypothetical basketball team. It is hypothesised that selections will differ between the player labelling and chronological age group conditions, as well as between the bio-banded and chronological age group conditions. It is expected that participants may adjust their selection process when informed about player labelling and bio-banding, consistent with previous research reporting increased selection of later maturing players when using these strategies (Lindholm et al., 2024; Lüdin et al., 2022), thereby altering which players they select and which they do not.</p>
+<h3>2. Methods</h3>
+<p>&gt;Methods</p>
+<h3>Participants</h3>
+<p>This study was registered with OSF on the 22 nd of August 2025 https://doi.org/10.17605/OSF.IO/RFVDN. A convenience sample of 20 Year 7-8 male basketball players (aged 12.3-15.03 years, M = 13.79, SD = 0.77) was recruited from a high school with an established basketball program to form the selection pool to be observed. Youth basketball coaches were recruited as study participants using purposive, criterion-based sampling. Potential participants were invited to complete an expression of interest form, which was distributed to youth basketball clubs via email through publicly available club contact details and known contacts within basketball clubs.</p>
+<p>Information provided in the expression of interest form was used to determine eligibility, after which eligible participants were sent a link to the survey. To be eligible for this study, participants were required to have a coaching role with a local or regional junior representative basketball organisation or selective high school. Participants were also required to have at least one season of experience in coaching male basketball players aged 10-16 years. Coaches from the regions surrounding the school from which players were recruited were not eligible to participate, to minimise the likelihood that any coach was familiar with players in the selection pool. To participate in the pre-recorded basketball games, players were required to be males aged 10-16 years and be selected to play basketball as their primary sport at their school.</p>
+<p>This study used a within-subjects, repeated-measures, counterbalanced design. A total of 20 Australian youth basketball coaches (experience 1.5-24 years, M = 8.85, SD = 6.63) participated in this study. The target sample size was informed by an a priori power analysis detailed in the pre-registered SPIRIT protocol available on OSF, which was conducted using the simr package in R (version 4.1.2) (Posit Team, 2025), based on the model structure: selected ~ condition + (1|coach) + (1|player) + (1|game). Simulations informed by previous work (Johnson et al., 2017) and consultation with subjectmatter experts, used an experimental coefficient of 2.5 as the smallest effect size of interest, alongside an alpha level of 0.05. This reflects a practically meaningful change in selection behaviour (e.g., increasing a players selection probability from 50% in the control condition to 70% in an intervention condition). The simulations indicated that a sample of 12 coaches would achieve estimated power ranging from 83.16% to 100%. However, given the complexity of the model, including three random intercepts, a more conservative target of 20 coaches was set. Participation in this study was completely voluntary and prior to beginning, participants were provided with relevant study information. Implied consent was obtained from coaches through the submission of completed survey responses. Written informed assent from the players and consent from parents/guardians of the players was obtained before collecting the pre-recorded game footage. Upon completion of the online survey, coaches were provided with a $150 eGift card to thank them for their time. The project was approved by New South Wales Department of Education (SERAP 1866), and the University of Newcastle&#x27;s Human Research Ethics Committee (Approval no. H-2025-0102).</p>
+<h3>Anthropometric and Maturity Assessments</h3>
+<p>Anthropometric assessments were performed prior to the formation of teams for the prerecorded gameplay videos. The Fransen et al. (2018) method was used to estimate the maturity ratio (i.e., chronological age divided by predicted APHV) using the following equation: Measurements of stature and seated height were collected using a stadiometer (Seca 213, Seca, Hamburg, Germany) and a Harpenden sitting height table (Holtain Limited, United Kingdom) respectively. Leg length was calculated by subtracting seated height from stature. Body mass was collected using digital scales (BW 5040, @weigh, Australia) with an accuracy of 0.1kg. All anthropometric measurements followed the guidelines outlined by the International Society for the Advancement of Kinanthropometry (ISAK) and were collected by the same researcher, who holds an ISAK level 1 accreditation. Players were ranked based on their estimated maturity ratio. This ranking was split at its median to group players into &quot;more&quot; or &quot;less&quot; mature groups, rather than using predetermined maturity categories (Mirwald et al., 2002), to reduce the risk of misclassification associated with inherent prediction errors in non-invasive estimation equations (Butcher et al., 2026b; Fransen et al., 2021).</p>
+<h3>Pre-recorded Gameplay Videos</h3>
+<p>Prior to the games, players completed a standardised warm up to reduce the risk of injury and prepare them for gameplay. Players participated in two, 8-minute (equivalent to one quarter of a normal match) full court 5 vs 5 basketball games using a size 7 basketball, with at least 10-minute rest periods.</p>
+<p>These games took place at their team&#x27;s indoor basketball stadium and were facilitated by a qualified referee. To ensure players were provided an equal amount of time, games were played with no substitutions, and the regular team coach was asked to refrain from providing instruction or feedback.</p>
+<p>Games were recorded using a Go Pro Hero 8 (GoPro Inc, San Mateo, California) positioned on an elevated viewing platform. In game one, players were randomly allocated into one of four chronological age-based teams using the randomiser function in Microsoft Excel. This game also served as the player labelled condition, by assigning bib numbers 1-10 to players ranked in the less mature half and bib numbers 11-20 to the more mature half. In game two, players were first separated into their estimated bio-bands (i.e., more mature and less mature halves) and then randomly allocated into one of two teams within each bio-band. Table 1 summarises player characteristics for each team across conditions. For all conditions, Team 1 played against Team 2, and Team 3 played against Team 4. The regular team coach was consulted to ensure players were assigned to their usual playing position as much as feasibly possible, however no changes to team allocations were required. Blinding procedures were implemented by informing players, that &quot;teams were randomly assigned, and players should play to the best of their ability as they typically would during selection trials&quot;. Additionally, they were not informed of the meaning of the bib numbers worn during the player labelled condition. While it may have been possible for participants to deduce that they were grouped into bio-bands, this was necessary to minimise behavioural bias across conditions, such as competing harder during one condition compared to another. the chronological age group condition (control) and were asked to select a hypothetical basketball team by assigning players to either &quot;selected&quot; or &quot;not selected&quot;, with at least eight players required in each category. Any player who was not assigned to a category was classified as &quot;not selected&quot;. This aimed to reflect the real-world application of scouting during selection trials, where coaches or selectors evaluate players and make selection decisions based on their performance in (modified) games. The same selection process was repeated for each intervention condition (i.e. bio-banding and player labelling). The order of intervention conditions (i.e. blocks 4 and 5) was randomised using the block randomiser function in QuestionPro, and the order of games within both the chronological age and intervention conditions was also randomised.</p>
+<h3>Data Analysis</h3>
+<p>Survey responses were exported from QuestionPro to Microsoft Excel and formatted for analysis. Quantitative data were summarised using descriptive statistics including frequency tables and bar charts. The six-point Likert scale items were presented both in full, showing the frequency of each response option, and in aggregated form to support binary interpretation, similar to previous work (Butcher et al., 2026a; Towlson et al., 2023). Specifically, responses were grouped into positive and negative categories to aid clarity. For example, &quot;Strongly agree&quot;, &quot;Agree&quot;, and &quot;Slightly agree&quot; were combined to represent positive agreement.</p>
+<p>Generalised linear mixed-effects models with a binomial distribution and logit link were used to examine the effect of game condition on player selection using R (version 4.5.3). As specified in the pre-registration, the initial model included random intercepts for coach, player and game order to account for repeated observations and clustering within these factors. This structure reflected the study design and our expectation that coaches, player and game order may contribute to variation from baseline selections (i.e., chronological age condition). However, model diagnostics revealed that the random intercepts for coach and game order had variance estimates effectively equal to zero, resulting in a singular fit. This indicated that these random effects were not supported by the data and contributed no meaningful information to the model. In line with the pre-registered plan to explore simpler models if necessary, the model was refitted using only a random intercept for player, as this was the only factor that demonstrated variability in selection decisions. This resolved the singularity without altering the fixed effect estimates or their standard errors, indicating that the simplified model provided an equivalent but more statistically appropriate representation of the data. Nonetheless, the reduced random-effects structure should be considered when interpreting the results, as it reflects the level of dependence that could be estimated from the available data rather than the full complexity of the study design.</p>
+<p>As order was only randomised for the two intervention conditions (i.e. bio-banding and player labelling) order effects could not be incorporated in a single model without introducing collinearity.</p>
+<p>Therefore, two models were fitted, and the R script is available on OSF https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb. Model A examined the effect of condition on selection during the interventions relative to control: model &lt;-glmer(selected ~ condition + (1 | player), family = binomial(link = &quot;logit&quot;). Model B examined the influence of both condition and order within the intervention conditions only: model &lt;-glmer(Selected ~ Condition + Order + (1 | Player), family = binomial(link = &quot;logit&quot;).</p>
+<h3>3. Results</h3>
+<p>&gt;Results</p>
+<h3>Models A (</h3>
+<p>Table 2) and B (Table 3) demonstrated good overall fit and met the assumptions of mixed effects logistic regression. DHARMa diagnostics indicated no evidence of overdispersion, zero inflation, or residual non-uniformity, and both models converged without warning. All diagnostic outputs including the uniform residual QQ plots, nonparametric dispersion tests and zero-inflation tests are provided in the supplementary OSF files https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb.</p>
+<h3>Coaches&#x27; Selections</h3>
+<p>Model A (Table 2) highlighted that neither bio-banding nor player labelling significantly differed from the control condition (i.e., chronological age groups) in their effect on selection likelihood. Relative to the control condition, the estimated log odds of selection were -0.015 for biobanding (p = 0.931) and -0.045 for player labelling (p = 0.795). Corresponding odds ratios were 0.985 (95% CI: 0.70-1.38) for bio-banding and 0.957 (95% CI: 0.68-1.34) for player labelling. As shown in 2 &amp; 3), whereas the fixed effect of condition explained none of the variance (marginal R² = 0.000). In contrast, the full model including random effects explained 42.7% of the variance (conditional R² = 0.427), reflecting that some players were consistently selected more often than others, independent of condition. Similarly, Model B (Table 3) showed no evidence that the order in which interventions were viewed influenced selection behaviour (estimate = -0.030, SE = 0.170, z = -0.173, p = .863). Descriptive analyses indicated that coaches selected a range of 8-12 players in each condition. On average, 10.33 players were selected in the control and player labelled conditions, while 10.53 were selected during bio-banding. As presented in Figure 4.2, the maturity composition of the selected groups was relatively similar across conditions, with comparable numbers of less and more mature players selected.</p>
+<p>Figure 2. Distribution of more and less mature players among those selected in each condition.</p>
+<h3>Identifying Biological Maturity</h3>
+<p>Participants confidence in identifying players&#x27; biological maturity in games grouped by chronological age is presented in Online Resource Table 1 (O1) available in the supplementary OSF files https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb. All but one participant (95%) agreed they could identify players from the most mature half of the group. Confidence was slightly lower for identifying players from the least mature half, with 90% agreeing and two participants (10%) expressing disagreement.</p>
+<h3>Participant Reflections</h3>
+<p>Table 4 presents participants perspectives on their own selection decisions made across conditions. Fifteen of the twenty participants (75%) indicated that their selections in the control condition influenced their subsequent selection decisions in the bio-banding and player labelling conditions. Participants were more evenly split regarding changes in their selection approach when informed about bio-banding (50%) and player labelling (40%). Only one participant (5%) reported disagreement with their ability to interpret that the player labels as intended. 12. Indicate your level of agreement that your approach to assigning players into categories changed after you were informed of biobanding 13.</p>
+<p>Indicate your level of agreement that your approach to assigning players into categories changed after you were informed of player labelling 0 8 4 3 4 1 60% 40% 14.</p>
+<p>Indicate your level of agreement with the following statement: &quot;I interpreted the player labels as intended&quot; (i.e., I understood that a player wearing bib #2 was part of the most mature half of the group but was not the second most mature).</p>
+<h3>4. Discussion</h3>
+<p>This study examined whether youth basketball coaches&#x27; selection decisions changed when they were provided with information about players&#x27; biological maturity through player labelling, and when viewing games with modified team composition through bio-banding. Despite expectations that participants might alter which players they selected when informed about these strategies (Lindholm et al., 2024; Lüdin et al., 2022), selection decisions remained consistent across conditions, with no significant differences from those made in the chronological age games. Selections showed notable between-player variability, with some individuals being chosen more frequently than others regardless of condition. Baseline selections in the chronological age condition indicated no observable maturity bias, as participants selected players estimated to be in the more and less mature halves of the group in relatively even proportions. Most participants reported that their initial selections influenced their decisions in the subsequent conditions, although many also indicated that they adjusted their approach once informed about bio-banding and player labelling.</p>
+<h3>Coaches&#x27; selection decisions</h3>
+<p>While participants were not provided with the player characteristics summarised in Table 1, it is reasonable to suggest that they may have been able to perceive maturity-related differences once informed about bio-banding and player labelling. For example, players in the more mature bio-banded game (teams 3 and 4) were noticeably taller than those in the less mature game (teams 1 and 2), and most participants reported confidence in identifying players in the most and least mature halves of the group (O1). Despite these visible differences, participants did not significantly change their selection decisions after watching bio-banded and player labelled games (Tables 2 and 3). A key consideration is that maturity bias was not evident at baseline (chronological age condition), as participants selected a relatively even number of players in the more and less mature halves of the group (Figure 4.2). This raises an interesting question about what the interventions could realistically &quot;correct&quot; if no clear bias was present to begin with. However, from a practical perspective, it is not possible to know in advance whether a selection bias will emerge, meaning that practitioners need to be able to use these strategies without over or under valuing players&#x27; maturity. Therefore, the absence of significant changes in selection may represent a positive outcome, as participants appeared able to interpret maturity-related information while still prioritising players they perceived as the best performers, rather than being biased toward selecting less mature players. Such bias has been observed in previous studies, where coaches and selectors tended to favour later maturing players during bio-banded and player labelled formats (Lindholm et al., 2024; Lüdin et al., 2022). Given that the purpose of these strategies is to minimise rather than reverse selection bias, this pattern provides useful context for the lack of significant changes observed.</p>
+<p>However, the study design should also be considered when interpreting the lack of significant changes in selection decisions. Participants first watched games grouped by chronological age before viewing the same players compete in bio-banded and player labelled conditions, with the only difference in the player labelled condition being the information provided by players&#x27; bib numbers (i.e., 1-10 less mature, 11-20 more mature). This within-subjects design was chosen to reduce betweenselector variability, as coaches likely differ in what they value during selections, and to ensure all participants had the same baseline before viewing the bio-banded and player labelled games.</p>
+<p>Importantly, the order in which interventions were viewed did not influence selection decisions across conditions. Despite addressing several previously identified sources of bias including the randomisation of player labelling and bio-banding orders and participant blinding (Butcher et al., 2026b), it was not feasible to implement an adequate washout period between conditions, meaning that potential carryover effects could not be fully mitigated. Notably, most participants indicated that their selections in the chronological age condition influenced their decisions in subsequent conditions, which may allude to a carryover effect (Table 4). Additionally, the random effect of coach explained none of the variance in the mixed-effects models, resulting in its removal. Together, these indicate that participants likely recognised players they selected initially and continued selecting them based on their early impressions.</p>
+<p>This warrants caution when interpreting the lack of significant changes, as participants selections were likely anchored by their initial impressions of players. In practice, coaches and selectors often have prior knowledge of players, meaning that such anchoring may also reflect real-world selection environments.</p>
+<p>Despite the potential influence of initial impressions on selections made in the bio-banding and player labelling conditions, this does not mean that players&#x27; biological maturity was irrelevant to participants&#x27; decision-making processes. Approximately half of participants reported adjusting their selection approach during these conditions (Table 4), indicating that maturity-related information was considered when evaluating players. The absence of significant differences in actual selections across all conditions suggests that participants may have incorporated this information in a balanced manner, acknowledging maturity-related cues without allowing them to override their evaluations of performance. The between-player variability observed further suggests that certain individuals stood out to participants regardless of condition, which may have contributed to the stability of selections.</p>
+<p>This is particularly important given the lack of maturity bias observed in baseline selections, as the purpose of these strategies is to support more informed and equitable decision making rather than to overcorrect by favouring later maturing players, a pattern that has previously resulted in a reversed maturity bias (Lindholm et al., 2024; Lüdin et al., 2022). Nevertheless, some minor differences in the distribution of selected players were evident across conditions (Figure 4.2). Although these differences were small and did not alter the overall pattern of selections at the group level, they may still hold practical significance for individual athletes, as even a single selection decision can have meaningful implications for an athlete&#x27;s development trajectory (Figueiredo et al., 2009; Johnson et al., 2017).</p>
+<p>Collectively, participants&#x27; reflections in Table 4 suggest that players perceived as the best performers were selected in each condition, regardless of familiarity or maturity status.</p>
+<h3>Implementation of bio-banding and player labelling</h3>
+<p>The way in which maturity-related information was delivered may also have contributed to the results of this study. This study adopted an alternative approach to providing maturity-related information through player labels. Previous research on player labelling and age ordered shirt numbering has provided individual labels for players based on their biological maturity or relative age for coaches and selectors to consider (Lüdin et al., 2022; Mann &amp; van Ginneken, 2017). Given the limitations of non-invasive maturity estimations (Fransen et al., 2018 (Fransen et al., , 2021;; Mirwald et al., 2002), the present study instead provided labels indicating whether players fell within the least or most mature half of the sample. For instance, participants were informed that players wearing 1-10 were estimated to be less mature, while those wearing numbers 11-20 were estimated to be more mature. Importantly, all but one participant reported that they were able to interpret the player labels as intended (Table 4).</p>
+<p>While this is promising in terms of providing labels that appropriately account for the limitations of non-invasive maturity estimations, this does not imply that this is the optimal method of player labelling. Future research should examine whether labelling larger cohorts, where tracking labels may be more challenging, produces similar responses. Additionally alternative methods of providing labels in contexts where numbered bibs are not available, such as using coloured wristbands, could also be explored.</p>
+<p>On the other hand, in the bio-banding condition, participants were only informed that &quot;players were matched based on their estimated maturity as much as possible&quot;, without explicitly stating that they were watching the most and least mature players competing against one another. As discussed by Lindholm et al., (2024), careful communication is essential when implementing strategies that provide maturity-related information as participants may otherwise perceive that their talent recognition skills are under scrutiny, potentially leading them to adjust their preferences in ways that overvalue maturity.</p>
+<p>It is also important to note that this study was not designed to assess whether a single players&#x27; probability of being selected changed as a function of their biological maturity. Such an analysis would require treating players as a fixed effect in the models, which would substantially increase the number of parameters and degrees of freedom, and therefore require a much larger dataset with repeated observations per player. Instead, descriptive analysis (Figure 4.2) provided a useful indication that players were selected in relatively even proportions, with only small differences in the number of players selected from the more and less mature bio-banded games. Taken together, these findings suggest that the indirect maturity information provided through bio-banding did not lead to negative or unintended changes in participants selection behaviour.</p>
+<h3>Limitations</h3>
+<p>Although this study is the first to examine the influence of bio-banding and player labelling on coaches&#x27; selections within the same experimental design, several limitations should be acknowledged.</p>
+<p>Despite reaching the target sample of 20 participants, this number still limits the precision of estimates and the ability to detect very small effects. The observed condition effects were close to zero, indicating that substantially larger samples would be required to meaningfully affect the overall conclusions. As such, the findings should be interpreted within the context of the sample recruited.</p>
+<p>The anonymised raw dataset is available on OSF (https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb) enabling future research to build on this work. Directly measuring selection into representative teams was not feasible.</p>
+<p>Instead, participants selected hypothetical teams of 8-12 players, reflecting the evaluative process used in selection trials. While this approach aligns with previous work (Lindholm et al., 2024), real selection contexts typically involve longer gameplay periods and additional assessment activities, including physical and skill testing (Butcher et al., 2026a). Players were viewed only once per condition to reduce participant burden, but this may have further limited the information available to coaches. Previous work has also suggested that key characteristics such as communication and leadership may not be easily perceived in video-based assessments (Mccalman et al., 2025), meaning that the extent to which hypothetical, video-based selections correspond to real-world contexts remains unclear. Finally, prior to the data collection session for the pre-recorded gameplay videos, two players were unavailable due to injury. Given the limited number of basketball specialist students in the relevant year groups, the replacement players&#x27; primary sport was athletics. These players were deemed suitable replacements by the team&#x27;s coach, as students commonly participate in multiple sports alongside their primary discipline.</p>
+<p>This substitution is therefore unlikely to have meaningfully affected the validity of the gameplay scenarios.</p>
+<h3>Future directions</h3>
+<p>This study provides an important step in assessing the utility of bio-banding and player labelling within early talent pathway selection contexts. Although no meaningful changes in selection decisions were observed when participants were informed about these strategies, further research is needed to clarify the conditions under which they may influence selection behaviour. A key next step is to examine these strategies during real selection trials, where decisions made by research participants can be directly compared with actual representative team selections. Future research should also involve practitioners in applying bio-banding or player labelling during selection activities, as this would more closely reflect real-world conditions in which practitioners themselves implement these strategies and make decisions under authentic constraints. The influence of these strategies should also be explored in larger, more diverse samples of players. This is particularly important given that the descriptive analysis in the present study showed no observable maturity bias at baseline, which may have limited the potential for maturity-related changes in selection decisions to emerge. Importantly, practitioners have previously expressed uncertainty about the value of these strategies and have questioned whether the effort required to implement them is justified (Butcher et al., 2026a). This suggests that bio-banding and player labelling may need to be paired with targeted coach education to clarify their purpose, practical relevance and potential return on investment. Therefore, future research should explore whether combining these strategies with education on maturity bias and the interpretation of maturityrelated information leads to more meaningful changes in selection behaviour than when they are used in isolation. Such work could also examine how practitioners weigh maturity information alongside other performance indicators, using methods such as post-selection interviews or think aloud protocols to capture how decisions are made in real time. By integrating the implementation of bio-banding and player labelling with practitioner learning, future research may help identify not only whether these strategies influence selection decisions, but also how they can be adopted in ways that are feasible, interpretable and valued by practitioners.</p>
+<h3>5. Conclusion</h3>
+<p>This study highlighted that participants&#x27; selections made during bio-banding and player labelling did not significantly differ from those made in games grouped by chronological age. However, many participants reported that their initial selections in the chronological age condition may have influenced their decisions in subsequent conditions, while around half also indicated that they adjusted their selection approach once informed about bio-banding and player labelling. Taken together, these results suggest that participants may have been able to consider maturity-related information and select the players they perceived to be the best performers, regardless of their familiarity, without this leading to negative or unintended changes in selection behaviour. By examining coaches&#x27; selection decisions during bio-banding and player labelling, this study provides an important foundation for understanding how these strategies influence selection decisions. Future research can build on these results by exploring these strategies in more realistic contexts and with broader samples, ultimately contributing to a more comprehensive evidence base before their use can be confidently recommended in practical settings.</p>
+<h3>6. Acknowledgements</h3>
+<p>This manuscript has been submitted for preprint. Microsoft Copilot was used to support the generation of simulated pilot data for the a priori power analyses and to assist in drafting the R code used for the mixed effects models, in accordance with the current guidelines at the University of Newcastle. We thank all the participants for their support in contributing to our data collection by completing our online survey and participating in pre-recorded basketball games.</p>
+<h3>Acknowledgements</h3>
+<p>This manuscript has been submitted for preprint. We thank all the participants for their support in contributing to our data collection by completing our online survey.</p>
+<h3>Funding</h3>
+<p>This article was supported by the leading authors higher degree research funding, which was used to purchase eGift cards as participant incentives. No other source of funding was used to assist in the preparation of this article.</p>
+<h3>Data Availability Statement</h3>
+<p>The full questionnaire, anonymised raw data set and online resource tables are openly available on the Open Science Framework https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb.</p>
+<p>.</p>
+<p>Investigating the Impact of Different Strategies to Mitigate Maturity Bias On Talent Selection in Youth Basketball. SportRχiv. Investigating the Impact of Different Strategies to Mitigate Maturity Bias On Talent Selection in Youth Basketball.</p>
+<h3>Disclosure of Interest</h3>
+<p>All authors certify that they have no affiliations with or involvement in any organization or entity with any financial interest or non-financial interest in the subject matter or materials discussed in this article.</p>
+<h3>Ethical Statement</h3>
+<p>The project was approved by New South Wales Department of Education (SERAP 1866), and the University of Newcastle&#x27;s Human Research Ethics Committee (Approval no. H-2025-0102).</p>
+<h3>Consent Statement</h3>
+<p>Participation in the study was voluntary. Prior to completing the survey, participants were provided with an information statement outlining the purpose and procedures of the study. Informed consent was implied through the completion and submission of the anonymous survey.</p>
+<h3>Supplementary Online Material</h3>
+<p>The online version contains all supplementary online resource tables https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb.</p>
+<h3>References</h3>
+<p>References</p>
+<p>Arede, J., Ferreira, A. P., Gonzalo-Skok, O., &amp; Leite, N. (2019). Maturational development as a key aspect in physiological performance and national-team selection in elite male basketball players. International Journal of Sports Physiology and Performance, 14(7), 902-910.</p>
+<p>Baker, J., Schorer, J., &amp; Wattie, N. (2018). Compromising talent: Issues in identifying and selecting talent in sport. Quest, 70(1), 48-63. https://doi.org/10.1080/00336297.2017.1333438</p>
+<p>Butcher, C., Fransen, J., Walker, F, R., &amp; Smith, M. (2026a). Understanding basketball practitioners&#x27; perspectives on maturity bias and the selection of youth players in the early stages of the talent pathway. SportRχiv. https://doi.org/10.51224/SportRxiv.753</p>
+<p>Butcher, C., O&#x27;Brien-Smith, J., Fransen, J., &amp; Smith, M. (2026b). Reducing the influence of biological maturity on talent selection and development in youth team sports -A systematic review of interventions. International Journal of Sports Science &amp; Coaching. https://doi.org/10.1177/17479541261466494</p>
+<p>Cumming, S. P., Brown, D. J., Mitchell, S., Bunce, J., Hunt, D., Hedges, C., Crane, G., Gross, A., Scott, S., Franklin, E., Breakspear, D., Dennison, L., White, P., Cain, A., Eisenmann, J. C., &amp; Malina, R. M. (2018). Premier League academy soccer players&#x27; experiences of competing in a tournament bio-banded for biological maturation. Journal of Sports Sciences, 36(7), 757-765.</p>
+<p>Cumming, S. P., Lloyd, R. S., Oliver, J. L., Eisenmann, J. C., &amp; Malina, R. M. (2017). Bio-banding in sport: applications to competition, talent identification, and strength and conditioning of youth athletes. Strength and Conditioning Journal, 39(2), 34-47.</p>
+<p>Figueiredo, A. J., Gonçalves, C. E., Coelho e Silva, M. J., &amp; Malina, R. M. (2009). Characteristics of youth soccer players who drop out, persist or move up. Journal of Sports Sciences, 27(9), 883- 891. https://doi.org/10.1080/02640410902946469</p>
+<p>Fitzgerald, F., Campbell, M., Kearney, P. E., &amp; Cumming, S. P. (2025). The eyes don&#x27;t have it: Coaches&#x27; eye is not a valid method of estimating biological maturation in male Gaelic football. International Journal of Sports Science &amp; Coaching, 20(1), 35-44. https://doi.org/10.1177/17479541241290585</p>
+<p>Fransen, J., Bush, S., Woodcock, S., Novak, A., Deprez, D., Baxter-Jones, A. D. G., Vaeyens, R., &amp; Lenoir, M. (2018). Improving the prediction of maturity from anthropometric variables using a maturity ratio. Pediatric Exercise Science, 30(2), 296-307.</p>
+<p>Fransen, J., Skorski, S., &amp; Baxter-Jones, A. D. G. (2021). Estimating is not measuring: the use of non- invasive estimations of somatic maturity in youth football. Science and Medicine in Football, 5(4), 261-262.</p>
+<p>Gál-Pottyondy, A., Petró, B., Czétényi, A., Négyesi, J., Nagatomi, R., &amp; Kiss, R. M. (2021). Field testing protocols for talent identification and development in basketball -A systematic review. Applied Sciences, 11(10). https://doi.org/10.3390/app11104340</p>
+<p>Gray, H. J., &amp; Plucker, J. A. (2010). &quot;She&#x27;s a Natural&quot;: Identifying and developing athletic talent. Journal for the Education of the Gifted, 33(3), 361-380. https://doi.org/10.1177/016235321003300304</p>
+<p>Guimarães, E., Baxter-Jones, A. D. G., Maia, J., Fonseca, P., Santos, A., Santos, E., Tavares, F., &amp; Janeira, M. A. (2019). The roles of growth, maturation, physical fitness, and technical skills on selection for a Portuguese under-14 years basketball team. Sports, 7(3), 61.</p>
+<p>Helsen, W. F., Hodges, N. J., Van Winckel, J., &amp; Starkes, J. L. (2000). The roles of talent, physical precocity and practice in the development of soccer expertise. Journal of Sports Sciences, 18(9), 727-736. https://doi.org/10.1080/02640410050120104</p>
+<p>Hill, M., John, T., McGee, D., &amp; Cumming, S. P. (2023). Beyond the coaches eye: Understanding the &#x27;how&#x27; and &#x27;why&#x27; of maturity selection biases in male academy soccer. International Journal of Sports Science and Coaching, 18(6), 1913-1928. https://doi.org/10.1177/17479541231186673</p>
+<p>Johnson, A., Farooq, A., &amp; Whiteley, R. (2017). Skeletal maturation status is more strongly associated with academy selection than birth quarter. Science and Medicine in Football, 1(2), 157-163. https://doi.org/10.1080/24733938.2017.1283434</p>
+<p>Khamis, H., &amp; Roche, A. (1994). Predicting adult stature without using skeletal age: The Khamis- Roche method. Pediatrics, 94(4), 504-507.</p>
+<p>Koopmann, T., Chorengel, A., &amp; Schorer, J. (2025a). Identifying and consolidating coaches&#x27; beliefs on individual aspects of talent in basketball. International Journal of Sports Science &amp; Coaching, 1-11. https://doi.org/10.1177/17479541251394456</p>
+<p>Koopmann, T., Chorengel, A., &amp; Schorer, J. (2025b). Investigating coaches&#x27; general beliefs on defining and identifying talent in basketball. Frontiers in Psychology, 16, 1-9. https://doi.org/10.3389/fpsyg.2025.1701313</p>
+<p>Larkin, P., Sanford, M., Talpey, S., Gorman, A. D., &amp; Reeves, M. J. (2023). Talent Identification in Youth Basketball: Talent Scouts&#x27; Perceptions of the Key Attributes for Athlete Development. International Sport Coaching Journal, 10(2), 163-171. https://doi.org/10.1123/iscj.2022-0052</p>
+<p>Lindholm, O., Niklasson, E., Lind, J., Cardinale, D. A., &amp; Lundberg, T. R. (2024). A pilot study on bio-banding in male youth ice hockey: Players&#x27; perceptions and coaches&#x27; selection preferences. PLoS ONE, 19(8 August), 1-16. https://doi.org/10.1371/journal.pone.0308676</p>
+<p>Lüdin, D., Donath, L., Cobley, S., Mann, D., &amp; Romann, M. (2022). Player-labelling as a solution to overcome maturation selection biases in youth football. Journal of Sports Sciences, 40(14), 1641-1647. https://doi.org/10.1080/02640414.2022.2099077</p>
+<p>Mann, D. L., &amp; van Ginneken, P. J. M. A. (2017). Age-ordered shirt numbering reduces the selection bias associated with the relative age effect. Journal of Sports Sciences, 35(8), 784-790.</p>
+<p>Mccalman, W., Goddard, S. G., Fransen, J., Crowley-McHattan, Z. J., &amp; Bennett, K. J. (2025). Experienced academy soccer coaches&#x27; perceptions of evaluating talented youth soccer players&#x27; skilfulness in small-sided games: a mixed-methods study. Science and Medicine in Football, 1- 13. https://doi.org/10.1080/24733938.2025.2536538</p>
+<p>Mirwald, R. L., Baxter-Jones, A. D. G., Bailey, D. A., &amp; Beunen, G. P. (2002). An assessment of maturity from anthropometric measurements. Medicine &amp; Science in Sports &amp; Exercise, 34(4), 689-694. https://doi.org/10.1097/00005768-200204000-00020</p>
+<p>Posit Team. (2025). RStudio: Integrated Development Environment for R (4.1.2). Posit Software, PBC. http://www.posit.co/.</p>
+<p>QuestionPro. (2025). QuestionPro: Survey Software and Research Platform. https://www.questionpro.com/</p>
+<p>Ramos, S., Volossovitch, A., Ferreira, A. P., Fragoso, I., &amp; Massuça, L. M. (2021). Training experience and maturational, morphological, and fitness attributes as individual performance predictors in male and female under-14 Portuguese elite basketball players. The Journal of Strength &amp; Conditioning Research, 35(7), 2025-2032.</p>
+<p>Ruf, L., Altmann, S., Kloss, C., Härtel, S., Ruf, L., Altmann, S., Kloss, C., &amp; Härtel, S. (2022). Soccer coaches vs sport science and medicine staff: who can more accurately predict the skeletal age of high-level youth soccer players? Science and Medicine in Football, 7(3), 253-262. https://doi.org/10.1080/24733938.2022.2100461</p>
+<p>Torres-Unda, J., Zarrazquin, I., Gravina, L., Zubero, J., Seco, J., Gil, S. M., Gil, J., &amp; Irazusta, J. (2016). Basketball performance is related to maturity and relative age in elite adolescent players. Journal of Strength and Conditioning Research, 30(5), 1325-1332.</p>
+<p>Towlson, C., Watson, D. J., Cumming, S., Salter, J., &amp; Toner, J. (2023). Soccer academy practitioners &#x27; perceptions and application of bio-banding. PloS One, 18(1), 1-21. https://doi.org/10.1371/journal.pone.0274079</p>
+<p>Unnithan, V., White, J., Georgiou, A., Iga, J., &amp; Drust, B. (2012). Talent identification in youth soccer. Journal of Sports Sciences, 30(15), 1719-1726. https://doi.org/10.1080/02640414.2012.731515</p>
+<p>Williams, A. M., &amp; Reilly, T. (2000). Talent identification and development in soccer. Journal of Sports Sciences, 18(9), 657-667. https://doi.org/10.1080/02640410050120041</p>
+<p>004518400406 × Body mass) -(0.000034086447 × Body mass 2) -(0.151951447289 × Stature) + (0.000932836659 × Stature 2) -(0.000001656585 × Stature 3) + (0.032198263733 × Leg length) -(0.000269025264 × Leg length 2) -(0.000760897942 × [Stature × Chronological age]).</p>
+<p>Figure 4.1, predicted probabilities (estimated marginal means) were almost identical across conditions (control = 0.515, bio-banding = 0.511, player labelling = 0.504). The random intercept for player indicated substantial variability in how often individual players were selected across all coaches and conditions (Table2&amp; 3), whereas the fixed effect of condition explained none of the variance (marginal</p>
+<p>Figure 1. Predicted probabilities of selection patterns across game conditions, estimated from the generalised linear mixed effects logistic regression models. Panel A displays Model A estimates, illustrating how selection patterns varied across the three game conditions. Panel B displays Model B estimates, showing predicted probabilities across intervention x order combinations. Error bars represent 95% confidence intervals.</p>
+<p>Table 1. Characteristics of youth basketball players.videos into the relevant questions in QuestionPro. Following completion of each survey, video passwords were changed. Participants were also explicitly instructed not to share or re-distribute the videos or passwords. Quantitative data were collected using multiple choice, tick box responses, categorisation, and six-point Likert scale questions. Open ended text box response options were included where appropriate to capture additional information. Participants first observed two games in</p>
+<p>Table 2. Model A (condition) summary of generalised linear mixed effects model.</p>
+<p>Table 3. Model B (condition + order effect) summary of generalised linear mixed effects model.</p>
+<p>Table 4. Participant perspectives on selection decisions.Indicate your level of agreement that your selections in video 1 influenced your selection decisions in the subsequent videos (i.e., video 2 &amp; 3).</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>

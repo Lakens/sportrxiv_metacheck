@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "976_v1",
   "977_v1",
   "978_v1",
   "979_v1",
@@ -603,6 +604,21 @@
     {
      "sentence": "This study has several notable strengths. First, the morphological domain was characterized comprehensively rather than through a single proxy, evaluating absolute and relative handgrip strength, five discrete hand dimensions, and the 2D:4D digit ratio. Second, hand laterality was treated rigorously by modeling right-hand, left-hand, and bilateral-mean estimates in parallel as built-in robustness checks. Third, a thorough battery of sensitivity analyses, adjusting for body height, cognitive performance, hand dominance, and multicollinearity, consistently converged, reinforcing confidence in t…",
      "note": "Not found: the statistical test, the alpha level, the power, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "976_v1",
+   "title": "Investigating the Impact of Different Strategies to Mitigate Maturity Bias On Talent Selection in Youth Basketball.",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/976",
+   "published": "2026-07-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "This study used a within-subjects, repeated-measures, counterbalanced design. A total of 20 Australian youth basketball coaches (experience 1.5-24 years, M = 8.85, SD = 6.63) participated in this study. The target sample size was informed by an a priori power analysis detailed in the pre-registered SPIRIT protocol available on OSF, which was conducted using the simr package in R (version 4.1.2) (Posit Team, 2025), based on the model structure: selected ~ condition + (1|coach) + (1|player) + (1|game). Simulations informed by previous work (Johnson et al., 2017) and consultation with subjectmat…",
+     "note": "Not found: the power."
     }
    ]
   }

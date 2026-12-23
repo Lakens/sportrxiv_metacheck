@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "976_v1",
   "977_v1",
   "978_v1",
   "979_v1",
@@ -26552,6 +26553,16 @@
      "detail": "Column is 94% numeric but 460 values cannot be parsed: \"26-195\", \"29-125\", \"22-317\", \"33-324\", \"25-277\", \"21-148\", \"28-365\", \"21-063\", \"23-008\", \"20-146\""
     }
    ]
+  },
+  {
+   "id": "976_v1",
+   "title": "Investigating the Impact of Different Strategies to Mitigate Maturity Bias On Talent Selection in Youth Basketball.",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/976",
+   "published": "2026-07-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb (could not be listed: private).",
+   "findings": []
   }
  ]
 }
