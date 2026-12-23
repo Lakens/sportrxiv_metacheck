@@ -4528,6 +4528,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "995_v2",
+   "base_id": "995",
+   "version": 2,
+   "title": "The Analgesic Illusion: Prophylactic Self-Medication in Endurance Sport as a Judgment and Decision-Making Failure Under Competitive Pressure : A Narrative Review and Proposed Model from Sport-Psychological and Pharmaceutical Perspectives",
+   "authors": [
+    "Andreas Will"
+   ],
+   "published": "2026-08-05",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/995",
+   "checked": "2026-12-23T05:39:00+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }

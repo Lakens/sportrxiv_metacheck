@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "994_v1",
+  "995_v2",
   "996_v1",
   "997_v1",
   "998_v1"
@@ -262,6 +263,32 @@
      "reference": "Gick, M. L., & Holyoak, K. J. (1983). Schema induction and analogical transfer. Cognitive Psychology, 15(1), 1-38. https://doi.org/10.1016/0010-0285(83)90002-6",
      "link": "https://doi.org/10.1098/rsos.231240",
      "note": "Replication, outcome: successful. Boyce, V., Mathur, M., & Frank, M. C. (2023). Eleven years of student replication projects provide evidence on the correlates of replicability in psychology. Royal Society Open Science, 10(11). https://doi.org/10.1098/rsos.231240 Individual report available at https://rpubs.com/Greses88/449388"
+    }
+   ]
+  },
+  {
+   "id": "995_v2",
+   "title": "The Analgesic Illusion: Prophylactic Self-Medication in Endurance Sport as a Judgment and Decision-Making Failure Under Competitive Pressure : A Narrative Review and Proposed Model from Sport-Psychological and Pharmaceutical Perspectives",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/995",
+   "published": "2026-08-05",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 3 replications for 2 originals you cited.",
+   "findings": [
+    {
+     "reference": "Asch, S. E. (1956). Studies of independence and conformity: I. A minority of one against a unanimous majority. Psychological Monographs: General and Applied, 70(9), 1-70.",
+     "link": "https://doi.org/10.1371/journal.pone.0294325",
+     "note": "Replication, outcome: successful. Franzen, A., & Mader, S. (2023). The power of social influence: A replication and extension of the Asch experiment. PLOS ONE, 18(11), e0294325."
+    },
+    {
+     "reference": "Asch, S. E. (1956). Studies of independence and conformity: I. A minority of one against a unanimous majority. Psychological Monographs: General and Applied, 70(9), 1-70.",
+     "link": "https://doi.org/10.31820/pt.28.3.7",
+     "note": "Replication, outcome: successful. Ušto, M., Drače, S., & Hadžiahmetović, N. (2019). Replikacija Aschova efekta u Bosni i Hercegovini. Psihologijske Teme, 28(3), 589–599."
+    },
+    {
+     "reference": "Finucane, M. L., Alhakami, A., Slovic, P., & Johnson, S. M. (2000). The affect heuristic in judgments of risks and benefits. Journal of Behavioral Decision Making, 13(1), 1-17.",
+     "link": "https://doi.org/10.1177/19485506211056761",
+     "note": "Replication, outcome: successful. Efendić, E., Chandrashekar, S. P., Lee, C. S., Yeung, L. Y., Kim, M. J., Lee, C. Y., & Feldman, G. (2021). Risky Therefore Not Beneficial: Replication and Extension of Finucane et al.’s (2000) Affect Heuristic Experiment. Social Psychological and Personality Science, 13(7), 1173–1184."
     }
    ]
   }
