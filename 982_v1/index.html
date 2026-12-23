@@ -1,0 +1,1947 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Locomotor specificity of football training: a
+systematic review of correspondence with competitive demands using
+GPS/GNSS</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Locomotor specificity of football training: a systematic review of correspondence with competitive demands using GPS/GNSS">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/982_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/982_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Locomotor specificity of football training: a systematic review of correspondence with competitive demands using GPS/GNSS">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Locomotor specificity of football training: a systematic review of
+correspondence with competitive demands using GPS/GNSS
+</p>
+<p class="meta">
+2026-12-23 · Metacheck 0.6.1.16
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>17</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="na">Not applicable <span class="n">(17)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a review or meta-analysis named in the title or
+abstract; a literature search), so we do not expect an ethics
+statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>The aim of this systematic review was to analyse the correspondence
+between integrated, analytical, and hybrid tasks and competitive demands
+recorded using GPS/GNSS, distinguishing among acute response,
+adaptation, and locomotor transfer.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 40 of 45 references; 5 had no DOI. No references with
+comments in PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 40 of 45 references; 5 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 40 of 45 references; 5 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped. The notes below a table are read as well;
+the module tries to leave them out (see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Training specificity in football is commonly associated with the presence of the ball and similarity to competition, although this does not guarantee that all match locomotor demands are reproduced. The aim of this systematic review was to analyse the correspondence between integrated, analytical, and hybrid tasks and competitive demands recorded using GPS/GNSS, distinguishing among acute response, adaptation, and locomotor transfer. Twenty studies were included and organised into three blocks: correspondence between training and competition, comparison between practice structures, and longitudinal studies. The variables were total distance, high-intensity running, sprinting, maximum speed, accelerations, decelerations, PlayerLoad, and high-metabolic-load distance. Small-sided formats increased the frequency of accelerations and decelerations, whereas larger formats improved exposure to total distance and intense running. However, even tasks with greater space reproduced sprinting, maximum speed, and the most demanding competitive periods incompletely. Correspondence decreased when rolling windows, positional references, or maximum values were used instead of match averages. Internal load likewise did not imply locomotor equivalence. Analytical tasks facilitated stimulus control, integrated tasks better preserved perceptual-decisional interaction, and hybrid tasks combined complementary demands, with no modality proving superior. Longitudinal evidence was scarce, and only two studies assessed GPS changes during matches. In conclusion, locomotor specificity is partial and multidimensional. Planning should combine representative tasks with complementary and individualised exposures, verifying by player, position, and temporal reference which competitive demands are reproduced, overloaded, or insufficiently stimulated.</p>
+<h3>1. Introduction</h3>
+<p>Football preparation combines content delivered under different practice conditions. Field tasks may take the form of small-sided games, possession games, positional tasks, transition situations, large-sided formats, ball circuits, prescribed running, or hybrid exercises that combine technical-tactical and locomotor components. These are supplemented by strength, speed, mobility, and neuromuscular-control interventions. Although all these modalities may contribute to performance, they do not reproduce the same dimensions of the game or provide the same degree of evidence regarding transfer to competition.</p>
+<p>Training specificity has traditionally been associated with formal similarity between the task and the match. From this perspective, situations involving the ball, cooperation, opposition, and decision-making are generally considered specific, whereas analytical exercises or prescribed running are interpreted as general or decontextualised. However, this classification may conflate two distinct properties: the contextual representativeness of the task and its locomotor correspondence with competitive demands. This distinction is consistent with recent frameworks that separate game demands, player response, field training, and complementary training, and that warn that the functional proximity of a task, the load it generates, the adaptation of a capacity, and transfer to performance represent different levels of inference (Aguilar, 2026a (Aguilar, , 2026b)).</p>
+<p>This distinction is consistent with recent frameworks that organise physical preparation according to different relationships among game demands, player response, field training, and complementary content. From this perspective, a task&#x27;s functional proximity to football, the load it generates, the adaptation of a physical capacity, and subsequent transfer to performance constitute related but non-equivalent levels of analysis (Aguilar, 2026a (Aguilar, , 2026b)). Therefore, the presence of the ball or formal similarity to the match does not, by itself, allow the inference that a task reproduces all competitive demands or produces subsequent transfer.</p>
+<p>Integrated tasks preserve, to varying degrees, interaction with teammates and opponents, the functional use of space, uncertainty, and the need to make decisions. Modifying constraints such as directionality, the scoring system, or progression objectives may alter spatial occupation and collective synchronisation without necessarily changing overall external load. This indicates that tactical behaviour and locomotor response are interdependent but not interchangeable dimensions (Gonzalez-Artetxe et al., 2026). Although these features bring integrated tasks closer to the functional structure of the match, they do not guarantee reproduction of all its physical demands.</p>
+<p>The locomotor response depends on the interaction among multiple constraints. Area per player, pitch length and width, number of participants, presence of goalkeepers or floaters, task objective, rules, bout duration, and recovery periods differentially modify distance covered, speed zones, and acceleration and deceleration actions. In general terms, increasing the available space facilitates distance accumulation and exposure to high speeds, whereas reduced spaces increase the frequency of accelerations, decelerations, and changes of direction (Castillo et al., 2020; Castillo-Rodríguez et al., 2023). However, these responses also vary according to position, age, sex, competitive level, and individual player characteristics (Harkness-Armstrong et al., 2021; Kavanagh et al., 2024; Romero-Moraleda et al., 2021).</p>
+<p>The available evidence shows a relatively consistent pattern. Small formats tend to generate a high density of intermittent and mechanical actions but limit the space and time required to reach maximum speeds. As the number of players or pitch dimensions increase, total distance, high-intensity running, and maximum speed generally increase. Nevertheless, even large formats may remain below competition for high-speed running, sprinting, and certain peak demands (Casamichana et al., 2012; Castillo-Rodríguez et al., 2023; Díez et al., 2025a). Likewise, accumulated microcycle analysis has shown proportionally greater coverage of accelerations and decelerations than of high-speed running and sprinting (Cavaca et al., 2025; Galiano et al., 2026). Consequently, an integrated task may be highly demanding for certain variables and simultaneously insufficient for others.</p>
+<p>The choice of competitive reference substantially modifies this assessment. Conclusions may differ depending on whether tasks are compared with the full-match average, effective playing time, or the most demanding periods calculated using rolling windows. The latter analyses show that peak demands depend on window duration and player position, and that training tasks do not necessarily reproduce the most demanding competitive scenarios (Díez et al., 2025a (Díez et al., , 2025b;; Martín-García et al., 2018). Consequently, a task may equal or exceed certain average demands while remaining clearly below the peaks for high-speed running or sprinting. Stating that a task &quot;reproduces the match&quot; without identifying the variable, time period, normalisation criterion, and position analysed is methodologically insufficient.</p>
+<p>Specificity cannot be attributed exclusively to the material presence of the ball. A substantial part of locomotor activity is performed without direct contact with it, although it is functionally organised by the ball&#x27;s position, the behaviour of teammates and opponents, the game model, and the state of the competition. During own-team possession, players provide support, make off-ball runs, interchange positions, occupy spaces, and compensate; during opposition possession, they press, recover their defensive shape, shift laterally, and protect spaces. Therefore, movement without the ball may retain high competitive functionality, whereas a task with the ball may be highly prescriptive and involve little uncertainty. This relationship allows the paradox of locomotor specificity to be formulated. An integrated task may reproduce the perceptual and tactical function of an action but not its physical magnitude. Conversely, an analytical task may prescribe distance, speed, duration, and recovery precisely while failing to preserve the information that triggers and guides the action during the match. Consequently, no modality can be considered globally specific without indicating which dimension of competition it seeks to reproduce and which variable is used to verify it. GPS/GNSS technologies allow the locomotor dimension of this relationship to be examined directly. Variables such as total and relative distance, high-speed running, sprint distance, maximum speed, accelerations, and decelerations can be recorded during training and competition. This makes it possible to determine whether a task reproduces, exceeds, or falls below a competitive reference and to calculate individualised relationships between weekly exposure and match demands (Galiano et al., 2026; Kavanagh et al., 2024). However, equivalence between GPS/GNSS indicators does not imply functional equivalence. Two tasks may generate a similar sprint distance while differing in the information that initiates the action, its spatial orientation, opponent pressure, tactical context, and response effectiveness.</p>
+<p>Interpreting these indicators also requires differentiation among levels of inference. The load recorded during a task informs the acute response. Improvement in a speed, strength, or endurance test after several weeks informs adaptation of a physical capacity. For example, a programme based on small-sided games may improve intermittent endurance without modifying sprint performance, which prevents its effects from being generalised to all locomotor capacities (Fernández-Jávega et al., 2025). A subsequent change in GPS/GNSS variables during other tasks or matches provides more direct evidence of locomotor transfer. In this regard, associations have been reported between weekly exposure to high-speed running and subsequent competitive activity, as well as changes in match accelerations and decelerations after complementary strength interventions (Asín-Izquierdo et al., 2026; Dou et al., 2026). Nevertheless, demonstrating technicaltactical or competitive improvement requires additional outcomes that cannot be inferred solely from locomotor activity.</p>
+<p>Research has focused mainly on specific game types, isolated constraints, and acute responses. This orientation has generated extensive knowledge about load manipulation but makes it difficult to answer three questions in an integrated manner: which match locomotor components each format reproduces, which players actually attain the required exposure, and whether that exposure subsequently modifies their activity during competition. Studies considering peak or submaximal periods further show that weekly coverage may differ substantially across variables and positions, even when accumulated load appears sufficient overall (Caro et al., 2024; Díez et al., 2025b).</p>
+<p>Direct evidence on analytical and hybrid tasks is considerably more limited than that available for integrated tasks. Accordingly, the underexposure to high-speed running or sprinting observed in numerous games does not demonstrate the superiority of off-ball training. It does, however, raise the need to analyse whether controlled content can be used to individually supplement demands that do not emerge with sufficient magnitude, frequency, or stability during representative tasks. Differences between training and competition, as well as between senior players and developmental categories, support prescription based on individual thresholds and specific competitive references (Galiano et al., 2026; Kavanagh et al., 2024). From this perspective, analytical work is not necessarily an alternative to game-based training but a potential compensatory component within integrated planning.</p>
+<p>Consequently, specificity should be understood as a multidimensional relationship among task design, the variable analysed, player characteristics, and the competitive reference used. An integrated methodology does not require every exercise to reproduce all dimensions of football simultaneously, but rather to coordinate representative tasks, formats targeting specific locomotor demands, and analytical or hybrid content intended to compensate for individual deficits.</p>
+<p>The aim of this systematic review was to analyse the extent to which integrated, analytical, and hybrid field-training formats reproduce individual locomotor demands recorded by GPS/GNSS during competition. Specifically, it examined which variables are reproduced, overloaded, or insufficiently stimulated; how format, space, rules, position, age, sex, and temporal reference modify this correspondence; what evidence exists on the use of analytical or hybrid tasks to supplement demands not covered by integrated training; and which studies allow differentiation among acute response, physical adaptation, and subsequent locomotor transfer to the match.</p>
+<h3>2. Methods</h3>
+<p>&gt;Methods</p>
+<h3>2.1. Research design</h3>
+<p>A systematic review of primary studies was conducted using structured narrative synthesis and evidence mapping to analyse the correspondence between locomotor demands generated by different football training formats and those recorded during competition using GPS/GNSS technologies.</p>
+<p>The review was reported in accordance with the PRISMA 2020 statement (Page et al., 2021), while the search strategy was documented according to PRISMA-S (Rethlefsen et al., 2021). The narrative synthesis followed the applicable elements of the Synthesis Without Meta-analysis (SWiM) guideline (Campbell et al., 2020). Evidence mapping was used to organise studies according to training format, locomotor variables, sample characteristics, type of comparison, and level of inference, and to identify concentrations and gaps in the evidence (Miake-Lye et al., 2016).</p>
+<p>The unit of analysis comprised original studies conducted with football players that assessed at least one of the following components: (a) locomotor load produced during field-training tasks; (b) differences between training formats; (c) correspondence between tasks, sessions, or training and competition; or (d) longitudinal effects of training programmes on physical tests, field tasks, or GPS/GNSS variables recorded during matches.</p>
+<h3>2.2. Search strategy</h3>
+<p>The literature search was conducted in the Web of Science Core Collection and Scopus from the start of coverage in each database to 1 July 2026.</p>
+<p>A broad and sensitive search strategy was used, structured around two conceptual blocks: football and GPS/GNSS tracking technologies. Terms within each block were combined using the Boolean operator OR, and the two blocks were linked using AND: (soccer OR football) AND (GPS OR GNSS OR &quot;global positioning system&quot; OR &quot;global navigation satellite system&quot; OR &quot;tracking system&quot;)</p>
+<p>The strategy was adapted to the syntax and search fields available in each database. The complete strings, platforms, fields searched, and execution dates are presented in the supplementary material.</p>
+<p>The search identified 151 records in Web of Science and 202 in Scopus, yielding an initial total of 353 records. References were imported into Zotero, where 52 duplicates were removed. This process left 301 unique records for title and abstract screening.</p>
+<h3>2.3. Study selection</h3>
+<p>After duplicate removal, the 301 unique records were screened by title and abstract. Of these, 225 were excluded for failing to meet the thematic or methodological criteria of the review, and 76 articles were retrieved for full-text assessment.</p>
+<p>Full-text assessment examined compliance with the eligibility criteria, the role of GPS/GNSS technologies, the characteristics of the task or intervention, the type of comparator, and the availability of results on locomotor correspondence, comparison between training formats, physical adaptation, or transfer to competition.</p>
+<p>Of the 76 full-text articles assessed, 56 were excluded and 20 met the eligibility criteria and were included in the review. Reasons for full-text exclusion are presented in the PRISMA flow diagram.</p>
+<h3>2.4. Eligibility criteria</h3>
+<p>Original empirical studies conducted with football players were included if they used GPS, GNSS, or equivalent tracking technologies and reported relevant locomotor variables, such as total or relative distance, high-intensity running, high-speed running, sprinting, maximum speed, accelerations, decelerations, PlayerLoad, or high-metabolicload distance.</p>
+<p>Studies had to examine directly at least one of the following components: (a) comparison between tasks, sessions, or training and competition; (b) comparison between analytical, integrated, or hybrid tasks; or (c) longitudinal effects of an intervention on physical capacities, field tasks, or locomotor variables recorded during matches.</p>
+<p>Studies were excluded if they exclusively described competition demands, analysed only tactical or spatial variables, assessed device validity or reliability, used GPS/GNSS as a secondary measure without relevant locomotor outcomes, or provided insufficient information on the task, comparator, or results.</p>
+<p>Studies that described only the acute load of a task without providing a comparison relevant to the review question were also excluded, as were publications derived from the same sample when they did not constitute independent units of evidence.</p>
+<p>Of the 20 included studies, 12 analysed correspondence between tasks or training and competition, four compared analytical, integrated, or hybrid tasks, and four assessed physical adaptation or longitudinal transfer.</p>
+<h3>2.5. Methodological quality</h3>
+<p>The methodological quality of the 20 included studies was assessed using the Joanna Briggs Institute (JBI) critical appraisal tools, selecting the checklist corresponding to each study design. The JBI Critical Appraisal Checklist for Analytical Cross-Sectional Studies was used for observational and comparative acute-response studies, the JBI Critical Appraisal Checklist for Quasi-Experimental Studies for non-randomised interventions, and the JBI Critical Appraisal Checklist for Randomized Controlled Trials for trials with random allocation (Joanna Briggs Institute, 2020a , 2020b , 2020c).</p>
+<p>Each criterion was coded as &#x27;yes&#x27;, &#x27;no&#x27;, &#x27;unclear&#x27;, or &#x27;not applicable&#x27;, in accordance with the options established in the respective tools. In analytical cross-sectional studies, the criterion concerning the use of objective, standardised criteria to identify the condition of interest was considered not applicable because the studies assessed training tasks and locomotor demands rather than identifying a disease or clinical condition. Non-applicable criteria were excluded from the denominator.</p>
+<p>Compliance was calculated by dividing the number of affirmative responses by the total number of applicable criteria and multiplying the result by 100. For descriptive purposes only, studies were classified as having high compliance when they met 80-100% of applicable criteria, moderate compliance when they met 60-79%, and low compliance when compliance was below 60%. These cut-off points were established by the authors and do not correspond to official JBI categories.</p>
+<p>The appraisal was based not only on the percentage obtained but also on the specific unmet criteria and the main potential sources of bias. Methodological assessment was used to weight interpretation of the results but not as an automatic exclusion criterion. The full assessment is presented in Supplementary Table S1.</p>
+<h3>2.6. Data extraction</h3>
+<p>Data were extracted using a structured matrix in Microsoft Excel. For each study, sample characteristics, methodological design, training format, competitive reference, GPS/GNSS device, and locomotor variables analysed were recorded.</p>
+<p>When a study included several formats, positions, or time periods, each comparison was recorded separately while retaining the original definitions, units, and thresholds. Results were organised according to the degree of correspondence with competition, distinguishing variables with greater correspondence, underestimation, and overload. Finally, a synthesis of the locomotor correspondence in each study was produced. Figure 1 presents the PRISMA 2020 flow diagram for the identification, screening, eligibility assessment, and inclusion of studies.</p>
+<h3>3. Results</h3>
+<p>&gt;Results</p>
+<h3>3.1. Characteristics of the selected studies</h3>
+<p>The 20 included studies were distributed across three evidence blocks. Twelve analysed correspondence between tasks, sessions, or training and the demands of official, friendly, or simulated matches; four compared analytical, integrated, or hybrid tasks; and four assessed adaptations following training programmes or their possible transfer to competition.</p>
+<p>Observational or comparative repeated-measures designs predominated and focused mainly on acute responses. Four studies assessed changes following an intervention: The most frequently analysed variables were total distance, high-intensity and high-speed running, sprinting, maximum speed, accelerations, decelerations, PlayerLoad, and highmetabolic-load distance. GPS/GNSS devices commonly used sampling frequencies of 10 or 15 Hz.</p>
+<p>The thematic organisation and main results of the 20 studies are presented in Table 1. The same study may appear in more than one thematic block when it contributes evidence to several dimensions of the review.</p>
+<h3>3.2. Correspondence between integrated tasks and competition</h3>
+<p>Studies comparing tasks, sessions, or routine training with competition showed partial locomotor correspondence. In general, formats with more players and a larger area per player more closely approximated total distance and certain intense-running zones but retained deficits in sprinting, maximum speed, and peak-demand periods. Kaya et al. (2026) observed that the 8v8+1 and 10v10 formats approximated certain average demands of league, cup, and European competition, particularly total distance and high-metabolic-power distance. However, all formats underestimated sprinting, and 4v4+3 was furthest from the competitive profile.</p>
+<p>Area per player was one of the main moderating factors. Toivonen et al. (2026) found that 4v4 games with 160 and 200 m² per player better reproduced high-intensity running, although total distance, maximum speed, and peak acceleration and deceleration remained lower. Similarly, Asian-Clemente et al. (2025) showed that increasing space increased total distance, running above 21 km•h⁻¹, and peak speed, but even large formats remained below competition at high speeds. Caro et al. (2025) found that episodes of high-speed running, sprinting, and highmetabolic-load distance were more frequent during matches than during tasks. Although increasing space increased distance and metabolic power, no combination of area and objective simultaneously reproduced all competitive demands.</p>
+<p>Caldeira et al. (2022) identified a similar pattern in 10v10 formats: the 291 m²-per-player area most closely approximated matches, but correspondence varied according to the opponent and variable analysed. Transition games presented a different profile. Asian-Clemente et al. (2024) observed peak-speed values close to competition and high loads for distance, fast running, accelerations, decelerations, and PlayerLoad. These tasks functioned primarily as a locomotor overload rather than an exact reproduction of the match. The temporal reference used substantially modified the conclusions. Casamichana et al. (2025) showed that continuous 11v11 games could equal or exceed several average demands but did not consistently reproduce competitive peaks for high-speed running, sprinting, and mechanical actions above 4 m•s⁻². Sydney et al. (2022) obtained similar results in U17 players: some formats exceeded average total distance per minute, but none simultaneously reproduced one-minute peaks in all positions. Specificity also depended on playing position. Martín-García et al. (2020) found that possession games generated high exposure to accelerations and decelerations, particularly among full-backs, but reproduced high-speed running and sprinting to a lesser extent. Thus, the same task could overload certain variables and positions while understimulating others. Studies of full sessions and routine training reinforced this pattern. Vilamitjana et al. (2020) observed that possession games could approximate mean competitive heart rate, although distance covered at high intensities remained below match values. Clemente et al. (2019)found more running and sprinting in competition than in 5v5, 6v6, and 9v9 formats with goalkeepers, whereas 5v5 accumulated more accelerations.</p>
+<p>Finally, Casamichana and Castellano (2011) showed that matches produced greater total distance per minute, more volume in zones above 7 km•h⁻¹, more sprints, longer sprints, and higher maximum speed than routine sessions. The only variable higher in training was distance covered at low intensity.</p>
+<p>Table 2 summarises locomotor correspondence between training tasks or sessions and competition, distinguishing variables that were reproduced, lower, or higher relative to the competitive reference, together with the main conclusion of each study.</p>
+<p>Table 2. Correspondence of locomotor demands between training tasks or sessions and competition Author, year Training task or context Competitive reference Variables reproduced or closest to competition Variables lower than competition Variables higher than competition Main conclusion Kaya et al., 2026 4v4+3, 8v8+1, 9v9+1, and 10v10 League, domestic cup, and European competition Total distance and highmetabolic-power distance in 8v8+1 and 10v10 Sprinting, particularly in small formats Accelerations and decelerations Large formats approximated several average demands but did not reproduce the complete competitive profile.</p>
+<p>Toivonen et al., 2026 4v4 with goalkeepers at 80, 120, 160, and 200 m² per player Six official matches adjusted for effective playing time High-intensity running at 160 and 200 m² per player Total distance, maximum speed, and peak acceleration and deceleration values Intense accelerations in all formats and decelerations in the larger spaces Increasing area improved correspondence for intense running but did not produce global locomotor equivalence. Casamichana et al., 2025 11v11 with stoppages and continuous format Mean and most demanding periods of official matches Total distance and several average demands; decelerations in the continuous format Sprinting, peaks of highspeed running, and mechanical actions &gt;4 m•s⁻² Several variables relative to the match average A task could exceed average load without reproducing peak competitive periods. Caro et al., 2025 Possession, four mini-goals, and regulation goals with different areas 247 competitive records Distance and metabolic power as area increased Frequency of HSR, sprint, and HMLD episodes Acceleration density, particularly in possession and small spaces No design simultaneously reproduced all submaximal competition episodes. Asian-Clemente et al., 2025 Small, medium, and large positional games 37 official matches Total distance in large formats Distance &gt;21 km•h⁻¹, peak speed, and mechanical maxima Frequent intense accelerations and decelerations Increasing space reduced the difference, but underexposure to high speeds persisted. Asian-Clemente et al., 2024 Transition games Official matches by position Peak speed close to match values No general deficit in intense running was observed Total distance, fast running, accelerations, decelerations, and PlayerLoad Transition games acted as locomotor overload rather than an exact match replica. Caldeira et al., 2022 10v10 with goalkeepers at 195, 241, and 291 m² per player Matches and their most demanding 10 minutes Total distance and mechanical work in the largest area Certain variables relative to demanding periods No consistent pattern was identified The format with the largest area was closest, although correspondence varied according to the match, opponent, and variable analysed. Author, year Training task or context Competitive reference Variables reproduced or closest to competition Variables lower than competition Variables higher than competition Main conclusion Sydney et al., 2022 Small-, medium-, and large-sided conditioning games 29 matches by position Mean total distance per minute in several formats One-minute peaks of total distance and HSR Some average demands depending on position The games reproduced certain averages but not competitive peaks in all positions. Vilamitjana et al., 2020 6v6, 7v7, and 8v8 possession games 16 matches and two tactical systems Mean heart rate and part of the moderate-to-highspeed load Distance &gt;14.9 and &gt;19.9 km•h⁻¹ and maximum heart rate No general overload was identified Physiological correspondence was greater than locomotor correspondence. Giménez et al., 2020 Hybrid sessions with SSG, mini-goals, circuits, and LSG Two friendly matches Partial components of distance, PlayerLoad, and perceived exertion Overall set of highintensity efforts and maximum speed Some accelerations and decelerations depending on the combination No hybrid session fully reproduced competitive demands. Martín-García et al., 2020 4v4+3, 5v5+3, 7v7+3, and 8v8+3 Three-and fiveminute peak periods by position Some mechanical demands depending on format and position HSR and sprinting Accelerations and decelerations, particularly among full-backs Correspondence depended on position and the variable analysed. Clemente et al., 2019 5v5+GK, 6v6+GK, and 9v9+GK Official matches Total distance in the larger formats Running and sprinting in all formats Sum of accelerations, particularly in 5v5 Medium-sized games did not reproduce competitive sprinting, although they overloaded accelerations. Casamichana and Castellano, 2011 44 routine training sessions Seven friendly matches No relevant locomotor variable Total distance per minute, fast running, sprinting, maximum speed, and work-to-rest ratio Distance covered at low intensity Routine training was clearly below competition for relevant locomotor demands. Note. HSR: high-speed running; HMLD: high-metabolic-load distance; SSG: small-sided games; LSG: large-sided games; GK: goalkeeper; PlayerLoad: global external-load indicator.</p>
+<h3>3.3. Mechanical overload, peak periods, and positional specificity</h3>
+<p>The included studies showed that correspondence between integrated tasks and competition was not uniform across variables. The most consistent pattern was a relative overload of frequent accelerations and decelerations accompanied by underexposure to high-speed running, sprinting, and peak locomotor values. This divergence was particularly evident in small-sided games, possession tasks, and positional games. Kaya et al. (2026) observed that the 4v4+3, 8v8+1, 9v9+1, and 10v10 formats tended to generate more accelerations and decelerations than matches despite failing to reproduce competitive sprint distance. Increasing the number of players brought some average variables closer to match values but did not eliminate the difference between intermittent mechanical load and high-speed exposure. Toivonen et al. (2026) found a similar result in 4v4 games with goalkeepers. Intense accelerations exceeded those recorded in competition at all pitch sizes, while the two larger areas also overloaded decelerations. However, peak accelerations and decelerations, total distance, and maximum speed remained below match values. This shows that a task may increase the frequency of mechanical actions without reproducing their maximum magnitude. Caro et al. (2025) distinguished between the frequency of submaximal accelerationdensity episodes and the frequency of fast-running episodes. Possession games, particularly in smaller spaces, produced more acceleration-density episodes than matches. Conversely, high-speed running, sprinting, and high-metabolic-load distance occurred more frequently in competition. Reducing space therefore increased repeated changes in speed but restricted the possibility of reaching and maintaining high speeds.</p>
+<p>Asian- Clemente et al. (2025) confirmed this pattern in positional games. Although increasing area per player increased distance above 21 km•h⁻¹ and peak speed, matches retained higher values for these variables and for peak acceleration and deceleration. In turn, frequent actions above 3 m•s⁻² were more numerous during tasks. Mechanical overload was therefore concentrated in repeated actions, whereas competition imposed higher peak values. Clemente et al. (2019)also found that 5v5 with goalkeepers produced a greater sum of accelerations than 6v6, 9v9, and the match. However, running and sprinting were greater in competition. These results indicate that task intensity cannot be defined by a single variable: a format may be more demanding in accelerations and less demanding in fast displacement.</p>
+<h3>Competitive average and peak periods</h3>
+<p>The reference used to represent competition modified the assessment of specificity.</p>
+<p>Studies that compared tasks only with mean values identified more instances of apparent equivalence than those using rolling windows or peak periods. Casamichana et al. (2025) showed that large-sided games with and without stoppages could equal or exceed mean match load for numerous variables. The continuous modality even exceeded certain values from the most demanding scenarios for total distance and decelerations. Nevertheless, no task consistently reached competitive peak periods for high-speed running, sprinting, and accelerations or decelerations above 4 m•s⁻². Sydney et al. (2022) observed that different training games could exceed mean total distance per minute in matches. However, when one-minute rolling windows were used, no task simultaneously reproduced peak total distance and high-speed running across all positions. Use of the average therefore concealed relevant deficits in the most demanding scenarios.</p>
+<p>Martín-García et al. ( 2020) compared possession games with three-and five-minute peak competitive periods. Small formats greatly overloaded accelerations and decelerations in certain positions but remained below competition for high-speed running and sprinting. This combination would have been less evident had the reference been limited to the fullmatch average.</p>
+<p>Overall, the results show that assessment based on averages may overestimate locomotor correspondence. Rolling windows and peak periods provide a more demanding reference and allow deficits to be detected that do not appear when only mean values are compared.</p>
+<h3>Positional specificity</h3>
+<p>The response to the same task varied according to playing position. Studies with positional analyses showed that a task could overload certain players while simultaneously understimulating others.</p>
+<p>Martín-García et al. (2020) found the greatest mechanical overloads among full-backs. In small formats, these players reached approximately 201-217% of the accelerations and decelerations observed during peak match periods. Midfielders showed much lower values, approximately 105-140%. The same task therefore had a different relationship with competition according to position. Sydney et al. (2022) also identified interactions between format and position. Small-, medium-, and large-sided games did not homogeneously reproduce the relative demands or competitive peaks of defenders, midfielders, and attackers. No format was optimal for all positions and all variables. et al. (2020) observed that correspondence between possession games and matches was greater for centre-backs and midfielders for certain intense-running variables. However, this similarity did not extend uniformly to the remaining positions or to maximum heart rate.</p>
+<p>Asian- Clemente et al. (2024) found that transition games increased locomotor load in all positions but also partially reduced the positional differences characteristic of competition. The tasks exposed players to a more homogeneous profile of distance, speed, accelerations, and decelerations than that observed during matches. Consequently, a task may be intense while being poorly specific to functional differentiation between positions.</p>
+<p>Table 3 summarises the studies that analysed the frequency and magnitude of mechanical actions, the influence of the temporal reference used, and differences in correspondence between positions. Overall, tasks tended to accumulate more frequent accelerations and decelerations but insufficiently reproduced high-speed running, sprinting, and peak locomotor values. Correspondence was lower when peak periods were used and varied by playing position.</p>
+<p>Table 3. Mechanical overload, temporal reference, and positional specificity Author, year Task or context Dimension analysed Main demand higher in training Main demand lower in training Influence of temporal reference or position Main conclusion Kaya et al., 2026 4v4+3, 8v8+1, 9v9+1, and 10v10 Mechanical overload Accelerations and decelerations Sprinting Large formats more closely approximated average demands Proximity for some average variables coexisted with mechanical overload and a sprint deficit. Toivonen et al., 2026 4v4 with goalkeepers at 80, 120, 160, and 200 m² per player Mechanical frequency and magnitude Intense accelerations; decelerations in the larger spaces Peak acceleration and deceleration, total distance, and maximum speed Increasing area improved intense running but not peak values Tasks increased the frequency of mechanical actions without reproducing their peak magnitude. Caro et al., 2025 Possession and finishing with different areas per player Submaximal episodes Acceleration density in possession and small spaces HSR, sprinting, and HMLD Episodes were defined relative to 85% of the individual maximum Reduced spaces favoured repeated changes of speed but limited fast running. Asian-Clemente et al., 2025 Small, medium, and large positional games Mechanical overload Frequent ACC/DEC &gt;3 m•s⁻² Peak speed, distance &gt;21 km•h⁻¹, and mechanical maxima Increasing space reduced but did not eliminate differences Tasks accumulated more frequent mechanical actions, whereas matches presented higher maxima. Clemente et al., 2019 5v5+GK, 6v6+GK, and 9v9+GK Mechanical overload Sum of accelerations, particularly in 5v5 Running and sprinting The small format concentrated the greatest acceleration load Greater acceleration demand did not imply greater correspondence with competitive sprinting. Casamichana et al., 2025 11v11 with stoppages and continuous format Mean versus peak periods Some variables relative to the match average HSR, sprinting, and ACC/DEC &gt;4 m•s⁻² during peak periods Correspondence decreased when peak competitive scenarios were used Exceeding the match average did not guarantee reproduction of its most demanding periods. Sydney et al., 2022 Small-, medium-, and large-sided games Mean versus rolling peaks Certain average demands depending on position One-minute peaks of total distance and HSR No format reproduced the maxima of all positions Use of averages overestimated task correspondence. Martín-García et al., 2020 4v4+3, 5v5+3, 7v7+3, and 8v8+3 Peak periods and position ACC/DEC, particularly among full-backs HSR and sprinting Full-backs reached approximately 201-217% of competitive ACC/DEC; midfielders, 105-140% The same task produced mechanical overload and speed underexposure differently according to position. Author, year Task or context Dimension analysed Main demand higher in training Main demand lower in training Influence of temporal reference or position Main conclusion Vilamitjana et al., 2020 6v6, 7v7, and 8v8 possession games Positional specificity No general overload was identified Intense running and maximum heart rate in several positions Correspondence was greater among centre-backs and midfielders for certain variables Similarity to the match depended on position and the variable analysed. Asian-Clemente et al., 2024 Transition games Positional specificity Total distance, HSR, ACC/DEC, and PlayerLoad No general deficit in fast running was observed Tasks partially reduced locomotor differences between positions Transition games overloaded locomotion but only partially reproduced the positional differentiation of the match.</p>
+<h3>3.4. Dissociation between internal load and locomotor load</h3>
+<p>Studies combining physiological or perceptual indicators with GPS/GNSS variables showed that similarity of internal load to competition did not imply equivalent correspondence of locomotor load. Mean heart rate or rating of perceived exertion could approximate match values while high-intensity running, sprinting, maximum speed, or the work-to-rest ratio remained lower.</p>
+<p>Vilamitjana et al. (2020) compared 6v6, 7v7, and 8v8 possession games with official matches. Mean heart rate in the 6v6 and 7v7 formats was similar to competition, although maximum heart rate and distance covered at high intensities were lower. Distance above 14.9 km•h⁻¹ represented approximately 69-75% of that recorded in matches, and distance above 19.9 km•h⁻¹ also remained lower. Giménez et al. (2020) analysed hybrid sessions combining small-sided games, minigoals, ball circuits, and large-sided games. Although the sessions produced high ratings of perceived exertion and reproduced certain load components, no combination matched the full set of high-intensity efforts observed during matches. Multivariate analysis further showed that sessions with similar perceived load could present different locomotor profiles. Casamichana and Castellano (2011) found a more pronounced divergence between routine training and competition. Matches presented greater relative total distance, more sprints, longer sprints, higher maximum speed, greater PlayerLoad per minute, and a higher work-to-rest ratio. Training showed higher values only for distance covered at low intensity.</p>
+<p>Internal load and locomotor load are related but non-interchangeable dimensions. Heart rate and rating of perceived exertion reflect the player&#x27;s overall response, whereas GPS/GNSS describes the quantity, intensity, and structure of movement. Correspondence with competition therefore requires integration of both types of indicators and specific verification of exposure to high-speed running, sprinting, and maximum speed.</p>
+<p>Table 4 summarises the relationship between internal-load indicators and locomotor demands recorded during training and competition.</p>
+<p>Table 4. Correspondence between internal load and locomotor demands Author, year Training task or context Competitive reference Internal indicators close to competition Locomotor demands lower than competition Demands higher in training Main conclusion Vilamitjana et al., 2020 6v6, 7v7, and 8v8 possession games Official matches, position, and tactical system Mean heart rate in 6v6 and 7v7 Maximum heart rate and distance &gt;14.9 and &gt;19.9 km•h⁻¹ No general pattern was identified Mean cardiovascular response approximated competition, but exposure to intense running was lower. Giménez et al., 2020 Hybrid sessions with SSG, mini-goals, ball circuit, and LSG Two friendly matches Rating of perceived exertion and some global indicators High-intensity distance, maximum speed, and the overall set of competitive efforts Some accelerations and decelerations depending on the combination High perceived load did not guarantee reproduction of the competitive locomotor profile. Casamichana and Castellano, 2011 Routine training during the season Friendly matches No relevant indicator Relative total distance, fast running, sprinting, maximum speed, PlayerLoad, and workto-rest ratio Low-intensity distance Training presented lower density and lower locomotor exposure than competition.</p>
+<h3>3.5. Analytical, integrated, and hybrid tasks</h3>
+<p>Studies comparing analytical, integrated, and hybrid tasks showed that each practice structure generated a different profile of load and representativeness. Analytical tasks allowed more precise control of the physical or technical stimulus, whereas integrated tasks better preserved perceptual-decisional interaction and tended to produce more accelerations and decelerations. Hybrid sessions combined different stimuli, although no modality alone reproduced the complete set of competitive demands.</p>
+<p>Errekagorri et al. (2026) compared ball-based warm-ups, warm-ups without the ball, and pre-match protocols in highly trained female football players. The pre-match protocol produced the greatest exposure to high speeds, accelerations, decelerations, and internal load. The presence of the ball therefore did not by itself determine greater locomotor demand.</p>
+<p>Coutinho et al. (2023) compared a prescriptive task, a static possession task, and a 3v3+2 game. The integrated game preserved greater contextual interaction and acutely favoured reception oriented towards space, whereas the prescriptive task produced lower sprint distance and less perceptual-decisional variability. These results reflected acute effects and did not allow stable learning or transfer to be established. Giménez et al. (2020) analysed hybrid sessions comprising small-sided games, minigoals, ball circuits, and large-sided games. Large-sided tasks favoured distance and speed, whereas small-sided games increased accelerations and decelerations. However, no combination simultaneously reproduced intense-running distance, maximum speed, mechanical actions, and match work density. Giménez and Gómez (2019) observed that small-sided games generated more accelerations, ball circuits allowed greater control of content, and mini-goal games presented an intermediate profile. No task exactly reproduced the locomotor patterns of the competitive simulation.</p>
+<p>Overall, analytical, integrated, and hybrid tasks cannot be ordered through a simple opposition between specific and non-specific exercises. Analytical tasks facilitate stimulus control, integrated tasks better preserve the relationship among perception, decision, and action, and hybrid sessions allow complementary demands to be combined. Nevertheless, the available evidence focused on acute responses and did not establish the longitudinal superiority of one modality over another.</p>
+<p>Table 5 summarises the characteristics of analytical, integrated, and hybrid tasks, the conditions used for comparison, and the main differences observed in locomotor load and representativeness.</p>
+<p>Table 5. Comparison between analytical, integrated, and hybrid tasks Author, year Tasks or conditions compared Comparative reference Main locomotor results Main technical-perceptual or representativeness results Main conclusion Errekagorri et al., 2026 Warm-ups with the ball, without the ball, and a pre-match protocol Comparison among three protocols The pre-match protocol produced greater maximum speed, distance in high-speed zones, acceleration, deceleration, and TRIMP The presence of the ball did not by itself determine greater demand Protocol design was more influential than inclusion of the ball. Coutinho et al., 2023 Prescriptive task, static task, and 3v3+2 game Comparison among levels of decisionmaking The prescriptive task produced lower sprint distance The integrated game favoured reception oriented towards space and preserved greater contextual interaction Integrated tasks better preserved perceptualdecisional coupling, although the effects were acute. Giménez et al., 2020 Hybrid sessions with SSG, mini-goals, ball circuit, and LSG Friendly matches Large-sided games increased distance and speed; small-sided games increased accelerations and decelerations. Deficits persisted in maximum speed and intense efforts The sessions combined different levels of interaction and prescription No hybrid session fully reproduced competitive load. Giménez and Gómez, 2019 Ball circuit, smallsided games, and mini-goal games Competitive simulation Small-sided games produced more accelerations; circuits produced lower distance and overall load Circuits facilitated content control, whereas game-based tasks preserved greater interaction Each task generated a different profile and none exactly replicated competition.</p>
+<h3>3.6. Physical adaptation and transfer to competition</h3>
+<p>Longitudinal studies were less numerous than those focused on acute responses. Four investigations assessed changes following an intervention or accumulated training exposure, but only two directly analysed GPS variables during matches. Evidence on physical adaptation was therefore greater than that available on locomotor transfer to competition. Bal et al. (2025) evaluated a 10-week complementary strength programme in 32 elite U18 female players. The experimental group improved countermovement jump, Yo-Yo IR2, and several match variables, including total distance, distance covered above 23 km•h⁻¹, and maximum speed. Although these results suggest locomotor transfer, team-level allocation and the additional load in the experimental group prevent the specific effect of the intervention from being fully isolated.</p>
+<p>Jiménez Rubio et al. (2024) analysed a multicomponent programme involving mobility, stability, strength, multidirectional movement, and sprinting in 54 professional football players. Following the intervention, total distance, sprint distance and number, peak speed during matches, and countermovement jump increased. Pre-post GPS assessment provided direct evidence of locomotor transfer, although competitive metrics may have been influenced by participation, the opponent, the game model, and the phase of the season.</p>
+<p>Castaño-Zambudio et al. (2024) followed 26 professional female players and observed greater improvements in acceleration during periods in which exposure to high-intensity running was combined with resisted sprinting. However, the observational design, absence of a stable control group, and use of an acceleration test as the outcome prevent the results from being interpreted as transfer to the match.</p>
+<p>Faga et al. (2023) compared 5v5 games performed for four weeks in areas of 75 and 300 m² per player. Both formats improved 20-and 40-m sprint performance and maximum speed, with no clear differences between conditions. However, competitive variables were not assessed; therefore, the changes represent adaptations in physical tests rather than locomotor transfer.</p>
+<p>Overall, strength, sprint, multicomponent training, and small-sided-game programmes improved physical capacities and, in some cases, subsequently modified GPS variables during matches. However, improvements in acceleration, sprinting, jumping, or aerobic capacity did not by themselves demonstrate greater technical-tactical effectiveness or better competitive performance. Direct evidence of transfer came mainly from Bal et al. (2025) and Jiménez Rubio et al. (2024), although both studies were subject to the influence of the collective and competitive context.</p>
+<p>Table 6 summarises the interventions, outcomes assessed, level of transfer observed, and main methodological limitations of the longitudinal studies.</p>
+<p>Table 6. Physical adaptation and transfer to competition Author, year Intervention or exposure Comparator and design Observed adaptations Transfer assessed Main limitations Main conclusion Bal et al., 2025 Ten-week strength programme with two sessions per week Experimental team versus control team; pre-post measures Improvement in CMJ and Yo-Yo IR2 Increase in total distance, distance &gt;23 km•h⁻¹, and maximum speed during matches Team-level allocation, additional load in the experimental group, and possible influence of the collective context The programme was associated with physical adaptations and greater locomotor expression during matches. Jiménez Rubio et al., 2024 Ten-week multicomponent programme of mobility, stability, strength, multidirectional movement, and sprinting General physical programme; prepost measures Improvement in CMJ Increase in total distance, sprint distance, number of sprints, and peak speed during matches Intervention conducted over three seasons and possible influence of participation, opponent, and game model Provided direct evidence of locomotor transfer to match GPS variables. Castaño-Zambudio et al., 2024 Exposure to intense running, game-based training, and resisted sprinting Comparison between periods with different stimuli Improvement in acceleration, particularly when high intensity was combined with resisted sprinting GPS variables during matches were not assessed Observational design, without random allocation or a stable control group The combination of stimuli was associated with acceleration adaptation but did not demonstrate transfer to competition. Faga et al., 2023 Four weeks of 5v5 games at 75 and 300 m² per player Small area versus large area Improvement in 20-and 40-m sprint performance and maximum speed in both groups Locomotor variables during matches were not assessed Small sample, brief intervention, and absence of a group without specific training Both formats produced adaptations in physical tests, but competitive transfer was not assessed.</p>
+<h3>4. Discussion</h3>
+<p>&gt;Discussion</p>
+<h3>4.1. Locomotor specificity is partial and multidimensional</h3>
+<p>The main finding of this review was that no training modality consistently reproduced the complete set of locomotor demands of competition. Integrated tasks better preserved the perceptual, decisional, and tactical interaction inherent to football, but their locomotor correspondence depended on the variable analysed, practice format, available area, player position, and competitive reference used. Large formats more frequently approximated total distance and certain intense-running zones, whereas small-sided games concentrated more accelerations and decelerations. However, high-speed running, sprinting, maximum speed, and the most demanding competitive periods were reproduced less consistently (Kaya et al., 2026; Toivonen et al., 2026; Caro et al., 2025; Asian-Clemente et al., 2025).</p>
+<p>These results challenge a dichotomous conception of specificity based exclusively on the presence or absence of the ball. A task may be highly representative from a technicaltactical perspective yet insufficient for certain locomotor demands. Conversely, a prescribed task may ensure precise exposure to speed or sprinting without preserving the information sources that guide action during the match. Specificity should therefore be understood as a relationship among the task, the variable assessed, the player, and the competitive reference, rather than as a global property of the exercise (Aguilar, 2026a (Aguilar, , 2026b;; Gonzalez-Artetxe et al., 2026).</p>
+<h3>4.2. Space facilitates intense running but does not guarantee competitive equivalence</h3>
+<p>Area per player was one of the constraints that most consistently modified the locomotor response. Increasing space generally increased total distance, high-intensity running, and maximum speed, whereas reduced spaces favoured a higher frequency of accelerations, decelerations, and changes of direction (Castillo et al., 2020; Castillo-Rodríguez et al., 2023).</p>
+<p>The included studies confirmed this pattern.</p>
+<p>Toivonen et al. (2026) observed greater correspondence for high-intensity running in games performed with 160 and 200 m² per player, although total distance, maximum speed, and peak acceleration and deceleration remained below competition. Asian-Clemente et al. (2025) likewise found that increasing space raised distance above 21 km•h⁻¹ and peak speed, but even large formats maintained underexposure relative to matches. Caldeira et al. (2022) identified closer competitive approximation in the 291 m²-per-player format, although correspondence varied according to the opponent and variable analysed.</p>
+<h3>4.3. The frequency and magnitude of mechanical actions must be differentiated</h3>
+<p>One of the most consistent patterns was the coexistence of a high frequency of accelerations and decelerations during tasks with peak values below those recorded in competition. Small-sided games allow numerous changes of speed to accumulate in limited spaces, but these actions do not necessarily reach the magnitude observed during the most demanding competitive periods (Kaya et al., 2026; Toivonen et al., 2026; Clemente et al., 2019). Caro et al. (2025) showed that possession tasks, particularly in small spaces, produced more acceleration-density episodes than matches, whereas episodes of high-speed running, sprinting, and high-metabolic-load distance were more frequent in competition. Asian-Clemente et al. ( 2025) likewise found more frequent actions above 3 m•s⁻² during tasks but higher peak speeds and peak mechanical values during matches.</p>
+<h3>4.4. The competitive reference modifies task assessment</h3>
+<p>Correspondence was greater when tasks were compared with mean match values and lower when the reference shifted to effective playing time or peak periods calculated using rolling windows. This indicates that the competitive average may conceal episodes of high demand and overestimate a task&#x27;s capacity to prepare the player for the most critical scenarios (Martín-García et al., 2018; Díez et al., 2025a Díez et al., , 2025b)). Casamichana et al. (2025) showed that continuous 11v11 games could equal or exceed several average demands but did not consistently reproduce peaks for high-speed running, sprinting, and mechanical actions above 4 m•s⁻². Sydney et al. (2022) observed that some formats exceeded mean total distance per minute, although none simultaneously reproduced one-minute rolling peaks across all positions. Martín-García et al. ( 2020) obtained similar results when comparing possession games with three-and five-minute peak periods.</p>
+<h3>4.5. Nominal position does not guarantee positional specificity</h3>
+<p>The response to the same task varied according to playing position. Martín-García et al. (2020) observed particularly high overloads of accelerations and decelerations among full-backs, whereas midfielders showed lower percentages relative to peak competitive periods. Sydney et al. (2022) also identified interactions between format and position, with no game reproducing all demands for defenders, midfielders, and attackers.</p>
+<p>Asian- Clemente et al. (2024) showed that transition games increased locomotor load in all positions but partially reduced the functional differences observed during matches. Similarly, Vilamitjana et al. (2020) found greater correspondence among centre-backs and midfielders for certain variables, but not across all positions or indicators.</p>
+<h3>4.6. Internal load does not replace locomotor information</h3>
+<p>Similarity of mean heart rate or rating of perceived exertion to competition did not guarantee equivalent exposure to fast running, sprinting, or maximum speed. Vilamitjana et al. (2020) observed that 6v6 and 7v7 games reached mean heart-rate values similar to matches but remained lower for distance covered above 14.9 and 19.9 km•h⁻¹. Giménez et al. (2020) likewise showed that sessions with high or similar perceivedexertion values could present different locomotor profiles depending on the combination of small-sided games, circuits, and large formats. Casamichana and Castellano (2011) found a more pronounced divergence: competition exceeded routine training for relative total distance, sprinting, maximum speed, PlayerLoad per minute, and the work-to-rest ratio, even though training could be perceived as demanding.</p>
+<h3>4.7. Complementary function of analytical and hybrid tasks</h3>
+<p>Comparative evidence on analytical, integrated, and hybrid tasks was more limited than that available for small-sided games and integrated formats. Nevertheless, the studies showed that each modality generates a different profile of control and representativeness. Errekagorri et al. (2026) observed that the pre-match protocol produced higher maximum speed, greater exposure to high-speed zones, and more intense mechanical actions than warm-ups with or without the ball. This demonstrates that the presence of the ball does not by itself determine the magnitude of the locomotor stimulus. Coutinho et al. (2023), in turn, found that the integrated game better preserved perceptual-decisional interaction, whereas prescriptive tasks reduced contextual variability. Giménez et al. (2020) and Giménez and Gómez (2019)showed that large-sided games favoured distance and speed, small-sided games accumulated more accelerations and decelerations, and circuits facilitated control of specific content. However, no modality or combination simultaneously reproduced all competitive demands.</p>
+<h3>4.8. Physical adaptation and transfer to the match are not equivalent</h3>
+<p>Longitudinal studies were scarce and showed a clear difference between improving a physical capacity and subsequently modifying locomotor activity during matches. Faga et al. (2023) observed improvements in 20-and 40-m sprint performance and maximum speed after 5v5 games but did not assess competitive variables. Castaño-Zambudio et al. (2024) found acceleration improvements associated with the combination of intense running and resisted sprinting, although the primary outcome was a physical test rather than activity during matches.</p>
+<p>Bal et al. (2025) and Jiménez Rubio et al. (2024) provided more direct evidence because they recorded competitive GPS variables before and after the interventions. Bal et al. (2025) observed improvements in total distance, distance above 23 km•h⁻¹, and maximum speed, whereas Jiménez Rubio et al. (2024) identified increases in total distance, sprint distance, number of sprints, and peak speed.</p>
+<h3>5. Conclusions</h3>
+<p>The reviewed evidence shows that locomotor specificity in football is partial and multidimensional. No task consistently reproduced the complete set of competitive demands, and the degree of correspondence depended on the format, variable analysed, player characteristics, and match reference used. The presence of the ball did not by itself guarantee greater locomotor similarity to competition.</p>
+<p>Increasing space favoured total distance, high-intensity running, and maximum speed but did not ensure reproduction of sprinting or the most demanding competitive periods. Reduced spaces, in turn, increased the frequency of accelerations and decelerations, although these actions did not necessarily reach the maximum magnitude observed in matches.</p>
+<p>Assessment of correspondence was conditioned by the temporal reference. Tasks more frequently approximated mean competition values than peak periods obtained using rolling windows. Therefore, stating that a task reproduces the match requires specification of the variable, duration analysed, normalisation criterion, and player position.</p>
+<p>The response to the same task was also not homogeneous across playing positions. Retaining the nominal position did not guarantee true positional specificity, because some tasks overloaded certain variables in some players while understimulating others in different positions. Prescription should therefore be based on individual and positional references.</p>
+<p>Internal load and locomotor load provided complementary but non-interchangeable information. A heart rate or rating of perceived exertion close to competition did not imply equivalent exposure to high-speed running, sprinting, or maximum speed. Task assessment requires integration of internal and external indicators.</p>
+<p>Analytical, integrated, and hybrid tasks showed different functions. Analytical tasks allowed better control of locomotor dose; integrated tasks more faithfully preserved the relationship among perception, decision, and action; and hybrid tasks combined complementary stimuli. The evidence did not support the general superiority of any modality, but rather their coordinated use according to the intended objective.</p>
+<p>Finally, improvements in sprinting, acceleration, jumping, or aerobic capacity should be interpreted as physical adaptations rather than automatic transfer to the match. Direct evidence of locomotor transfer was scarce and was conditioned by collective and competitive factors. Consequently, the most coherent planning approach is to combine representative tasks with complementary and individualised content, subsequently verifying whether the adaptations obtained are expressed during competition.</p>
+<p>Appendix. Methodological quality assessment of the selected studies Supplementary Table S1. Methodological quality assessment of the 20 selected studies using JBI tools</p>
+<p>ID Study Design assessed JBI tool Yes/applicable No or unclear Compliance Rating Main methodological limitations 52 Errekagorri et al. (2026) Analytical crosssectional with repeated measures JBI Analytical Cross-Sectional 6/7 1 85.7% High Single team; limited control of confounding variables and dependence between observations. 115 Kaya et al. (2026) Retrospective comparative observational JBI Analytical Cross-Sectional 6/7 1 85.7% High Retrospective design; single-team sample and incomplete control of the competitive context. 124 Toivonen et al. (2026) Comparative observational with repeated measures JBI Analytical Cross-Sectional 7/7 0 100% High Single-team sample and small number of matches, although measurement and analysis were appropriate. 329 Casamichana et al. (2025) Comparative observational JBI Analytical Cross-Sectional 7/7 0 100% High Limited number of sessions and matches; possible dependence among records from the same player. 352 Caro et al. (2025) Longitudinal comparative observational JBI Analytical Cross-Sectional 7/7 0 100% High Small individual sample despite the large number of records; data from a single team. 419 Bal et al. (2025) Quasi-experimental with comparator group JBI Quasi-Experimental 7/9 2 77.8% Moderate Allocation by team, absence of individual randomisation, and additional load in the experimental group. 698 Asian-Clemente et al. (2025) Longitudinal comparative observational JBI Analytical Cross-Sectional 7/7 0 100% High Single team; unequal exposure among players and possible dependence of repeated observations. 776 Castaño-Zambudio et al. (2024) Longitudinal observational JBI Analytical Cross-Sectional 4/7 3 57.1% Low Absence of a stable control group, non-random allocation, and confounding between training periods. 975 Asian-Clemente et al. (2024) Comparative observational by position JBI Analytical Cross-Sectional 7/7 0 100% High Single-team sample and possible inequality in the number of records by position. 1062 Jiménez Rubio et al. (2024) Quasi-experimental with comparator group JBI Quasi-Experimental 8/9 1 88.9% High Conducted over several seasons, with incomplete control of opponent, tactics, participation, and match context. 1123 Faga et al. (2023) Randomised controlled trial JBI Randomized Controlled Trial 9/13 4 69.2% Moderate Small sample; blinding infeasible or not reported; absence of a no-intervention group and brief follow-up. ID Study Design assessed JBI tool Yes/applicable No or unclear Compliance Rating Main methodological limitations 1378 Coutinho et al. (2023) Within-subject prepost comparison JBI Analytical Cross-Sectional 7/7 0 100% High Small sample and exclusively acute effects, without retention or learning assessment. 1713 Caldeira et al. (2022) Comparative observational JBI Analytical Cross-Sectional 6/7 1 85.7% High Only three matches; single team and limited control of the opponent and competitive context. 1816 Sydney et al. (2022) Longitudinal observational by position JBI Analytical Cross-Sectional 7/7 0 100% High Unequal distribution of observations by player, format, and playing position. 2304 Vilamitjana et al. (2020) Observational with repeated measures JBI Analytical Cross-Sectional 7/7 0 100% High Single team; possible contextual differences between tactical systems and matches. 2350 Giménez et al. (2020) Comparative with repeated measures JBI Analytical Cross-Sectional 6/7 1 85.7% High Small sample and comparison with only two friendly matches; possible pseudoreplication. 2393 Martín-García et al. (2020) Longitudinal observational by position JBI Analytical Cross-Sectional 7/7 0 100% High Single team and unequal number of records by format and playing position. 2546 Giménez and Gómez (2019) Comparative with repeated measures JBI Analytical Cross-Sectional 3/7 4 42.9% Low/provisional Insufficient methodological information; small sample, simulated comparator, and limited control of confounders. 2643 Clemente et al. (2019) Comparative observational JBI Analytical Cross-Sectional 5/7 2 71.4% Moderate Only four matches; limited control of contextual factors and possible dependence of observations. 3463 Casamichana and Castellano (2011) Longitudinal observational JBI Analytical Cross-Sectional 5/7 2 71.4% Moderate Global comparison of training and competition, task heterogeneity, and incomplete control of confounders.</p>
+<p>Note. The percentage was calculated as the number of affirmative responses divided by the number of applicable criteria, excluding items considered not applicable. The following descriptive ranges were used: high quality, 80-100%; moderate, 60-79%; and low, &lt;60%. The score was used as descriptive support and not as a psychometric measure or an automatic exclusion criterion. Results and methodological characteristics were cross-checked against the study extraction matrix.</p>
+<p>Supplementary Table S1. JBI critical appraisal of the 20 selected studies</p>
+<h3>References</h3>
+<p>References</p>
+<p>Aguilar, A. (2026a). From exercise-based prevention to functional availability in football: Functional indicators, injury, return to play, and limits of transfer to performance [Preprint].</p>
+<p>SportRxiv. https://doi.org/10.51224/SportRxiv.979</p>
+<p>Aguilar, A. (2026b). Physical preparation in soccer and transfer to the game: An umbrella review based on a relational evidence framework [Preprint]. SportRxiv. https://doi.org/10.51224/SportRxiv.978</p>
+<p>Asian-Clemente, J. A., Beltran-Garrido, J. V., &amp; Requena, B. (2025). Different sizes of position games and official matches in youth professional soccer players. Biology of Sport, 42(2), 177-185. https://doi.org/10.5114/biolsport.2025.144297</p>
+<p>Asian-Clemente, J. A., Rabano-Muñoz, A., Suarez-Arrones, L., &amp; Requena, B. (2024). Analysis of differences in running demands between official matches and transition games of young professional soccer players according to the playing position. Journal of Human Kinetics, 92, 121-131. https://doi.org/10.5114/jhk/175339</p>
+<p>Asín-Izquierdo, I., Galiano, C., Nakamura, F. Y., Pareja-Blanco, F. H., &amp; Asian- Clemente, J. A. (2026). You play the way you train: The influence of accumulated weekly training loads on match physical performance in soccer players. Journal of Human Kinetics, 101(Special Issue), 5-20. https://doi.org/10.5114/jhk/208874</p>
+<p>Bal, S. P., Martínez-Aranda, L. M., Krustrup, P., &amp; Raya-González, J. (2025). Impact of a 10-week strength training program on physical performance and match external load in young elite female soccer players. Journal of Functional Morphology and Kinesiology, 10(3), 289. https://doi.org/10.3390/jfmk10030289</p>
+<p>Caldeira, R., Gouveia, É., Ihle, A., Marques, A., Clemente, F., Lopes, H., Henriques, R., &amp; Sarmento, H. (2022). The relationship between different large-sided games and official matches on professional football players&#x27; locomotor intensity. International Journal of Environmental Research and Public Health, 19(7), 4214. https://doi.org/10.3390/ijerph19074214</p>
+<p>Campbell, M., McKenzie, J. E., Sowden, A., Katikireddi, S. V., Brennan, S. E., Ellis, S., Hartmann-Boyce, J., Ryan, R., Shepperd, S., Thomas, J., Welch, V., &amp; Thomson, H. (2020). Synthesis without meta-analysis (SWiM) in systematic reviews: Reporting guideline. BMJ, 368, l6890. https://doi.org/10.1136/bmj.l6890</p>
+<p>Caro, E., Lapuente-Sagarra, M., Caparrós, T., Campos-Vázquez, M. Á., &amp; Pajón, D. (2025). Submaximal intensity periods in game-based drills vs. match demands in professional football. Frontiers in Sports and Active Living, 7, 1666652. https://doi.org/10.3389/fspor.2025.1666652</p>
+<p>Caro, E., Lapuente-Sagarra, M., Caparrós, T., Pajón, D., &amp; Campos-Vázquez, M. Á. (2024). Analysis of the submaximal intensity periods during the competitive microcycle in professional football players. Apunts. Educació Física i Esports, 158, 52-62. https://doi.org/10.5672/apunts.2014-0983.es.(2024/4).158.06</p>
+<p>Casamichana, D., &amp; Castellano, J. (2011). Physical demands in semi-professional football players: Is training carried out the same as competition? Cultura, Ciencia y Deporte, 6(17), 121-127. https://doi.org/10.12800/ccd.v6i17.39</p>
+<p>Casamichana, D., Castellano, J., &amp; Castagna, C. (2012). Comparing the physical demands of friendly matches and small-sided games in semiprofessional soccer players. Journal of Strength and Conditioning Research, 26(3), 837-843. https://doi.org/10.1519/JSC.0b013e31822a61cf</p>
+<p>Casamichana, D., Ulloa, I., Agirrezabalaga, O., Etxeazarra, I., González de Suso, J. M., Azurza, A., Calzon, B., Arrieta, J. M., Sasiain, I., Ollora, J., Barba, E., Erkizia, B., Lazkano, A., Clemente, F. M., &amp; Castellano, J. (2025). Can we replicate the most demanding periods of official football matches in large-sided training games? Journal of Functional Morphology and Kinesiology, 10(4), 410. https://doi.org/10.3390/jfmk10040410</p>
+<p>Castaño-Zambudio, A., Repullo, C., &amp; Jiménez-Reyes, P. (2024). Enhancing acceleration capabilities in professional women&#x27;s football players: A comparative analysis of game- based versus resisted sprint trainings. Applied Sciences, 14(22), 10327. https://doi.org/10.3390/app142210327</p>
+<p>Castillo, D., Raya-González, J., Clemente, F. M., &amp; Yanci, J. (2020). The influence of offside rule and pitch sizes on the youth soccer players&#x27; small-sided games external loads. Research in Sports Medicine, 28(3), 324-338. https://doi.org/10.1080/15438627.2020.1739687</p>
+<p>Castillo-Rodríguez, A., Durán-Salas, Á., Giménez, J. V., Onetti-Onetti, W., &amp; Suárez- Arrones, L. (2023). The influence of pitch dimensions during small-sided games to reach match physical and physiological demands on youth soccer players. Sensors, 23(3), 1299. https://doi.org/10.3390/s23031299</p>
+<p>Cavaca, M. L., Valamatos, M. J., Carita, A. I., Marques, T., Pinho, G. R., &amp; Fatela, P. (2025). External training load dynamic during short-term and long-term periods in an elite football team. Sport Sciences for Health, 21(3), 2115-2123. https://doi.org/10.1007/s11332-025-01440-8</p>
+<p>Clemente, F. M., Sarmento, H., Rabbani, A., Van Der Linden, C. M. I., Kargarfard, M., &amp; Costa, I. T. (2019). Variations of external load variables between medium-and large- sided soccer games in professional players. Research in Sports Medicine, 27(1), 50-59. https://doi.org/10.1080/15438627.2018.1511560</p>
+<p>Coutinho, D., Kelly, A. L., Santos, S., Figueiredo, P., Pizarro, D., &amp; Travassos, B. (2023). Exploring the effects of tasks with different decision-making levels on ball control, passing performance, and external load in youth football. Children, 10(2), 220. https://doi.org/10.3390/children10020220</p>
+<p>Díez, A., Bataller-Cervero, A. V., Mainer-Pardos, E., Roso-Moliner, A., Arjol-Serrano, J. L., &amp; Lozano, D. (2025). Comparison of the worst-case scenarios between training and competition weeks for each playing position in an elite football season. Biology of Sport, 42(4), 135-144. https://doi.org/10.5114/biolsport.2025.148538</p>
+<p>Díez, A., Lozano, D., Arjol-Serrano, J. L., Bataller-Cervero, A. V., Roso-Moliner, A., &amp; Mainer-Pardos, E. (2025). Training tasks vs. match demands: Do football drills replicate worst-case scenarios? Applied Sciences, 15(15), 8172. https://doi.org/10.3390/app15158172</p>
+<p>Dou, Y., Zhang, W., Xu, H., Lyu, X., Wang, Y., Zhang, J., Lv, J., Li, Y., Hu, Y., Zhang, B., &amp; Ren, D. (2026). Unilateral flywheel training enhances eccentric braking capacity, change-of-direction performance, and match acceleration-deceleration in soccer players. Applied Sciences, 16(4), 2134. https://doi.org/10.3390/app16042134</p>
+<p>Errekagorri, I., Olaizola, A., Castellano, J., Abade, E., &amp; Silva, H. (2026). Comparative analysis of physical demands and physiological responses of different warm-up protocols in highly trained female football players. Sensors, 26(10), 3207. https://doi.org/10.3390/s26103207</p>
+<p>Faga, J., Bishop, C., &amp; Maloney, S. J. (2023). Does size matter? Effects of small versus large pitch small-sided game training on speed and endurance in collegiate soccer players. International Journal of Sports Science &amp; Coaching, 18(6), 2033-2043. https://doi.org/10.1177/17479541221126955</p>
+<p>Fernández-Jávega, G., Castellano-Galvañ, I., Moya-Ramón, M., &amp; Peña-González, I. (2025). Maturity-related responses to small-sided games in youth football. Sensors, 26(1), 134. https://doi.org/10.3390/s26010134</p>
+<p>Galiano, C., Nakamura, F. Y., Ribeiro, J., Asín-Izquierdo, I., &amp; Asian-Clemente, J. A. (2026). More matches, less time: How load ratios reveal gaps between training and competition in football. Journal of Strength and Conditioning Research, 40(5), e500- e505. https://doi.org/10.1519/JSC.0000000000005366</p>
+<p>Giménez, J. V., Castellano, J., Lipinska, P., Zasada, M., &amp; Gómez, M.-Á. (2020). Comparison of the physical demands of friendly matches and different types of on-field integrated training sessions in professional soccer players. International Journal of Environmental Research and Public Health, 17(8), 2904. https://doi.org/10.3390/ijerph17082904</p>
+<p>Giménez, J. V., &amp; Gomez, M. A. (2019). Relationships among circuit training, small- sided and mini goal games, and competition in professional soccer players: A comparison of on-field integrated training routines. Journal of Strength and Conditioning Research, 33(7), 1887-1896. https://doi.org/10.1519/JSC.0000000000002804</p>
+<p>Gonzalez-Artetxe, A., Lombardero, S., Folgado, H., Castellano, J., &amp; Los Arcos, A. (2026). Exploring possession games in women&#x27;s football: A multidimensional approach. Montenegrin Journal of Sports Science and Medicine, 15(1). https://doi.org/10.26773/mjssm.260304</p>
+<p>Harkness-Armstrong, A., Till, K., Datson, N., &amp; Emmonds, S. (2021). Whole and peak physical characteristics of elite youth female soccer match-play. Journal of Sports Sciences, 39(12), 1320-1329. https://doi.org/10.1080/02640414.2020.1868669</p>
+<p>Jiménez Rubio, S., Estévez Rodríguez, J. L., Escamilla Galindo, V., Jiménez-Sáiz, S. L., &amp; Del Coso, J. (2024). Effects of a 10-week athletic performance program on match performance variables in male professional football players. Frontiers in Sports and Active Living, 6, 1496895. https://doi.org/10.3389/fspor.2024.1496895</p>
+<p>Joanna Briggs Institute. (2020a). Checklist for analytical cross-sectional studies. Joanna Briggs Institute.</p>
+<p>Joanna Briggs Institute. (2020b). Checklist for quasi-experimental studies: Non- randomized experimental studies. Joanna Briggs Institute.</p>
+<p>Joanna Briggs Institute. (2020c). Checklist for randomized controlled trials. Joanna Briggs Institute.</p>
+<p>Kavanagh, R., Carling, C., Malone, S., Di Michele, R., Morgans, R., &amp; Rhodes, D. (2024). &#x27;Bridging the gap&#x27;: Differences in training and match physical load in 1st team and U23 players from the English Premier League. International Journal of Sports Science &amp; Coaching, 19(3), 1011-1018. https://doi.org/10.1177/17479541231186227</p>
+<p>Kaya, K., Tarakci, S., &amp; Gurol, B. (2026). Comparative analysis of performance data from various small-sided games with match data. BMC Sports Science, Medicine &amp; Rehabilitation, 18(1), 217. https://doi.org/10.1186/s13102-026-01661-5</p>
+<p>Martín-García, A., Casamichana, D., Díaz, A. G., Cos, F., &amp; Gabbett, T. J. (2018). Positional differences in the most demanding passages of play in football competition. Journal of Sports Science &amp; Medicine, 17(4), 563-570.</p>
+<p>Martín-García, A., Castellano, J., Méndez-Villanueva, A., Gómez-Díaz, A., Cos, F., &amp; Casamichana, D. (2020). Physical demands of ball possession games in relation to the most demanding passages of a competitive match. Journal of Sports Science &amp; Medicine, 19(1), 1-9.</p>
+<p>Miake-Lye, I. M., Hempel, S., Shanman, R., &amp; Shekelle, P. G. (2016). What is an evidence map? A systematic review of published evidence maps and their definitions, methods, and products. Systematic Reviews, 5, 28. https://doi.org/10.1186/s13643-016- 0204-x Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T. C., Mulrow, C. D., Shamseer, L., Tetzlaff, J. M., Akl, E. A., Brennan, S. E., Chou, R., Glanville, J., Grimshaw, J. M., Hróbjartsson, A., Lalu, M. M., Li, T., Loder, E. W., Mayo-Wilson, E., McDonald, S., … Moher, D. (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. BMJ, 372, n71. https://doi.org/10.1136/bmj.n71</p>
+<p>Romero-Moraleda, B., Nedergaard, N. J., Morencos, E., Casamichana, D., Ramirez- Campillo, R., &amp; Vanrenterghem, J. (2021). External and internal loads during the competitive season in professional female soccer players according to their playing position: Differences between training and competition. Research in Sports Medicine, 29(5), 449-461. https://doi.org/10.1080/15438627.2021.1895781</p>
+<p>Sydney, M. G., Wollin, M., Chapman, D. W., Ball, N., &amp; Mara, J. K. (2022). Do conditioning-focused various-sided training games prepare elite youth male soccer players for the demands of competition? Biology of Sport, 39(4), 825-832. https://doi.org/10.5114/biolsport.2022.109454</p>
+<p>Toivonen, R.-M., Rantalainen, T., &amp; Walker, S. (2026). The impact of varying small- sided games&#x27; pitch sizes on replicating official match physical demands during effective playing time in male professional soccer players. International Journal of Performance Analysis in Sport, 26(2), 310-327. https://doi.org/10.1080/24748668.2025.2490867</p>
+<p>Vilamitjana, J., Heinze, G., Verde, P., &amp; Calleja-González, J. (2020). Comparison of physical demands between possession games and matches in football. Apunts: Educación Física y Deportes, 141, 75-86. https://doi.org/10.5672/apunts.2014-0983.es.(2020/3).141.09</p>
+<p>Bal et al. (2025), Castaño-Zambudio et al. (2024), Jiménez Rubio et al. (2024), and Faga et al. (2023). Most samples comprised male professional, semiprofessional, or elite-academy football players. Female participation was concentrated in the studies by Errekagorri et al. (2026), Bal et al. (2025), and Castaño-Zambudio et al. (2024).</p>
+<p>I4 I5 I6 I7 I8 I9 I10 I11 I12 I13 Yes/applicable RatingErrekagorri et al. (2026) Analytical cross-sectional Y Y Y Y N Y Y NA NA NA NA NA NA 6/7 High Kaya et al. (2026) Analytical cross-sectional Y Y Y Y N Y Y NA NA NA NA NA NA 6/7 High Toivonen et al. (2026) Analytical cross-sectional Y Y Y Y Y Y Y NA NA NA NA NA NA 7/7 High Casamichana et al. (2025) Analytical cross-sectional Y Y Y Y Y Y Y NA NA NA NA NA NA 7/7 High Caro et al. (2025) Analytical cross-sectional Y Y Y Y Y Y Y NA NA NA NA NA NA 7/7 High Bal et al. (2025) Quasi-experimental Y Y Y Y N ? Y Y Y NA NA NA NA 7/9 Moderate Asian-Clemente et al. (2025) Analytical cross-sectional Y Y Y Y Y Y Y NA NA NA NA NA NA 7/7 High Castaño-Zambudio et al. (2024) Analytical cross-sectional Y Y Y N N Y N NA NA NA NA NA NA 4/7 Low Asian-Clemente et al. (2024) Analytical cross-sectional Y Y Y Y Y Y Y NA NA NA NA NA NA 7sectional Y Y Y Y Y Y Y NA NA NA NA NA NA 7/7 High Caldeira et al. (2022) Analytical cross-sectional Y Y Y Y N Y Y NA NA NA NA NA NA 6/7 High Sydney et al. (2022) Analytical cross-sectional Y Y Y Y Y Y Y NA NA NA NA NA NA 7/7 High Vilamitjana et al. (2020) Analytical cross-sectional Y Y Y Y Y Y Y NA NA NA NA NA NA 7/7 High Giménez et al. (2020) Analytical cross-sectional Y Y Y Y N Y Y NA NA NA NA NA NA 6/7 High Martín-García et al. (2020) Analytical cross-sectional Y Y Y Y Y Y Y NA NA NA NA NA NA 7/7 High Giménez and Gómez (2019) Analytical cross-sectional Y Y ? N N Y N NA NA NA NA NA NA 3/7 Low/provisional Clemente et al. (2019) Analytical cross-sectional Y Y Y N N Y Y NA NA NA NA NA NA 5/7 Moderate Casamichana and Castellano (2011) Analytical cross-sectional Y Y Y N N Y Y NA NA NA NA NA NA 5/7 Moderate</p>
+<p>Table 1. Thematic organisation of the 20 included studies</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
