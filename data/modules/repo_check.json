@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "989_v1",
   "991_v1",
   "993_v2",
   "994_v1",
@@ -488,6 +489,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  The OSF project https://osf.io/6bukj is private. Metacheck examined the files through the view_only link. As the preprint is public, and the OSF Files are accessible to anyone, consider making the OSF project public.\n-  We found 2 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 2 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "989_v1",
+   "title": "The Loneliness at the Top: An Extreme-Value and Order-Statistics Analysis of the Gap Between Messi and the Rest",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/989",
+   "published": "2026-07-27",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 56 files in 1 repository.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We could not classify 16 files.\n-  We found 1 file naming problem to fix.",
    "findings": []
   }
  ]

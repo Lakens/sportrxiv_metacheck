@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "989_v1",
   "991_v1",
   "993_v2",
   "994_v1",
@@ -1344,6 +1345,44 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "989_v1",
+   "title": "The Loneliness at the Top: An Extreme-Value and Order-Statistics Analysis of the Gap Between Messi and the Rest",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/989",
+   "published": "2026-07-27",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "00_extender_datos_2006_2009.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(worldfootballR) : there is no package called ‘worldfootballR’",
+     "missing_files": null
+    },
+    {
+     "file": "01_datos_limpieza.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "big5_player_standard.rds"
+    },
+    {
+     "file": "r_scripts/return_level_legible.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'ajuste' not found",
+     "missing_files": null
+    },
+    {
+     "file": "return_level_legible.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'ajuste' not found",
+     "missing_files": null
+    }
+   ],
+   "scripts": 9
   }
  ]
 }

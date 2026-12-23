@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "989_v1",
   "991_v1",
   "993_v2",
   "994_v1",
@@ -1219,6 +1220,37 @@
     {
      "sentence": "In the CS condition, pre-post differences in MPV were comparatively small and did not reach statistical significance across the loading spectrum (all p > 0.05), indicating a more stable relative L-V relationship over time.",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "989_v1",
+   "title": "The Loneliness at the Top: An Extreme-Value and Order-Statistics Analysis of the Gap Between Messi and the Rest",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/989",
+   "published": "2026-07-27",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 imprecise *p* values out of 15 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "The observed gap between Messi (2012-13) and Cristiano Ronaldo (2014-15) is not anomalous under the estimated tail model (p ≈ 0.55): a separation of that magnitude is an expected product of a heavy tail, not evidence of a case apart.",
+     "mark": "p ≈ 0.55",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "By abandoning the normal approximation and correctly tting the tail distribution, the observed spacing turns out to be statistically compatible with the model (p ≈ 0.55), demystifying the notion of anomaly along this isolated dimension.",
+     "mark": "p ≈ 0.55",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The rst how far Messi is from the historical second place turns out not to be anomalous once the tail of the distribution is correctly tted: a gap of 0.08 in G+A/90 relative to Ronaldo is, under the estimated GPD model, an outcome that would occur in more than half of the simulated replicates (p ≈ 0.55).",
+     "mark": "p ≈ 0.55",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Using extreme value theory (POT/GPD t) in place of the normality assumption behind the viral claim, and a spacing test between the two largest order statistics to answer that question directly, the answer is no: the point-wise distance to Cristiano Ronaldo is consistent with what a tail of this shape produces by chance (p ≈ 0.55).",
+     "mark": "p ≈ 0.55",
      "note": "imprecise"
     }
    ]
