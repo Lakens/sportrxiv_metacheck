@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "974_v1",
   "975_v1",
   "976_v1",
   "977_v1",
@@ -729,6 +730,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "974_v1",
+   "title": "Effects of a Stretching-Based Adapted Physical Activity Program on Low Back Pain-Related Physical and Psychological Outcomes in Firefighters",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/974",
+   "published": "2026-07-14",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

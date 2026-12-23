@@ -5001,6 +5001,39 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "974_v1",
+   "base_id": "974",
+   "version": 1,
+   "title": "Effects of a Stretching-Based Adapted Physical Activity Program on Low Back Pain-Related Physical and Psychological Outcomes in Firefighters",
+   "authors": [
+    "Romain VORON",
+    "Cécile LANGLET"
+   ],
+   "published": "2026-07-14",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/974",
+   "checked": "2026-12-23T22:36:32+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

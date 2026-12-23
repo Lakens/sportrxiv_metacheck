@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "974_v1",
   "975_v1",
   "976_v1",
   "977_v1",
@@ -1297,6 +1298,82 @@
     {
      "sentence": "Using extreme value theory (POT/GPD t) in place of the normality assumption behind the viral claim, and a spacing test between the two largest order statistics to answer that question directly, the answer is no: the point-wise distance to Cristiano Ronaldo is consistent with what a tail of this shape produces by chance (p ≈ 0.55).",
      "mark": "p ≈ 0.55",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "974_v1",
+   "title": "Effects of a Stretching-Based Adapted Physical Activity Program on Low Back Pain-Related Physical and Psychological Outcomes in Firefighters",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/974",
+   "published": "2026-07-14",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 13 imprecise *p* values out of 18 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Its test-retest reliability is substantial, with a Pearson correlation coefficient of r = 0.78 (p<0.01) (Swinkels-Meewisse et al., 2003).",
+     "mark": "p<0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Neither the main effect of Group nor the Group × Moment interaction reached significance (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The mixed ANOVA demonstrated a significant main effect of Group (F = 5.50; df = 1; p < 0.05), indicating that firefighters with LBP reported higher levels of perceived stress than firefighters without LBP across the study period.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Neither the main effect of Moment nor the Group × Moment interaction reached statistical significance (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The mixed ANOVA revealed a significant main effect of Group (F = 9.54; df = 1; p < 0.01), indicating that firefighters with LBP reported a greater perceived impact of pain on daily and occupational functioning than firefighters without LBP.",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "No significant main effect of Moment or Group × Moment interaction was observed (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Neither the main effect of Group nor the Group × Moment interaction was significant (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "87; df = 1.74; p < 0.05), suggesting that the evolution of pain differed between groups over time.Post-hoc analyses showed a significant reduction in pain within the LBP group between baseline and week 5 (M = 4.18 vs. 2.64; p < 0.005), with this improvement maintained at week 10 (T1 vs. T3: p < 0.05). In contrast, pain levels in the NLBP group remained low and stable throughout the intervention.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "87; df = 1.74; p < 0.05), suggesting that the evolution of pain differed between groups over time.Post-hoc analyses showed a significant reduction in pain within the LBP group between baseline and week 5 (M = 4.18 vs. 2.64; p < 0.005), with this improvement maintained at week 10 (T1 vs. T3: p < 0.05). In contrast, pain levels in the NLBP group remained low and stable throughout the intervention.",
+     "mark": "p < 0.005",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "87; df = 1.74; p < 0.05), suggesting that the evolution of pain differed between groups over time.Post-hoc analyses showed a significant reduction in pain within the LBP group between baseline and week 5 (M = 4.18 vs. 2.64; p < 0.005), with this improvement maintained at week 10 (T1 vs. T3: p < 0.05). In contrast, pain levels in the NLBP group remained low and stable throughout the intervention.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 5. Scores of pain intensity over the 10-week stretching program in participants with and without low back pain (p<0.05: *; p<0.01: **; p<0.005: ***).",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 5. Scores of pain intensity over the 10-week stretching program in participants with and without low back pain (p<0.05: *; p<0.01: **; p<0.005: ***).",
+     "mark": "p<0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 5. Scores of pain intensity over the 10-week stretching program in participants with and without low back pain (p<0.05: *; p<0.01: **; p<0.005: ***).",
+     "mark": "p<0.005",
      "note": "imprecise"
     }
    ]
