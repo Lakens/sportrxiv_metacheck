@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "994_v1",
+  "997_v1",
   "998_v1"
  ],
  "papers": [
@@ -811,6 +812,22 @@
      "reference": "Guadagnoli, M. A., & Lee, T. D. (2004). Challenge point: A framework for conceptualizing the effects of various practice conditions in motor learning. Journal of Motor Behavior, 36(2), 212-224. https://doi.org/10.3200/JMBR.36.2.212-224",
      "link": "https://pubpeer.com/publications/F5C556E41E42A9C136BE6669422599",
      "note": "1 comment on PubPeer (by Rajiv Ranganathan)"
+    }
+   ]
+  },
+  {
+   "id": "997_v1",
+   "title": "Goalkeeper-Specific GPS Load Profiles Across Training Content and Match-Day Proximity in Professional Football: An Exploratory Case Study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/997",
+   "published": "2026-08-05",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: a practical primer for t-tests and ANOVAs. Frontiers in Psychology, 4, 863.",
+     "link": "https://pubpeer.com/publications/959075CB0244448DA48859A025357F",
+     "note": "4 comments on PubPeer (by Unregistered Submission, Peer 2)"
     }
    ]
   }

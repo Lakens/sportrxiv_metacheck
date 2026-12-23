@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "994_v1",
+  "997_v1",
   "998_v1"
  ],
  "papers": [
@@ -653,6 +654,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "997_v1",
+   "title": "Goalkeeper-Specific GPS Load Profiles Across Training Content and Match-Day Proximity in Professional Football: An Exploratory Case Study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/997",
+   "published": "2026-08-05",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
