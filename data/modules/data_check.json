@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "876_v2",
+  "891_v1",
   "892_v1",
   "894_v1",
   "896_v1",
@@ -28889,6 +28890,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "891_v1",
+   "title": "Reply to Caldwell and Rosa-Caldwell (2026)",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/891",
+   "published": "2026-05-28",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/jad73 (could not be listed: private).",
    "findings": []
   }
  ]
