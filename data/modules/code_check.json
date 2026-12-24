@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "848_v1",
   "849_v1",
   "855_v1",
   "858_v1",
@@ -834,6 +835,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 2 repositories, so the checks did not see all their files: file:///C:/Users/mrcro/Desktop/inter_day_reliability/osf.io/acpvs (could not be listed: private); https://autuni-my.sharepoint.com/personal/zsj7348_autuni_ac_nz/Documents/2Chapter%203/Chapter%203%20exerfly%20and%20musclelab%20agreement%20study/Manuscript/osf.io/acpvs (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "848_v1",
+   "title": "Nation- and group-specific environmental stress at the 2026 FIFA World Cup",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/848",
+   "published": "2026-04-29",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/SciBorgo/fifa-2026-environmental-stress (could not be listed: invalid or inaccessible GitHub repository).",
    "findings": []
   }
  ]

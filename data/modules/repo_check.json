@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "848_v1",
   "849_v1",
   "855_v1",
   "858_v1",
@@ -744,6 +745,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 2 repositories: file:///C:/Users/mrcro/Desktop/inter_day_reliability/osf.io/acpvs (private); https://autuni-my.sharepoint.com/personal/zsj7348_autuni_ac_nz/Documents/2Chapter%203/Chapter%203%20exerfly%20and%20musclelab%20agreement%20study/Manuscript/osf.io/acpvs (private).\n-  We found 0 files in 2 repositories.\n-  The paper links to a file-sharing service (OneDrive), which is not a repository; share data and code in a stable repository such as Zenodo.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/acpvs.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "848_v1",
+   "title": "Nation- and group-specific environmental stress at the 2026 FIFA World Cup",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/848",
+   "published": "2026-04-29",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://github.com/SciBorgo/fifa-2026-environmental-stress (invalid or inaccessible GitHub repository).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]
