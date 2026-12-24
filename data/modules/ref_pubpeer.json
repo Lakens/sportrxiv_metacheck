@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "930_v1",
   "942_v1",
   "946_v2",
   "947_v3",
@@ -980,6 +981,22 @@
      "reference": "Koo, T. K., & Li, M. Y. (2016). A guideline of selecting and reporting intraclass correlation coefficients for reliability research. Journal of Chiropractic Medicine, 15 (2), 155-163.",
      "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
      "note": "1 comment on PubPeer (by Adrian Barnett)"
+    }
+   ]
+  },
+  {
+   "id": "930_v1",
+   "title": "The SAFE Framework for Evaluating Contextual Sufficiency in Low-Complexity Wearable Movement-Quality Feedback Systems: Specification–Assessment–Feedback–Effectiveness framework",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/930",
+   "published": "2026-06-25",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Dominski, F.H., R.A. Tibana, and A. Andrade, \"Functional Fitness Training\", CrossFit, HIMT, or HIFT: What is the preferable terminology? Frontiers in Sports and Active Living, 2022.4: p. 882195.",
+     "link": "https://pubpeer.com/publications/EEDCF4144303D07FD8F00EAF5FBF0E",
+     "note": "1 comment on PubPeer (by Arthrobacter citreus)"
     }
    ]
   }
