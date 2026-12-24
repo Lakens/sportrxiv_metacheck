@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "930_v1",
+  "935_v1",
   "937_v1",
   "938_v1",
   "942_v1",
@@ -1562,6 +1563,32 @@
     {
      "sentence": "Figure 3. (A) Absolute and (B) relative (normalized to body mass) peak power, (C) time to peak power, and (D) peak velocity values (mean ± standard deviation) across loads in both young and old groups. * statistical difference between groups (p<0.05) # statistical difference between loads (p<0.05)",
      "mark": "p<0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "935_v1",
+   "title": "Residual-Based Morphological Decoupling for Individualized Kinematic Assessment in Sprint Acceleration",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/935",
+   "published": "2026-06-22",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 13 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Model significance was evaluated using the overall F -test (P < 0.05).",
+     "mark": "P < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Based on the regression results, a MCIM was constructed to categorize the 58 kinematic variables into four types: -Morphology-Independent: variables with non-significant regression models (P ≥ 0.05); -Mass-Constrained: variables significantly predicted only by Leg -BMI ; -Length-Constrained: variables significantly predicted by L leg and/or CI; -Multi-dimensional Constrained: variables significantly predicted by two or more morphological predictors.",
+     "mark": "P ≥ 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Three standardized residuals were selected to construct the CDES based on two criteria: (1) the corresponding OLS regression models showed statistically significant morphological dependency (P < 0.05), and (2) the variables belonged to different categories within the MCIM (one length-constrained, one mass-constrained, and one multi-dimensional constrained).",
+     "mark": "P < 0.05",
      "note": "imprecise"
     }
    ]

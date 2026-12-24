@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "930_v1",
+  "935_v1",
   "937_v1",
   "938_v1",
   "942_v1",
@@ -846,6 +847,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 6 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "935_v1",
+   "title": "Residual-Based Morphological Decoupling for Individualized Kinematic Assessment in Sprint Acceleration",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/935",
+   "published": "2026-06-22",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {

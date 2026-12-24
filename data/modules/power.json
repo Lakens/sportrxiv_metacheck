@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "930_v1",
+  "935_v1",
   "937_v1",
   "938_v1",
   "942_v1",
@@ -738,6 +739,21 @@
     {
      "sentence": "The minimum sample size required for the primary analysis is 312 participants, calculated for 80% statistical power to detect an odds ratio of 1.8, at a two-sided significance level of α = 0.05, assuming 15% dropout or incomplete response rate.",
      "note": "Not found: the software."
+    }
+   ]
+  },
+  {
+   "id": "935_v1",
+   "title": "Residual-Based Morphological Decoupling for Individualized Kinematic Assessment in Sprint Acceleration",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/935",
+   "published": "2026-06-22",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "The final sample size of 71 athletes was determined based on feasibility and previous similar studies in sprint biomechanics. Post hoc power analysis indicated that the achieved power for detecting the observed correlation (r = -0.601) between the CDES and 100-m sprint time exceeded 0.99, suggesting adequate statistical power for the primary analyses.",
+     "note": "Not found: the alpha level, the software."
     }
    ]
   }
