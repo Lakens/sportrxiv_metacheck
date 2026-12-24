@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "972_v1",
   "973_v1",
   "974_v1",
   "975_v1",
@@ -1375,6 +1376,42 @@
     {
      "sentence": "Figure 5. Scores of pain intensity over the 10-week stretching program in participants with and without low back pain (p<0.05: *; p<0.01: **; p<0.005: ***).",
      "mark": "p<0.005",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "972_v1",
+   "title": "Penalty-kill personnel deployment and offensive-value exposure in NCAA ice hockey: a box-score decision-support framework",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/972",
+   "published": "2026-07-13",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 5 imprecise *p* values out of 23 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "First, second-period penalty concentration (40.6% at the study programme) is a structural regularity confirmed across 51 of 55 programmes in 2024-25 and 49 of 54 in 2025-26 (Wilcoxon p < 0.0001), yet per-penalty goal-against risk does not vary by period (p > 0.70), so the 1 lever is volume management, not per-penalty risk.",
+     "mark": "p > 0.70",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The second period has a higher incidence of penalties and a slightly elevated conditional goal-against rate in this programme's data; however, this per-period risk difference does not hold in the external corpus (Section 5.2, p > 0.70), so it should not be read as a general risk effect.",
+     "mark": "p > 0.70",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "All pairwise t-tests are non-significant (p > 0.70).",
+     "mark": "p > 0.70",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Importantly, the risk premium is not period-specific in the external data (p > 0.70): managing second-period penalty volume is the lever, not per-event risk mitigation.",
+     "mark": "p > 0.70",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "5. Workload sustainability. Frontier lineups consist of players with minimal current shorthanded deployment (50-80 s/game vs. PK1's 200+ s/game). Their risk profiles are conditional on sheltered usage. Workaround: expand deployment gradually and recompute risk profiles as workload data accumulates. 6. No prospective validation. All analyses are retrospective. The framework has not been tested in a prospective deployment context. 7. Era specificity. The reward model does not generalise across goaltending regimes, motivating annual retraining. Workaround: retrain on the most recent season before each new season begins. The second period is when penalty kills are most concentrated: 40.6% of all PK situations at the study programme across five seasons, and confirmed across 51 of 55 Division I programmes in 2024-25 and 49 of 54 in 2025-26. The per-penalty risk does not differ by period in the external corpus (p > 0.70): the operational lever is managing second-period penalty volume, not per-event risk. PK units are interchangeable on goal-against survival, confirmed by a TOST equivalence test within a ±7.4 percentage-point margin (p < 0.0001). The Pareto frontier over 106 lineup configurations makes the offensive-value exposure tradeoff quantitative and complete: not a prescription, but a full map of where the current lineup sits and what alternatives exist. PK1 carries higher offensive-value exposure than PK3 in each of three consecutive seasons (1.79×, 3.94×, 7.62×); the persistent finding is the direction of this ordering, not the size of the premium, whose magnitude varies markedly across seasons.",
+     "mark": "p > 0.70",
      "note": "imprecise"
     }
    ]

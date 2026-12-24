@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "972_v1",
   "973_v1",
   "974_v1",
   "975_v1",
@@ -741,6 +742,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "972_v1",
+   "title": "Penalty-kill personnel deployment and offensive-value exposure in NCAA ice hockey: a box-score decision-support framework",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/972",
+   "published": "2026-07-13",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

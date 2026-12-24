@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "972_v1",
   "973_v1",
   "974_v1",
   "975_v1",
@@ -622,6 +623,29 @@
     {
      "sentence": "This study used a within-subjects, repeated-measures, counterbalanced design. A total of 20 Australian youth basketball coaches (experience 1.5-24 years, M = 8.85, SD = 6.63) participated in this study. The target sample size was informed by an a priori power analysis detailed in the pre-registered SPIRIT protocol available on OSF, which was conducted using the simr package in R (version 4.1.2) (Posit Team, 2025), based on the model structure: selected ~ condition + (1|coach) + (1|player) + (1|game). Simulations informed by previous work (Johnson et al., 2017) and consultation with subjectmat…",
      "note": "Not found: the power."
+    }
+   ]
+  },
+  {
+   "id": "972_v1",
+   "title": "Penalty-kill personnel deployment and offensive-value exposure in NCAA ice hockey: a box-score decision-support framework",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/972",
+   "published": "2026-07-13",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 3 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "The deployment gap is real but costless on success. A power analysis (Supplementary Table S6) bounds the deployment gap below 4.9 percentage points at 80% power; the observed 1.4-point gap falls below this threshold.",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Three supporting analyses strengthen and contextualise the main findings. An external validation study confirms the second-period clustering across 55 Division I programmes in two independent seasons. A cross-season Pareto stability analysis shows the offensive-value risk ordering is persistent across three seasons. A cross-season regime change analysis explains why the most recent season departs from the training period. An extended Q-learning simulation to 10,000 bootstrapped events confirms that a previously identified resolution boundary is structural rather than quantitative. This paper …",
+     "note": "Not found: the sample size, the software."
+    },
+    {
+     "sentence": "The state-weighted survival metric encodes the offendingstate distribution, not on-ice killing performance. The survival difference between units is bounded below 7.4 pp at 80% power and confirmed equivalent by TOST. Workaround: use the risk axis as the primary decision dimension.",
+     "note": "Not found: the sample size, the alpha level, the software."
     }
    ]
   }
