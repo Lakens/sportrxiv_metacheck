@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "841_v1",
   "844_v1",
   "845_v1",
   "847_v1",
@@ -1019,6 +1020,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 14 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "841_v1",
+   "title": "Acute effects of plyometric accentuated eccentric loading (plyo-AEL) on jump height, peak velocity and peak power: a systematic review and meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/841",
+   "published": "2026-05-04",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
