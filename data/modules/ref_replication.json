@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "894_v1",
   "896_v1",
   "897_v1",
   "899_v1",
@@ -357,6 +358,22 @@
    "title": "Understanding What May Shape Performance Concerns: Common Mechanisms, Vulnerabilities, and Contextual Factors: A Conceptual and Applied Resource for Performance Intake, Formulation, and Intervention Planning",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/985",
    "published": "2026-07-21",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Marcora, S. M., Staiano, W., & Manning, V. (2009). Mental fatigue impairs physical performance in humans. Journal of Applied Physiology, 106(3), 857-864. https://doi.org/10.1152/japplphysiol.91324.2008",
+     "link": "https://doi.org/10.1080/17461391.2020.1781265",
+     "note": "Replication, outcome: failed. Holgado, D., Troya, E., Perales, J. C., Vadillo, M. A., & Sanabria, D. (2020). Does mental fatigue impair physical performance? A replication study. European Journal of Sport Science, 21(5), 762–770. Portico."
+    }
+   ]
+  },
+  {
+   "id": "894_v1",
+   "title": "Narrative-Guided Dialogue in Performance Intake: Moving from Story to Formulation: Moving from Story to Formulation",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/894",
+   "published": "2026-06-03",
    "report_page": true,
    "light": "info",
    "summary": "We found 1 replication for 1 original you cited.",
