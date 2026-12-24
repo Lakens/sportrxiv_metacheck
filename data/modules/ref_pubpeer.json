@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "844_v1",
   "845_v1",
   "847_v1",
   "848_v1",
@@ -1213,6 +1214,27 @@
      "reference": "Koo, T. K., & Li, M. Y. (2016). A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research. Journal of Chiropractic Medicine, 15(2), 155- 163. https://doi.org/https://doi.org/10.1016/j.jcm.2016.02.012",
      "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
      "note": "1 comment on PubPeer (by Adrian Barnett)"
+    }
+   ]
+  },
+  {
+   "id": "844_v1",
+   "title": "AGEStronger: Deadlift Training as Exercise Medicine for Health and Function",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/844",
+   "published": "2026-04-28",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Schoenfeld B. J. (2010). The mechanisms of muscle hypertrophy and their application to resistance training. Journal of strength and conditioning research, 24(10), 2857-2872. https://doi.org/10.1519/JSC.0b013e3181e840f3",
+     "link": "https://pubpeer.com/publications/3E582863075DCA41B2A6C3CD5C1E8F",
+     "note": "1 comment on PubPeer (by Aphelonyx persica)"
+    },
+    {
+     "reference": "Szwed, A., Kim, E., & Jacinto, E. (2021). Regulation and metabolic functions of mTORC1 and mTORC2. Physiological reviews, 101(3), 1371-1426. https://doi.org/10.1152/physrev.00026.2020",
+     "link": "https://pubpeer.com/publications/BDF3B4A6472D4858FA8AFC1ACB7C9D",
+     "note": "1 comment on PubPeer (by Guillaume Cabanac)"
     }
    ]
   }
