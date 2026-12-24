@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "967_v1",
   "968_v1",
   "971_v1",
   "972_v1",
@@ -564,6 +565,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.17605/OSF.IO/H49FM (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "967_v1",
+   "title": "From concentration to distribution in elite road cycling: a comparative case study, 2000-2025",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/967",
+   "published": "2026-07-08",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 26 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  6 code files (__init__.py, errors.py, race_climbs_scraper.py, setup.py, __init__.py, pcs_test.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (requirements.txt, requirements_dev.txt).",
    "findings": []
   }
  ]
