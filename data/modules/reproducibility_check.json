@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "865_v1",
   "866_v1",
   "868_v1",
   "871_v1",
@@ -1765,6 +1766,30 @@
     }
    ],
    "scripts": 5
+  },
+  {
+   "id": "865_v1",
+   "title": "The limits of using angular momentum to control center of mass position",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/865",
+   "published": "2026-05-08",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "export_sim_to_opensim.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/sim_results/limits_angmom_mintorque'",
+     "missing_files": null
+    },
+    {
+     "file": "plot_results_paper.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/sim_results/xangmom_leg_actdyn_JSjoerd_nograv'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 3
   }
  ]
 }

@@ -7049,6 +7049,41 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "865_v1",
+   "base_id": "865",
+   "version": 1,
+   "title": "The limits of using angular momentum to control center of mass position",
+   "authors": [
+    "Sjoerd M Bruijn",
+    "Koen Lemaire",
+    "Maarten Afschrift",
+    "Jaap H van Dieën"
+   ],
+   "published": "2026-05-08",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/865",
+   "checked": "2026-12-24T23:42:02+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
