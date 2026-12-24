@@ -135,6 +135,7 @@
   "942_v1",
   "943_v2",
   "944_v2",
+  "945_v1",
   "946_v2",
   "947_v3",
   "948_v1",
@@ -553,6 +554,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 5564 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "945_v1",
+   "title": "Modest Judgement, High Consequence: Auditable Forecasting, Continuity Baselines, and Opportunity-Cost Risk in Elite Sport",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/945",
+   "published": "2026-06-25",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 23 variable definitions from codebook/README files.\n-  115 of 1319 data columns (9%) are documented in a codebook; 1204 are not.\n-  8 matched columns have a conflicting or ambiguous label that needs resolution.",
    "findings": []
   }
  ]

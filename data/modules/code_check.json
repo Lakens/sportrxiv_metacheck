@@ -135,6 +135,7 @@
   "942_v1",
   "943_v2",
   "944_v2",
+  "945_v1",
   "946_v2",
   "947_v3",
   "948_v1",
@@ -663,6 +664,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 2 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in HBFLT.ipynb, HBFLTEDA.ipynb.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "945_v1",
+   "title": "Modest Judgement, High Consequence: Auditable Forecasting, Continuity Baselines, and Opportunity-Cost Risk in Elite Sport",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/945",
+   "published": "2026-06-25",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 3 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files (build_repository_outputs_v2.py, recalculate_biathlon_v2.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (requirements.txt).",
    "findings": []
   },
   {

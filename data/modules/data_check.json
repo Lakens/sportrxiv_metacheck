@@ -135,6 +135,7 @@
   "942_v1",
   "943_v2",
   "944_v2",
+  "945_v1",
   "946_v2",
   "947_v3",
   "948_v1",
@@ -26802,6 +26803,1907 @@
      "column": "d_shrink_slope__std",
      "label": "Empty column",
      "detail": "Column is empty: all 8 values are missing."
+    }
+   ]
+  },
+  {
+   "id": "945_v1",
+   "title": "Modest Judgement, High Consequence: Auditable Forecasting, Continuity Baselines, and Opportunity-Cost Risk in Elite Sport",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/945",
+   "published": "2026-06-25",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 63 files: 43 data, 4 code, 14 documentation, 2 materials.\n-  We found 37 tabular data files and extracted 1319 columns from 34 of them.\n-  We grouped the files into 1 study group (ex1), plus 2 collection-level files (README/ro-crate metadata).\n-  3 files read as a table but are not a usable rectangular dataset (source_inventory_master.csv: 100% of columns are free text, not variables; table_2_overall_forecast_accuracy.csv: 71% of columns are free text, not variables; data_availability_statement_template.txt: the file has no data rows or columns). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: source_inventory_master.csv, table_2_overall_forecast_accuracy.csv, data_availability_statement_template.txt. We ran automated data-quality checks on 1319 columns; 156 columns have at least one potential issue (86 columns whose name contains file-illegal characters or is excessively long; 47 columns with numeric values stored as text; 22 columns with no observed values (entirely empty); 2 columns with inconsistent category casing; 1 column of free text that may contain personal detail). We detected demographic column for Gender. 7 of 7 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "own_system_full_athlete_means.csv",
+     "column": "target_boundaries",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"3; 10\""
+    },
+    {
+     "file": "own_system_full_athlete_means.csv",
+     "column": "row_ids",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 2 values cannot be parsed: \"7;42\", \"28;44\""
+    },
+    {
+     "file": "own_system_full_athlete_means.csv",
+     "column": "source_excel_rows",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 2 values cannot be parsed: \"8;43\", \"29;45\""
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx [NBA_Dashboard]",
+     "column": "...3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx [Cross_Context_Readout]",
+     "column": "Expert/Coach Hit Rate",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Summary]",
+     "column": "Biathlon | outcome-scored continuity | repository version 2",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Summary]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Summary]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 2 values cannot be parsed: \"Forecast correct\", \"Expert accuracy\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Summary]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 2 values cannot be parsed: \"Forecast accuracy\", \"Old prior-support rate\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Summary]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 2 values cannot be parsed: \"Continuity correct\", \"Old descriptive difference (pp)\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Summary]",
+     "column": "...6",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 2 values cannot be parsed: \"Continuity accuracy\", \"New accuracy difference (pp)\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Summary]",
+     "column": "...7",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Difference (pp)\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Summary]",
+     "column": "...8",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Prior unavailable\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Paired_Counts]",
+     "column": "Paired correctness | where the difference comes from",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Paired_Counts]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Paired_Counts]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Both correct\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Paired_Counts]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Forecast-only correct\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Paired_Counts]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Continuity-only correct\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Paired_Counts]",
+     "column": "...6",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Both wrong\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Paired_Counts]",
+     "column": "...7",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Predictions differ\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Paired_Counts]",
+     "column": "...8",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Forecast success when different\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Paired_Counts]",
+     "column": "...9",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Continuity success when different\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Task_Detail]",
+     "column": "Target boundaries | descriptive detail",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Task_Detail]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"Boundary\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Task_Detail]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"N\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Task_Detail]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"Forecast correct\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Task_Detail]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"Forecast accuracy\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Task_Detail]",
+     "column": "...6",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"Continuity correct\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Task_Detail]",
+     "column": "...7",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"Continuity accuracy\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Task_Detail]",
+     "column": "...8",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"Difference (pp)\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Task_Detail]",
+     "column": "...9",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"Prior unavailable\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Input_Rows]",
+     "column": "Added in v7?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Input_Rows]",
+     "column": "Expert / Author",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Input_Rows]",
+     "column": "Same Country?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Input_Rows]",
+     "column": "Scoreable?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Input_Rows]",
+     "column": "Prediction Text / Rationale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Input_Rows]",
+     "column": "V7 Original Scoreable?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Input_Rows]",
+     "column": "Calculation Changed?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx [Source_Workbook_Inventory]",
+     "column": "Original source workbook inventory",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 5 values cannot be parsed: \"Source file\", \"SHA-256\", \"Primary source sheet\", \"Original sheets\", \"Sheet index\""
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx [Dashboard]",
+     "column": "NCAA Football Coaches Poll Prediction Analysis: 2012-2019",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx [Dashboard]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"Pre-NIL / pre-House Settlement sample\""
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx [Dashboard]",
+     "column": "...3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 13 values are missing."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx [Prediction_Data]",
+     "column": "Previous Season AP Rank",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"NR\""
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx [Prediction_Data]",
+     "column": "Prior Top25?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_Model_v2]",
+     "column": "Expert / Author",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_Model_v2]",
+     "column": "Predicted Athlete Raw",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Lisa Theresa Hauser/Lisa Theresa HAUSER; Franziska Preuss/Franziska PREUSS; Marte Olsbu Roeiseland/Marte Olsbu ROEISELAND; Tarjei Boe/Tarjei BOE; Vetle Sjaastad Christiansen/Vetle Sjaastad CHRISTIANSEN; Quentin Fillon Maillet/Quentin FILLON MAILLET; Sebastian Samu…"
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_Model_v2]",
+     "column": "Prediction Text / Rationale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_Model_v2]",
+     "column": "Actual Source Scope / Caveat",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_Model_v2]",
+     "column": "Scoreable?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_Model_v2]",
+     "column": "Hit Top 3?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_Model_v2]",
+     "column": "Hit Top 5?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_Model_v2]",
+     "column": "Hit Top 10?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_Model_v2]",
+     "column": "Counts Against Predictor?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_Model_v2]",
+     "column": "Reviewer Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 207 values are missing."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_Model_v2]",
+     "column": "Target / Event Window",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_Model_v2]",
+     "column": "Use Top10 As Primary Accuracy?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Olympic_Model_v2]",
+     "column": "Event / Category",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Olympic_Model_v2]",
+     "column": "Prediction Text / Rationale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Olympic_Model_v2]",
+     "column": "Medal Hit?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Olympic_Model_v2]",
+     "column": "Gold / Event Winner Hit?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Olympic_Model_v2]",
+     "column": "Scoreable?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Olympic_Model_v2]",
+     "column": "Counts Against Predictor?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Olympic_Model_v2]",
+     "column": "Reviewer Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48 values are missing."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Olympic_Model_v2]",
+     "column": "Target / Event Window",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [PowerRanking_Model_v2]",
+     "column": "Ranking Text / Category",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [PowerRanking_Model_v2]",
+     "column": "Hit Top 3?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [PowerRanking_Model_v2]",
+     "column": "Hit Top 5?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [PowerRanking_Model_v2]",
+     "column": "Hit Top 10?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [PowerRanking_Model_v2]",
+     "column": "Baseline / Timing Note",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [PowerRanking_Model_v2]",
+     "column": "Counts Against Predictor?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [PowerRanking_Model_v2]",
+     "column": "Reviewer Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 16 values are missing."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [PowerRanking_Model_v2]",
+     "column": "Use In Preseason Accuracy?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Other_Event_Model_v2]",
+     "column": "Prediction Text / Rationale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Other_Event_Model_v2]",
+     "column": "Outcome Hit?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Other_Event_Model_v2]",
+     "column": "Scoreable?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Other_Event_Model_v2]",
+     "column": "Counts Against Predictor?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Other_Event_Model_v2]",
+     "column": "Reviewer Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Raw_WorldCup_Model_v1]",
+     "column": "Expert / Author",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Raw_WorldCup_Model_v1]",
+     "column": "Predicted Athlete Raw",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Lisa Theresa Hauser/Lisa Theresa HAUSER; Franziska Preuss/Franziska PREUSS; Marte Olsbu Roeiseland/Marte Olsbu ROEISELAND; Tarjei Boe/Tarjei BOE; Vetle Sjaastad Christiansen/Vetle Sjaastad CHRISTIANSEN; Quentin Fillon Maillet/Quentin FILLON MAILLET; Sebastian Samu…"
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Raw_WorldCup_Model_v1]",
+     "column": "Prediction Text / Rationale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Raw_WorldCup_Model_v1]",
+     "column": "Actual Source Scope / Caveat",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Raw_WorldCup_Model_v1]",
+     "column": "Scoreable?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Raw_WorldCup_Model_v1]",
+     "column": "Hit Top 3?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Raw_WorldCup_Model_v1]",
+     "column": "Hit Top 5?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Raw_WorldCup_Model_v1]",
+     "column": "Hit Top 10?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Raw_WorldCup_Model_v1]",
+     "column": "Counts Against Predictor?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Raw_WorldCup_Model_v1]",
+     "column": "Reviewer Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 207 values are missing."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_ZScore_v4]",
+     "column": "Expert / Author",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_ZScore_v4]",
+     "column": "Scoreable?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_ZScore_v4]",
+     "column": "Captured Standing Rows <=30",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_ZScore_v4]",
+     "column": "Prediction Text / Rationale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Standing_Distribution_v4]",
+     "column": "Points SD Captured <=30",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Dashboard_v4]",
+     "column": "Formula / Value",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"Count\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Dashboard_v4]",
+     "column": "Formula / Value",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Dashboard_v4]",
+     "column": "...5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 19 values are missing."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Standing_Distribution_v5]",
+     "column": "Rows <=30",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Standing_Distribution_v5]",
+     "column": "Field SD Points <=30",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Standing_Distribution_v5]",
+     "column": "Use Caution?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_ZScore_v5]",
+     "column": "Expert / Author",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_ZScore_v5]",
+     "column": "Scoreable?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_ZScore_v5]",
+     "column": "Captured Standing Rows <=30",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_ZScore_v5]",
+     "column": "Prediction Text / Rationale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Dashboard_v5]",
+     "column": "Interpretation / Notes",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [Data_Source_Log_v5]",
+     "column": "Rows <=30 Captured",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"<\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_Dashboard]",
+     "column": "...2",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Rows\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_Dashboard]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"Hits\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_Dashboard]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"Prior Continuity Hits\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_V7_Simplified]",
+     "column": "Added in v7?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_V7_Simplified]",
+     "column": "Expert / Author",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_V7_Simplified]",
+     "column": "Same Country?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_V7_Simplified]",
+     "column": "Scoreable?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_V7_Simplified]",
+     "column": "Prediction Text / Rationale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_New_Source_Extracts]",
+     "column": "Extract / Prediction",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_V7_1]",
+     "column": "Added in v7?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_V7_1]",
+     "column": "Expert / Author",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_V7_1]",
+     "column": "Same Country?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_V7_1]",
+     "column": "Scoreable?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_V7_1]",
+     "column": "Prediction Text / Rationale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_V7_1]",
+     "column": "V7 Original Scoreable?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [WorldCup_V7_1]",
+     "column": "Calculation Changed?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_1_Dashboard]",
+     "column": "2026-05-20 15:04",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 3 values cannot be parsed: \"Value\", \"Scoreable rows\", \"V7 scoreable rows\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_1_Dashboard]",
+     "column": "2026-05-20 15:04",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_1_Dashboard]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"Hit rate\", \"V7 hit rate\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_1_Dashboard]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"Prior-continuity hits\", \"V7 prior-continuity hits\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_1_Dashboard]",
+     "column": "...6",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"Prior-continuity hit rate\", \"V7 prior-continuity hit rate\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_1_Dashboard]",
+     "column": "...7",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"Advantage (pp)\", \"V7 advantage\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_1_Dashboard]",
+     "column": "...8",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"Continuity Skill Score\", \"V7.1 scoreable rows\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_1_Dashboard]",
+     "column": "...9",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"Net value count\", \"V7.1 hits\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_1_Dashboard]",
+     "column": "...10",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"Positive value-add hits\", \"V7.1 hit rate\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_1_Dashboard]",
+     "column": "...11",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"Correct but continuity-supported\", \"V7.1 prior-continuity hits\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_1_Dashboard]",
+     "column": "...12",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"Missed continuity-supported\", \"V7.1 prior-continuity hit rate\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_1_Dashboard]",
+     "column": "...13",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"No-value misses\", \"V7.1 advantage\""
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx [V7_1_Audit_Log]",
+     "column": "Status / result",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx [Prediction_Model]",
+     "column": "Prior_Final_Rank",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NR\""
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx [Prediction_Model]",
+     "column": "Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 200 values are missing."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx [Poll_Raw]",
+     "column": "Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 200 values are missing."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx [Source_Inventory]",
+     "column": "Season",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"All\""
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx [Source_Inventory]",
+     "column": "Title_or_Description",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 50 characters, 100% distinct, 89% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx [QB_Tiers_Master_Validated]",
+     "column": "Rank_Display",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 10 values cannot be parsed: \"T-1\", \"T-7\", \"T-19\", \"T-20\", \"T-26\", \"T5\", \"T20\", \"T26\", \"T30\", \"T9\""
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx [QB_Tiers_Master_Validated]",
+     "column": "Visible_Vote_Total",
+     "label": "Empty column",
+     "detail": "Column is empty: all 230 values are missing."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx [QB_Tiers_Master_Validated]",
+     "column": "Vote_Avg_Calculated",
+     "label": "Empty column",
+     "detail": "Column is empty: all 230 values are missing."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx [QB_Tiers_Master_Validated]",
+     "column": "Vote_Avg_Delta",
+     "label": "Empty column",
+     "detail": "Column is empty: all 230 values are missing."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx [QB_Tiers_Master_Validated]",
+     "column": "Vote_Check",
+     "label": "Empty column",
+     "detail": "Column is empty: all 230 values are missing."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx [QB_Tiers_Master_Validated]",
+     "column": "Prior_Year_Rank_Extracted",
+     "label": "Empty column",
+     "detail": "Column is empty: all 230 values are missing."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx [QB_Tiers_Master_Validated]",
+     "column": "Prior_Year_Tier_Extracted",
+     "label": "Empty column",
+     "detail": "Column is empty: all 230 values are missing."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx [QB_Tiers_Master_Validated]",
+     "column": "Prior_Year_Avg_Extracted",
+     "label": "Empty column",
+     "detail": "Column is empty: all 230 values are missing."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx [QB_Tiers_Master_Validated]",
+     "column": "Page_Start",
+     "label": "Empty column",
+     "detail": "Column is empty: all 230 values are missing."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx [QB_Tiers_Master_Validated]",
+     "column": "Next_Season_QBR",
+     "label": "Empty column",
+     "detail": "Column is empty: all 230 values are missing."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx [QB_Tiers_Master_Validated]",
+     "column": "QBR_Percentile",
+     "label": "Empty column",
+     "detail": "Column is empty: all 230 values are missing."
+    },
+    {
+     "file": "submitted_rows_unchanged.csv",
+     "column": "Added in v7?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "submitted_rows_unchanged.csv",
+     "column": "Expert / Author",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "submitted_rows_unchanged.csv",
+     "column": "Same Country?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "submitted_rows_unchanged.csv",
+     "column": "Scoreable?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "submitted_rows_unchanged.csv",
+     "column": "Prediction Text / Rationale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "submitted_rows_unchanged.csv",
+     "column": "V7 Original Scoreable?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "submitted_rows_unchanged.csv",
+     "column": "Calculation Changed?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "missing_prior_rows.csv",
+     "column": "continuity_hit_rank_available",
+     "label": "Empty column",
+     "detail": "Column is empty: all 23 values are missing."
+    },
+    {
+     "file": "missing_prior_rows.csv",
+     "column": "difference_rank_available",
+     "label": "Empty column",
+     "detail": "Column is empty: all 23 values are missing."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 3; above it is a partial label row (NBA GM Survey Prediction Analysis — Professional Comparator Pool); then an empty row. Remove the rows above the header so the first row of the sheet is the column header — otherwise the file reads with invented column names (…1, …4) an…"
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "NBA_Dashboard",
+     "detail": "19 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "NBA_Dashboard",
+     "detail": "2 merged ranges (A1:H1, A12:H12) break the rectangular grid."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "NBA_Dashboard",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "NBA_Dashboard",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "NBA_Predictions",
+     "detail": "16 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "NBA_Predictions",
+     "detail": "10 columns are empty or have a blank header."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Summary_By_Category",
+     "detail": "11 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Summary_By_Category",
+     "detail": "15 columns are empty or have a blank header."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Consensus_Strength",
+     "detail": "5 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Consensus_Strength",
+     "detail": "21 columns are empty or have a blank header."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Source_Inventory",
+     "detail": "5 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Source_Inventory",
+     "detail": "21 columns are empty or have a blank header."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Method_Notes",
+     "detail": "9 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Method_Notes",
+     "detail": "1 merged range (A1:H1) breaks the rectangular grid."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Method_Notes",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Method_Notes",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Cross_Context_Readout",
+     "detail": "9 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Cross_Context_Readout",
+     "detail": "1 merged range (A1:H1) breaks the rectangular grid."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Cross_Context_Readout",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "nba_gm_survey_prediction_analysis.xlsx",
+     "column": null,
+     "label": "Cross_Context_Readout",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Read_Me",
+     "detail": "96 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Read_Me",
+     "detail": "24 merged ranges (A1:H1, A2:H3, A5:H5, A6:H7, A9:H9) break the rectangular grid."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Read_Me",
+     "detail": "33 fully empty rows inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Read_Me",
+     "detail": "7 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "94 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "7 merged ranges (A1:H1, A2:H3, A14:H15, A17:H18, A28:H29) break the rectangular grid."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "14 fully empty rows inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "7 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Paired_Counts",
+     "detail": "81 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Paired_Counts",
+     "detail": "5 merged ranges (A1:I1, A2:I3, A14:I15, A18:I19, A30:I31) break the rectangular grid."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Paired_Counts",
+     "detail": "11 fully empty rows inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Paired_Counts",
+     "detail": "8 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Task_Detail",
+     "detail": "63 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Task_Detail",
+     "detail": "3 merged ranges (A1:I1, A2:I3, A20:I21) break the rectangular grid."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Task_Detail",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Task_Detail",
+     "detail": "8 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Input_Rows",
+     "detail": "41 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Recalculated_Rows",
+     "detail": "33 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "JASP_Sensitivity",
+     "detail": "45 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "JASP_Sensitivity",
+     "detail": "6 merged ranges (A1:I1, A2:I2, A10:I10, A11:I11, A12:I12) break the rectangular grid."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "JASP_Sensitivity",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "JASP_Sensitivity",
+     "detail": "8 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "V2_CHANGE_LOG",
+     "detail": "8 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "V2_CHANGE_LOG",
+     "detail": "1 merged range (A1:D1) breaks the rectangular grid."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "V2_CHANGE_LOG",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Source_Workbook_Inventory",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Source_Workbook_Inventory",
+     "detail": "1 merged range (A1:B1) breaks the rectangular grid."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Source_Workbook_Inventory",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v8_outcome_scored.xlsx",
+     "column": null,
+     "label": "Source_Workbook_Inventory",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Dashboard",
+     "detail": "26 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Dashboard",
+     "detail": "17 columns are empty or have a blank header."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Prediction_Data",
+     "detail": "26 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Prediction_Data",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Preseason_Coaches",
+     "detail": "26 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Preseason_Coaches",
+     "detail": "23 columns are empty or have a blank header."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Final_AP",
+     "detail": "26 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Final_AP",
+     "detail": "21 columns are empty or have a blank header."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Method_Notes",
+     "detail": "26 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Method_Notes",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Sources",
+     "detail": "26 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_football_coaches_poll_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Sources",
+     "detail": "22 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Model_Framework_v2",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Dashboard_v2",
+     "detail": "31 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Dashboard_v2",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Dashboard_v2",
+     "detail": "6 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "WorldCup_Model_v2",
+     "detail": "61 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "WorldCup_Model_v2",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Olympic_Model_v2",
+     "detail": "40 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Olympic_Model_v2",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "PowerRanking_Model_v2",
+     "detail": "38 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "PowerRanking_Model_v2",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Other_Event_Model_v2",
+     "detail": "30 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Other_Event_Model_v2",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Baseline_Retention",
+     "detail": "8 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Timing_Framework",
+     "detail": "6 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Scoring_Rules_v2",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Coding_Dictionary_v2",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Actual_Standings",
+     "detail": "8 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Source_Inventory",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Raw_WorldCup_Model_v1",
+     "detail": "40 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Raw_WorldCup_Model_v1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Dashboard_v3",
+     "detail": "64 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Dashboard_v3",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Dashboard_v3",
+     "detail": "7 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Interpretation_Guide_v3",
+     "detail": "24 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Interpretation_Guide_v3",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Interpretation_Guide_v3",
+     "detail": "7 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Miss_Magnitude_Framework_v4",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Miss_Magnitude_Framework_v4",
+     "detail": "2 merged ranges (A1:D1, A2:D2) break the rectangular grid."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Miss_Magnitude_Framework_v4",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Miss_Magnitude_Framework_v4",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "WorldCup_ZScore_v4",
+     "detail": "42 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Standing_Distribution_v4",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "CrossSport_ZScore_Template_v4",
+     "detail": "24 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "CrossSport_ZScore_Template_v4",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Dashboard_v4",
+     "detail": "14 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Dashboard_v4",
+     "detail": "6 merged ranges (A1:H1, A2:H2, F4:H4, F5:H12, F14:H14) break the rectangular grid."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Dashboard_v4",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Dashboard_v4",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Actual_Standings_v5",
+     "detail": "9 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Standing_Distribution_v5",
+     "detail": "11 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "WorldCup_ZScore_v5",
+     "detail": "44 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Dashboard_v5",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Data_Source_Log_v5",
+     "detail": "6 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "Method_Notes_v5",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "V7_Dashboard",
+     "detail": "40 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "V7_Dashboard",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "V7_Dashboard",
+     "detail": "7 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "WorldCup_V7_Simplified",
+     "detail": "33 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "V7_New_Source_Extracts",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "V7_Expert_Affiliation_Map",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "V7_Method",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "WorldCup_V7_1",
+     "detail": "41 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "V7_1_Dashboard",
+     "detail": "65 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "V7_1_Dashboard",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "V7_1_Dashboard",
+     "detail": "12 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "V7_1_Audit_Log",
+     "detail": "27 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "V7_1_Audit_Log",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "V7_1_Audit_Log",
+     "detail": "6 columns are empty or have a blank header."
+    },
+    {
+     "file": "biathlon_prediction_judgment_model_v7_1_original.xlsx",
+     "column": null,
+     "label": "V7_1_Method",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "README",
+     "detail": "8 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "README",
+     "detail": "1 merged range (A1:B1) breaks the rectangular grid."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "README",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Dashboard",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Dashboard",
+     "detail": "1 merged range (A1:C1) breaks the rectangular grid."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Dashboard",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Dashboard",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Prediction_Model",
+     "detail": "23 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Prediction_Model",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Summary_By_Season",
+     "detail": "16 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Poll_Raw",
+     "detail": "6 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Poll_Raw",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Final_Raw",
+     "detail": "6 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Source_Inventory",
+     "detail": "6 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "ncaa_womens_volleyball_avca_pre_nil_2012_2019.xlsx",
+     "column": null,
+     "label": "Data_Dictionary",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx",
+     "column": null,
+     "label": "Dashboard",
+     "detail": "9 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx",
+     "column": null,
+     "label": "Dashboard",
+     "detail": "1 merged range (A1:F1) breaks the rectangular grid."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx",
+     "column": null,
+     "label": "Dashboard",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx",
+     "column": null,
+     "label": "Dashboard",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx",
+     "column": null,
+     "label": "Validation_Summary",
+     "detail": "21 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx",
+     "column": null,
+     "label": "QB_Tiers_Master_Validated",
+     "detail": "64 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx",
+     "column": null,
+     "label": "QB_Tiers_Master_Validated",
+     "detail": "10 columns are empty or have a blank header."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx",
+     "column": null,
+     "label": "PBP_Result_Input",
+     "detail": "29 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx",
+     "column": null,
+     "label": "PBP_Baseline_Lists",
+     "detail": "14 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx",
+     "column": null,
+     "label": "Method_Notes",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "nfl_qb_tiers_full_pbp_validation_workbook.xlsx",
+     "column": null,
+     "label": "Method_Notes",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "manuscript_tables_v2.xlsx",
+     "column": null,
+     "label": "Table2_Overall",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "manuscript_tables_v2.xlsx",
+     "column": null,
+     "label": "Table2_Overall",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "manuscript_tables_v2.xlsx",
+     "column": null,
+     "label": "Table3_Discordance",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "manuscript_tables_v2.xlsx",
+     "column": null,
+     "label": "Table3_Discordance",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "manuscript_tables_v2.xlsx",
+     "column": null,
+     "label": "Table4_NFL",
+     "detail": "5 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "manuscript_tables_v2.xlsx",
+     "column": null,
+     "label": "Table4_NFL",
+     "detail": "6 columns are empty or have a blank header."
+    },
+    {
+     "file": "manuscript_tables_v2.xlsx",
+     "column": null,
+     "label": "Biathlon_JASP",
+     "detail": "9 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "manuscript_tables_v2.xlsx",
+     "column": null,
+     "label": "Biathlon_JASP",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "manuscript_tables_v2.xlsx",
+     "column": null,
+     "label": "Validation",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "manuscript_tables_v2.xlsx",
+     "column": null,
+     "label": "Validation",
+     "detail": "7 columns are empty or have a blank header."
     }
    ]
   },

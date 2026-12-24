@@ -135,6 +135,7 @@
   "942_v1",
   "943_v2",
   "944_v2",
+  "945_v1",
   "946_v2",
   "947_v3",
   "948_v1",
@@ -463,6 +464,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "945_v1",
+   "title": "Modest Judgement, High Consequence: Auditable Forecasting, Continuity Baselines, and Opportunity-Cost Risk in Elite Sport",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/945",
+   "published": "2026-06-25",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   }
  ]
