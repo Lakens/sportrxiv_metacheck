@@ -6194,6 +6194,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "919_v1",
+   "base_id": "919",
+   "version": 1,
+   "title": "Reproducibility of nonlinear movement complexity, not complexity itself, distinguishes elite throwing",
+   "authors": [
+    "Adam Bloebaum"
+   ],
+   "published": "2026-06-08",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/919",
+   "checked": "2026-12-24T22:35:14+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

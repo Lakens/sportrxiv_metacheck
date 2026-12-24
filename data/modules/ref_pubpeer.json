@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "917_v1",
+  "919_v1",
   "920_v1",
   "922_v2",
   "923_v1",
@@ -1057,6 +1058,27 @@
      "reference": "McLaren, S. J., Smith, A., Spears, I. R., & Weston, M. (2017). A detailed quantification of differential ratings of perceived exertion during team-sport training. Journal of Science and Medicine in Sport / Sports Medicine Australia, 20(3), 290-295. https://doi.org/10.1016/j.jsams.2016.06.011",
      "link": "https://pubpeer.com/publications/F134E5DD77733D55BA57910FF76AE8",
      "note": "1 comment on PubPeer (by Sasakia funebris)"
+    }
+   ]
+  },
+  {
+   "id": "919_v1",
+   "title": "Reproducibility of nonlinear movement complexity, not complexity itself, distinguishes elite throwing",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/919",
+   "published": "2026-06-08",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Koo, Terry K., and Mae Y. Li. 2016. \"A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research.\" Journal of Chiropractic Medicine 15 (2): 155- 63. https://doi.org/10.1016/j.jcm.2016.02.012.",
+     "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
+     "note": "1 comment on PubPeer (by Adrian Barnett)"
+    },
+    {
+     "reference": "Nosek, Brian A., Charles R. Ebersole, Alexander C. DeHaven, and David T. Mellor. 2018. \"The Preregistration Revolution.\" Proceedings of the National Academy of Sciences 115 (11): 2600-2606. https://doi.org/10.1073/pnas.1708274114.",
+     "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
+     "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
     }
    ]
   }
