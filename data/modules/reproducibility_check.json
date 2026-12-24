@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "953_v1",
   "954_v1",
   "956_v1",
   "957_v1",
@@ -1535,6 +1536,30 @@
     }
    ],
    "scripts": 22
+  },
+  {
+   "id": "953_v1",
+   "title": "Hierarchical Bayesian Modeling of Cross-League Performance Translation in Elite Football",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/953",
+   "published": "2026-07-01",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "HBFLT.ipynb",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "AttributeError: module 'matplotlib.style' has no attribute 'core'",
+     "missing_files": null
+    },
+    {
+     "file": "HBFLTEDA.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'players_data-2017_2018.csv'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 2
   }
  ]
 }

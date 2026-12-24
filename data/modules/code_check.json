@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "953_v1",
   "954_v1",
   "956_v1",
   "957_v1",
@@ -613,6 +614,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 22 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in 00a_compute_4d.py, 02_study2_artifact.py, 05_figures.py, 06_supplementary.py, 07_h5_estpower.py, 09_dw_acf_sensitivity.py, lab_gcs.py, sport_stratified.py.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "953_v1",
+   "title": "Hierarchical Bayesian Modeling of Cross-League Performance Translation in Elite Football",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/953",
+   "published": "2026-07-01",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 2 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in HBFLT.ipynb, HBFLTEDA.ipynb.\n-  A list of Python packages was found (requirements.txt).",
    "findings": []
   }
  ]
