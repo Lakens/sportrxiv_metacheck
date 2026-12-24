@@ -134,6 +134,7 @@
   "904_v1",
   "910_v1",
   "912_v1",
+  "913_v1",
   "915_v1",
   "916_v1",
   "917_v1",
@@ -890,6 +891,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "913_v1",
+   "title": "A Low-Dimensional Geometric Representation of Team Coordination in Football Tracking Data",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/913",
+   "published": "2026-06-11",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
