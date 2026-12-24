@@ -5138,6 +5138,40 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "968_v1",
+   "base_id": "968",
+   "version": 1,
+   "title": "Sports Nutrition Literacy & Dietary Habits of Powerlifters, Bodybuilders and Recreational Gym-Goers",
+   "authors": [
+    "Christos Sittas",
+    "Patroklos Androulakis-Korakakis",
+    "Milo Wolf"
+   ],
+   "published": "2026-07-13",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/968",
+   "checked": "2026-12-24T03:27:31+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

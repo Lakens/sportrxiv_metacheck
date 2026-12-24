@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "968_v1",
   "971_v1",
   "972_v1",
   "973_v1",
@@ -753,6 +754,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "968_v1",
+   "title": "Sports Nutrition Literacy & Dietary Habits of Powerlifters, Bodybuilders and Recreational Gym-Goers",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/968",
+   "published": "2026-07-13",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

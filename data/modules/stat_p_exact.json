@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "968_v1",
   "971_v1",
   "972_v1",
   "973_v1",
@@ -1413,6 +1414,37 @@
     {
      "sentence": "5. Workload sustainability. Frontier lineups consist of players with minimal current shorthanded deployment (50-80 s/game vs. PK1's 200+ s/game). Their risk profiles are conditional on sheltered usage. Workaround: expand deployment gradually and recompute risk profiles as workload data accumulates. 6. No prospective validation. All analyses are retrospective. The framework has not been tested in a prospective deployment context. 7. Era specificity. The reward model does not generalise across goaltending regimes, motivating annual retraining. Workaround: retrain on the most recent season before each new season begins. The second period is when penalty kills are most concentrated: 40.6% of all PK situations at the study programme across five seasons, and confirmed across 51 of 55 Division I programmes in 2024-25 and 49 of 54 in 2025-26. The per-penalty risk does not differ by period in the external corpus (p > 0.70): the operational lever is managing second-period penalty volume, not per-event risk. PK units are interchangeable on goal-against survival, confirmed by a TOST equivalence test within a ±7.4 percentage-point margin (p < 0.0001). The Pareto frontier over 106 lineup configurations makes the offensive-value exposure tradeoff quantitative and complete: not a prescription, but a full map of where the current lineup sits and what alternatives exist. PK1 carries higher offensive-value exposure than PK3 in each of three consecutive seasons (1.79×, 3.94×, 7.62×); the persistent finding is the direction of this ordering, not the size of the premium, whose magnitude varies markedly across seasons.",
      "mark": "p > 0.70",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "968_v1",
+   "title": "Sports Nutrition Literacy & Dietary Habits of Powerlifters, Bodybuilders and Recreational Gym-Goers",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/968",
+   "published": "2026-07-13",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 imprecise *p* values out of 5 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Results: SNK of all three groups was “average” (50-65%) with no statistically significant difference (F2,266 = 1.76, P>0.05, Pη² = 0.013) between the three groups.",
+     "mark": "P>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "A significant difference (F2,239 = 17.05, P<0.05, Pη² = 0.13) was found in supplement utilisation for the bodybuilders.",
+     "mark": "P<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The one-way between-subjects ANOVA showed that there was no significant main effect of resistance-training background (F2,266 = 1.76, P>0.05, Pη² = 0.013) on sports nutrition knowledge.",
+     "mark": "P>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "No significant between-group difference was detected (F₂,₂₆₆ = 1.76, p > 0.05, η² = 0.013, one-way ANOVA).",
+     "mark": "p > 0.05",
      "note": "imprecise"
     }
    ]
