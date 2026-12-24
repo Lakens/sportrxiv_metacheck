@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "922_v2",
   "923_v1",
   "926_v1",
   "928_v1",
@@ -312,6 +313,20 @@
    "findings": [
     {
      "sentence": "The trend is marginally non-significant at n = 16, and it is confounded with rota sequencing -the venue mix of recent years differs from the early window, and venues differ in baseline wind exposure."
+    }
+   ]
+  },
+  {
+   "id": "922_v2",
+   "title": "Burnout and Meaningful Work Among Disability Support Staff in Inclusive and Segregated Summer Camps: A Cross-Sectional Survey",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/922",
+   "published": "2026-09-21",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 1 effect with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "Meaning Making Through Work also showed a trend approaching significance for camp type (p = .051, η² = .090), paralleling the Personal Accomplishment finding and suggesting a broader pattern that warrants investigation in adequately powered samples."
     }
    ]
   },

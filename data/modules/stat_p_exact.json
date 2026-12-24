@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "922_v2",
   "923_v1",
   "926_v1",
   "928_v1",
@@ -1008,6 +1009,22 @@
     {
      "sentence": "Fuente-Vidal et al. ( 2026)reported small positive Spearman rank correlations between workout-based persistence and intrinsic motivation (rₛ = .19, p = .002) and identified motivation (rₛ = .12, p < .05) in the motivational subsample.",
      "mark": "p < .05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "922_v2",
+   "title": "Burnout and Meaningful Work Among Disability Support Staff in Inclusive and Segregated Summer Camps: A Cross-Sectional Survey",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/922",
+   "published": "2026-09-21",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 40 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "All remaining MBI × WAMI correlations were nonsignificant, including the correlations between Emotional Exhaustion and all WAMI subscales (rho = -.13 to -.30, all p > .12), which showed consistent negative direction but insufficient magnitude to survive correction.",
+     "mark": "p > .12",
      "note": "imprecise"
     }
    ]

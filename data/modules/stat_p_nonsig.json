@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "922_v2",
   "923_v1",
   "926_v1",
   "928_v1",
@@ -601,6 +602,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 12 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "922_v2",
+   "title": "Burnout and Meaningful Work Among Disability Support Staff in Inclusive and Segregated Summer Camps: A Cross-Sectional Survey",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/922",
+   "published": "2026-09-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 18 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
