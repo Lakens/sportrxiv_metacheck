@@ -6877,6 +6877,40 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "873_v1",
+   "base_id": "873",
+   "version": 1,
+   "title": "‘It’s my responsibility to bring it up:’ Why and how are healthcare professionals promoting muscle-strengthening exercise?",
+   "authors": [
+    "Ashley Gluchowski",
+    "Gabrielle Humphreys",
+    "Emma Swift"
+   ],
+   "published": "2026-05-16",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/873",
+   "checked": "2026-12-24T23:36:36+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
