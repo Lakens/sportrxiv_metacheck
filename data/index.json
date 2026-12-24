@@ -7151,6 +7151,41 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "855_v1",
+   "base_id": "855",
+   "version": 1,
+   "title": "Inter-Session Reliability of Motorised and Non-Motorised Flywheel Squats: Are Two Familiarisation Sessions Sufficient?",
+   "authors": [
+    "Dogus Bakici",
+    "Matt Cross",
+    "Matt Brughelli",
+    "Ivan Jukic"
+   ],
+   "published": "2026-05-07",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/855",
+   "checked": "2026-12-24T23:45:34+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

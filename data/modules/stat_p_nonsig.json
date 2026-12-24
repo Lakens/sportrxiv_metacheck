@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "855_v1",
   "858_v1",
   "862_v1",
   "865_v1",
@@ -992,6 +993,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "855_v1",
+   "title": "Inter-Session Reliability of Motorised and Non-Motorised Flywheel Squats: Are Two Familiarisation Sessions Sufficient?",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/855",
+   "published": "2026-05-07",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

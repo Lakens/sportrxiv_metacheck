@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "855_v1",
   "858_v1",
   "862_v1",
   "865_v1",
@@ -1817,6 +1818,202 @@
     {
      "sentence": "Table 2 Hurdle clearance variables and results of statistical analyses.: p < 0.05, n. s.: not significant, FS: foot strike, TO: toe-off *",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "855_v1",
+   "title": "Inter-Session Reliability of Motorised and Non-Motorised Flywheel Squats: Are Two Familiarisation Sessions Sufficient?",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/855",
+   "published": "2026-05-07",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 37 imprecise *p* values out of 55 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "In the non-motorised mode, mean velocity remained stable across sessions for 0.05 kg•m² (p > 0.05); however, statistically significant inter-session increases occurred during the heavier inertial loads in both concentric and eccentric phases (0.10 and 0.15 kg•m², p < 0.05 to p < 0.001).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In the non-motorised mode, mean velocity remained stable across sessions for 0.05 kg•m² (p > 0.05); however, statistically significant inter-session increases occurred during the heavier inertial loads in both concentric and eccentric phases (0.10 and 0.15 kg•m², p < 0.05 to p < 0.001).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In the motorised mode, no statistically significant between-session differences were observed in the concentric phase at 0.05 and 0.15 kg•m² (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "However, statistically significant improvements were observed in the eccentric phase at 0.05 kg•m², 0.10 kg•m² in both concentric and eccentric phases, as well as in the eccentric phase at 0.15 kg•m² (p < 0.05 to p < 0.001).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The EO ratio showed no statistically significant between-day differences (p > 0.05) and consistently demonstrated poor to moderate relative reliability (ICC = 0.44-0.61), but acceptable absolute reliability (CV% =",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For both non-motorised and motorised modes, no statistically significant between-session differences were observed across any phase or inertial load combination (p > 0.05), except for the concentric phase at 0.1 kg•m² (p < 0.01).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For both non-motorised and motorised modes, no statistically significant between-session differences were observed across any phase or inertial load combination (p > 0.05), except for the concentric phase at 0.1 kg•m² (p < 0.01).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Analysis of the EO ratio revealed no significant between-day differences in the motorised mode (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Statistically significant between-session differences were observed for both non-motorised and motorised modes across most conditions (p < 0.05 to p < 0.001), except for the motorised eccentric phase at 0.05 kg•m², which did not differ between sessions (p > 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Statistically significant between-session differences were observed for both non-motorised and motorised modes across most conditions (p < 0.05 to p < 0.001), except for the motorised eccentric phase at 0.05 kg•m², which did not differ between sessions (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Analysis of the EO ratio revealed no significant between-day differences (p > 0.05), except for the motorised mode at 0.05 kg•m², which showed a decline in the EO ratio.",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In the motorised mode, significant differences were observed only in the concentric phase at 0.10 kg•m² (p < 0.05) and in the eccentric phase at 0.15 kg•m² (p < 0.001).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "All remaining phase-inertia combinations showed no statistically significant between-session differences (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In the non-motorised mode, analysis of the EO ratio revealed no statistically significant between-day differences p > 0.05.",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In contrast, statistically significant declines were observed at the inertial loads of 0.05 and 0.1 kg•m² in the motorised mode (p < 0.001 and p < 0.01, respectively).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p <0.01",
+     "mark": "p <0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p <0.01",
+     "mark": "p <0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p <0.01",
+     "mark": "p <0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p <0.01",
+     "mark": "p <0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p <0.01",
+     "mark": "p <0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p <0.01",
+     "mark": "p <0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p <0.01",
+     "mark": "p <0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p <0.01",
+     "mark": "p <0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p <0.01",
+     "mark": "p <0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p <0.01",
+     "mark": "p <0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p <0.01",
+     "mark": "p <0.01",
      "note": "imprecise"
     }
    ]
