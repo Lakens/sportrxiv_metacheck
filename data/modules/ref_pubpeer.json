@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "876_v2",
   "894_v1",
   "896_v1",
   "897_v1",
@@ -1107,6 +1108,22 @@
      "reference": "Nosek, Brian A., Charles R. Ebersole, Alexander C. DeHaven, and David T. Mellor. 2018. \"The Preregistration Revolution.\" Proceedings of the National Academy of Sciences 115 (11): 2600-2606. https://doi.org/10.1073/pnas.1708274114.",
      "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
      "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
+    }
+   ]
+  },
+  {
+   "id": "876_v2",
+   "title": "Individualised Embedding Improves Relative Reliability but Not Sensitivity of Sample Entropy in Submaximal Isometric Tasks: A Multiday Study in Elite Athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/876",
+   "published": "2026-06-03",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Terry K. Koo, Mae Y. Li. (2016). A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research. Journal of Chiropractic Medicine, 15(2), 155-163. https://doi.org/10.1016/j.jcm.2016.02.012",
+     "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
+     "note": "1 comment on PubPeer (by Adrian Barnett)"
     }
    ]
   }

@@ -6636,6 +6636,43 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "876_v2",
+   "base_id": "876",
+   "version": 2,
+   "title": "Individualised Embedding Improves Relative Reliability but Not Sensitivity of Sample Entropy in Submaximal Isometric Tasks: A Multiday Study in Elite Athletes",
+   "authors": [
+    "Daniel Kadlec",
+    "Jake Cowin",
+    "Katherine A.J. Daniels",
+    "Matthew J.  Jordan",
+    "Matt Miller-Dicks",
+    "Sophia Nimphius"
+   ],
+   "published": "2026-06-03",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/876",
+   "checked": "2026-12-24T23:20:47+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
