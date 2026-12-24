@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "960_v1",
   "961_v1",
   "962_v1",
   "966_v1",
@@ -398,6 +399,16 @@
    "report_page": true,
    "light": "info",
    "summary": "No OSF or AsPredicted preregistration links were found. We found 1 registration in other registries (ClinicalTrials.gov).",
+   "findings": []
+  },
+  {
+   "id": "960_v1",
+   "title": "Route Correction and Variance Decomposition for Aerobic Decoupling: A 253K-Workout Study of Durability Dimensionality",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/960",
+   "published": "2026-07-03",
+   "report_page": true,
+   "light": "info",
+   "summary": "No preregistration links were found.",
    "findings": []
   }
  ]

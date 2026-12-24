@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "960_v1",
   "961_v1",
   "962_v1",
   "966_v1",
@@ -26593,6 +26594,41 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.17605/OSF.IO/H49FM (could not be listed: private).",
    "findings": []
+  },
+  {
+   "id": "960_v1",
+   "title": "Route Correction and Variance Decomposition for Aerobic Decoupling: A 253K-Workout Study of Durability Dimensionality",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/960",
+   "published": "2026-07-03",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 62 files: 6 data, 26 code, 9 documentation, 9 materials, 9 output, 3 unknown.\n-  We found 2 tabular data files and extracted 58 columns from 2 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 58 columns; 4 columns have at least one potential issue (2 columns that look like geographic coordinates; 2 columns whose name suggests personal information). We detected demographic column for Gender.",
+   "findings": [
+    {
+     "file": "abc_metrics.csv",
+     "column": "userId",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: userid). Review before sharing."
+    },
+    {
+     "file": "meixner_4d_indices.csv",
+     "column": "userId",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: userid). Review before sharing."
+    },
+    {
+     "file": "meixner_4d_indices.csv",
+     "column": "lat",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "meixner_4d_indices.csv",
+     "column": "lon",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    }
+   ]
   }
  ]
 }

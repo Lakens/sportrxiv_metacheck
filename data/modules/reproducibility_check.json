@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "960_v1",
   "961_v1",
   "962_v1",
   "966_v1",
@@ -1402,6 +1403,86 @@
     }
    ],
    "scripts": 9
+  },
+  {
+   "id": "960_v1",
+   "title": "Route Correction and Variance Decomposition for Aerobic Decoupling: A 253K-Workout Study of Durability Dimensionality",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/960",
+   "published": "2026-07-03",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "00a_compute_4d.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "subprocess.CalledProcessError: Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--user', 'google-cloud-storage>=2.14']' returned non-zero exit status 1.",
+     "missing_files": null
+    },
+    {
+     "file": "00b_compute_abc.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "subprocess.CalledProcessError: Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--user', 'google-cloud-storage>=2.14']' returned non-zero exit status 1.",
+     "missing_files": null
+    },
+    {
+     "file": "04_verify.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "05_figures.py",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "NameError: name 'sys' is not defined",
+     "missing_files": null
+    },
+    {
+     "file": "07_h5_estpower.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "subprocess.CalledProcessError: Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--user', 'google-cloud-storage>=2.14']' returned non-zero exit status 1.",
+     "missing_files": null
+    },
+    {
+     "file": "09_dw_acf_sensitivity.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "subprocess.CalledProcessError: Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--user', 'google-cloud-storage>=2.14']' returned non-zero exit status 1.",
+     "missing_files": null
+    },
+    {
+     "file": "12_haversine_audit.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "subprocess.CalledProcessError: Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--user', 'google-cloud-storage>=2.14']' returned non-zero exit status 1.",
+     "missing_files": null
+    },
+    {
+     "file": "lab_gcs.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "usage: lab_gcs.py <adc|mint-oidc|probe|doctor|pull|boot>",
+     "missing_files": null
+    },
+    {
+     "file": "run_all.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "vif_check.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "subprocess.CalledProcessError: Command '['/usr/local/bin/python', '-m', 'pip', 'install', '--user', 'google-cloud-storage>=2.14']' returned non-zero exit status 1.",
+     "missing_files": null
+    }
+   ],
+   "scripts": 22
   }
  ]
 }
