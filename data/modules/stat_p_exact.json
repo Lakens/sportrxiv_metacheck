@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "942_v1",
+  "948_v1",
   "950_v3",
   "951_v1",
   "953_v1",
@@ -1516,6 +1517,27 @@
     {
      "sentence": "The observed no-drift correlation lies far in the upper tail of this null distribution (z ≈ 4.8, p ≈ 0.002, floored at 1/501), whereas the corresponding statistic from the +d fit falls within the null.",
      "mark": "p ≈ 0.002",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "948_v1",
+   "title": "Hand grip power: a potential large-scale tool to assess human powerpenia?",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/948",
+   "published": "2026-07-01",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 37 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Figure 3. (A) Absolute and (B) relative (normalized to body mass) peak power, (C) time to peak power, and (D) peak velocity values (mean ± standard deviation) across loads in both young and old groups. * statistical difference between groups (p<0.05) # statistical difference between loads (p<0.05)",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 3. (A) Absolute and (B) relative (normalized to body mass) peak power, (C) time to peak power, and (D) peak velocity values (mean ± standard deviation) across loads in both young and old groups. * statistical difference between groups (p<0.05) # statistical difference between loads (p<0.05)",
+     "mark": "p<0.05",
      "note": "imprecise"
     }
    ]

@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "942_v1",
+  "948_v1",
   "950_v3",
   "951_v1",
   "953_v1",
@@ -797,6 +798,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "948_v1",
+   "title": "Hand grip power: a potential large-scale tool to assess human powerpenia?",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/948",
+   "published": "2026-07-01",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 12 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
