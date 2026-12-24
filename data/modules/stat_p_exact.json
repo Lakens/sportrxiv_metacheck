@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "915_v1",
   "916_v1",
   "917_v1",
   "919_v1",
@@ -1718,6 +1719,37 @@
     {
      "sentence": "All six tested signal-metric combinations gave negative correlations significant at p < 0.005.",
      "mark": "p < 0.005",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "915_v1",
+   "title": "Automated Diagnosis of Upper-Limb Kinetic Chain Deficiencies in Amateur Pickleball Players Using YOLO11 and Unsupervised Clustering",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/915",
+   "published": "2026-06-08",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 imprecise *p* values out of 17 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "All five kinematic features violated the assumptions of normality (Shapiro-Wilk, P < 0.05) and homogeneity of variances (Levene's test, P < 0.05).",
+     "mark": "P < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "All five kinematic features violated the assumptions of normality (Shapiro-Wilk, P < 0.05) and homogeneity of variances (Levene's test, P < 0.05).",
+     "mark": "P < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Due to significant violations of normality (Shapiro-Wilk test, P < 0.05) and homogeneity of variances (Levene's test, P < 0.05), the non-parametric Kruskal-Wallis H test was robustly applied.",
+     "mark": "P < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Due to significant violations of normality (Shapiro-Wilk test, P < 0.05) and homogeneity of variances (Levene's test, P < 0.05), the non-parametric Kruskal-Wallis H test was robustly applied.",
+     "mark": "P < 0.05",
      "note": "imprecise"
     }
    ]
