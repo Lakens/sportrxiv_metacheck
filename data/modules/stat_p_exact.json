@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "912_v1",
   "915_v1",
   "916_v1",
   "917_v1",
@@ -1662,6 +1663,32 @@
     {
      "sentence": "Furthermore, it is also possible that a 'closed' delivery stride may contribute to increased and excessive lateral flexion, which has been associated (p < 0.05) with LBSI 16 ; or more so, a greater degree of lumbopelvic lateral flexion, which has also been associated (p < 0.05) with LBSI 18 .",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "912_v1",
+   "title": "The Female Foot, the Female Athlete, and the Footwear Designed for Neither: A Theoretical Framework for Sex-Specific Footwear in Lower-Extremity Injury Prevention: The Female Foot and Sex-Specific Footwear — Shively",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/912",
+   "published": "2026-06-15",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 14 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Critically, the increased elasticity at ovulation was associated with worsened balance in the most demanding postural tasks and with increased tremor (P < 0.05).",
+     "mark": "P < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The Masloń study, in 30 women followed through three trimesters with plantar pressure analysis, found that longitudinal foot arch flattening was significantly increased in the third trimester (P = 0.01) and correlated strongly with body mass across all trimesters (r >= 0.44, P <= 0.006) [8].",
+     "mark": "P <= 0.006",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Waist circumference changes significantly influenced dynamic arch flattening specifically in late pregnancy (r >= 0.46, P <= 0.004).",
+     "mark": "P <= 0.004",
      "note": "imprecise"
     }
    ]

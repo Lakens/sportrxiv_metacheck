@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "912_v1",
   "915_v1",
   "916_v1",
   "917_v1",
@@ -517,6 +518,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "912_v1",
+   "title": "The Female Foot, the Female Athlete, and the Footwear Designed for Neither: A Theoretical Framework for Sex-Specific Footwear in Lower-Extremity Injury Prevention: The Female Foot and Sex-Specific Footwear — Shively",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/912",
+   "published": "2026-06-15",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   }
  ]
