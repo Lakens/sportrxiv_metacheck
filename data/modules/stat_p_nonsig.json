@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "900_v2",
   "902_v1",
   "903_v2",
   "904_v1",
@@ -712,6 +713,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "900_v2",
+   "title": "Altitude, surface, and venue effects on pace in elite Ethiopian distance runners",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/900",
+   "published": "2026-08-18",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
