@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "849_v1",
   "855_v1",
   "858_v1",
   "862_v1",
@@ -805,6 +806,21 @@
     {
      "sentence": "The sample size for the hypothesized main effects of exercise intensity and cognitive task on sRPE-P and sRPE-M was calculated using G*Power (version 3.1.9.7) for repeatedmeasure, within-factor ANOVA, using the following input parameters: f = 0.25 (moderate effect size), alpha level (two-tailed) = 0.05, power = 0.80, one group, four measurements, correlation among repeated measures = 0.88 (Herman et al. 2006), and non-sphericity correction ε = 1. The estimated sample size was n=7, and it was increased to n=10. The sample size resulted low because of the use of a moderate effect size of intere…",
      "note": "Not found: the software."
+    }
+   ]
+  },
+  {
+   "id": "849_v1",
+   "title": "Healthy gait exhibits greater ground reaction force frequency content than joint-specific lower-limb pathological gait before and after adjustment for stance time",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/849",
+   "published": "2026-04-29",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "An a posteriori sensitivity analysis conducted in G*Power (version, 3.1.9.7; (28)) indicated that for the binary comparisons between healthy and pooled pathology, this study was adequately powered to detect a minimum effect size of d = 0.464 (moderate) with 80% power and α = 0.05. For comparisons between healthy and all individual pathology groups, a one-way ANOVA model (five groups, n = 301), indicated adequate sensitivity to detect a minimum effect size of f = 0.200 (small) with 80% power and α = 0.05. Statistical analyses were conducted in JASP (version 0.95.4). Assumptions of normality an…",
+     "note": "Not found: the sample size."
     }
    ]
   }

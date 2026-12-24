@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "849_v1",
   "855_v1",
   "858_v1",
   "862_v1",
@@ -1003,6 +1004,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "849_v1",
+   "title": "Healthy gait exhibits greater ground reaction force frequency content than joint-specific lower-limb pathological gait before and after adjustment for stance time",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/849",
+   "published": "2026-04-29",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
