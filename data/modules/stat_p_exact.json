@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "917_v1",
   "920_v1",
   "922_v2",
   "923_v1",
@@ -1631,6 +1632,32 @@
     },
     {
      "sentence": "Jump height diWered significantly between hurdle jump trials (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "917_v1",
+   "title": "Lumbar bone stress injury risk factors in cricket fast bowlers: a narrative review of delivery stride alignment",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/917",
+   "published": "2026-06-15",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 7 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Recent research has focused on the role of lumbar extension in the aetiology of LBSIs, with greater lumbopelvic extension at front-foot contact being associated (p < 0.05) with bowlers who developed an LBSI 18, which was linked to the run-up and bound.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Furthermore, it is also possible that a 'closed' delivery stride may contribute to increased and excessive lateral flexion, which has been associated (p < 0.05) with LBSI 16 ; or more so, a greater degree of lumbopelvic lateral flexion, which has also been associated (p < 0.05) with LBSI 18 .",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Furthermore, it is also possible that a 'closed' delivery stride may contribute to increased and excessive lateral flexion, which has been associated (p < 0.05) with LBSI 16 ; or more so, a greater degree of lumbopelvic lateral flexion, which has also been associated (p < 0.05) with LBSI 18 .",
      "mark": "p < 0.05",
      "note": "imprecise"
     }
