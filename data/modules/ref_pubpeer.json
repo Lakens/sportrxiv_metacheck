@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "876_v2",
+  "892_v1",
   "894_v1",
   "896_v1",
   "897_v1",
@@ -1124,6 +1125,27 @@
      "reference": "Terry K. Koo, Mae Y. Li. (2016). A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research. Journal of Chiropractic Medicine, 15(2), 155-163. https://doi.org/10.1016/j.jcm.2016.02.012",
      "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
      "note": "1 comment on PubPeer (by Adrian Barnett)"
+    }
+   ]
+  },
+  {
+   "id": "892_v1",
+   "title": "Hurdle Height Alters Hurdle Clearance Kinematics and Interval Running: Implications for Technique Instruction in Beginners",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/892",
+   "published": "2026-06-01",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Guadagnoli, M. A., & Lee, T. D. (2004). Challenge point: a framework for conceptualizing the effects of various practice conditions in motor learning. Journal of Motor Behavior, 36(2), 212-224. https://doi.org/10.3200/JMBR.36.2.212-224",
+     "link": "https://pubpeer.com/publications/F5C556E41E42A9C136BE6669422599",
+     "note": "1 comment on PubPeer (by Rajiv Ranganathan)"
+    },
+    {
+     "reference": "Mansour, H., Ben Chaifa, M., Atta, I. I., Alhumaid, M. M., & Said, M. A. (2024). Efficiency factors in 110-metre hurdle clearance techniques: kinematics among specialist Effects of Hurdle Height in Beginners -Peer Reviewed SportRχiv 17 hurdlers and decathletes.",
+     "link": "https://pubpeer.com/publications/F3833C2E44ECE1D8E9F0D93C2B1BBD",
+     "note": "1 comment on PubPeer (by Psathyrella potteri)"
     }
    ]
   }

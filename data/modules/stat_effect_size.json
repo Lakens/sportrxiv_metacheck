@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "876_v2",
+  "892_v1",
   "894_v1",
   "896_v1",
   "897_v1",
@@ -1041,6 +1042,27 @@
     {
      "sentence": "Simple main effects analysis showed that HR was higher when performing a cognitive task during both high-intensity exercise (F(1,29)= 15.23, p < .001) and moderate-intensity exercise (F(1,29)= 14.10, p < .001) (Figure 1).",
      "mark": "F(1,29) = 14.10",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "892_v1",
+   "title": "Hurdle Height Alters Hurdle Clearance Kinematics and Interval Running: Implications for Technique Instruction in Beginners",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/892",
+   "published": "2026-06-01",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 2 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Although there was a step × height interaction at the multivariate level (Wilks' Λ = 0.382, F(12, 18) = 2.423, p = 0.044), subsequent univariate tests revealed no significant interaction eIects for individual dependent variables (ps = 0.098-0.179).",
+     "mark": "F(12, 18) = 2.423",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Univariate analyses showed that hurdle height had a main eIect on step speed, F(1.672, 48.492) = 15.656, p < 0.001, and on step length, F(2, 58) = 3.954, p = 0.025.",
+     "mark": "F(2, 58) = 3.954",
      "note": "No effect size reported with this test."
     }
    ]

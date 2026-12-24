@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "876_v2",
+  "892_v1",
   "894_v1",
   "896_v1",
   "897_v1",
@@ -351,6 +352,25 @@
      "decision_error": false,
      "one_tailed_in_text": false,
      "section": "Results"
+    }
+   ]
+  },
+  {
+   "id": "892_v1",
+   "title": "Hurdle Height Alters Hurdle Clearance Kinematics and Interval Running: Implications for Technique Instruction in Beginners",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/892",
+   "published": "2026-06-01",
+   "report_page": true,
+   "findings": [
+    {
+     "test": "F(1.347, 39.067) = 0.185, p = 0.832",
+     "sentence": "No significant eIect of hurdle height was observed on step frequency, F(1.347, 39.067) = 0.185, p = 0.832.",
+     "reported_p": 0.832,
+     "p_comp": "=",
+     "computed_p": 0.742893354800629,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "Interval variables"
     }
    ]
   }

@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "876_v2",
+  "892_v1",
   "894_v1",
   "896_v1",
   "897_v1",
@@ -1787,6 +1788,22 @@
     {
      "sentence": "Due to significant violations of normality (Shapiro-Wilk test, P < 0.05) and homogeneity of variances (Levene's test, P < 0.05), the non-parametric Kruskal-Wallis H test was robustly applied.",
      "mark": "P < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "892_v1",
+   "title": "Hurdle Height Alters Hurdle Clearance Kinematics and Interval Running: Implications for Technique Instruction in Beginners",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/892",
+   "published": "2026-06-01",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 54 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Table 2 Hurdle clearance variables and results of statistical analyses.: p < 0.05, n. s.: not significant, FS: foot strike, TO: toe-off *",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]

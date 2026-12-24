@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "876_v2",
+  "892_v1",
   "894_v1",
   "896_v1",
   "897_v1",
@@ -958,6 +959,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "892_v1",
+   "title": "Hurdle Height Alters Hurdle Clearance Kinematics and Interval Running: Implications for Technique Instruction in Beginners",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/892",
+   "published": "2026-06-01",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
