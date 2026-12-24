@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "966_v1",
   "967_v1",
   "968_v1",
   "971_v1",
@@ -765,6 +766,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "966_v1",
+   "title": "Effects of Attentional Focus on Standing Long Jump Performance in Experienced Long Jumpers",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/966",
+   "published": "2026-07-09",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
