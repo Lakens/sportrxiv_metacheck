@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "872_v1",
   "873_v1",
   "876_v2",
   "877_v3",
@@ -28906,6 +28907,659 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/jad73 (could not be listed: private).",
    "findings": []
+  },
+  {
+   "id": "872_v1",
+   "title": "Names of resistance exercises: Text analysis of survey responses",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/872",
+   "published": "2026-05-26",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We could not list every file of 10 repositories, so the checks did not see all their files: https://osf.io/4uaqr (could not be listed: private); https://osf.io/n6cqt (could not be listed: private); https://osf.io/7nj6d (could not be listed: private); https://osf.io/fgyeb (could not be listed: private); https://osf.io/9n7dm (could not be listed: private); https://osf.io/6d7am (could not be listed: private); https://osf.io/23ngw (could not be listed: private); https://osf.io/9a5wv (could not be listed: private); https://osf.io/c2zpj (could not be listed: private); https://osf.io/7rmjb (could not be listed: private).\n-  We classified 64 files: 5 data, 12 code, 24 documentation, 21 materials, 2 unknown.\n-  We found 4 tabular data files and extracted 245 columns from 4 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 245 columns; 89 columns have at least one potential issue (81 columns with inconsistent category casing; 16 columns with leading/trailing whitespace; 6 columns that look like geographic coordinates; 3 columns of free text that may contain personal detail; 1 column whose values look like personal information). 3 files are a Qualtrics survey export.",
+   "findings": [
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "LocationLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "LocationLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q18",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Upright row/Upright Row/upright row/UpRight Row; Barbell high pull/barbell high pull/Barbell High Pull/Barbell High pull; Barbell upright row/barbell upright row/Barbell Upright Row; Standing upright row/standing upright row; High Pull/High pull/high pull; Upright…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q20",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Seated overhead press/Seated Overhead Press/seated overhead press; Shoulder press/Shoulder Press; Seated barbell shoulder press/Seated Barbell Shoulder Press/seated barbell shoulder press; Seated military press/Seated Military press/Seated Military Press/seated mi…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q22",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Barbell Curl/Barbell curl/barbell curl; Bicep curl/Bicep Curl/bicep curl; Standing barbell bicep curl/standing barbell bicep curl; standing barbell biceps curl/Standing barbell biceps curl/Standing Barbell Biceps Curl; Barbell Bicep Curl/Barbell bicep curl/barbell…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q24",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Back squat/Back Squat/back squat; BB back squat/BB Back Squat; High bar Back Squat/High bar back squat/High Bar Back Squat/high bar back squat; Barbell back squat/Barbell Back Squat/barbell back squat/Barbell back Squat/Barbell Back squat; Barbell Squat/Barbell sq…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q24",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Squat, Barbell in high bar position \""
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q26",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Lat pulldown/Lat Pulldown/lat pulldown/LAT pulldown/LAt pulldown; Lat pull down/lat pull down/Lat Pull Down/Lat Pull down; Seated Lat Pulldown/Seated lat pulldown; Wide grip lat pulldown/wide grip lat pulldown/Wide Grip Lat Pulldown; Cable Lat Pulldown/Cable Lat p…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q28",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Seated row/Seated Row/seated row; Machine Seated Row/machine seated row/Machine seated row; Machine Row/Machine row/machine row; Seated machine row/Seated Machine Row/seated machine row; Row/row; Seated Cable Row/Seated cable row/seated cable row; machine seated r…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q30",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Calf raise/Calf Raise/calf raise; Standing Calf Raise/Standing calf raise/standing calf raise/Standing calf Raise; Machine calf raise/machine calf raise/machine Calf Raise/Machine Calf Raise; Machine calf raises/Machine Calf Raises; Weighted Calf Raise/weighted ca…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q32",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Dumbbell Fly/Dumbbell fly/dumbbell fly; DB chest fly/DB Chest Fly/Db chest fly; Dumbbell Chest Fly/Dumbbell Chest fly/Dumbbell chest fly/dumbbell chest fly; dumbbell flys/Dumbbell Flys/Dumbbell flys; Dumbell Fly/dumbell fly; dumbbell Pec fly/dumbbell pec fly/Dumbb…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q34",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Barbell Wrist Curl/Barbell wrist curl/barbell wrist curl; Wrist curl/Wrist Curl/wrist curl; Seated Barbell Wrist Curls/seated barbell wrist curls/Seated barbell wrist curls; Wrist Curls/Wrist curls/wrist curls; barbell wrist curls/Barbell wrist curls/Barbell Wrist…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q36",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hammer Curl/Hammer curl/hammer curl; Hammer curls/Hammer Curls/hammer curls; Alternating Hammer Curls/Alternating hammer curls/Alternating Hammer curls; alternating dumbbell hammer curl/Alternating Dumbbell Hammer Curl/alternating Dumbbell Hammer Curl/Alternating …"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q38",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Leg extension/Leg Extension/leg extension; Leg extensions/leg extensions/Leg Extensions; seated machine leg extension/Seated machine leg extension; Seated Leg Extension/Seated leg extension/seated leg extension; machine leg extension/Machine Leg Extension/Machine …"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q40",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bench press/Bench Press/bench press; Barbell Bench Press/Barbell bench press/barbell bench press/Barbell Bench press; BB bench press/BB Bench Press/bb bench press; chest press/Chest press; Flat Barbell Bench Press/Flat barbell bench press; Supine barbell bench pre…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q40",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Barbell Flat bench press,overrated \""
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q42",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Seated Calf Raise/Seated calf raise/seated calf raise/Seated Calf raise; seated machine calf raise/Seated machine calf raise/Seated Machine Calf Raise; seated calf raises/Seated calf raises/Seated Calf Raises; Seated heel raises/Seated Heel Raises/seated heel rais…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q44",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Machine chest press/Machine Chest Press/machine chest press/Machine Chest press; Chest Press Machine/Chest press machine/chest press machine; Chest press/chest press/Chest Press; Seated Machine Chest Press/seated machine chest press/Seated machine chest press; Sea…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q46",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Leg press/Leg Press/leg press/leg Press; machine incline leg press/Machine incline leg press; Incline Leg Press/incline leg press/Incline leg press; Seated leg press/Seated Leg Press; Machine Leg Press/Machine leg press; Leg press machine/leg press machine; inclin…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q48",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bent Over Row/bent over row/Bent over row; dumbbell bent over row/Dumbbell Bent Over Row/Dumbbell bent over row; dumbbell row/Dumbbell row/Dumbbell Row; 1 arm Dumbbell Row/1 arm dumbbell row; One arm dumbbell row/One Arm Dumbbell Row/one arm dumbbell row; Single A…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q48",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"bent over one arm row, anchored \""
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q50",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Machine Chest Fly/Machine chest fly/machine chest fly; chest fly/Chest fly/Chest Fly; Seated chest fly/Seated Chest Fly/seated chest fly; seated machine flys/Seated Machine Flys/Seated machine flys; Seated Machine Chest Flys/Seated machine chest flys; chest fly ma…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q52",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Shoulder Press/Shoulder press/shoulder press; Machine Shoulder Press/machine shoulder press/Machine shoulder press/Machine Shoulder press; Seated shoulder press/seated shoulder press/Seated Shoulder Press/seated Shoulder Press; Machine overhead press/machine overh…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q54",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bent over row/Bent Over Row/bent over row/Bent over Row; Barbell bent over row/Barbell Bent Over Row/barbell bent over row/Barbell Bent over row; BB bent over row/BB Bent Over Row/BB Bent over row; barbell row/Barbell Row/Barbell row; Bentover Barbell Row/Bentover…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q56",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Incline Dumbbell Bench Press/incline dumbbell bench press/Incline dumbbell bench press; Dumbbell incline press/Dumbbell Incline Press/dumbbell incline press/Dumbbell Incline press; Incline dumbbell chest press/incline dumbbell chest press/Incline Dumbbell Chest Pr…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q58",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Lateral raise/Lateral Raise/lateral raise; Standing dumbbell lateral raise/Standing Dumbbell Lateral Raise/standing dumbbell lateral raise; Dumbbell lateral raise/Dumbbell Lateral Raise/dumbbell lateral raise/Dumbbell Lateral raise; Lateral raises/lateral raises/L…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q59",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Resistance training/Resistance Training/resistance training; Strength training/Strength Training/strength training; Resistance exercise/Resistance Exercise/resistance exercise; weightlifting/Weightlifting; Weight training/weight training/Weight Training; Weight li…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q59",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Probably \"\"weight training\"\" if talking to gen pop. \", \"Mostly free weights, some machine-based \""
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q61",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Cable Bicep Curl/cable bicep curl/Cable bicep curl/Cable Bicep curl; Cable bicep curls/Cable Bicep Curls/cable bicep curls; Resistance curls/Resistance Curls; Bicep curl/bicep curl/Bicep Curl; Resistance band curl/resistance band curl; biceps curl/Biceps curl; Sta…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q63",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bent over row/Bent Over Row/bent over row/Bent over Row; Cable Bent Over Row/cable bent over row/Cable bent over row/Cable Bent over row; Resistance Band Bent Over Row/Resistance band bent over row; Resisted Row/Resisted row; Bent-over row/bent-over row; Row/row; …"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q65",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bench press/bench press/Bench Press; Cable Bench Press/cable bench press/Cable bench press; Chest Press/Chest press/chest press; Resistance Band Bench Press/resistance band bench press/Resistance band bench press; Resisted Bench Press/Resisted bench press; cable c…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q67",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Back squat/Back Squat/back squat; Squat/squat; cable back squat/Cable back squat/Cable Back Squat; Cable Squat/Cable squat/cable squat; Band Squat/band squat; Resistance Band Squat/Resistance band squat/resistance band squat; Banded back squat/banded back squat; C…"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q69",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"Part of language is having different names for an item or exercise (soft drink, soda, pop, coke, etc.), but I think it is important for professionals in the field to know the different names people use to refer to an exercise. \", \"Great research topic! I …"
+    },
+    {
+     "file": "Exercise Names Survey - NSCA_January 4, 2022_00.41.csv",
+     "column": "Q69",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 165 characters, 100% distinct, 67% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "LocationLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "LocationLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q15_11_TEXT",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Registered nurse/Registered Nurse; Teacher/teacher; student/Student; Software Developer/Software developer; university student/University student/University Student; Engineering/engineering; Data Analyst/Data analyst/data analyst; it/IT/It; Software engineer/Softw…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q15_11_TEXT",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Lecturer, Facilities Manager - Yale University \", \"Author, consultant, speaker \""
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q18",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Upright row/upright row/Upright Row/UPRIGHT ROW; High pull/High Pull/high pull; Upright Rows/Upright rows/upright rows; Barbell upright row/Barbell Upright Row/Barbell Upright row/barbell upright row/barbell Upright row; Upright barbell row/Upright Barbell Row/Upr…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q20",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Shoulder press/shoulder press/Shoulder Press; Seated Barbell Shoulder Press/Seated barbell shoulder press/Seated Barbell shoulder press/Seated Barbell Shoulder press/seated barbell shoulder press; Seated shoulder press/seated shoulder press/Seated Shoulder press/S…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q22",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Barbell curl/Barbell Curl/barbell curl/BARBELL CURL; Bicep curl/bicep curl/Bicep Curl/BICEP CURL; barbell bicep curl/Barbell bicep curl/Barbell Bicep Curl/Barbell bicep Curl/Barbell Bicep curl; Curls/curls; Standing barbell curl/standing barbell curl/Standing Barb…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q24",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Back squat/back squat/Back Squat/BACK SQUAT/BAck Squat; Squat/squat/SquAT; barbell back squat/Barbell back squat/Barbell Back Squat/Barbell back Squat/Barbell Back squat/barbell Back Squat; barbell squat/Barbell squat/Barbell Squat; High bar Squat/High bar squat/h…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q26",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Lat pull down/lat pull down/Lat Pull Down/Lat Pull down/LAT pull down; Lat pulldown/lat pulldown/Lat Pulldown/LAT PULLDOWN; Wide Grip Lat Pulldown/Wide grip lat Pulldown/Wide grip lat pulldown/wide grip lat pulldown/Wide Grip Lat pulldown/Wide grip Lat pulldown; C…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q28",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Seated row/seated row/Seated Row/SEATED ROW; Rows/rows; chest supported seated row/Chest supported seated row/Chest Supported Seated Row/Chest supported Seated Row; seated cable row/Seated cable row/Seated Cable row/Seated Cable Row; Seated machine row/Seated Mach…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q30",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: standing calf raise machine/Standing Calf Raise Machine/Standing calf raise machine/Standing Calf raise machine; Calf raise/calf raise/Calf Raise; machine calf raise/Machine calf raise/Machine Calf Raise/Machine Calf raise; Standing calf raise/standing calf raise/…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q32",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Dumbbell fly/Dumbbell Fly/dumbbell fly/DUMBBELL FLY; Chest press/chest press; Dumbbell flys/Dumbbell Flys/dumbbell flys; dumbbell pec fly/Dumbbell pec fly/Dumbbell Pec Fly/DUMBBELL PEC FLY; Dumbbell chest fly/Dumbbell Chest Fly/dumbbell chest fly/Dumbbell Chest fl…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q34",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Wrist curls/Wrist Curls/wrist curls; Wrist curl/wrist curl/Wrist Curl/WRIST CURL; barbell wrist curl/Barbell wrist curl/Barbell Wrist Curl/Barbell Wrist curl/BARBELL WRIST CURL; wrist flexion/Wrist flexion/Wrist Flexion; Seated barbell wrist curl/seated barbell wr…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q36",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hammer curl/hammer curl/Hammer Curl/HAMMER CURL; single arm bicep curl/Single arm bicep curl; dumbbell hammer curl/Dumbbell hammer curl/Dumbbell Hammer curl/Dumbbell Hammer Curl/Dumbbell hammer Curl/DUMBBELL HAMMER CURL; bicep curl/Bicep curl/Bicep Curl; Dumbbell …"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q38",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Leg extension/leg extension/Leg Extension/LEG EXTENSION; Knee extension/knee extension/Knee Extension; leg raise/Leg raise/Leg Raise; Seated leg extension/seated leg extension/Seated Leg Extension/Seated Leg extension; leg extensions/Leg extensions/Leg Extensions;…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q40",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bench press/bench press/Bench Press/BENCH PRESS; barbell bench press/Barbell bench press/Barbell Bench Press/Barbell Bench press/Barbell bench Press/barbell Bench Press; Chest press/chest press/Chest Press; Flat barbell bench press/Flat Barbell Bench Press/Flat Ba…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q42",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Seated calf raise/seated calf raise/Seated Calf Raise/Seated Calf raise/Seated calf Raise; Calf raise/calf raise/Calf Raise/CALF RAISE; Seated calf raises/Seated Calf raises/seated calf raises/Seated Calf Raises; Seated heel raises/seated heel raises; Seated calve…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q44",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: chest press/Chest press/Chest Press/chest Press/CHest Press; Machine chest press/machine chest press/Machine Chest Press/Machine Chest press/Machine chest Press/MACHINE CHEST PRESS; Seated machine chest press/seated machine chest press/Seated Machine Chest Press; …"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q46",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Leg press/leg press/Leg Press/LEG PRESS; incline leg press/Incline leg press/Incline Leg Press; 45 degree leg press/45 Degree Leg Press/45 degree Leg Press/45 degree Leg press; Hip sled/hip sled; 45° Leg press/45° leg press/45° Leg Press; Inverted Leg Press/Invert…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q48",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Single Arm Dumbbell Row/single arm dumbbell row/Single arm dumbbell row/Single arm Dumbbell row/single arm Dumbbell row/Single Arm dumbbell row/Single Arm Dumbbell row; Single arm row/single arm row/Single Arm Row; Bent over dumbbell Row/Bent over dumbbell row/ben…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q48",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Bent over single arm dumbbell row, neutral grip \""
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q50",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Pec dec/Pec Dec/pec dec; Machine fly/machine fly/Machine Fly; Seated chest fly/Seated Chest fly/Seated Chest Fly/seated chest fly; Machine chest fly/Machine Chest Fly/machine chest fly/Machine Chest fly; seated machine chest fly/Seated Machine Chest Fly/Seated mac…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q50",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Flyesmachine, cable \", \"machine chest fly, seated \""
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q52",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Machine shoulder press/Machine Shoulder Press/machine shoulder press/Machine Shoulder press/Machine shoulder Press/MACHINE SHOULDER PRESS/machine shoulder Press; seated shoulder press/Seated shoulder press/Seated Shoulder Press/Seated Shoulder press; shoulder pres…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q52",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Overhead press, machine \""
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q54",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: bent over row/Bent over row/Bent Over Row/Bent Over row/BENT OVER ROW/Bent over Row; Barbell bent over row/barbell bent over row/Barbell Bent over Row/Barbell Bent Over Row/Barbell Bent over row/Barbell Bent Over row; Barbell row/barbell row/Barbell Row/BARBELL RO…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q54",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Pendlay row? (Can't tell it weights are resting on floor - if not, Bent over Barbell row) \""
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q56",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: incline dumbbell press/Incline dumbbell press/Incline Dumbbell Press/Incline Dumbbell press/Incline dumbbell Press/incline Dumbbell Press/INCLINE DUMBBELL PRESS; Incline dumbbell chest press/Incline Dumbbell Chest Press/incline dumbbell chest press/Incline Dumbbel…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q58",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: dumbbell lateral raise/Dumbbell Lateral raise/Dumbbell lateral raise/Dumbbell Lateral Raise/Dumbbell lateral Raise/DUMBBELL LATERAL RAISE; lateral raise/Lateral raise/Lateral Raise; Lateral raises/lateral raises/Lateral Raises; Side raise/side raise/Side Raise; la…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q59",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: resistance training/Resistance training/Resistance Training/RESISTANCE TRAINING; Strength training/strength training/Strength Training; Weights/weights; Resistance exercise/Resistance Exercise/resistance exercise; Weight lifting/Weight Lifting/weight lifting; Weig…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q59",
+     "label": "Whitespace",
+     "detail": "5 values with leading/trailing whitespace: \"resistance exercise, lifting, strength training (all used interchangeably) \", \"\"\"Lifting\"\" & \"\"Lifting weights\"\" \", \"Resistance exercises/training, weight training, lifting \", \"Lifting, weight lifting (for the general population, if they have knowledge ab…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q61",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bicep curl/bicep curl/Bicep Curl/BICEP CURL; resistance bicep curl/Resistance bicep curl/Resistance Bicep Curl; Cable curl/cable curl/Cable Curl; Resistance band curl/resistance band curl; resisted bicep curl/Resisted bicep curl/Resisted Bicep curl; Biceps curl/Bi…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q61",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Straight-bar, band-resisted biceps curl \""
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q63",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: bent over row/Bent over row/Bent Over Row/Bent Over row/Bent over Row/bent over Row; Barbell row/barbell row/Barbell Row; Bent over cable row/bent over cable row/Bent Over Cable Row; Cable bent over row/cable bent over row/Cable Bent Over Row/Cable Bent over row/C…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q63",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Some type of row. Again, not sure about the nature of the resistance \""
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q65",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bench press/bench press/Bench Press; Chest press/chest press/Chest Press/CHEST PRESS/Chest PRess; Cable bench press/cable bench press/Cable Bench press/Cable Bench Press/cable Bench Press/Cable bench Press; Cable chest press/cable chest press/Cable Chest Press; re…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q65",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Chest press, resistance band? \""
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q67",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Squat/squat; Back squat/back squat/Back Squat/BACK SQUAT; Cable Back Squat/cable back squat/Cable back squat; Cable squat/cable squat/Cable Squat; Resistance band squat/resistance band squat/Resistance Band Squat; resisted squat/Resisted squat/Resisted Squat; Squa…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q67",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Squat, resistance band? \""
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q69",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: no/No; N/a/N/A"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q69",
+     "label": "Whitespace",
+     "detail": "77 values with leading/trailing whitespace: \"Change the word machine to dynamic . Dynamic press, dynamic rows. Etc. \", \"Q68. \"\"Exercise name are important\"\" : Important for what? Adherence, understanding, injury preventation, performance, what? Q68. \"\"A system that standardizes exercise names would…"
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q69",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "Exercise Names Survey - Social media_January 4, 2022_00.46.csv",
+     "column": "Q69",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 156 characters, 96% distinct, 50% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "LocationLatitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "LocationLongitude",
+     "label": "Geographic coordinates",
+     "detail": "Column name suggests geographic coordinates. Review before sharing."
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q15_11_TEXT",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: sales/Sales"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q18",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Upright Row/Upright row/upright row; Pull up/pull up"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q20",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Shoulder press/shoulder press; Barbell shoulder press/Barbell Shoulder Press; Overhead press/overhead press; Seated Barbell Shoulder Press/Seated barbell shoulder press"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q22",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Barbell bicep curl/Barbell Bicep Curl/barbell bicep curl; Barbell Biceps Curl/Barbell biceps curl; Barbell curl/barbell curl/Barbell Curl"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q24",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Back Squat/Back squat; Barbell back squat/Barbell Back Squat; Squat/squat; Barbell Squat/barbell squat"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q26",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Lat pulldown/Lat Pulldown/lat pulldown; Front lat pull down/Front Lat pull down"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q28",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Seated row/Seated Row/seated row; Seated machine row/seated machine row"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q30",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Calf raises/Calf Raises; Calf raise/Calf Raise/calf raise; Standing calf raise/Standing Calf Raise/standing calf raise"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q32",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Dumbbell Flys/Dumbbell flys; Dumbell Fly/Dumbell fly/dumbell fly; Dumbbell fly/Dumbbell Fly"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q34",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Forearm curl/Forearm Curl/forearm curl; Wrist curls/wrist curls; barbell forearm curl/Barbell forearm curl"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q36",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hammer curls/hammer curls; Alternating dumbbell curl/alternating dumbbell curl; Hammer curl/hammer curl; Dumbbell hammer curl/Dumbbell Hammer curl"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q38",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Leg extensions/Leg Extensions; Seated leg extension/Seated leg Extension/Seated Leg Extension; Leg extension/leg extension"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q40",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bench press/Bench Press/bench press; Chest press/chest press; barbell chest press/Barbell Chest Press/Barbell Chest press; Barbell Bench Press/barbell bench press/Barbell bench press"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q42",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Seated calf raises/Seated Calf Raises/seated calf raises; Seated Calf raise/Seated calf raise/Seated Calf Raise/seated calf raise"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q44",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Chest press/Chest Press/chest press; Machine Chest Press/Machine chest press/machine chest press; Seated chest press/Seated Chest Press/seated chest press"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q46",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Leg press/Leg Press/leg press; Seated leg press/Seated Leg Press"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q48",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Single arm row/single arm row; Dumbbell row/Dumbbell Row; single arm dumbell row/Single arm dumbell row"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q50",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: pec deck/Pec Deck/Pec deck; machine fly/Machine fly"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q52",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Shoulder press/shoulder press; Seated overhead press/Seated Overhead Press/seated overhead press; Seated shoulder press/seated shoulder press; Machine shoulder press/machine shoulder press"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q54",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bent Over Barbell Row/Bent over barbell row/bent over barbell row; Barbell row/Barbell Row; Deadlift/deadlift; bent over barbell rows/Bent over barbell rows"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q56",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Incline Dumbbell Press/Incline dumbbell press; Incline dumbbell chest press/incline dumbbell chest press; incline dumbbell bench press/Incline dumbbell bench press"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q58",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Lateral Raises/Lateral raises; Dumbbell lateral raise/dumbbell lateral raise; Lateral raise/lateral raise"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q59",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Weight training/Weight Training/weight training; Resistance training/Resistance Training; Strength training/strength training/Strength Training; Weight lifting/Weight Lifting"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q61",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Barbell Bicep Curl/Barbell bicep curl/barbell bicep curl; Bicep curls/bicep curls; Barbell curl/barbell curl"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q63",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bent Over Barbell Row/bent over barbell row/Bent over barbell row"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q65",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bench press/bench press; Chest press/chest press; barbell chest press/Barbell Chest Press; Barbell Bench Press/barbell bench press/Barbell bench press"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q67",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Squat/squat; Barbell squat/Barbell Squat; Back Squat/Back squat"
+    },
+    {
+     "file": "Exercise Names Survey - Vitruvian_January 4, 2022_00.37.csv",
+     "column": "Q69",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 188 characters, 100% distinct, 56% written in the first person) may contain names or other personal detail. Review before sharing."
+    }
+   ]
   }
  ]
 }

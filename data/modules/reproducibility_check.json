@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "872_v1",
   "873_v1",
   "876_v2",
   "877_v3",
@@ -1730,6 +1731,37 @@
     }
    ],
    "scripts": 19
+  },
+  {
+   "id": "872_v1",
+   "title": "Names of resistance exercises: Text analysis of survey responses",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/872",
+   "published": "2026-05-26",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "test_script.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'data_bigrams' not found",
+     "missing_files": null
+    },
+    {
+     "file": "pre_print.qmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "submission_version.qmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    }
+   ],
+   "scripts": 5
   }
  ]
 }
