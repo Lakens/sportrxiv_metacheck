@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "961_v1",
   "962_v1",
   "966_v1",
   "967_v1",
@@ -1448,6 +1449,22 @@
     {
      "sentence": "No significant between-group difference was detected (F₂,₂₆₆ = 1.76, p > 0.05, η² = 0.013, one-way ANOVA).",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "961_v1",
+   "title": "A framework to organize emerging knowledge on the effects of stress on physical activity and exercise: State of evidence, frontiers and recommendations for future research",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/961",
+   "published": "2026-07-06",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 1 detected *p* value.",
+   "findings": [
+    {
+     "sentence": "They found that higher momentary stress was associated with a greater motivational state (e.g., desire, urge) for rest (p < .01), and momentary stress was not directly associated with MVPA, LPA, or sedentary behavior after accounting for motivational states.",
+     "mark": "p < .01",
      "note": "imprecise"
     }
    ]

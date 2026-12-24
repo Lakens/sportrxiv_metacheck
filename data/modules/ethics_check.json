@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "961_v1",
   "962_v1",
   "966_v1",
   "967_v1",
@@ -397,6 +398,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "961_v1",
+   "title": "A framework to organize emerging knowledge on the effects of stress on physical activity and exercise: State of evidence, frontiers and recommendations for future research",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/961",
+   "published": "2026-07-06",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
    "findings": []
   }
  ]
