@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "923_v1",
   "930_v1",
   "931_v5",
   "935_v1",
@@ -755,6 +756,21 @@
     {
      "sentence": "The final sample size of 71 athletes was determined based on feasibility and previous similar studies in sprint biomechanics. Post hoc power analysis indicated that the achieved power for detecting the observed correlation (r = -0.601) between the CDES and 100-m sprint time exceeded 0.99, suggesting adequate statistical power for the primary analyses.",
      "note": "Not found: the alpha level, the software."
+    }
+   ]
+  },
+  {
+   "id": "923_v1",
+   "title": "Development and validation of two new sRPE scales to differentiate between perceived physical and psychological demands related to training in athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/923",
+   "published": "2026-06-10",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "The sample size for the hypothesized main effects of exercise intensity and cognitive task on sRPE-P and sRPE-M was calculated using G*Power (version 3.1.9.7) for repeatedmeasure, within-factor ANOVA, using the following input parameters: f = 0.25 (moderate effect size), alpha level (two-tailed) = 0.05, power = 0.80, one group, four measurements, correlation among repeated measures = 0.88 (Herman et al. 2006), and non-sphericity correction ε = 1. The estimated sample size was n=7, and it was increased to n=10. The sample size resulted low because of the use of a moderate effect size of intere…",
+     "note": "Not found: the software."
     }
    ]
   }

@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "923_v1",
   "930_v1",
   "931_v5",
   "935_v1",
@@ -312,6 +313,25 @@
      "decision_error": false,
      "one_tailed_in_text": false,
      "section": "3.2.3. Maximal power output"
+    }
+   ]
+  },
+  {
+   "id": "923_v1",
+   "title": "Development and validation of two new sRPE scales to differentiate between perceived physical and psychological demands related to training in athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/923",
+   "published": "2026-06-10",
+   "report_page": true,
+   "findings": [
+    {
+     "test": "F(1, 27) = 5.07, p = .032",
+     "sentence": "Moreover, the ANOVA revealed a significant interaction between the two factors (F(1, 27) = 5.07, p = .032, η²p = 0.149).",
+     "reported_p": 0.032,
+     "p_comp": "=",
+     "computed_p": 0.0326836627745022,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "Results"
     }
    ]
   }

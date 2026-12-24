@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "923_v1",
   "930_v1",
   "931_v5",
   "935_v1",
@@ -985,6 +986,42 @@
     {
      "sentence": "There was no significant difference in RERpeak between conditions, t(19) = 0.153, p = 0.880.",
      "mark": "t(19) = 0.153",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "923_v1",
+   "title": "Development and validation of two new sRPE scales to differentiate between perceived physical and psychological demands related to training in athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/923",
+   "published": "2026-06-10",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Simple main effects analysis showed that performing a concurrent cognitive task significantly reduced sRPE-P during high-intensity exercise (F(1,29)= 19.17, p < .001) but not during moderate-intensity exercise (F(1,29)= 3.84 p = .060) (Figure 1).",
+     "mark": "F(1,29) = 19.17",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Simple main effects analysis showed that performing a concurrent cognitive task significantly reduced sRPE-P during high-intensity exercise (F(1,29)= 19.17, p < .001) but not during moderate-intensity exercise (F(1,29)= 3.84 p = .060) (Figure 1).",
+     "mark": "F(1,29) = 3.84",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The 2x2 repeated measures ANOVA showed significant main effects of exercise intensity (F(1, 27) = 160.70, p < .001, η²p = 0.847) and cognitive task (F(1, 27) = 16.09, p < .001, η²p = 0.357) on HR.",
+     "mark": "F(1, 27) = 16.09",
+     "note": "The effect size η²p = 0.357 does not fit the test. No match under partial eta-squared formula from F and dfs. Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
+    },
+    {
+     "sentence": "Simple main effects analysis showed that HR was higher when performing a cognitive task during both high-intensity exercise (F(1,29)= 15.23, p < .001) and moderate-intensity exercise (F(1,29)= 14.10, p < .001) (Figure 1).",
+     "mark": "F(1,29) = 15.23",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Simple main effects analysis showed that HR was higher when performing a cognitive task during both high-intensity exercise (F(1,29)= 15.23, p < .001) and moderate-intensity exercise (F(1,29)= 14.10, p < .001) (Figure 1).",
+     "mark": "F(1,29) = 14.10",
      "note": "No effect size reported with this test."
     }
    ]

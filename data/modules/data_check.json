@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "923_v1",
   "930_v1",
   "931_v5",
   "935_v1",
@@ -28729,6 +28730,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/ymu82 (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "923_v1",
+   "title": "Development and validation of two new sRPE scales to differentiate between perceived physical and psychological demands related to training in athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/923",
+   "published": "2026-06-10",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb (could not be listed: private).",
    "findings": []
   }
  ]

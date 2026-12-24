@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "923_v1",
   "930_v1",
   "931_v5",
   "935_v1",
@@ -1610,6 +1611,37 @@
     },
     {
      "sentence": "Jump height diWered significantly between hurdle jump trials (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "923_v1",
+   "title": "Development and validation of two new sRPE scales to differentiate between perceived physical and psychological demands related to training in athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/923",
+   "published": "2026-06-10",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 imprecise *p* values out of 38 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "ModEx-Cognitive: moderate-intensity exercise with a concurrent cognitive task; ModEx: moderateintensity exercise only; * significant main effect (p<0.05), # significative interaction (p<0.05).",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "ModEx-Cognitive: moderate-intensity exercise with a concurrent cognitive task; ModEx: moderateintensity exercise only; * significant main effect (p<0.05), # significative interaction (p<0.05).",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "* Significant difference (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 4. Estimated marginal means of the linear mixed models used to assess the construct validity of the RPE scales in the rugby union team in panel A, and in the soccer team in panel B. * Significant difference (p < 0.05).",
      "mark": "p < 0.05",
      "note": "imprecise"
     }

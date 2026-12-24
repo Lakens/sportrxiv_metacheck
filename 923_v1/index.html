@@ -1,0 +1,2206 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Development and validation of two new sRPE
+scales to differentiate between perceived physical and psychological
+demands related to training in athletes</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Development and validation of two new sRPE scales to differentiate between perceived physical and psychological demands related to training in athletes">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/923_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/923_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Development and validation of two new sRPE scales to differentiate between perceived physical and psychological demands related to training in athletes">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Development and validation of two new sRPE scales to differentiate
+between perceived physical and psychological demands related to training
+in athletes
+</p>
+<p class="meta">
+2026-12-24 · Metacheck 0.6.1.32
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<a class="count fix" href="#fix"><b>3</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>5</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>7</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="fix">To fix <span class="n">(3)</span></h2>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">StatCheck</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>1 possible error in t-tests or F-tests</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We detected possible errors in test statistics. Note that as the
+accuracy of statcheck has only been validated for <em>t</em>-tests and
+<em>F</em>-tests. As Metacheck only uses validated modules, we only
+provide statcheck results for <em>t</em> tests and <em>F</em>-tests.</p>
+<div class="dt-static-wrap"><table class="dt-static"><colgroup><col style="width:10em" /><col /><col /></colgroup><thead><tr><th>Text</th><th class="dt-right">Recomputed p</th><th>Sentence</th></tr></thead><tbody><tr><td>F(1, 27) = 5.07, p = .032</td><td class="dt-right">0.03268</td><td>Moreover, the ANOVA revealed a significant interaction between the two factors (F(1, 27) = 5.07, p = .032, η²p = 0.149).</td></tr></tbody></table></div>
+<details>
+<summary>
+Learn More
+</summary>
+<p>For metascientific research on the validity of statcheck, and it’s
+usefulness to prevent statistical reporting errors, see:</p>
+<p>Nuijten M, van Assen M, Hartgerink C, Epskamp S, Wicherts J (2017).
+“The validity of the tool &quot;statcheck&quot; in discovering statistical
+reporting inconsistencies.”
+<a href="https://doi.org/10.31234/osf.io/tcxaja">doi:10.31234/osf.io/tcxaja</a>.
+Preprint.</p>
+<p>Nuijten M, Wicherts J (2023). “The effectiveness of implementing
+statcheck in the peer review process to avoid statistical reporting
+errors.”
+<a href="https://doi.org/10.31234/osf.io/bxau9">doi:10.31234/osf.io/bxau9</a>.
+Preprint.</p>
+</details>
+</div>
+</details>
+</div>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">Exact
+P-Values</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 4 imprecise <em>p</em> values out of 38 detected <em>p</em>
+values.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Reporting <em>p</em> values imprecisely (e.g., <em>p</em> &lt; .05)
+reduces transparency, reproducibility, and re-use (e.g., in <em>p</em>
+value meta-analyses). Best practice is to report exact p-values with
+three decimal places (e.g., <em>p</em> = .032) unless <em>p</em> values
+are smaller than 0.001, in which case you can use <em>p</em> &lt;
+.001.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (e.g., “decreased at the <em>p</em>
+&lt; .05 significance threshold”).</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:8em;overflow:auto;"><table class="dt-static"><colgroup><col style="width:10%" /><col style="width:90%" /></colgroup><thead><tr><th>P-Value</th><th>Text</th></tr></thead><tbody><tr><td>p&lt;0.05</td><td>ModEx-Cognitive: moderate-intensity exercise with a concurrent cognitive task; ModEx: moderateintensity exercise only; * significant main effect (p&lt;0.05), # significative interaction (p&lt;0.05).</td></tr><tr><td>p&lt;0.05</td><td>ModEx-Cognitive: moderate-intensity exercise with a concurrent cognitive task; ModEx: moderateintensity exercise only; * significant main effect (p&lt;0.05), # significative interaction (p&lt;0.05).</td></tr><tr><td>p &lt; 0.05</td><td>* Significant difference (p &lt; 0.05).</td></tr><tr><td>p &lt; 0.05</td><td>Figure 4. Estimated marginal means of the linear mixed models used to assess the construct validity of the RPE scales in the rugby union team in panel A, and in the soccer team in panel B. * Significant difference (p &lt; 0.05).</td></tr></tbody></table></div></div>
+<details>
+<summary>
+Learn More
+</summary>
+<p>The APA manual states: Report exact <em>p</em> values (e.g.,
+<em>p</em> = .031) to two or three decimal places. However, report
+<em>p</em> values less than .001 as <em>p</em> &lt; .001. However, 2
+decimals is too imprecise for many use-cases (e.g., a <em>p</em> value
+meta-analysis), so report <em>p</em> values with three digits.</p>
+<p>American Psychological Association (2020). <em>Publication manual of
+the American Psychological Association</em>, 7 edition. American
+Psychological Association.</p>
+</details>
+</div>
+</details>
+</div>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">Effect
+Sizes in t-tests and F-tests</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 4 t-tests and/or F-tests where effect sizes are not
+reported. Check these tests in the table below, and consider adding
+effect sizes.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We recommend checking the sentences below, and add any missing effect
+sizes.</p>
+<p>For F-tests with a reported eta-squared or R-squared effect size,
+coherence checks yielded 12 matches under assumptions, 1 no match.</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:8em;overflow:auto;"><table class="dt-static"><thead><tr><th></th></tr></thead><tbody><tr><td>Simple main effects analysis showed that performing a concurrent cognitive task significantly reduced sRPE-P during high-intensity exercise (F(1,29)= 19.17, p &lt; .001) but not during moderate-intensity exercise (F(1,29)= 3.84 p = .060) (Figure 1).</td></tr><tr><td>Simple main effects analysis showed that performing a concurrent cognitive task significantly reduced sRPE-P during high-intensity exercise (F(1,29)= 19.17, p &lt; .001) but not during moderate-intensity exercise (F(1,29)= 3.84 p = .060) (Figure 1).</td></tr><tr><td>Simple main effects analysis showed that HR was higher when performing a cognitive task during both high-intensity exercise (F(1,29)= 15.23, p &lt; .001) and moderate-intensity exercise (F(1,29)= 14.10, p &lt; .001) (Figure 1).</td></tr><tr><td>Simple main effects analysis showed that HR was higher when performing a cognitive task during both high-intensity exercise (F(1,29)= 15.23, p &lt; .001) and moderate-intensity exercise (F(1,29)= 14.10, p &lt; .001) (Figure 1).</td></tr></tbody></table></div></div>
+<details>
+<summary>
+Learn More
+</summary>
+<p>For metascientific articles demonstrating that effect sizes are often
+not reported:</p>
+<ul>
+<li>Peng, C.-Y. J., Chen, L.-T., Chiang, H.-M., &amp; Chiang, Y.-C.
+(2013). The Impact of APA and AERA Guidelines on Effect Size Reporting.
+Educational Psychology Review, 25(2), 157–209. <a href="doi:%5B10.1007/s10648-013-9218-2" class="uri">doi:[10.1007/s10648-013-9218-2</a>](<a href="https://doi.org/10.1007/s10648-013-9218-2" class="uri">https://doi.org/10.1007/s10648-013-9218-2</a>).</li>
+</ul>
+<p>For educational material on reporting effect sizes:</p>
+<ul>
+<li><a href="https://matthewbjane.quarto.pub/guide-to-effect-sizes-and-confidence-intervals/">Guide
+to Effect Sizes and Confidence Intervals</a></li>
+</ul>
+</details>
+<details>
+<summary>
+All detected and assessed stats
+</summary>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:15em;overflow:auto;"><table class="dt-static"><thead><tr><th>Sentence</th><th>Effect Size</th><th>Reported Test</th><th>Test Type</th><th>d Coherence</th><th>d Assumption</th><th>d Coherence Note</th><th>eta Coherence</th><th>eta Assumption</th><th>eta Coherence Note</th></tr></thead><tbody><tr><td>The 2x2 repeated-measure ANOVA showed significant main effects of exercise intensity (F(1, 29) = 72.89, p &lt; .001, η²p = 0.715) and cognitive task (F(1, 29) = 16.85, p &lt; .001, η²p = 0.367) on sRPE-P. The sRPE-P was higher during high-intensity exercise (M = 4.1 a.u., SD = 1.1) than during moderate-in…</td><td>η²p = 0.715</td><td>F(1, 29) = 72.89</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>match_under_assumptions</td><td>partial_eta_squared</td><td>Match under partial eta-squared formula from F and dfs.</td></tr><tr><td>The 2x2 repeated-measure ANOVA showed significant main effects of exercise intensity (F(1, 29) = 72.89, p &lt; .001, η²p = 0.715) and cognitive task (F(1, 29) = 16.85, p &lt; .001, η²p = 0.367) on sRPE-P. The sRPE-P was higher during high-intensity exercise (M = 4.1 a.u., SD = 1.1) than during moderate-in…</td><td>η²p = 0.367</td><td>F(1, 29) = 16.85</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>match_under_assumptions</td><td>partial_eta_squared</td><td>Match under partial eta-squared formula from F and dfs.</td></tr><tr><td>Moreover, the ANOVA revealed a significant interaction between the two factors (F(1, 29) = 8.39, p = .007 η²p = 0.224).</td><td>η²p = 0.224</td><td>F(1, 29) = 8.39</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>match_under_assumptions</td><td>partial_eta_squared</td><td>Match under partial eta-squared formula from F and dfs.</td></tr><tr><td>Simple main effects analysis showed that performing a concurrent cognitive task significantly reduced sRPE-P during high-intensity exercise (F(1,29)= 19.17, p &lt; .001) but not during moderate-intensity exercise (F(1,29)= 3.84 p = .060) (Figure 1).</td><td data-na="1"></td><td>F(1,29) = 19.17</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>indeterminate</td><td>none</td><td>No parseable eta-squared effect size found.</td></tr><tr><td>Simple main effects analysis showed that performing a concurrent cognitive task significantly reduced sRPE-P during high-intensity exercise (F(1,29)= 19.17, p &lt; .001) but not during moderate-intensity exercise (F(1,29)= 3.84 p = .060) (Figure 1).</td><td data-na="1"></td><td>F(1,29) = 3.84</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>indeterminate</td><td>none</td><td>No parseable eta-squared effect size found.</td></tr><tr><td>The 2x2 repeated-measure ANOVA showed significant main effects of exercise intensity (F(1, 29) = 8.37, p = .007, η²p = 0.224) and cognitive task (F(1, 29) = 83.73, p &lt; .001, η²p = 0.743) on sRPE-M. The sRPE-M was higher during high-intensity exercise (M = 3.6 a.u., SD = 1.3) than during moderate-int…</td><td>η²p = 0.224</td><td>F(1, 29) = 8.37</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>match_under_assumptions</td><td>partial_eta_squared</td><td>Match under partial eta-squared formula from F and dfs.</td></tr><tr><td>The 2x2 repeated-measure ANOVA showed significant main effects of exercise intensity (F(1, 29) = 8.37, p = .007, η²p = 0.224) and cognitive task (F(1, 29) = 83.73, p &lt; .001, η²p = 0.743) on sRPE-M. The sRPE-M was higher during high-intensity exercise (M = 3.6 a.u., SD = 1.3) than during moderate-int…</td><td>η²p = 0.743</td><td>F(1, 29) = 83.73</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>match_under_assumptions</td><td>partial_eta_squared</td><td>Match under partial eta-squared formula from F and dfs.</td></tr><tr><td>The ANOVA revealed no significant interaction between the two factors (F(1, 29) = 1.34, p = 0.257, η²p = 0.044) (Figure 1).</td><td>η²p = 0.044</td><td>F(1, 29) = 1.34</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>match_under_assumptions</td><td>partial_eta_squared</td><td>Match under partial eta-squared formula from F and dfs.</td></tr><tr><td>The 2x2 repeated measures ANOVA showed a significant main effect of exercise intensity (F(1, 29) = 208.75, p &lt; .001, η²p = 0.878) but no significant main effect of cognitive task (F(1, 29) = 1.66, p = .208, η²p = .054) on sRPE-O. The sRPE-O was higher during high-intensity exercise (M = 4.9, a.u.</td><td>η²p = 0.878</td><td>F(1, 29) = 208.75</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>match_under_assumptions</td><td>partial_eta_squared</td><td>Match under partial eta-squared formula from F and dfs.</td></tr><tr><td>The 2x2 repeated measures ANOVA showed a significant main effect of exercise intensity (F(1, 29) = 208.75, p &lt; .001, η²p = 0.878) but no significant main effect of cognitive task (F(1, 29) = 1.66, p = .208, η²p = .054) on sRPE-O. The sRPE-O was higher during high-intensity exercise (M = 4.9, a.u.</td><td>η²p = .054</td><td>F(1, 29) = 1.66</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>match_under_assumptions</td><td>partial_eta_squared</td><td>Match under partial eta-squared formula from F and dfs.</td></tr><tr><td>The ANOVA revealed no significant interaction between the two factors (F(1, 29) = 1.97, p = .171, η²p = 0.064) (Figure 1).</td><td>η²p = 0.064</td><td>F(1, 29) = 1.97</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>match_under_assumptions</td><td>partial_eta_squared</td><td>Match under partial eta-squared formula from F and dfs.</td></tr><tr><td>The 2x2 repeated measures ANOVA showed significant main effects of exercise intensity (F(1, 27) = 160.70, p &lt; .001, η²p = 0.847) and cognitive task (F(1, 27) = 16.09, p &lt; .001, η²p = 0.357) on HR.</td><td>η²p = 0.847</td><td>F(1, 27) = 160.70</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>match_under_assumptions</td><td>partial_eta_squared</td><td>Match under partial eta-squared formula from F and dfs.</td></tr><tr><td>The 2x2 repeated measures ANOVA showed significant main effects of exercise intensity (F(1, 27) = 160.70, p &lt; .001, η²p = 0.847) and cognitive task (F(1, 27) = 16.09, p &lt; .001, η²p = 0.357) on HR.</td><td>η²p = 0.357</td><td>F(1, 27) = 16.09</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>no_match</td><td>partial_eta_squared</td><td>No match under partial eta-squared formula from F and dfs. Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported.</td></tr><tr><td>Moreover, the ANOVA revealed a significant interaction between the two factors (F(1, 27) = 5.07, p = .032, η²p = 0.149).</td><td>η²p = 0.149</td><td>F(1, 27) = 5.07</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>match_under_assumptions</td><td>partial_eta_squared</td><td>Match under partial eta-squared formula from F and dfs.</td></tr><tr><td>Simple main effects analysis showed that HR was higher when performing a cognitive task during both high-intensity exercise (F(1,29)= 15.23, p &lt; .001) and moderate-intensity exercise (F(1,29)= 14.10, p &lt; .001) (Figure 1).</td><td data-na="1"></td><td>F(1,29) = 15.23</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>indeterminate</td><td>none</td><td>No parseable eta-squared effect size found.</td></tr><tr><td>Simple main effects analysis showed that HR was higher when performing a cognitive task during both high-intensity exercise (F(1,29)= 15.23, p &lt; .001) and moderate-intensity exercise (F(1,29)= 14.10, p &lt; .001) (Figure 1).</td><td data-na="1"></td><td>F(1,29) = 14.10</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>indeterminate</td><td>none</td><td>No parseable eta-squared effect size found.</td></tr><tr><td>Linear regression analysis revealed a significant model (F(2, 199) = 316, p &lt; .001) with an overall R² of .761 (adjusted .758), indicating that 76% of the variance in sRPE-O was explained by sRPE-P and sRPE-M. The multivariable regression model (sRPE-O = 0.654 + 0.548 * sRPE-P + 0.351 * sRPE-M) show…</td><td>variance explained = 0.76</td><td>F(2, 199) = 316</td><td>F-test</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>match_under_assumptions</td><td>r_squared</td><td>Match under R-squared of the whole model from F and dfs.</td></tr></tbody></table></div></div>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+</details>
+</div>
+</details>
+</div>
+<h2 id="improve">To check <span class="n">(5)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Power Analysis Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We detected 2 potential power analyses.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We used the LLM model ‘vllm/gpt-oss:120b-capped’ to check the
+contents of 2 paragraphs that contained words suggesting they might
+contain power analyses.</p>
+<p>Some essential information could not be detected: software</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th class="dt-right">power_<wbr>id</th><th>power_<wbr>type</th><th>statistical_<wbr>test</th><th class="dt-right">sample_<wbr>size</th><th class="dt-right">alpha_<wbr>level</th><th class="dt-right">power</th><th class="dt-right">effect_<wbr>size</th><th>effect_<wbr>size_<wbr>metric</th><th>software</th></tr></thead><tbody><tr><td class="dt-right">1</td><td>apriori</td><td>other</td><td class="dt-right">7</td><td class="dt-right">0.05</td><td class="dt-right">0.8</td><td class="dt-right">0.25</td><td>Cohen&#39;s f</td><td>G*Power</td></tr><tr><td class="dt-right">2</td><td>apriori</td><td>correlation</td><td class="dt-right">28</td><td class="dt-right">0.05</td><td class="dt-right">0.8</td><td class="dt-right">0.5</td><td>other</td><td data-na="1"></td></tr></tbody></table></div>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>power_<wbr>id</th><th>text</th></tr></thead><tbody><tr><td>1;2</td><td>The sample size for the hypothesized main effects of exercise intensity and cognitive task on sRPE-P and sRPE-M was calculated using G*<strong>Power</strong> (version 3.1.9.7) for repeatedmeasure, within-factor ANOVA, using the following input parameters: f = 0.25 (moderate effect size), alpha level (two-tailed) = 0…</td></tr></tbody></table></div>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 5 non-significant p values that should be checked for
+appropriate interpretation.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Meta-scientific research has shown nonsignificant p values are
+commonly misinterpreted. It is incorrect to infer that there is ‘no
+effect’, ‘no difference’, or that groups are ‘the same’ after p &gt;
+0.05.</p>
+<p>It is possible that there is a true non-zero effect, but that the
+study did not detect it. Make sure your inference acknowledges that it
+is possible that there is a non-zero effect. It is correct to include
+the effect is ‘not significantly’ different, although this just restates
+that p &gt; 0.05.</p>
+<p>Metacheck does not yet analyze automatically whether sentences which
+include non-significant p-values are correct, but we recommend manually
+checking the sentences below for possible misinterpreted non-significant
+p values.</p>
+<div class="dt-static-wrap"><table class="dt-static"><colgroup><col style="width:10%" /><col style="width:90%" /></colgroup><thead><tr><th>Text</th><th>Sentence</th></tr></thead><tbody><tr><td>p = .060</td><td>Simple main effects analysis showed that performing a concurrent cognitive task significantly reduced sRPE-P during high-intensity exercise (F(1,29)= 19.17, p &lt; .001) but not during moderate-intensity exercise (F(1,29)= 3.84 p = .060) (Figure 1).</td></tr><tr><td>p = 0.257</td><td>The ANOVA revealed no significant interaction between the two factors (F(1, 29) = 1.34, p = 0.257, η²p = 0.044) (Figure 1).</td></tr><tr><td>p = .208</td><td>The 2x2 repeated measures ANOVA showed a significant main effect of exercise intensity (F(1, 29) = 208.75, p &lt; .001, η²p = 0.878) but no significant main effect of cognitive task (F(1, 29) = 1.66, p = .208, η²p = .054) on sRPE-O. The sRPE-O was higher during high-intensity exercise (M = 4.9, a.u.</td></tr><tr><td>p = .171</td><td>The ANOVA revealed no significant interaction between the two factors (F(1, 29) = 1.97, p = .171, η²p = 0.064) (Figure 1).</td></tr><tr><td>p = .569</td><td>The correlation between sRPE-P and sRPE-M was not signficant (rwithin(89) = -.060, 95% CI [-.263, .147], p = .569) (Figure 2).</td></tr></tbody></table></div>
+<details>
+<summary>
+Learn More
+</summary>
+<p>For metascientific articles demonstrating the rate of
+misinterpretations of non-significant results is high, see:</p>
+<p>Aczel B, Palfi B, Szollosi A, Kovacs M, Szaszi B, Szecsi P, Zrubka M,
+Gronau Q, van den Bergh D, Wagenmakers E (2018). “Quantifying Support
+for the Null Hypothesis in Psychology: An Empirical Investigation.”
+<em>Advances in Methods and Practices in Psychological Science</em>,
+<b>1</b>(3), 357–366.
+<a href="https://doi.org/10.1177/2515245918773742">doi:10.1177/2515245918773742</a>.</p>
+<p>Murphy S, Merz R, Reimann L, Fernández A (2025). “Nonsignificance
+misinterpreted as an effect’s absence in psychology: Prevalence and
+temporal analyses.” <em>Royal Society Open Science</em>, <b>12</b>(3),
+242167.
+<a href="https://doi.org/10.1098/rsos.242167">doi:10.1098/rsos.242167</a>.</p>
+<p>For educational material on preventing the misinterpretation of p
+values, see <a href="https://lakens.github.io/statistical_inferences/01-pvalue.html#sec-misconception1">Improving
+Your Statistical Inferences</a>.</p>
+</details>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Repository Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We could not check 1 repository: <a href="https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb" class="uri">https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb</a>
+(private).</li>
+<li>We found 0 files in 1 repository.</li>
+<li>We found 0 README files and 0 repositories without READMEs.</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<h4 id="repositories-that-could-not-be-checked">Repositories that could
+not be checked</h4>
+<p>These repositories are linked in the paper, but their contents could
+not be retrieved, so nothing below describes them. When the reason is
+that the platform did not answer, running the check again later may
+work.</p>
+<ul>
+<li><a href="https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb" class="uri">https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb</a>:
+private</li>
+</ul>
+<h4 id="whose-deposits">Whose Deposits</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb" target="_blank">osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr></tbody></table></div>
+<h4 id="repositories">Repositories</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th>Error</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb" target="_blank">osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb</a></td><td>osf</td><td>private</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr></tbody></table></div>
+<p>README files were found in all repositories.</p>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Code Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</li>
+<li>We could not list every file of 1 repository, so the checks did not
+see all its files: <a href="https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb" class="uri">https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb</a>
+(could not be listed: private).</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div id="repositories-not-listed-in-full" class="fold">
+<h4>Repositories not listed in full</h4>
+<p>The checks below did not see every file of this repository, because
+it could not be listed in full:</p>
+<ul>
+<li><a href="https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb" class="uri">https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb</a>:
+could not be listed (private), so none of its files were checked.</li>
+</ul>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Data Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found no files to analyse.</li>
+<li>We could not list every file of 1 repository, so the checks did not
+see all its files: <a href="https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb" class="uri">https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb</a>
+(could not be listed: private).</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div id="repositories-not-listed-in-full-1" class="fold">
+<h4>Repositories not listed in full</h4>
+<p>The checks below did not see every file of this repository, because
+it could not be listed in full:</p>
+<ul>
+<li><a href="https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb" class="uri">https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb</a>:
+could not be listed (private), so none of its files were checked.</li>
+</ul>
+</div>
+</details>
+</div>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 2 references with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="fine">Fine <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>All papers that appeared to report data about people or animals that
+need an ethics statement contained one.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(7)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-3">Preregistration Check</a></p>
+</div>
+<div class="d">
+<p>We found 2 OSF links, but no accessible registrations. 2 registration
+links could not be accessed (private, embargoed, or withdrawn).</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper appears to report data that the authors collected from
+people or animals, and it has an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Thirty healthy adults (20 males and 10 females, track &amp; field n =
+4, team sports n = 7 and fitness training n=19, age: M = 27.2 years, SD
+= 3.9, stature: M = 172 cm, SD = 6, and body mass: M = 68.2 kg, SD =
+8.1) participated in this study.</p>
+</blockquote>
+<blockquote>
+<p>Immediately after listening to the audio tracks, participants were
+asked to sit on a chair with a small table and to write down all the
+words they remembered with pen and paper within 90 seconds.</p>
+</blockquote>
+<blockquote>
+<p>For P-NASA and M-NASA, participants were instructed to rate how
+physically or mentally demanding the task was on a scale ranging from 1
+(very low) to 20 (very high).</p>
+</blockquote>
+<p>Ethics statement:</p>
+<blockquote>
+<p>This study and the other studies reported here were conducted per the
+Declaration of Helsinki, and the participants gave their informed
+consent before commencing the study.</p>
+</blockquote>
+<blockquote>
+<p>The Bioethics Committee of the University of Bologna approved all
+procedures (Protocol N. 0058119).</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-3">
+<summary>
+Preregistration Check
+</summary>
+<div class="fold">
+<p>The following registration links could not be accessed and may be
+private, embargoed, or withdrawn: <a href="https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb" class="uri">https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb</a>,
+<a href="https://osf.io/p6a4e" class="uri">https://osf.io/p6a4e</a>.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 37 of 42 references; 5 had no DOI. You cited 2 references
+with comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Koo, T. K., &amp; Li, M. Y. (2016). A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research. Journal of Chiropractic Medicine, 15(2), 155-163. https://doi.org/10.1016/j.jcm.2016.02.012</td><td class="dt-right">1</td><td>Adrian Barnett</td><td><a href="https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21" target="_blank">link</a></td></tr><tr><td>McLaren, S. J., Smith, A., Spears, I. R., &amp; Weston, M. (2017). A detailed quantification of differential ratings of perceived exertion during team-sport training. Journal of Science and Medicine in Sport / Sports Medicine Australia, 20(3), 290-295. https://doi.org/10.1016/j.jsams.2016.06.011</td><td class="dt-right">1</td><td>Sasakia funebris</td><td><a href="https://pubpeer.com/publications/F134E5DD77733D55BA57910FF76AE8" target="_blank">link</a></td></tr></tbody></table></div>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 37 of 42 references; 5 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 37 of 42 references; 5 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped. The notes below a table are read as well;
+the module tries to leave them out (see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>The primary objective of this multi-part study was to develop and examine the validity of two novel session Rating of Perceived Exertion (sRPE) scales aimed at measuring the physical (sRPE-P) and psychological/mental (sRPE-M) demands perceived by athletes during training. A randomized crossover laboratory experiment (Study 1) and three field studies (Studies 2 to 4) were conducted, involving 232 healthy adults with performance levels ranging from trained to international. In Studies 1, 2, and 3, we observed strong positive correlations between sRPE-P and sRPE-M scores and their respective reference measures (the Physical Demand and Mental Demand scales of the NASA Task Load Index), both between and within subjects. Construct validity was also supported by the differences in the ratings between conditions known to vary in physical and psychological demands, both in laboratory settings (Study 1) and in the field (Study 3). Reliability assessments in field conditions (Study 4) showed moderate to good intraclass correlation coefficients for both sRPE-P and sRPE-M. Multivariable linear regression analysis revealed that both sRPE-P and sRPE-M are independently associated with overall sRPE (Study 2). These findings provide preliminary evidence of construct validity for the sRPE-P and sRPE-M scales to quantify different components of the subjective internal load experienced by athletes during training. The reliability and agreement are comparable to commonly used RPE scales. Further research is necessary to further examine the validity and reliability of these scales.</p>
+<h3>Introduction</h3>
+<p>In the context of athletic training, training load has been defined as the amount of physical training that is actually done and experienced by the athletes (Impellizzeri et al. 2019; Jeffries et al. 2021). Training load can be classified as external or internal. External load refers to the physical work performed by the athlete during training, whilst internal load refers to the physiological and/or psychological responses of the athlete to the external load (Jeffries et al. 2021). Common methods to quantify internal load are based on heart rate (HR) and/or the session rating of perceived exertion (sRPE) (Impellizzeri et al. 2019; Jeffries et al. 2021). Normally, the sRPE scale used to quantify internal training load refers to the overall perception of effort (&quot;How was your workout?&quot;) without differentiating between the physical and psychological demands of training (Foster et al. 2001). The psychological demands of training are a component of psychological load, defined as the total psychological demands faced by athletes (Mellalieu et al. 2021). According to the theoretical framework proposed by Mellalieu and colleagues, additional components of psychological load are the psychological demands related to competitions (&quot;Performance load&quot;), those related to the sport organization in which the athlete operates (&quot;Organization Demands&quot;), and those related to the non-sporting life events away from the sport environment (&quot;Personal Demands&quot;).</p>
+<p>Recently, McLaren and colleagues (McLaren et al. 2017) applied the concept of differentiated RPE originally proposed by Pandolf (Pandolf 1982) to the assessment of internal training load in athletes. Specifically, they proposed four different sRPE scales: perceived leg muscle exertion, perceived upper-body muscle exertion, perceived breathlessness, and perceived cognitive/technical demand. Initial findings suggest that these sRPE scales have good construct validity as they differentiate between different types of training (McLaren et al. 2018). However, by using the terms &quot;cognitive&quot; and &quot;technical,&quot; McLaren and colleagues instructed their participants to focus on the perceived cognitive and technical demands of the training session. In our opinion, these instructions do not capture all the psychological demands related to training. First, the mental effort required by a training session is influenced not only by its cognitive demands but also by its motivational and emotional demands. For example, performing a training session with a disliked exercise modality induces more negative affect, more fatigue, higher psychological distress, and higher RPE compared to the preferred exercise modality (Parfitt and Gledhill 2004). Furthermore, the perceived cognitive/technical demand scale proposed by McLaren and colleagues may not necessarily include the psychological demands of other components of a training session such as strength and conditioning, and tactical training.</p>
+<p>The first purpose of this multiple-part study was to develop and validate a new sRPE scale that includes all the psychological demands related to training in athletes, not just the cognitive and technical components. Additionally, we developed a new sRPE scale to assess the global physical exertion perceived by the athlete. This sRPE scale may be useful when differentiated ratings of physical exertion (perceived leg muscle exertion, perceived upper-body muscle exertion, and perceived breathlessness) are not required or practical. For both scales, the validation process included four studies performed both in the laboratory and the field.</p>
+<h3>Scale Development</h3>
+<p>We developed two new sRPE scales to differentiate between the perceived physical and psychological demands of a training session. Both scales use the same response format (0-10 numerical scale with verbal anchors) originally developed by Foster based on the Borg&#x27;s category ratio 10 scale (Foster et al. 2001). This response format was chosen because of its widespread use among athletes (Foster et al. 2021). The original Foster&#x27;s scale was developed to measure overall sRPE (sRPE-O) using a simple question: &quot;How was your training?&quot;. For the new scales, the differentiation between the physical and psychological demands of training was achieved through distinct instructions. We considered the use of the same response format acceptable under the assumption that Foster&#x27;s variation maintains the characteristics of the Borg&#x27;s range model (from minimum to maximum) allowing its use to measure different perceptions (Borg 1982).</p>
+<p>The instructions for the physical sRPE scale (sRPE-P) refer to a global rating of physical exertion based on its two main components, namely the sensations of muscular effort and breathlessness (Pandolf 1982). The instructions for the mental sRPE scale (sRPE-M) refer to how demanding the training session was from a psychological perspective. We used the adjective &quot;mental&quot; rather than &quot;psychological&quot; in the instructions provided to the athletes because &quot;mental&quot; is often used in everyday contexts, while &quot;psychological&quot; can be seen as more clinical or formal. Compared to the scale proposed by McLaren and colleagues (McLaren et al. 2017), we also removed the adjective &quot;technical&quot; and decomposed the adjective &quot;cognitive&quot; into less scientific terms that can be easily understood by athletes (attention, focus, memory, learning). We also added the terms emotion and motivation so that this global rating included all three main psychological components: cognition, emotion, and motivation (Hilgard 1980). For example, a high-intensity interval training session on the track is not technical, but it is normally perceived as unpleasant by soccer players and, thus, requires a strong drive to be completed. In other words, this training session is emotionally and motivationally demanding. Although it may be possible to differentiate between the cognitive and emotional/motivational demands of a training session, the purpose of the present scale was to provide a global rating of how mentally demanding the training session was. We included the terms attention, focus, memory, learning, emotion and/or motivation in the instructions simply to make sure that athletes considered all potential psychological demands associated with training when providing the global rating. A similar &quot;Gesta lt&quot; approach was used to develop the original RPE scale (Borg 1982).</p>
+<p>These conceptualizations and related instructions were initially drafted by the present authors and then discussed with two experts in sports psychology and training load until a final version was agreed upon. The sRPE-P and sRPE-M instructions were originally developed in English. To be used with a sample of native Italian-speaking athletes, the instructions and scales were cross-culturally adapted in Italian using a process of translation and back-translation involving an Italian native fluent in English and an English native fluent in Italian (Beaton et al. 2000). Both the English and Italian versions of the scales are provided in the Appendix.</p>
+<h3>Study 1</h3>
+<p>The main purpose of this experimental and correlational study was to test the construct validity of the sRPE-P and sRPE-M scales in a well-controlled laboratory environment. Construct validity was tested first using the known-difference method. Specifically, to be valid, the scales had to measure significant differences between conditions of different physical demands (high vs. moderate intensity exercise) and different psychological demands (performing vs. not performing a concurrent cognitive task). We hypothesized two main effects: sRPE-P is significantly higher for high-intensity exercise vs. moderate-intensity exercise, and sRPE-M is significantly higher when performing a cognitive task during exercise vs. not performing a concurrent cognitive task (control). Convergent evidence for construct validity was examined by assessing the correlations of sRPE-P and sRPE-M with measures of similar constructs, respectively the Physical Demand (P-NASA) and Mental Demand (M-NASA) scales of the NASA Task Load Index (NASA-TLX) (Hart and Staveland 1988). We hypothesized that the sRPE-P and sRPE-M scales would present positive and strong (r&gt;0.70) correlations with their respective reference measures. We also examined divergent evidence for construct validity by assessing the correlation between sRPE-P and sRPE-M, and hypothesised a weak correlation (r&lt;0.30) between these two scales considering that they were experimentally manipulated in this study.</p>
+<h3>Reference measures for convergent evidence of construct validity</h3>
+<p>A common measure of subjective workload during occupational tasks is the NASA-TLX (Filho et al. 2024). Importantly, the NASA-TLX includes two separate scales to evaluate a task&#x27;s physical demand (P-NASA) and mental demand (M-NASA). These scales have also been used in sports science to quantify the demands associated with cognitive and/or physical tasks (Van Cutsem et al. 2017). In all studies included in this paper, we used the Italian version of the NASA-TLX (Bracco and Chiorri 2006) originally developed by Hart and Staveland (Hart and Staveland 1988).</p>
+<h3>Methods</h3>
+<h3>Participants</h3>
+<p>Thirty healthy adults (20 males and 10 females, track &amp; field n = 4, team sports n = 7 and fitness training n=19, age: M = 27.2 years, SD = 3.9, stature: M = 172 cm, SD = 6, and body mass: M = 68.2 kg, SD = 8.1) participated in this study. According to the classification framework proposed by McKay and colleagues (McKay et al. 2022), two participants were international level, eight national, and twenty trained. Eligibility criteria included i) being free from injury and ii) working out thrice or more weekly in the previous three months. This study and the other studies reported here were conducted per the Declaration of Helsinki, and the participants gave their informed consent before commencing the study. The Bioethics Committee of the University of Bologna approved all procedures (Protocol N. 0058119).</p>
+<p>The sample size for the hypothesized main effects of exercise intensity and cognitive task on sRPE-P and sRPE-M was calculated using G*Power (version 3.1.9.7) for repeatedmeasure, within-factor ANOVA, using the following input parameters: f = 0.25 (moderate effect size), alpha level (two-tailed) = 0.05, power = 0.80, one group, four measurements, correlation among repeated measures = 0.88 (Herman et al. 2006), and non-sphericity correction ε = 1. The estimated sample size was n=7, and it was increased to n=10. The sample size resulted low because of the use of a moderate effect size of interest and a withinsubject design. This effect size was chosen based on the assumption that, to be valid, the two new scales should show at least a moderate difference (Cohen&#x27;s d = 0.5) between conditions in which a substantial difference in physical demand (high vs moderate intensity exercise) or psychological demand (performing vs not performing a concurrent cognitive task) is created experimentally. While the small sample size seems to be adequate to reach the target statistical power, it may limit the generalisability. The sample size for the correlational analysis (N = 28) was calculated for a target r = 0.50, alpha level (two -tailed) = 0.05, and power = 0.80 (Cohen 1992). The correlation coefficient for this power analysis was chosen according to the guidelines for correlations with instruments measuring similar constructs (Prinsen et al. 2018).</p>
+<h3>Study design</h3>
+<p>We conducted a randomized crossover experimental study with two independent variables: exercise intensity (high-intensity vs. moderate-intensity exercise) and cognitive task (performing vs. not performing a concurrent cognitive task). Thus, there were four conditions in total: 1.</p>
+<p>High-intensity exercise with a concurrent cognitive task (HiEx-Cognitive) 2. High-intensity exercise only (HiEx) 3. Moderate-intensity exercise with a concurrent cognitive task (ModEx-Cognitive) 4. Moderate-intensity exercise only (ModEx)</p>
+<p>The order in which all participants performed these four conditions and the order of the two audio tracks used for the concurrent cognitive task were assigned via simple randomization using the Research Randomizer online software (https://www.randomizer.org/). A potential carryover effect was minimized by long passive recovery periods (15 min) between the short 5-minute bouts of exercise. Nevertheless, a potential carryover effect was examined using the model (Y = Treatment + Period + Sequence + Carry + Subject + Error) recommended by Senn (Senn 2008).</p>
+<h3>Materials</h3>
+<h3>Concurrent cognitive task</h3>
+<p>To manipulate the psychological demand, we used an Italian audio version of the free memory recall test used by Gattoni et al. (Gattoni et al., 2023). From the list of Italian words developed by Pesce and colleagues (Pesce et al. 2009), we created a list of 8 for familiarization and two lists of 20 for use during the experiment. Only words scoring above average for age of acquisition, familiarity, imaginability, and concreteness were selected. In addition, only words composed of two syllables were selected (Fernandes and Moscovitch 2000). Words were played every 15 seconds, for a total of 5 min (experimental) and 2 min (familiarization) long audio tracks recorded (https://www.audacityteam.org/) using Google Voice D (https://freetts.com/) and played via loudspeakers placed in front of the participant. Immediately after listening to the audio tracks, participants were asked to sit on a chair with a small table and to write down all the words they remembered with pen and paper within 90 seconds. Words were considered correct if they were present in the to-be-remembered list, with minor pronunciation errors and plural-singular substitutions ignored.</p>
+<h3>Exercise Equipment</h3>
+<p>Participants ran on a Pulsar treadmill (H/P/Cosmos, Nussdorf, Germany). During running, HR was continuously measured with a Garmin Forerunner 245 monitor.</p>
+<h3>Scales</h3>
+<p>For P-NASA and M-NASA, participants were instructed to rate how physically or mentally demanding the task was on a scale ranging from 1 (very low) to 20 (very high). For all RPE scales, participants used the CR10 scale modified by Foster (Foster et al. 2001). For sRPE-O, participants were asked to rate &quot;How was your training?&quot; (Foster et al. 2001). For sRPE-P, participants were asked to rate &quot;With respect to the muscular effort and/or breathing required, how hard was your training?&quot;. For sRPE-M, participants were asked to rate &quot;With respect to the attention, focus, memory, learning, emotion and/or motivation required, how hard was your training?&quot;. See the Appendix for the scales and the Italian translation.</p>
+<h3>Procedures</h3>
+<p>Participants performed preliminary testing and the experiment in a single visit to the Exercise Physiology Laboratory at the Record Sport Centre of the University of Bologna, Italy. After a standardized warm-up (Nigro and Bartolomei 2020) and familiarization with the free memory recall test, participants performed an incremental exercise test running on the treadmill at a constant grade of 1%. The test started at 8 km/h, with 1-km/h increments every 2 minutes until reaching 85% of maximum HR (HRmax), predicted as 220 -age (Fox et al. 1971). Using linear interpolation, we calculated the running speed corresponding to high (80% HRmax) and moderate (55% HRmax) exercise intensity.</p>
+<p>After 15 minutes of rest, participants performed the four experimental conditions (HiEx-Cognitive, HiEx, ModEx-Cognitive, and ModEx) in the allocated order. Participants exercised for 5 minutes in each condition, followed by a 15minute rest period. This protocol with short exercise bouts and long rest periods was chosen to reduce the development of fatigue during the experiment whilst ensuring enough time to develop the acute physiological responses to exercise and perform the cognitive task. Immediately after each exercise session, participants sat down and, when applicable, recalled words for 90 seconds. Then, participants provided their sRPE-O and four additional ratings: P-NASA, M-NASA, sRPE-P, and sRPE-M. These four additional ratings were asked in a random order.</p>
+<h3>Statistical Analysis</h3>
+<p>We considered each RPE scale to approximate a continuous scale. After checking for normality and other relevant assumptions, we tested the known-difference hypotheses on sRPE-P, sRPE-M, and sRPE-O using 2x2 repeated-measure ANOVAs. If a significant exercise intensity x cognitive task interaction was found, we conducted tests for the simple main effects of cognitive task controlled for exercise intensity. The same statistical analysis was used to assess the effects of exercise intensity and cognitive task on HR.</p>
+<p>To examine the convergent evidence of construct validity, we pooled all the data from the experimental study and performed within-subject correlation analyses (sRPE-P and P-NASA; sRPE-M and M-NASA) following the guidelines provided by Bland and Altman (Bland and Altman 1995). The same statistical analysis was used to assess divergent validity (sRPE-P and sRPE-M). We also examined divergent evidence for construct validity by assessing the correlation between sRPE-P and sRPE-M, and hypothesised a weak correlation (r&lt;0.30) All data are reported as the mean (M) and one standard deviation (SD) unless otherwise noted. All statistical analyses were conducted using R Studio software (R Core Team 2022), with the lme4, lmerTest, emmeans, blandr, epiR, psych, and rmcorr packages.</p>
+<h3>Results</h3>
+<p>No significant carryover effect was found. The 2x2 repeated-measure ANOVA showed significant main effects of exercise intensity (F(1, 29) = 72.89, p &lt; .001, η²p = 0.715) and cognitive task (F(1, 29) = 16.85, p &lt; .001, η²p = 0.367) on sRPE-P. The sRPE-P was higher during high-intensity exercise (M = 4.1 a.u., SD = 1.1) than during moderate-intensity exercise (M = 2.0 a.u., SD = 1.1). On the contrary, sRPE-P was lower when performing a concurrent cognitive task (M = 2.7 a.u., SD = 1.0) compared to control (M = 3.4 a.u., SD = 1.0). Moreover, the ANOVA revealed a significant interaction between the two factors (F(1, 29) = 8.39, p = .007 η²p = 0.224). Simple main effects analysis showed that performing a concurrent cognitive task significantly reduced sRPE-P during high-intensity exercise (F(1,29)= 19.17, p &lt; .001) but not during moderate-intensity exercise (F(1,29)= 3.84 p = .060) (Figure 1). ModEx-Cognitive: moderate-intensity exercise with a concurrent cognitive task; ModEx: moderateintensity exercise only; * significant main effect (p&lt;0.05), # significative interaction (p&lt;0.05).</p>
+<p>The 2x2 repeated-measure ANOVA showed significant main effects of exercise intensity (F(1, 29) = 8.37, p = .007, η²p = 0.224) and cognitive task (F(1, 29) = 83.73, p &lt; .001, η²p = 0.743) on sRPE-M. The sRPE-M was higher during high-intensity exercise (M = 3.6 a.u., SD = 1.3) than during moderate-intensity exercise (M = 2.9 a.u., SD = 1.3). Similarly, sRPE-M was higher when performing a concurrent cognitive task (M = 5.0 a.u., SD = 1.5) compared to control (M = 1.6 a.u., SD = 1.5). The ANOVA revealed no significant interaction between the two factors (F(1, 29) = 1.34, p = 0.257, η²p = 0.044) (Figure 1).</p>
+<p>The 2x2 repeated measures ANOVA showed a significant main effect of exercise intensity (F(1, 29) = 208.75, p &lt; .001, η²p = 0.878) but no significant main effect of cognitive task (F(1, 29) = 1.66, p = .208, η²p = .054) on sRPE-O. The sRPE-O was higher during high-intensity exercise (M = 4.9, a.u. SD = 0.2 a.u.) than during moderateintensity exercise (M = 2.1, a.u. SD = 0.2 a.u.). The sRPE-O when performing a concurrent cognitive task (M = 3.4 a.u., SD = 0.1) was similar to control (M = 3.6 a.u., SD = 0.1). The ANOVA revealed no significant interaction between the two factors (F(1, 29) = 1.97, p = .171, η²p = 0.064) (Figure 1).</p>
+<p>The 2x2 repeated measures ANOVA showed significant main effects of exercise intensity (F(1, 27) = 160.70, p &lt; .001, η²p = 0.847) and cognitive task (F(1, 27) = 16.09, p &lt; .001, η²p = 0.357) on HR. HR was higher during high-intensity exercise (M = 166.5 bpm, SD = 2.3 bpm) than during moderate-intensity exercise (M = 146.4 bpm, SD = 2.3). HR was also higher when performing a concurrent cognitive task (M = 153.0 bpm, SD = 2.6) compared to control (M = 149.1 bpm, SD = 2.6). Moreover, the ANOVA revealed a significant interaction between the two factors (F(1, 27) = 5.07, p = .032, η²p = 0.149). Simple main effects analysis showed that HR was higher when performing a cognitive task during both high-intensity exercise (F(1,29)= 15.23, p &lt; .001) and moderate-intensity exercise (F(1,29)= 14.10, p &lt; .001) (Figure 1).</p>
+<p>Within-subject correlation analyses across the four experimental conditions revealed large and positive correlations between sRPE-P and P-NASA {rwithin(89) = .704, 95% CI [.582, .794], p &lt; .001} and between sRPE-M and M-NASA {rwithin(89) = .903, 95% CI [.856, .935], p &lt; .001}. The correlation between sRPE-P and sRPE-M was not signficant (rwithin(89) = -.060, 95% CI [-.263, .147], p = .569) (Figure 2).</p>
+<h3>Discussion</h3>
+<p>According to the known-difference method, we made several hypotheses to test the construct validity of the two new sRPE scales. We hypothesized that sRPE-P is significantly higher during high-intensity exercise than moderate-intensity exercise. The significant and large main effect of exercise intensity on sRPE-P is consistent with our hypothesis and, thus, supports the construct validity of this scale. Interestingly, we also found that performing a concurrent cognitive task significantly reduces sRPE-P. This effect is particularly noticeable during high-intensity exercise. This finding may be explained by a shift of attentional focus from the physical sensations experienced during high-intensity exercise to the concurrent cognitive task (dissociation) (Lind et al. 2009). This finding suggests that, in practice, technically/tactically complex training sessions might lead to an underestimation of their physical demands if only sRPE-P or sRPE-O is used. Pending further investigations, this effect may have significant consequences for training monitoring.</p>
+<p>We hypothesized that sRPE-M is significantly higher when performing a cognitive task during exercise vs. not performing the concurrent cognitive task. The significant and large main effect of cognitive task on sRPE-M corroborates our hypothesis and, thus, supports the construct validity of this scale. Additionally, we found that sRPE-M is slightly higher during high-intensity exercise than during moderate-intensity exercise. This main effect of exercise intensity on sRPE-M may be explained by the fact that high-intensity exercise requires more motivation and elicits a more negative affective response than moderate-intensity exercise (Ekkekakis and Brand 2018).</p>
+<p>Another finding supporting the hypothesis that sRPE-P and sRPE-M measure different constructs is the weak (r&lt;0.30) and not significant correlation between the two scales across the four experimental conditions (divergent validity).</p>
+<p>We also tested the effects of exercise intensity and cognitive task on two parameters commonly used to quantify internal load: sRPE-O and HR. We found a significant main effect for exercise intensity but not for cognitive task on sRPE-O. These findings suggest that sRPE-O primarily reflects the physical demands of training and does not capture the additional mental effort required to perform a concurrent cognitive task. Interestingly, in our study, we found that HR is sensitive to both exercise intensity and cognitive task. The effect of exercise intensity on HR is well established but we also found that HR is significantly higher when performing a cognitive task during exercise vs. not performing the concurrent cognitive task. This effect of cognitive task, albeit small from an exercise physiology perspective (3-5 beats/min), was significant at both exercise intensities. This finding agrees with a large body of psychophysiological research showing that HR and other cardiovascular variables are associated with mental effort (Gendolla 2016). The effect of mental effort on cardiovascular responses seems to be mediated by the dorsal anterior cingulate cortex, a cortical area involved in both cognitive control and autonomic activity (Silvestrini 2017).</p>
+<p>We examined the convergent validity of the sRPE-P and sRPE-M scales by exploring their correlations with the physical and mental demand scales of the NASA-TLX, a reference measure for assessing subjective workload. Within-subject correlation analyses revealed strong and significant positive correlations (r&gt;0.70) for both sRPE-P vs. P-NASA and sRPE-M vs. M-NASA, providing convergent evidence to the construct validity of both scales.</p>
+<h3>Study 2</h3>
+<p>The main purpose of this correlational study was to examine the convergent evidence of construct validity of the sRPE-P and sRPE-M scales in more ecological settings. As in Study 1, we hypothesized that the sRPE-P and sRPE-M scales would present positive and strong correlations with their respective reference measures. A secondary aim was to test the hypothesis derived from the results of Study 1 that sRPE-O primarily reflects the physical demand of a training session.</p>
+<h3>Methods</h3>
+<h3>Participants</h3>
+<p>A total of 202 athletes (n=130 males/72 females, age M = 24.1 years, SD = 3.9, stature M = 175 cm, SD = 5, body mass M= 71.4 kg, SD = 6.0, n = 26 trained level, n = 157 national level, and n = 19 international level) were involved in the present study. For this and the following studies, no power analysis was conducted because our aim was to recruit the largest convenient sample possible through personal networks.</p>
+<h3>Procedures</h3>
+<p>After providing informed consent, participants completed a brief questionnaire, the sRPE-O scale, and the sRPE-P, sRPE-M, P-NASA, and M-NASA scales in a random order 30 minutes after one of their regular training sessions. The questionnaire gathered information on the sport practiced, the training experience, and the recent training activity.</p>
+<h3>Statistical Analysis</h3>
+<p>After checking the relevant assumptions, Pearson&#x27;s correlation was used to assess the convergence (construct validity) of the new RPE scales with the corresponding NASA scales, as well as the correlation between sRPE-P and sRPE-M. Additionally, we examined the associations between sRPE-P and sRPE-M with sRPE-O by means of a multivariable linear regression model with sRPE-M and sRPE-P as predictors, and sRPE-O as outcome.</p>
+<h3>Results</h3>
+<p>sRPE-P scores (M = 4.4 a.u., SD = 2.2) were strongly correlated with P-NASA scores (M = 9.5 a.u., SD = 4.9) (rwithin (200) = .845, 95% CI [.800, .880], p &lt; .001). Similarly, sRPE-M (M = 3.8 a.u., SD = 2.1) scores were strongly correlated with M-NASA scores (M = 7.7 a.u., SD = 4.3) (rwithin (200) = .804, 95% CI [.750, .848], p &lt; .001). In this study, there was a significant correlation between sRPE-P and sRPE-M (rwithin (200) = .724, 95% CI [.651, .784], p &lt; .001) (Figure 3, panel C). Linear regression analysis revealed a significant model (F(2, 199) = 316, p &lt; .001) with an overall R² of .761 (adjusted .758), indicating that 76% of the variance in sRPE-O was explained by sRPE-P and sRPE-M. The multivariable regression model (sRPE-O = 0.654 + 0.548 * sRPE-P + 0.351 * sRPE-M) shows that both coefficients for sRPE-P and sRPE-M were independently correlated to sRPE-O. Further details about the model and the coefficients are presented in Tables 1 and 2. Table 2. Table of estimated coefficients in the linear regression analysis. The standardized and the unstandardized error, the t and the p values, the confidence intervals, and the collinearity statistical values are shown for each model.</p>
+<h3>Discussion</h3>
+<p>We found strong and significant positive correlations for both sRPE-P vs. P-NASA and sRPE-M vs. M-NASA. These findings provide further convergent evidence for the construct validity of these scales in field settings during regular training sessions in various sports and fitness activities. However, unlike the findings of Study 1, we observed a strong and significant positive correlation between sRPE-P and sRPE-M. This result may be attributed to the nature of regular training sessions, where physical and psychological demands are interwoven and not independently manipulated, as they were in our laboratory study.</p>
+<p>Despite the strong correlation between sRPE-P and sRPE-M discussed above, the multivariable regression model indicates that both sRPE-P and sRPE-M are independently associated to sRPE-O, suggesting that they provide different information. However, the coefficient of sRPE-P was larger than that of sRPE-M, supporting the findings of Study 1 that sRPE-O is primarily a reflection of the physical demands of training.</p>
+<h3>Study 3</h3>
+<p>The main purpose of this field study was to further evaluate the construct validity of the sRPE-P and sRPE-M scales in an ecological setting. Like Study 1, we tested the ability of these scales to show significant differences between training sessions assumed to differ with respect to their physical or mental demands (knowndifference method). A secondary aim was to assess the within-subject correlations of these new sRPE scales with their reference measures.</p>
+<h3>Methods</h3>
+<h3>Participants</h3>
+<p>Fortyfour national level players were recruited for this study (Rugby Union: 25 males, age: M = 27.7 years, SD = 4.8, stature: M = 180 cm, SD = 6, weight: M = 94.6 kg, SD = 15.6; Soccer: 19 males, age: M= 23.3 year, SD = 3.7, stature: M= 183 cm, SD = 9, body mass: M= 78.0 kg, SD = 8.1).</p>
+<h3>Procedures</h3>
+<p>The rugby and soccer players participating in this study were monitored during their regular training for 3 weeks (94 training sessions overall) and 4 weeks (429 training sessions overall), respectively. The training sessions performed by the rugby union players were classified following the criteria previously detailed by McLaren and colleagues (McLaren et al. 2017) in skills-based conditioning (SkCond, 48 training sessions) or just skills (Skills, 34 training sessions). Skills sessions consisted of individual and team-based drills to develop rugby-union-specific skills, positionspecific skills, and team attacking and defensive strategy. SkCond sessions included small-sided games, high-intensity intermittent semi-opposed games, and semiopposed open gameplay to improve rugby-union-specific fitness and skills performance and execution of tactics under fatigue. The assumption for the known-difference method to validate the sRPE-P was that SkCond sessions have a higher physical demand than Skills sessions.</p>
+<p>The training sessions performed by the soccer players were classified using the common &quot;game day minus&quot; format (Malone et al. 2015). The soccer team followed the same microcycle plan during the 4 weeks of training monitoring. We compared the first training session of the week (Rec M-5, 76 training sessions), which focused on differentiated recovery activities, with the training session conducted two days before the game (Speed M-2, 75 training sessions), where players engaged in speed and technical training. The assumption for the known-difference method to validate the sRPE-M was that, due to the psychological stress associated with the upcoming match and the higher cognitive demands of speed and technical training compared to recovery activities, Speed M-2 has a higher psychological demand than Rec M-5. All participants rated the perceived physical and mental demands using the sRPE-P, sRPE-M, P-NASA, and M-NASA scales in a random order 30 min after each training session.</p>
+<h3>Statistical analysis</h3>
+<p>After checking for the relevant assumptions, linear mixed model analysis was used to compare sRPE-P and sRPE-M scores between SkCond and Skills in rugby players and between Rec M-5 and Speed M-2 in soccer players. In all analyses, training type was included in the model as a fixed effect, while individual athletes&#x27; IDs were included as random effects to consider the intra-individual variability. Separate models were created, one with sRPE-M as the dependent variable and one with sRPE-P as the dependent variable. In addition, within-subject correlation analyses were conducted for each team to assess the correlations between sRPE-P and P-NASA, sRPE-M and M-NASA, and sRPE-P and sRPE-M (Bland and Altman 1995; Bland and Altman 1995).</p>
+<h3>Results</h3>
+<p>Table 3 presents the estimated marginal means for different training types, comparing rugby union team sessions (Skills vs. SkCond) and soccer team sessions (Rec M-5 vs. Speed M-2). Table 4 displays the post-hoc analysis results, including estimated differences, standard errors, confidence intervals, z-values, and p-values. A significant difference (p = .008, η²p = 0.612) was found in the rugby team between Skills and SkCond for the sRPE-P scale. No significant differences were observed between training types for sRPE-M and sRPE-O (Figure 4, panel A). For the soccer team, a significant difference (p = .002, η²p = 0.618) was found for sRPE-M scores between Rec M-5 and Speed M-2 training sessions. No significant differences were found between training types for sRPE-P and sRPE-O, as shown in Figure 4, panel B. Table 4. Estimated differences for the sRPE-M, the sRPE-O, and sRPE-P scales between training types in the rugby union and soccer players. * Significant difference (p &lt; 0.05). Within-subject correlation analyses in the rugby team revealed significant correlations between sRPE-M and M-NASA {rwithin (56)= .647, 95% CI [.467, .776], p &lt; .001}, between sRPE-P and P-NASA {rwithin (56) = .795, 95% CI [.675, .874], p &lt; .001} and between sRPE-P and sRPE-M {rwithin (56) = .512, 95% CI [.292, .680], p &lt; .001} (Figure 5, panels A, B, and C). In the soccer team, there were significant correlations between sRPE-M and M-NASA {rwithin (409) = .864, 95% CI [0.837, 0.887], p &lt; .001}, between sRPE-P and P-NASA {rwithin (409) = .894, 95% CI [0.872, 0.912], p &lt; .001}, and between sRPE-P and sRPE-M {rwithin (409) = .805, 95% CI [0.768, 0.836], p &lt; .001}(Figure 5, panels D, E, and F).</p>
+<h3>Discussion</h3>
+<p>We hypothesized that sRPE-P is significantly higher during skills and conditioning sessions than skill-only sessions in rugby players. The significant difference and η²p = 0.612 we observed across a large number of training sessions is consistent with our hypothesis and, thus, supports the construct validity of this scale. These findings align with those of Study 1, and are similar to the results of McLaren and colleagues (McLaren et al. 2017) who found, in a group of higher-level rugby players, very large to large differences between SkCond and Skills in three different scales measuring different components of perceived physical demand (perceived breathlessness, perceived leg muscle exertion, and perceived upper body muscle exertion).</p>
+<p>In a group of soccer players, we hypothesized that sRPE-M is significantly higher during speed and tactical training sessions performed two days before the match (high psychological demand) compared to recovery sessions performed after the match and five days before the next one (low psychological demand). The significant difference and η²p = 0.618 we observed across a large number of training sessions is consistent with our hypothesis and, thus, supports the construct validity of this scale. These results are similar to those of Study 1.</p>
+<p>Interestingly, in both the rugby and soccer players, sRPE-O did not differ significantly between the training sessions. This finding suggests that sRPE-O is less sensitive than sRPE-P and sRPE-M in distinguishing between different types of training. Thus differential ratings may be required for more precise monitoring of the different factors contributing to the internal training load induced by different training sessions.</p>
+<p>Correlational analysis within each group of players showed large to very large relationships between sRPE-P and sRPE-M scales and the reference measure (Prinsen et al. 2018). These findings are similar to those of Studies 1 and 2, and provide further evidence for the construct validity of these two novel RPE scales.</p>
+<p>The strong correlation between sRPE-P and sRPE-M aligns with the findings of Study 2 and may challenge the construct validity of these scales. However, it is important to note that during regular training sessions, higher physical demands typically demand greater motivation and can trigger negative emotional responses (Ekkekakis and Brand 2018). As a result, a positive correlation between sRPE-P and sRPE-M has to be expected in such conditions. In contrast, when physical and psychological demands are more clearly differentiated through experimental manipulations (as in Study 1), no significant correlation between sRPE-P and sRPE-M is observed.</p>
+<h3>Study 4</h3>
+<p>The aim of this field study was to assess the test-retest reliability and agreement of the two new RPE scales during training sessions conducted with players from four different national-level teams.</p>
+<h3>Methods</h3>
+<h3>Participants and procedures</h3>
+<p>Fifty-four players from two different team sports were recruited. The players were asked to repeat the same training session twice, seven days apart, to assess the reliability of the differential RPE scales. Mid-week strength and power training during the competitive phase was assessed in each team. Athletes abstained from exercise for 48 hours before the sessions, except for individualized passive recovery that occurred 24 hours before training. To ensure ecological validity, we tested the reliability and agreement of the scales during physical training sessions normally used in each team. Specifically, circuit training in the volleyball team and intermittent small-sided games in the handball team. Training prescription, environment, and verbal encouragement by coaches were the same for the two training sessions. During the water break between physical training and technical training, players completed the scales referred to the part of the training session dedicated to physical conditioning, individually and without any interaction with other people. For various reasons, 14 participants failed to complete both training sessions. Therefore, only 40 participants (handball: 23, 14 male and 9 female, age: M= 23.0 years, SD 3.4, stature: M= 177 cm, SD = 7, and body mass: M = 72.0 kg, SD = 6.5; volleyball: 17 female, age: M = 21.8 years, SD = 2.2, stature: M= 169 cm, SD = 7, and body mass: M = 59.7 kg, SD = 4.3) were included in the final analysis.</p>
+<h3>Statistical analysis</h3>
+<p>After checking for the relevant assumptions, test-retest reliability was evaluated using the Intraclass Correlation Coefficient (ICC3,1) with a two-way mixed model, focusing on absolute agreement and single measurements. ICC3,1 values were categorized as poor (&lt; .50), moderate (.50 to .75), good (.75 to .90), and excellent (&gt; .90), following the classification by Koo and Li (Koo and Li 2016). Agreement was assessed using the standard error of measurement expressed in absolute term (SEM) and as a coefficient of variation (CoV) (Weir and Vincent 2020), and the Bland-Altman plot (Martin Bland and Altman 1986). For the Bland-Altman plot, no predefined acceptable limits were defined and the data are presented as descriptive. The level of statistical significance was set at p ≤ .05 for all analyses.</p>
+<h3>Results</h3>
+<p>The test-retest ICCs were moderate to good (sRPE-M ICC3,1 = .752, [95% CI 0.577, 0.861], p &lt; .001, SEM = 0.94, CoV = 19%; sRPE-P ICC3,1 = .647, [95% CI 0.426, 0.798], p &lt; .001, SEM = 1.08, CoV = 19%).</p>
+<p>The Bland-Altman plot is shown in Figure 6. There was no significant systematic bias (-0.10 a.u. 95% CI 0.33, -0.53) between the sRPE-M of the first (M = 5.0 a.u., SD = 1.9) and the second (M = 5.1 a.u., SD = 1.8) training session. Similarly, there was no significant systematic bias (0.16 a.u. 95% CI 0.65, -0.33) between the sRPE-P of the first (M = 5.8 a.u., SD = 1.9) and the second (M = 5.6 a.u., SD = 1.7) training session. However, the 95% limits of agreement were wide (sRPE-M Upper 2.5 a.u., Lower 2.7 a.u.; sRPE-P Upper 3.2 a.u., Lower -2.8 a.u.). The 95% CI of the limits of agreement are shown in Figure 6. No heteroscedasticity was detected. Based on the statistical method proposed by Heaton and colleagues (Heaton et al. 2001), the reliable change index (RCI) for the sRPE-M and sRPE-P scales were, respectively, ±2.61 and ±2.98 arbitrary units. The RCI represents a statistically significant change for an individual athlete. horizontal lines represent the mean difference (bias), and the other two long-dashed lines indicate the limits of agreement (±1.96 SD). In addition, the confidence intervals (95%CI) are represented for each line with short-dashed lines.</p>
+<h3>Discussion</h3>
+<p>This study aimed to assess the reliability of the sRPE-P and sRPE-M scales in an ecological setting, i.e. after regular training sessions with athletes on the field. ICC values of these two scales range from moderate to good, similar to the ICC of overall RPE measured after simulated training in the laboratory (Scott et al. 2013). The CoV of the sRPE-P and sRPE-M scales also fall within the range of values found in previous studies of overall RPE reliability (Rampinini et al. 2007; Scott et al. 2013). Finally, the Bland-Altman analysis showed wide limits of agreements for both sRPE-P and sRPE-M, and this should be considered when using this measure for longitudinal monitoring. Although more reliability studies are warranted, these preliminary findings suggest that the reliability of these new sRPE-P and sRPE-M scales is similar to the overall sRPE scale widely used to measure internal training load in athletes (Foster et al. 2001). However, a limitation of this reliability study is that the stability of the physiological and psychological responses in the two conditions is unknown, despite the players completing the same training sessions in the same weekly days. Therefore, the observed variability may reflect both the reliability of the measure and the reliability of the stimulus induced by the two training sessions. Whether these levels of reliability and agreement (noise) are acceptable ultimately depends on the intended use of the scales (i.e., the signal one aims to detect).</p>
+<h3>General Discussion</h3>
+<p>The primary aim of this multi-part study, which included more than two hundred athletes ranging from trained to international level, was to develop and validate two new RPE scales: one to measure all the psychological demands associated with training and another to assess the global physical exertion perceived by the athletes.</p>
+<p>In Studies 1, 2, and 3, we examined the construct validity of both scales using different methods. Strong within-and between-subject correlations were observed between the sRPE-P and sRPE-M scales and their respective reference measures (P-NASA and M-NASA). Overall, these findings provide convergent evidence of construct validity for the two new RPE scales when compared to the NASA-TLX, a validated reference measure of subjective workload across various physical, cognitive, and occupational tasks. The advantage of the sRPE-P and sRPE-M scales lies in their specificity to training, as well as their use of a format familiar to the athletes, and their feasibility (being single item scales).</p>
+<p>In Studies 1 and 3, we also tested the construct validity of the sRPE-P and sRPE-M scales using the known-difference method. In both studies, we showed that these new scales can detect significant differences in physical and psychological demand induced experimentally in the laboratory or during natural experiments in the field. Regarding divergent validity, we had contrasting results. In Study 1, we found no correlation between sRPE-P and sRPE-M as expected, whilst in Studies 2 and 3, there was a substantial correlation between the two scales. However, the significant correlation between sRPE-P and sRPE-M is expected in real-world training where physical and psychological demands often co-occur. Indeed, higher physical demands typically require greater motivation and can trigger negative emotional responses to exercise (Ekkekakis and Brand 2018). These findings do not invalidate the scales because they were designed to differentiate components of perceived effort, not to find orthogonal factors. The utility of the sRPE-M and sRPE-P scales is proven by their differential sensitivity to exercise intensity and cognitive task manipulations in the lab (Study 1) and to the known-group differences in the field (Study 3), as well as their independent predictive value with reference to overall sRPE (Study 2).</p>
+<p>Altogether, the results of three separate studies suggest that these scales are valid tools for quantifying the physical and psychological components of the subjective internal load experienced by athletes during training. Distinguishing between the physical and mental demands of training may provide useful information both for research purposes and for specific management of physical fatigue and mental fatigue in athletes. Their practical utility is further supported by the finding that sRPE-P and sRPE-M show moderate to good reliability when administered after regular training sessions in the field.</p>
+<p>Interestingly, the multivariable regression model presented in Study 2 suggests that sRPE-O primarily reflects the physical demands of training. This correlational finding is supported by the experiment conducted in Study 1, where we showed a significant effect of exercise intensity but no significant effect of cognitive task on sRPE-O. Overall, it seems that the sRPE-O scale, which is widely used to quantify internal training load in athletes (Foster et al. 2001), cannot fully capture the psychological demands associated with training. This limitation of the sRPE-O scale supports the utility of using two separate sRPE scales, one physical and one mental, when monitoring the subjective internal load experienced by athletes during training.</p>
+<p>The psychological demand associated with training is a component of the overall psychological load experienced by the athletes which also include the psychological demands of competitions (performance demands), the sport organization (organization demands) and personal life (personal demands) (Mellalieu et al. 2021). Future studies should investigate the use of the sRPE-P and sRPE-M scales to differentiate between the physical and mental demands experienced during competitions. Furthermore, there is an urgent need to investigate the use of other scales and questionnaires to quantify the psychological demands experienced before (e.g. dealing with pre-competition anxiety) and after the competition, as well as the organization demands and personal demands facing athletes. Reliable and valid measures of all three components of psychological demand may lead to improved management of mental fatigue and burnout, enhancing both athletic performance (Van Cutsem et al. 2017; Sun et al. 2021) and well-being (Lin et al. 2022).</p>
+<p>contributed to this multipart study. Additionally, we wish to thank Professor Franco M. Impellizzeri for his insightful comments and recommendations throughout the writing and review process of this manuscript.</p>
+<h3>Acknowledgements</h3>
+<p>We would like to extend our sincere appreciation to all coaches, trainers, and athletes associated with the participating teams, as well as to all individuals who acquisition, Methodology, Project administration, Resources, Supervision, Validation, Visualization, Writing -original draft, Writing -review &amp; editing.</p>
+<h3>Funding information</h3>
+<p>The work was supported by: #NEXTGENERATIONEU (NGEU) and funded by the Ministry of University and Research (MUR), National Recovery and Resilience Plan (NRRP), project MNESYS (PE0000006) -A Multiscale integrated approach to the study of the nervous system in health and disease (DN. 1553 11.10.2022).</p>
+<h3>Data and Supplementary Material Accessibility</h3>
+<p>The raw data supporting the conclusions of this article will be made available by the authors, without undue reservation. In addition, all raw data is available at the following link: https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb</p>
+<h3>Artificial Intelligence</h3>
+<p>The authors declare that no generative AI or AI-assisted tools were used for the writing, data analysis, or creation of images and figures in this manuscript.</p>
+<h3>Disclosure</h3>
+<p>The authors report there are no competing interests to declare.</p>
+<p>CRediT authorship contribution statement FN: Conceptualization, Data curation, Formal Analysis, Investigation, Methodology, Project administration, Resources, Software, Validation, Visualization, Writing -original draft, Writing -review &amp; editing. RDM: Formal Analysis, Methodology, Resources, Software, Supervision, Validation, Visualization, Writing -original draft, Writing -review &amp; editing. SM: Conceptualization,</p>
+<h3>Appendix 1</h3>
+<p>Question used (EN/IT): • Overall-RPE (sRPE-O): How was your training?</p>
+<p>/Com&#x27;è stato il tuo allenamento?</p>
+<p>• Physical-RPE (sRPE-P): With respect to the muscular effort and/or breathing required, how hard was your training? /Per quanto riguarda lo sforzo muscolare e/o respiratorio richiesto, quanto è stato duro l&#x27;allenamento?</p>
+<p>• Mental-RPE (sRPE-M): With respect to the attention, focus, memory, learning, emotion and/or motivation required, how hard was your training? /Per quanto riguarda l&#x27;attenzione, la concentrazione, la memoria, l&#x27;apprendimento, l&#x27;emozione e/o la motivazione richieste, quanto è stato duro l&#x27;allenamento?</p>
+<p>The images used for rating scales (EN/IT):</p>
+<p>RATING: DESCRIPTORS: VALORE: DESCRITTORI: 0 Rest 0 Riposo 1 Very, very easy 1 Molto, molto facile 2 Easy 2 Facile 3 Moderate 3 Moderato 4 Somewhat hard 4 Abbastanza duro 5 Hard 5 Duro 6 . 6 . 7 Very Hard 7 Molto Duro 8 . 8 . 9 . 9 . 10 Maximal 10 Massimale</p>
+<h3>References</h3>
+<p>Beaton, D. E., Bombardier, C., Guillemin, F., &amp; Ferraz, M. B. (2000). Guidelines for the process of cross-cultural adaptation of self-report measures. Spine, 25(24), 3186- 3191. https://doi.org/10.1097/00007632-200012150-00014</p>
+<p>Bland, J. M., &amp; Altman, D. G. (1995a). Calculating correlation coefficients with repeated observations: Part 2--Correlation between subjects. BMJ , 310(6980), 633. https://doi.org/10.1136/bmj.310.6980.633</p>
+<p>Bland, J. M., &amp; Altman, D. G. (1995b). Statistics notes: Calculating correlation coefficients with repeated observations: Part 1-correlation within subjects. BMJ , 308(6933), 896. https://doi.org/10.1136/bmj.310.6977.446</p>
+<p>Borg, G. A. (1982). Psychophysical bases of perceived exertion. Medicine and Science in Sports and Exercise, 14(5), 377-381. https://www.ncbi.nlm.nih.gov/pubmed/7154893</p>
+<p>Bracco, F., &amp; Chiorri, C. (2006). Italian validation of the NASA-TLX in a sample of bikers. Proceedings of the National Congress of the Italian Psychological Association, Rovereto, Italy, 13-15.</p>
+<p>Cohen, J. (1992). A power primer. Psychological Bulletin, 112(1), 155-159. https://doi.org/10.1037/0033-2909.112.1.155</p>
+<p>Ekkekakis, P., &amp; Brand, R. (2018). Affective responses to and automatic affective valuations of physical activity: Fifty years of progress on the seminal question in exercise psychology. Psychology of Sport and Exercise, 42, 130-137. https://doi.org/10.1016/j.psychsport.2018.12.018</p>
+<p>Fernandes, M. A., &amp; Moscovitch, M. (2000). Divided attention and memory: evidence of substantial interference effects at retrieval and encoding. Journal of Experimental Psychology. General, 129(2), 155-176. https://doi.org/10.1037//0096-3445.129.2.155</p>
+<p>Filho, P. C. A., da Silva, L., Pombeiro, A., Costa, N., Carneiro, P., &amp; Arezes, P. (2024). Assessing mental workload in industrial environments: A review of applied studies. In P. M. Arezes, R. B. Melo, P. Carneiro, J. Castelo Branco, A. Colim, N. Costa, S. Costa, J. Duarte, J. C. Guedes, G. Perestrelo, &amp; J. S. Baptista (Eds.), Occupational and Environmental Safety and Health V (pp. 677-689). Springer Nature Switzerland. https://doi.org/10.1007/978-3-031-38277-2_54</p>
+<p>Foster, C., Boullosa, D., McGuigan, M., Fusco, A., Cortis, C., Arney, B. E., Orton, B., Dodge, C., Jaime, S., Radtke, K., van Erp, T., de Koning, J. J., Bok, D., Rodriguez- Marroyo, J. A., &amp; Porcari, J. P. (2021). 25 Years of Session Rating of Perceived Exertion: Historical Perspective and Development. International Journal of Sports Physiology and Performance, 16(5), 612-621. https://doi.org/10.1123/ijspp.2020-0599</p>
+<p>Foster, C., Florhaug, J. A., Franklin, J., Gottschall, L., Hrovatin, L. A., Parker, S., Doleshal, P., &amp; Dodge, C. (2001). A new approach to monitoring exercise training. Journal of Strength and Conditioning Research / National Strength &amp; Conditioning Association, 15(1), 109-115. https://doi.org/10.1519/1533- 4287(2001)015&lt;0109:ANATME&gt;2.0.CO;</p>
+<p>Fox, S. M., 3rd, Naughton, J. P., &amp; Haskell, W. L. (1971). Physical activity and the prevention of coronary heart disease. Annals of Clinical Research, 3(6), 404-432. https://cir.nii.ac.jp/crid/1573950399129363840</p>
+<p>Gattoni, C., Martinez-Gonzalez, B., Li, C., &amp; Marcora, S. M. (2023). Assessing Cognitive- Motor Interference in Military Contexts: Validity and Reliability of Two Dual- tasking Tests. Military Medicine. https://doi.org/10.1093/milmed/usad048</p>
+<p>Gendolla, G. H. E. (2016). Motivational intensity theory and effort-related cardiovascular response: An overview. International Journal of Psychophysiology: Official Journal of the International Organization of Psychophysiology, C(108), 33. https://doi.org/10.1016/j.ijpsycho.2016.07.110</p>
+<p>Hart, S. G., &amp; Staveland, L. E. (1988). Development of NASA-TLX (Task Load Index): Results of Empirical and Theoretical Research. In P. A. Hancock &amp; N. Meshkati (Eds.), Advances in Psychology (Vol. 52, pp. 139-183). North-Holland. https://doi.org/10.1016/S0166-4115(08)62386-9</p>
+<p>Herman, L., Foster, C., Maher, M. A., Mikat, R. P., &amp; Porcari, J. P. (2006). Validity and reliability of the session RPE method for monitoring exercise training intensity. South African Journal of Sports Medicine, 18(1), 14-17. https://www.ajol.info/index.php/sasma/article/view/31891</p>
+<p>Heaton, R. K., Temkin, N., Dikmen, S., Avitable, N., Taylor, M. J., Marcotte, T. D., &amp; Grant, I. (2001). Detecting change: A comparison of three neuropsychological methods, using normal and clinical samples. Archives of Clinical Neuropsychology: The Official Journal of the National Academy of Neuropsychologists, 16(1), 75-91. https://doi.org/10.1093/arclin/16.1.75</p>
+<p>Hilgard, E. R. (1980). The trilogy of mind: cognition, affection, and conation. Journal of the History of the Behavioral Sciences, 16(2), 107-117. https://doi.org/10.1002/1520-6696(198004)16:2&lt;107::aid-jhbs2300160202&gt;3.0.co;2-y</p>
+<p>Impellizzeri, F. M., Marcora, S. M., &amp; Coutts, A. J. (2019). Internal and external training load: 15 years on. International Journal of Sports Physiology and Performance, 14(2), 270-273. https://doi.org/10.1123/ijspp.2018-0935</p>
+<p>Jeffries, A. C., Marcora, S. M., Coutts, A. J., Wallace, L., McCall, A., &amp; Impellizzeri, F. M. (2021). Development of a Revised Conceptual Framework of Physical Training for Use in Research and Practice. Sports Medicine . https://doi.org/10.1007/s40279-021-01551-5</p>
+<p>Koo, T. K., &amp; Li, M. Y. (2016). A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research. Journal of Chiropractic Medicine, 15(2), 155-163. https://doi.org/10.1016/j.jcm.2016.02.012</p>
+<p>Lin, C.-H., Lu, F. J. H., Chen, T.-W., &amp; Hsu, Y. (2022). Relationship between athlete stress and burnout: a systematic review and meta-analysis. International Journal of Sport and Exercise Psychology, 20(5), 1295-1315. https://doi.org/10.1080/1612197x.2021.1987503</p>
+<p>Lind, E., Welch, A. S., &amp; Ekkekakis, P. (2009). Do &quot;mind over muscle&quot; strategies work? Examining the effects of attentional association and dissociation on exertional, affective and physiological responses to exercise: Examining the effects of attentional association and dissociation on exertional, affective and physiological responses to exercise. Sports Medicine (Auckland, N.Z.), 39(9), 743-764. https://doi.org/10.2165/11315120-000000000-00000</p>
+<p>Malone, J. J., Di Michele, R., Morgans, R., Burgess, D., Morton, J. P., &amp; Drust, B. (5 2015). Seasonal Training-Load Quantification in Elite English Premier League Soccer Players. International Journal of Sports Physiology and Performance, 10(4), 489- 497. https://doi.org/10.1123/ijspp.2014-0352</p>
+<p>Martin Bland, J., &amp; Altman, D. (1986). Statistical methods for assessing agreement between two methods of clinical measurement. Lancet, 327(8476), 307-310. https://doi.org/10.1016/s0140-6736(86)90837-8</p>
+<p>McKay, A. K. A., Stellingwerff, T., Smith, E. S., Martin, D. T., Mujika, I., Goosey -Tolfrey, V. L., Sheppard, J., &amp; Burke, L. M. (2022). Defining Training and Performance Caliber: A Participant Classification Framework. International Journal of Sports Physiology and Performance, 17(2), 317-331. https://doi.org/10.1123/ijspp.2021-0451</p>
+<p>McLaren, S. J., Smith, A., Bartlett, J. D., Spears, I. R., &amp; Weston, M. (2018). Differential training loads and individual fitness responses to pre-season in professional rugby union players. Journal of Sports Sciences, 36(21), 2438-2446. https://doi.org/10.1080/02640414.2018.1461449</p>
+<p>McLaren, S. J., Smith, A., Spears, I. R., &amp; Weston, M. (2017). A detailed quantification of differential ratings of perceived exertion during team-sport training. Journal of Science and Medicine in Sport / Sports Medicine Australia, 20(3), 290-295. https://doi.org/10.1016/j.jsams.2016.06.011</p>
+<p>Mellalieu, S., Jones, C., Wagstaff, C., Kemp, S., &amp; Cross, M. J. (2021). Measuring Psychological Load in Sport. International Journal of Sports Medicine, 42(9), 782- 788. https://doi.org/10.1055/a-1446-9642</p>
+<p>Nigro, F., &amp; Bartolomei, S. (2020). A Comparison Between the Squat and the Deadlift for Lower Body Strength and Power Training. Journal of Human Kinetics, 73, 145- 152. https://doi.org/10.2478/hukin-2019-0139</p>
+<p>Pandolf, K. B. (1982). Differentiated ratings of perceived exertion during physical exercise. Medicine and Science in Sports and Exercise, 14(5), 397-405. https://www.ncbi.nlm.nih.gov/pubmed/7154896</p>
+<p>Parfitt, G., &amp; Gledhill, C. (2004). The effect of choice of exercise mode on psychological responses. Psychology of Sport and Exercise, 5(2), 111-117. https://doi.org/10.1016/s1469-0292(02)00053-5</p>
+<p>Pesce, C., Crova, C., Cereatti, L., Casella, R., &amp; Bellucci, M. (2009). Physical activity and mental performance in preadolescents: Effects of acute exercise on free-recall memory. Mental Health and Physical Activity, 2(1), 16-22. https://doi.org/10.1016/j.mhpa.2009.02.001</p>
+<p>Prinsen, C. A. C., Mokkink, L. B., Bouter, L. M., Alonso, J., Patrick, D. L., de Vet, H. C. W., &amp; Terwee, C. B. (2018). COSMIN guideline for systematic reviews of patient- reported outcome measures. Quality of Life Research: An International Journal of Quality of Life Aspects of Treatment, Care and Rehabilitation, 27(5), 1147-1157. https://doi.org/10.1007/s11136-018-1798-3</p>
+<p>Rampinini, E., Impellizzeri, F. M., Castagna, C., Abt, G., Chamari, K., Sassi, A., &amp; Marcora, S. M. (2007). Factors influencing physiological responses to small-sided soccer games. Journal of Sports Sciences, 25(6), 659-666. https://doi.org/10.1080/02640410600811858</p>
+<p>R Core Team. (2022). R: A language and environment for statistical computing. R Foundation for Statistical Computing. https://www.r-project.org/</p>
+<p>Scott, T. J., Black, C. R., Quinn, J., &amp; Coutts, A. J. (2013). Validity and reliability of the session-RPE method for quantifying training in Australian football: a comparison of the CR10 and CR100 scales. Journal of Strength and Conditioning Research / National Strength &amp; Conditioning Association, 27(1), 270-276. https://doi.org/10.1519/JSC.0b013e3182541d2e</p>
+<p>Senn, S. S. (2008). Cross-over trials in clinical research (2nd ed.). John Wiley &amp; Sons.</p>
+<p>Silvestrini, N. (2017). Psychological and neural mechanisms associated with effort- related cardiovascular reactivity and cognitive control: An integrative approach. International Journal of Psychophysiology: Official Journal of the International Organization of Psychophysiology, 119, 11-18. https://doi.org/10.1016/j.ijpsycho.2016.12.009</p>
+<p>Sun, H., Soh, K. G., Roslan, S., Wazir, M. R. W. N., &amp; Soh, K. L. (2021). Does mental fatigue affect skilled performance in athletes? A systematic review. PloS One, 16(10), e0258307. https://doi.org/10.1371/journal.pone.0258307</p>
+<p>Van Cutsem, J., Marcora, S., De Pauw, K., Bailey, S., Meeusen, R., &amp; Roelands, B. (2017). The Effects of Mental Fatigue on Physical Performance: A Systematic Review. Sports Medicine , 47(8), 1569-1588. https://doi.org/10.1007/s40279-016-0672-0</p>
+<p>Weir, J. P., &amp; Vincent, W. J. (2020). Statistics in kinesiology (Human kinetics (ed.); 5th ed.). Human Kinetics. https://books.google.com/books?hl=en&amp;lr=lang_en|lang_it&amp;id=pl7UDwAAQBAJ &amp;oi=fnd&amp;pg=PP2&amp;dq=Statistics+in+Kinesiology+5th+Edition+With+Web+Resour ce&amp;ots=FGmJFRdiL8&amp;sig=aNiU08vwWZfrqmtzvVp6Sz0JZio</p>
+<p>Figure 1. Mean values with 95% Confidence intervals of Overall (sRPE-O), Mental (sRPE-M) and Physical (sRPE-P) perceived exertion and Heart Rate under the four experimental conditions are depicted; HiEx-Cognitive: high-intensity exercise with a concurrent cognitive task; HiEx: high-intensity exercise only;</p>
+<p>Figure 2. Repeated measure (within-subject) correlation plots across the four experimental conditions between the novel RPE-based scales and their respective reference measures (NASA-TLX), and between each other.</p>
+<p>Figure 3. Between-subject correlation plots. in panels A and B, correlations between the novel RPEbased scales and their reference measure are depicted, while in panel C the correlation between the Physical sRPE and the Mental sRPE is depicted. The black line represents the regression line, while the gray areas represent the 95% confidence interval.</p>
+<p>Figure 4. Estimated marginal means of the linear mixed models used to assess the construct validity of the RPE scales in the rugby union team in panel A, and in the soccer team in panel B. * Significant difference (p &lt; 0.05).</p>
+<p>Figure 5. Repeated measure (within-subject) correlation plots between the novel RPE-based scales and their respective reference measures (NASA-TLX), in panels A and B for the soccer team, and in panels D and E for the rugby union team, respectively. In panels C and F the within-subjects correlations between sRPE-P and the sRPE-M are depicted for the soccer and rugby union teams, respectively.</p>
+<p>Figure 6. Bland-Altman plots depict score differences between the first and the second training sessions for the sRPE-M and sRPE-P scales in panels A and B, respectively. The central long-dashed</p>
+<p>Table 1. Summary statistics of the regression analyses with the sRPE-O as dependent variable, and sRPE-M and sRPE-P as independent variables. The coefficient of correlation (R), his squared (R²), the adjusted R², the Root Mean Squared Error, the change of F, and the p-value are reported.</p>
+<p>Table 3. Estimated marginal means for each of the scales in the two different types of training prescription performed by the rugby union players and by the soccer players. SkCond: Skills Conditioning. Speed M-2: Speed and tactical training session performed two days before the game. Rec M-5: Recovery session with differentiated training prescription performed five days before the game.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
