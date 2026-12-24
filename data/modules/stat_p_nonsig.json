@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "930_v1",
+  "937_v1",
   "938_v1",
   "942_v1",
   "943_v2",
@@ -845,6 +846,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 6 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "937_v1",
+   "title": "Effects of hurdle height on lower limb joint kinematics and kinetics of male trainee sprinters during hurdle jumps",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/937",
+   "published": "2026-06-18",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

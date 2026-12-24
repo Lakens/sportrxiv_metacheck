@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "930_v1",
+  "937_v1",
   "938_v1",
   "942_v1",
   "943_v2",
@@ -1561,6 +1562,27 @@
     {
      "sentence": "Figure 3. (A) Absolute and (B) relative (normalized to body mass) peak power, (C) time to peak power, and (D) peak velocity values (mean ± standard deviation) across loads in both young and old groups. * statistical difference between groups (p<0.05) # statistical difference between loads (p<0.05)",
      "mark": "p<0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "937_v1",
+   "title": "Effects of hurdle height on lower limb joint kinematics and kinetics of male trainee sprinters during hurdle jumps",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/937",
+   "published": "2026-06-18",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 22 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Flight time was significantly longer in the high hurdle height than that in the low (p < 0.001) and mid (p = 0.03) hurdle height (p < 0.05, ηp² = 0.56, Table 2).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Jump height diWered significantly between hurdle jump trials (p < 0.05).",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]
