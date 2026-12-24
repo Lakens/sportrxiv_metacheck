@@ -132,6 +132,7 @@
   "1242_v1",
   "848_v1",
   "849_v1",
+  "850_v1",
   "855_v1",
   "858_v1",
   "862_v1",
@@ -1192,6 +1193,22 @@
    "findings": [
     {
      "reference": "Koo TK, Li MY. A guideline of selecting and reporting intraclass correlation coefficients for reliability research. Journal of chiropractic medicine. 2016;15(2):155-63.",
+     "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
+     "note": "1 comment on PubPeer (by Adrian Barnett)"
+    }
+   ]
+  },
+  {
+   "id": "850_v1",
+   "title": "Beyond the metrics: A case study on integrating quantitative and qualitative data to monitor training in elite rowers",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/850",
+   "published": "2026-04-30",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Koo, T. K., & Li, M. Y. (2016). A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research. Journal of Chiropractic Medicine, 15(2), 155- 163. https://doi.org/https://doi.org/10.1016/j.jcm.2016.02.012",
      "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
      "note": "1 comment on PubPeer (by Adrian Barnett)"
     }
