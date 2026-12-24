@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "876_v2",
+  "877_v3",
   "878_v1",
   "885_v1",
   "887_v1",
@@ -1045,6 +1046,22 @@
      "reference": "Dominski, F.H., R.A. Tibana, and A. Andrade, \"Functional Fitness Training\", CrossFit, HIMT, or HIFT: What is the preferable terminology? Frontiers in Sports and Active Living, 2022.4: p. 882195.",
      "link": "https://pubpeer.com/publications/EEDCF4144303D07FD8F00EAF5FBF0E",
      "note": "1 comment on PubPeer (by Arthrobacter citreus)"
+    }
+   ]
+  },
+  {
+   "id": "877_v3",
+   "title": "Internal Clock Progression: A Continuous Load Distribution Framework for Resistance and Multimodal Training",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/877",
+   "published": "2026-06-24",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Schoenfeld, B. J. (2010). The mechanisms of muscle hypertrophy and their application to resistance training. Journal of Strength and Conditioning Research, 24(10), 2857-2872.",
+     "link": "https://pubpeer.com/publications/3E582863075DCA41B2A6C3CD5C1E8F",
+     "note": "1 comment on PubPeer (by Aphelonyx persica)"
     }
    ]
   },
