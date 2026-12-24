@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "942_v1",
   "953_v1",
   "954_v1",
   "956_v1",
@@ -1497,6 +1498,22 @@
     {
      "sentence": "Defenders are the notable exception: only PassPct (z = -2.74, p < 0.01) reaches significance among the six defensive metrics.",
      "mark": "p < 0.01",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "942_v1",
+   "title": "Ranking Marathon Difficulty from Large, Sparse Data: A Robust Latent-Factor Approach",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/942",
+   "published": "2026-07-02",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 1 detected *p* value.",
+   "findings": [
+    {
+     "sentence": "The observed no-drift correlation lies far in the upper tail of this null distribution (z ≈ 4.8, p ≈ 0.002, floored at 1/501), whereas the corresponding statistic from the +d fit falls within the null.",
+     "mark": "p ≈ 0.002",
      "note": "imprecise"
     }
    ]

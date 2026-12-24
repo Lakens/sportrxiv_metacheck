@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "942_v1",
   "953_v1",
   "954_v1",
   "956_v1",
@@ -614,6 +615,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 22 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in 00a_compute_4d.py, 02_study2_artifact.py, 05_figures.py, 06_supplementary.py, 07_h5_estpower.py, 09_dw_acf_sensitivity.py, lab_gcs.py, sport_stratified.py.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "942_v1",
+   "title": "Ranking Marathon Difficulty from Large, Sparse Data: A Robust Latent-Factor Approach",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/942",
+   "published": "2026-07-02",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 232 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  8 code files (__init__.py, __init__.py, inits.py, __init__.py, __init__.py, __init__.py, inits.py, __init__.py) had no comments.\n-  Libraries/imports were loaded in multiple places in plot_finish_time_age_hist.py, e01_aging_grid.py, e02_aging_cv.py, q01_curve_metrics.py, e01_omega_profile.py, e01_nu_cv.py, e01_recovery.py, q01_identifiability.py, synth_common.py, p01_vj_temp_gain.py, p03_di_spread_fig.py, e01_loco_runner_refit.py, e01_loso_refit.py, e01_mismatch_refit.py, fitting.py, fitting.py, fitting.py, race_dashboard.py, registry.py, test_synthetic_recovery.py, plot_finish_time_age_hist.py, e01_aging_grid.py, e02_aging_cv.py, q01_curve_metrics.py, e01_omega_profile.py, e01_nu_cv.py, e01_recovery.py, q01_identifiability.py, synth_common.py, p01_vj_temp_gain.py, p03_di_spread_fig.py, e01_loco_runner_refit.py, e01_loso_refit.py, e01_mismatch_refit.py, fitting.py, fitting.py, fitting.py, race_dashboard.py, registry.py, test_synthetic_recovery.py.\n-  A list of Python packages was found (pyproject.toml, pyproject.toml).",
    "findings": []
   },
   {

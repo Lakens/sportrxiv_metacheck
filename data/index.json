@@ -5440,6 +5440,38 @@
    }
   },
   {
+   "id": "942_v1",
+   "base_id": "942",
+   "version": 1,
+   "title": "Ranking Marathon Difficulty from Large, Sparse Data: A Robust Latent-Factor Approach",
+   "authors": [
+    "Yi Hua Chang"
+   ],
+   "published": "2026-07-02",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/942",
+   "checked": "2026-12-24T16:00:03+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "scale_check": "yellow",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "956_v1",
    "base_id": "956",
    "version": 1,

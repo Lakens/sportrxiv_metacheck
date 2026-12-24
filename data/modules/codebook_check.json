@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "942_v1",
   "953_v1",
   "954_v1",
   "956_v1",
@@ -534,6 +535,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 58 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "942_v1",
+   "title": "Ranking Marathon Difficulty from Large, Sparse Data: A Robust Latent-Factor Approach",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/942",
+   "published": "2026-07-02",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 5564 extracted data columns.",
    "findings": []
   }
  ]

@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "942_v1",
   "953_v1",
   "954_v1",
   "956_v1",
@@ -274,6 +275,16 @@
    "report_page": true,
    "light": "info",
    "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
+   "findings": []
+  },
+  {
+   "id": "942_v1",
+   "title": "Ranking Marathon Difficulty from Large, Sparse Data: A Robust Latent-Factor Approach",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/942",
+   "published": "2026-07-02",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 2 sets of columns that we could not name.",
    "findings": []
   }
  ]
