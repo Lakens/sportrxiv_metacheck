@@ -5370,6 +5370,42 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "957_v1",
+   "base_id": "957",
+   "version": 1,
+   "title": "From the Streets to the Peaks: A Qualitative Study Exploring Young People’s Perceptions of Trail Running",
+   "authors": [
+    "Nikita Rowley",
+    "Rita Farkas",
+    "Jasper Grace",
+    "Aiden Ryley",
+    "Emeke Ezieshi"
+   ],
+   "published": "2026-07-03",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/957",
+   "checked": "2026-12-24T11:09:45+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
