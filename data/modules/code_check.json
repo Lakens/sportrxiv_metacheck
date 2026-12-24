@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "942_v1",
+  "946_v2",
   "947_v3",
   "948_v1",
   "950_v3",
@@ -649,6 +650,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 2 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in HBFLT.ipynb, HBFLTEDA.ipynb.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "946_v2",
+   "title": "Born to grow? Hereditary influence on muscular adaptations in young men of African vs European ancestry",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/946",
+   "published": "2026-06-24",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/ymu82 (could not be listed: private).",
    "findings": []
   }
  ]

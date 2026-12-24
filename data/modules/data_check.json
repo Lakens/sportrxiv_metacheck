@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "942_v1",
+  "946_v2",
   "947_v3",
   "948_v1",
   "950_v3",
@@ -26790,6 +26791,16 @@
      "detail": "Column is empty: all 8 values are missing."
     }
    ]
+  },
+  {
+   "id": "946_v2",
+   "title": "Born to grow? Hereditary influence on muscular adaptations in young men of African vs European ancestry",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/946",
+   "published": "2026-06-24",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/ymu82 (could not be listed: private).",
+   "findings": []
   }
  ]
 }

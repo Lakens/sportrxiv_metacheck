@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "942_v1",
+  "946_v2",
   "947_v3",
   "948_v1",
   "950_v3",
@@ -599,6 +600,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1024 files in 2 repositories. The paper cites https://doi.org/10.5281/zenodo.20999281 only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 2 README files and 0 repositories without READMEs.\n-  We could not classify 2 files.\n-  We found 128 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "946_v2",
+   "title": "Born to grow? Hereditary influence on muscular adaptations in young men of African vs European ancestry",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/946",
+   "published": "2026-06-24",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://osf.io/ymu82 (private).\n-  We found 0 files in 1 repository.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/z6h8q/overview.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]
