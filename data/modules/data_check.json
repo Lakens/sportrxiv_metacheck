@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "923_v1",
+  "926_v1",
   "930_v1",
   "931_v5",
   "935_v1",
@@ -28731,6 +28732,125 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/ymu82 (could not be listed: private).",
    "findings": []
+  },
+  {
+   "id": "926_v1",
+   "title": "The AgeBreaker Index: Age-Defying Single-Game Scoring Among Veteran NBA Players: The AgeBreaker Index",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/926",
+   "published": "2026-06-17",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  1 file is a Git LFS pointer: the repository holds a small text file in place of the file itself, which was not deposited, so the checks did not see it.\n-  We classified 28 files: 5 data, 20 code, 1 documentation, 2 materials.\n-  We found 5 tabular data files and extracted 69 columns from 4 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 69 columns; 16 columns have at least one potential issue (15 columns whose name suggests personal information; 2 columns with inconsistent category casing; 1 column whose name contains file-illegal characters or is excessively long). We detected demographic column for Age.",
+   "findings": [
+    {
+     "file": "Players.csv",
+     "column": "firstName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Dajuan/DaJuan; DeAndre/Deandre; Mckinley/McKinley"
+    },
+    {
+     "file": "Players.csv",
+     "column": "firstName",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: firstname). Review before sharing."
+    },
+    {
+     "file": "Players.csv",
+     "column": "lastName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: DuVal/Duval"
+    },
+    {
+     "file": "Players.csv",
+     "column": "lastName",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: lastname). Review before sharing."
+    },
+    {
+     "file": "Players.csv",
+     "column": "birthdate",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthdate). Review before sharing."
+    },
+    {
+     "file": "player_id_v3.csv",
+     "column": "Birth Date",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthdate). Review before sharing."
+    },
+    {
+     "file": "player_id_v3.csv",
+     "column": "Birth Date(TextToColumn)",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthdate). Review before sharing."
+    },
+    {
+     "file": "player_id_v3.csv",
+     "column": "Birth_Year",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthyear). Review before sharing."
+    },
+    {
+     "file": "player_id_v3.csv",
+     "column": "birthday year",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthday). Review before sharing."
+    },
+    {
+     "file": "target_player.csv",
+     "column": "Birth Date",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthdate). Review before sharing."
+    },
+    {
+     "file": "target_player.csv",
+     "column": "Birth Date(TextToColumn)",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthdate). Review before sharing."
+    },
+    {
+     "file": "target_player.csv",
+     "column": "Birth_Year",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthyear). Review before sharing."
+    },
+    {
+     "file": "target_player.csv",
+     "column": "birthday year",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthday). Review before sharing."
+    },
+    {
+     "file": "target_player2_with_personId.csv",
+     "column": "Birth Date",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthdate). Review before sharing."
+    },
+    {
+     "file": "target_player2_with_personId.csv",
+     "column": "Birth Date(TextToColumn)",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthdate). Review before sharing."
+    },
+    {
+     "file": "target_player2_with_personId.csv",
+     "column": "Birth_Year",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthyear). Review before sharing."
+    },
+    {
+     "file": "target_player2_with_personId.csv",
+     "column": "birthday year",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: birthday). Review before sharing."
+    },
+    {
+     "file": "target_player2_with_personId.csv",
+     "column": "Unnamed: 17",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    }
+   ]
   },
   {
    "id": "923_v1",

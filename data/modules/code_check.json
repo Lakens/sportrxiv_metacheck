@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "923_v1",
+  "926_v1",
   "930_v1",
   "931_v5",
   "935_v1",
@@ -699,6 +700,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/ymu82 (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "926_v1",
+   "title": "The AgeBreaker Index: Age-Defying Single-Game Scoring Among Veteran NBA Players: The AgeBreaker Index",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/926",
+   "published": "2026-06-17",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 19 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (top_games_selection.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (requirements.txt).",
    "findings": []
   },
   {

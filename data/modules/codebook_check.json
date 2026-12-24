@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "923_v1",
+  "926_v1",
   "930_v1",
   "931_v5",
   "935_v1",
@@ -569,6 +570,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 23 variable definitions from codebook/README files.\n-  115 of 1319 data columns (9%) are documented in a codebook; 1204 are not.\n-  8 matched columns have a conflicting or ambiguous label that needs resolution.",
+   "findings": []
+  },
+  {
+   "id": "926_v1",
+   "title": "The AgeBreaker Index: Age-Defying Single-Game Scoring Among Veteran NBA Players: The AgeBreaker Index",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/926",
+   "published": "2026-06-17",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 69 extracted data columns.",
    "findings": []
   }
  ]

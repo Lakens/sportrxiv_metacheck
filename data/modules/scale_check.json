@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "923_v1",
+  "926_v1",
   "930_v1",
   "931_v5",
   "935_v1",
@@ -309,6 +310,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no columns in the shared data that could be the items of a scale. We found 15 experimental tasks in the trial-level data files, and the names of some of their files do not say which task they hold or keep the files of one task apart.",
+   "findings": []
+  },
+  {
+   "id": "926_v1",
+   "title": "The AgeBreaker Index: Age-Defying Single-Game Scoring Among Veteran NBA Players: The AgeBreaker Index",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/926",
+   "published": "2026-06-17",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
    "findings": []
   }
  ]

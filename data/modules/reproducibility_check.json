@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "923_v1",
+  "926_v1",
   "930_v1",
   "931_v5",
   "935_v1",
@@ -1575,6 +1576,135 @@
     }
    ],
    "scripts": 2
+  },
+  {
+   "id": "926_v1",
+   "title": "The AgeBreaker Index: Age-Defying Single-Game Scoring Among Veteran NBA Players: The AgeBreaker Index",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/926",
+   "published": "2026-06-17",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "ExtractKeyInfo_player1.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing /output/all_player_game_logs_regular_season.csv",
+     "missing_files": null
+    },
+    {
+     "file": "ExtractKeyInfo_player2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing /output/player2_game_logs_regular_season.csv",
+     "missing_files": null
+    },
+    {
+     "file": "add_personid_target_player2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing /sandbox/data/target_player2.csv",
+     "missing_files": null
+    },
+    {
+     "file": "calculate_indices.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Prepared data file not found: /sandbox/output/top2_games_per_season_with_birthdate - Copy.csv",
+     "missing_files": null
+    },
+    {
+     "file": "calculate_indices_player1.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Top games file not found: /sandbox/output/top_games_per_season_player1.csv",
+     "missing_files": null
+    },
+    {
+     "file": "calculate_indices_player2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Top games file not found: /sandbox/output/top_games_per_season_player2.csv",
+     "missing_files": null
+    },
+    {
+     "file": "calculate_indices_player3.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Top games file not found: /sandbox/output/top_games_per_season_player3.csv",
+     "missing_files": null
+    },
+    {
+     "file": "combine_player_indices.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing /sandbox/output/player1_index.csv (run calculate_indices for batch1)",
+     "missing_files": null
+    },
+    {
+     "file": "extract_game_logs_player1.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/data/PlayerStatistics.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "extract_game_logs_player2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "KeyError: 'gameDate'",
+     "missing_files": null
+    },
+    {
+     "file": "extract_game_logs_target3.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing /data/target_player3_with_personId.csv",
+     "missing_files": null
+    },
+    {
+     "file": "rank_indices_player1.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing /sandbox/output/player1_index.csv. Run calculate_indices_player1.py first.",
+     "missing_files": null
+    },
+    {
+     "file": "rank_indices_player2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing /sandbox/output/player2_index.csv. Run calculate_indices_player2.py first.",
+     "missing_files": null
+    },
+    {
+     "file": "rank_indices_player3.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing /sandbox/output/player3_index.csv. Run calculate_indices_player3.py first.",
+     "missing_files": null
+    },
+    {
+     "file": "select_top_games_per_season_player1.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing /sandbox/output/player1_key_game_logs_age.csv",
+     "missing_files": null
+    },
+    {
+     "file": "select_top_games_per_season_player2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing /sandbox/output/player2_key_game_logs_age.csv",
+     "missing_files": null
+    },
+    {
+     "file": "select_top_games_per_season_player3.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing /sandbox/output/player3_key_game_logs_age.csv",
+     "missing_files": null
+    }
+   ],
+   "scripts": 19
   }
  ]
 }
