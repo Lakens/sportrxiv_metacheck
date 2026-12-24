@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "839_v1",
   "841_v1",
   "842_v1",
   "844_v1",
@@ -1797,6 +1798,30 @@
      "outcome": "errored",
      "reason": "file",
      "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/sim_results/xangmom_leg_actdyn_JSjoerd_nograv'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 3
+  },
+  {
+   "id": "839_v1",
+   "title": "Approach-avoidance tendencies and physical activity level: A systematic review and meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/839",
+   "published": "2026-04-30",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "correlation_calculation.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘2014_Cheval_25juin_EtudeCaracteristiquesComportement.xls’",
+     "missing_files": "2014_cheval_25juin_etudecaracteristiquescomportement.xls, jpah_simplifie.sav, 2025_woodman.xlsx, 2017_daou.xlsx, 2018_cheval.csv, 2021_locke.xlsx, 2023_wang.xlsx, 2025_quossi.csv, 2024_farajzadeh.csv, data_questionnaire_impact_all_participants.csv, data_srpa_control_impact.xlsx, data_srpa_impact.xlsx, data_vaast_impact_all_participants.xlsx, 20230418_correspondance_assessment.xlsx"
+    },
+    {
+     "file": "meta_approach_avoidance_PA.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(dmetar) : there is no package called ‘dmetar’",
      "missing_files": null
     }
    ],

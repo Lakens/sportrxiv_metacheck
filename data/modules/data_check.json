@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "839_v1",
   "841_v1",
   "842_v1",
   "844_v1",
@@ -29595,6 +29596,203 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 2 repositories, so the checks did not see all their files: file:///C:/Users/mrcro/Desktop/inter_day_reliability/osf.io/acpvs (could not be listed: private); https://autuni-my.sharepoint.com/personal/zsj7348_autuni_ac_nz/Documents/2Chapter%203/Chapter%203%20exerfly%20and%20musclelab%20agreement%20study/Manuscript/osf.io/acpvs (could not be listed: private).",
    "findings": []
+  },
+  {
+   "id": "839_v1",
+   "title": "Approach-avoidance tendencies and physical activity level: A systematic review and meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/839",
+   "published": "2026-04-30",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 10 files: 3 data, 3 code, 4 documentation.\n-  We found 3 tabular data files and extracted 75 columns from 3 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 75 columns; 31 columns have at least one potential issue (28 columns whose name contains file-illegal characters or is excessively long; 2 columns with leading/trailing whitespace; 1 column with no observed values (entirely empty)). We detected demographic column for Age.",
+   "findings": [
+    {
+     "file": "PA_Approach-avoidance_r.csv",
+     "column": "Author",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Quossi, 2025 \""
+    },
+    {
+     "file": "PA_Approach-avoidance_r.csv",
+     "column": "Cluster",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Quossi, 2025 \""
+    },
+    {
+     "file": "PA_Approach-avoidance_rho.csv",
+     "column": "Comment",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "1. Was the study described as randomized, a randomized trial, a randomized clinical trial, or an RCT?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 101 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "2. Was the method of randomization adequate (i.e., use of randomly generated assignment)?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 89 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "3. Was the treatment allocation concealed (so that assignments could not be predicted)?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 87 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "4. Were study participants and providers blinded to treatment group assignment?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 79 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "5. Were the people assessing the outcomes blinded to the participants' group assignments?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 89 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "6. Were the groups similar at baseline on important characteristics that could affect outcomes (e.g., demographics, risk factors, co-morbid conditions)?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 152 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "7. Was the overall drop-out rate from the study at endpoint 20% or lower of the number allocated to treatment?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 110 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "8. Was the differential drop-out rate (between treatment groups) at endpoint 15 percentage points or lower?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 107 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "9. Was there high adherence to the intervention protocols for each treatment group?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 83 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "10. Were other interventions avoided or similar in the groups (e.g., similar background treatments)?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 100 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "11. Were outcomes assessed using valid and reliable measures, implemented consistently across all study participants?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 117 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "12. Did the authors report that the sample size was sufficiently large to be able to detect a difference in the main outcome between groups with at least 80% power?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 164 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "13. Were outcomes reported or subgroups analyzed prespecified (i.e., identified before analyses were conducted)?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 112 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Controlled intervention]",
+     "column": "14. Were all randomized participants analyzed in the group to which they were originally assigned, i.e., did they use an intention-to-treat analysis?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 149 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "1. Was the research question or objective in this paper clearly stated?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 71 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "2. Was the study population clearly specified and defined?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "3. Was the participation rate of eligible persons at least 50%?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "4. Were all the subjects selected or recruited from the same or similar populations (including the same time period)? Were inclusion and exclusion criteria for being in the study prespecified and applied uniformly to all participants?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 234 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "5. Was a sample size justification, power description, or variance and effect estimates provided?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 97 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "6. For the analyses in this paper, were the exposure(s) of interest measured prior to the outcome(s) being measured?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 116 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "7. Was the timeframe sufficient so that one could reasonably expect to see an association between exposure and outcome if it existed?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 133 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "8. For exposures that can vary in amount or level, did the study examine different levels of the exposure as related to the outcome (e.g., categories of exposure, or exposure measured as continuous variable)?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 208 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "9. Were the exposure measures (independent variables) clearly defined, valid, reliable, and implemented consistently across all study participants?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 147 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "10. Was the exposure(s) assessed more than once over time?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "11. Were the outcome measures (dependent variables) clearly defined, valid, reliable, and implemented consistently across all study participants?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 145 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "12. Were the outcome assessors blinded to the exposure status of participants?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 78 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "13. Was loss to follow-up after baseline 20% or less?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "quality_scores_table.xlsx [Observational cohort-cross-sect]",
+     "column": "14. Were key potential confounding variables measured and adjusted statistically for their impact on the relationship between exposure(s) and outcome(s)?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 153 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    }
+   ]
   },
   {
    "id": "848_v1",

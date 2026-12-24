@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "839_v1",
   "841_v1",
   "842_v1",
   "844_v1",
@@ -1216,6 +1217,22 @@
      "reference": "Koo, T. K., & Li, M. Y. (2016). A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research. Journal of Chiropractic Medicine, 15(2), 155- 163. https://doi.org/https://doi.org/10.1016/j.jcm.2016.02.012",
      "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
      "note": "1 comment on PubPeer (by Adrian Barnett)"
+    }
+   ]
+  },
+  {
+   "id": "839_v1",
+   "title": "Approach-avoidance tendencies and physical activity level: A systematic review and meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/839",
+   "published": "2026-04-30",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Simonsohn, U., Nelson, L. D., & Simmons, J. P. (2014). P-curve: A key to the file-drawer. J. Exp. Psychol. Gen., 143(2), 534-547. https://doi.org/10.1037/a0033242",
+     "link": "https://pubpeer.com/publications/4427E2808429F75F2C41A7F00E9005",
+     "note": "1 comment on PubPeer (by Ulrich Schimmack)"
     }
    ]
   },

@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "839_v1",
   "841_v1",
   "842_v1",
   "844_v1",
@@ -813,6 +814,21 @@
     {
      "sentence": "The sample size for the hypothesized main effects of exercise intensity and cognitive task on sRPE-P and sRPE-M was calculated using G*Power (version 3.1.9.7) for repeatedmeasure, within-factor ANOVA, using the following input parameters: f = 0.25 (moderate effect size), alpha level (two-tailed) = 0.05, power = 0.80, one group, four measurements, correlation among repeated measures = 0.88 (Herman et al. 2006), and non-sphericity correction ε = 1. The estimated sample size was n=7, and it was increased to n=10. The sample size resulted low because of the use of a moderate effect size of intere…",
      "note": "Not found: the software."
+    }
+   ]
+  },
+  {
+   "id": "839_v1",
+   "title": "Approach-avoidance tendencies and physical activity level: A systematic review and meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/839",
+   "published": "2026-04-30",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "The estimated statistical power of the included studies was 65% (95% CI: 23%, 91%), indicating moderate replicability. However, this estimate should be interpreted with caution given the relatively small number of significant results (k = 6) included in the analysis. The two other dashed lines represent the idealized funnel-shape that studies are expected to follow. When there is no publication bias, the data points in a funnel plot should form a roughly symmetrical, upside-down funnel. Studies in the top part of the plot, which have lower standard errors, are expected to lie closely together…",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the effect size, the effect size metric, the software."
     }
    ]
   },

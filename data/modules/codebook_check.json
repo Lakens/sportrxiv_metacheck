@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "839_v1",
   "841_v1",
   "842_v1",
   "844_v1",
@@ -651,6 +652,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 245 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "839_v1",
+   "title": "Approach-avoidance tendencies and physical activity level: A systematic review and meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/839",
+   "published": "2026-04-30",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 75 extracted data columns.",
    "findings": []
   }
  ]

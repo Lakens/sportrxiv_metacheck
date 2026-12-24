@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "839_v1",
   "841_v1",
   "842_v1",
   "844_v1",
@@ -2068,6 +2069,32 @@
     {
      "sentence": "No other interaction effects reached statistical significance for any variable (p > 0.05).",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "839_v1",
+   "title": "Approach-avoidance tendencies and physical activity level: A systematic review and meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/839",
+   "published": "2026-04-30",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 36 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Of these, 6 studies (25.0%) reported statistically significant results (p < .05), all of which had p < .025 and were therefore eligible for inclusion in the p-curve.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Of these, 6 studies (25.0%) reported statistically significant results (p < .05), all of which had p < .025 and were therefore eligible for inclusion in the p-curve.",
+     "mark": "p < .025",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In addition, tests for flatness were non-significant (all ps ≥ .888), suggesting that the significant were unlikely to reflect only bias or selective reporting.",
+     "mark": "ps ≥ .888",
      "note": "imprecise"
     }
    ]

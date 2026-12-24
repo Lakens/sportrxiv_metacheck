@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "839_v1",
   "841_v1",
   "842_v1",
   "844_v1",
@@ -751,6 +752,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 2 repositories: file:///C:/Users/mrcro/Desktop/inter_day_reliability/osf.io/acpvs (private); https://autuni-my.sharepoint.com/personal/zsj7348_autuni_ac_nz/Documents/2Chapter%203/Chapter%203%20exerfly%20and%20musclelab%20agreement%20study/Manuscript/osf.io/acpvs (private).\n-  We found 0 files in 2 repositories.\n-  The paper links to a file-sharing service (OneDrive), which is not a repository; share data and code in a stable repository such as Zenodo.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/acpvs.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "839_v1",
+   "title": "Approach-avoidance tendencies and physical activity level: A systematic review and meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/839",
+   "published": "2026-04-30",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 10 files in 1 repository. The paper cites https://doi.org/10.5281/zenodo.19686794 only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 2 file naming problems to fix.",
    "findings": []
   },
   {
