@@ -5207,6 +5207,38 @@
    }
   },
   {
+   "id": "959_v1",
+   "base_id": "959",
+   "version": 1,
+   "title": "A Machine Learning Framework for Cross-League Per-90 Statistic Translation in Elite Football: A Comparative Model Zoo with Conformal Prediction",
+   "authors": [
+    "Mohammad Arshan Shaikh"
+   ],
+   "published": "2026-07-09",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/959",
+   "checked": "2026-12-24T10:08:54+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "967_v1",
    "base_id": "967",
    "version": 1,

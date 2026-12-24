@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "959_v1",
   "960_v1",
   "961_v1",
   "962_v1",
@@ -1403,6 +1404,30 @@
     }
    ],
    "scripts": 9
+  },
+  {
+   "id": "959_v1",
+   "title": "A Machine Learning Framework for Cross-League Per-90 Statistic Translation in Elite Football: A Comparative Model Zoo with Conformal Prediction",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/959",
+   "published": "2026-07-09",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "MLCLST.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'ml_bridge_train_fwd.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "MLCLSTData.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'players_data-2017_2018.csv'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 2
   },
   {
    "id": "960_v1",

@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "959_v1",
   "960_v1",
   "961_v1",
   "962_v1",
@@ -26593,6 +26594,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.17605/OSF.IO/H49FM (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "959_v1",
+   "title": "A Machine Learning Framework for Cross-League Per-90 Statistic Translation in Elite Football: A Comparative Model Zoo with Conformal Prediction",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/959",
+   "published": "2026-07-09",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: uefarankings/ (could not be listed: invalid or inaccessible GitHub repository).\n-  We classified 7 files: 3 code, 2 documentation, 2 output.\n-  We found 0 tabular data files and extracted 0 columns from 0 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We found no readable tabular data files to validate.",
    "findings": []
   },
   {

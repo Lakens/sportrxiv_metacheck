@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "959_v1",
   "960_v1",
   "961_v1",
   "962_v1",
@@ -549,6 +550,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://doi.org/10.17605/OSF.IO/H49FM (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "959_v1",
+   "title": "A Machine Learning Framework for Cross-League Per-90 Statistic Translation in Elite Football: A Comparative Model Zoo with Conformal Prediction",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/959",
+   "published": "2026-07-09",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: uefarankings/ (invalid or inaccessible GitHub repository).\n-  We found 7 files in 2 repositories. The paper cites https://github.com/mohammadarshan/ml-football-translation, uefarankings/ only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  We found 1 README file and 0 repositories without READMEs.",
    "findings": []
   },
   {
