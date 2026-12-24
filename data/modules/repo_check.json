@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "930_v1",
+  "938_v1",
   "942_v1",
   "943_v2",
   "944_v2",
@@ -614,6 +615,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1024 files in 2 repositories. The paper cites https://doi.org/10.5281/zenodo.20999281 only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 2 README files and 0 repositories without READMEs.\n-  We could not classify 2 files.\n-  We found 128 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "938_v1",
+   "title": "Pack Weight Adjustment Patterns in Recreational Trekkers on the Camino de Santiago: A Cross-Sectional Observational Survey Protocol: The Silver Majority Camino Survey (SMCS-1)",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/938",
+   "published": "2026-07-01",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://osf.io/n5uxc (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   },
   {

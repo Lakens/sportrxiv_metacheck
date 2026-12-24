@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "930_v1",
+  "938_v1",
   "942_v1",
   "943_v2",
   "944_v2",
@@ -721,6 +722,21 @@
     {
      "sentence": "The state-weighted survival metric encodes the offendingstate distribution, not on-ice killing performance. The survival difference between units is bounded below 7.4 pp at 80% power and confirmed equivalent by TOST. Workaround: use the risk axis as the primary decision dimension.",
      "note": "Not found: the sample size, the alpha level, the software."
+    }
+   ]
+  },
+  {
+   "id": "938_v1",
+   "title": "Pack Weight Adjustment Patterns in Recreational Trekkers on the Camino de Santiago: A Cross-Sectional Observational Survey Protocol: The Silver Majority Camino Survey (SMCS-1)",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/938",
+   "published": "2026-07-01",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "The minimum sample size required for the primary analysis is 312 participants, calculated for 80% statistical power to detect an odds ratio of 1.8, at a two-sided significance level of α = 0.05, assuming 15% dropout or incomplete response rate.",
+     "note": "Not found: the software."
     }
    ]
   }

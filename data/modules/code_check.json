@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "930_v1",
+  "938_v1",
   "942_v1",
   "943_v2",
   "944_v2",
@@ -664,6 +665,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 2 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in HBFLT.ipynb, HBFLTEDA.ipynb.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "938_v1",
+   "title": "Pack Weight Adjustment Patterns in Recreational Trekkers on the Camino de Santiago: A Cross-Sectional Observational Survey Protocol: The Silver Majority Camino Survey (SMCS-1)",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/938",
+   "published": "2026-07-01",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/n5uxc (could not be listed: private).",
    "findings": []
   },
   {
