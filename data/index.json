@@ -7224,6 +7224,41 @@
    }
   },
   {
+   "id": "845_v1",
+   "base_id": "845",
+   "version": 1,
+   "title": "Effects of Physical Activity on Functional Capacity and Cognition in Vulnerable Older Adults Living in Nursing Homes : A Systematic Review of Single-Case Experimental Design Studies",
+   "authors": [
+    "Nounagnon F. Agbangla",
+    "Frédérique Bunlon",
+    "Isabelle Caby",
+    "Cédric T. Albinet"
+   ],
+   "published": "2026-05-04",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/845",
+   "checked": "2026-12-24T23:50:45+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "850_v1",
    "base_id": "850",
    "version": 1,

@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "845_v1",
   "847_v1",
   "848_v1",
   "849_v1",
@@ -487,6 +488,16 @@
    "report_page": true,
    "light": "info",
    "summary": "We found 14 OSF links, but no accessible registrations. 11 registration links could not be accessed (private, embargoed, or withdrawn).",
+   "findings": []
+  },
+  {
+   "id": "845_v1",
+   "title": "Effects of Physical Activity on Functional Capacity and Cognition in Vulnerable Older Adults Living in Nursing Homes : A Systematic Review of Single-Case Experimental Design Studies",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/845",
+   "published": "2026-05-04",
+   "report_page": true,
+   "light": "info",
+   "summary": "No OSF or AsPredicted preregistration links were found. We found 1 registration in other registries (PROSPERO).",
    "findings": []
   }
  ]
