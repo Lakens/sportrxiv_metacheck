@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "871_v1",
   "872_v1",
   "873_v1",
   "876_v2",
@@ -976,6 +977,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "871_v1",
+   "title": "Energy flow through the throwing arm: segmental transfer, not local generation, dominates pitch velocity and elbow loading in baseball pitchers",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/871",
+   "published": "2026-05-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
