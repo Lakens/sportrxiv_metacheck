@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "954_v1",
   "956_v1",
   "957_v1",
   "959_v1",
@@ -592,6 +593,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 26 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  6 code files (__init__.py, errors.py, race_climbs_scraper.py, setup.py, __init__.py, pcs_test.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (requirements.txt, requirements_dev.txt).",
+   "findings": []
+  },
+  {
+   "id": "954_v1",
+   "title": "Year-to-Year Metric Stability in Elite Football: A Positional Analysis Across the Big Five European Leagues",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/954",
+   "published": "2026-07-06",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 2 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in MetricStabilityAnalysis.ipynb.\n-  A list of Python packages was found (requirements.txt).",
    "findings": []
   },
   {

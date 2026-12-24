@@ -1,0 +1,2346 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Year-to-Year Metric Stability in Elite
+Football: A Positional Analysis Across the Big Five European
+Leagues</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Year-to-Year Metric Stability in Elite Football: A Positional Analysis Across the Big Five European Leagues">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/954_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/954_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Year-to-Year Metric Stability in Elite Football: A Positional Analysis Across the Big Five European Leagues">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Year-to-Year Metric Stability in Elite Football: A Positional Analysis
+Across the Big Five European Leagues
+</p>
+<p class="meta">
+2026-12-24 · Metacheck 0.6.1.30
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<a class="count fix" href="#fix"><b>2</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>12</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="fix">To fix <span class="n">(2)</span></h2>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">Exact
+P-Values</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 3 imprecise <em>p</em> values out of 14 detected <em>p</em>
+values.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Reporting <em>p</em> values imprecisely (e.g., <em>p</em> &lt; .05)
+reduces transparency, reproducibility, and re-use (e.g., in <em>p</em>
+value meta-analyses). Best practice is to report exact p-values with
+three decimal places (e.g., <em>p</em> = .032) unless <em>p</em> values
+are smaller than 0.001, in which case you can use <em>p</em> &lt;
+.001.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (e.g., “decreased at the <em>p</em>
+&lt; .05 significance threshold”).</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:8em;overflow:auto;"><table class="dt-static"><colgroup><col style="width:10%" /><col style="width:90%" /></colgroup><thead><tr><th>P-Value</th><th>Text</th></tr></thead><tbody><tr><td>p &lt; 0.05</td><td>Veterans are systematically more stable than under-23 players in 18 of 24 position-metric combinations (p &lt; 0.05).</td></tr><tr><td>p &lt; 0.05</td><td>The formal Fisher z-tests confirm this: 18 of 24 Young vs Veteran comparisons are statistically significant at p &lt; 0.05, with 15 of those reaching p &lt; 0.001 (Table 4).</td></tr><tr><td>p &lt; 0.01</td><td>Defenders are the notable exception: only PassPct (z = -2.74, p &lt; 0.01) reaches significance among the six defensive metrics.</td></tr></tbody></table></div></div>
+<details>
+<summary>
+Learn More
+</summary>
+<p>The APA manual states: Report exact <em>p</em> values (e.g.,
+<em>p</em> = .031) to two or three decimal places. However, report
+<em>p</em> values less than .001 as <em>p</em> &lt; .001. However, 2
+decimals is too imprecise for many use-cases (e.g., a <em>p</em> value
+meta-analysis), so report <em>p</em> values with three digits.</p>
+<p>American Psychological Association (2020). <em>Publication manual of
+the American Psychological Association</em>, 7 edition. American
+Psychological Association.</p>
+</details>
+</div>
+</details>
+</div>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">Reproducibility Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We assessed 2 Python code files for reproducibility and ran
+them.</li>
+<li>0 of 2 Python scripts ran without error when executed.</li>
+<li>Of the others, 2 did not reproduce.</li>
+<li>5 installable Python dependencies detected.</li>
+<li>136 statistics stored from the extracted output; 4 of 26 reported
+tests matched (15.4%).</li>
+</ul>
+</div>
+<div class="label">
+<p>Note</p>
+</div>
+<div class="text">
+<p>See the section <a href="#section-reproducibility_check">Reproducibility Check</a> below
+for the details.</p>
+</div>
+</div>
+</div>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Code Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found 0 R, 2 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</li>
+<li>All your code files had comments.</li>
+<li>Libraries/imports were loaded in multiple places in
+MetricStabilityAnalysis.ipynb.</li>
+<li>A list of Python packages was found (requirements.txt).</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Below, we describe some best coding practices and give the results of
+automatic evaluation of these practices in the code files below. This
+check may miss things or produce false positives if your scripts are
+less typical.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File Name</th><th>% Comments</th><th class="dt-right">Missing Files</th><th class="dt-right">Absolute Paths</th><th class="dt-right">Code Between Libraries</th></tr></thead><tbody><tr><td><a href="https://raw.githubusercontent.com/mohammadarshan/football-metric-stability/main/code/MetricStabilityAnalysis.ipynb" target="_blank">MetricStabilityAnalysis.ipynb</a></td><td>15%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">391</td></tr><tr><td><a href="https://raw.githubusercontent.com/mohammadarshan/football-metric-stability/main/code/MetricStabilityDataPreparation.ipynb" target="_blank">MetricStabilityDataPreparation.ipynb</a></td><td>14%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">2</td></tr></tbody></table></div>
+<h4 id="code-comments">Code Comments</h4>
+<p>Best programming practice is to add comments to code, to explain what
+the code does (to yourself in the future, or peers who want to re-use
+your code). All your code files had comments.</p>
+<h4 id="missing-files">Missing Files</h4>
+<p>All files loaded in the code were present in the repository.</p>
+<h4 id="absolute-paths">Absolute Paths</h4>
+<p>Best programming practice is to use relative file paths (e.g.,
+‘./files’) instead of absolute file paths (e.g.,
+‘C://Lakens/project_dir/files’) as these folder names do not exist on
+other computers. No absolute file paths were found in any of the code
+files.</p>
+<h4 id="working-directory-setwd">Working Directory (setwd)</h4>
+<p>Best programming practice is to avoid <code>setwd()</code> in
+analysis code: it hardcodes an assumption about the working directory
+(often an absolute path on the author’s own machine), so the code breaks
+when run anywhere else. Keep the working directory as the caller sets it
+and use relative paths. No <code>setwd()</code> calls were found in any
+of the code files.</p>
+<h4 id="package-installation-install.packages">Package Installation
+(install.packages)</h4>
+<p>Best programming practice is to avoid <code>install.packages()</code>
+in analysis code: it installs software on whoever runs the script
+without asking, which is at minimum disruptive (an unexpected install,
+network access, a package version the author never tested against) and
+at worst a security risk if it points at an untrusted repository.
+Document required packages instead (a README, or a list of them: an
+<code>renv.lock</code>/<code>DESCRIPTION</code> for R, a
+<code>requirements.txt</code> for Python). No
+<code>install.packages()</code> calls were found in any of the code
+files.</p>
+<h4 id="libraries-imports">Libraries / Imports</h4>
+<p>Best programming practice is to load all required libraries/imports
+in one block near the top of the code. In 1 code file, libraries/imports
+were at multiple places (i.e., with more than 3 non-comment lines in
+between).</p>
+<h4 id="packages-dependencies">Packages / Dependencies</h4>
+<p>The code files load 9 distinct packages/libraries: itertools,
+matplotlib, numpy, os, pandas, scipy, seaborn, unicodedata, warnings.
+These are the names found in the source (no version information is
+available from static analysis).</p>
+<h4 id="reproducible-environment">Reproducible Environment</h4>
+<p>The repository lists the Python packages the code needs in
+<code>requirements.txt</code>.</p>
+<h4 id="parsable-code">Parsable code</h4>
+<p>All R-type code files (.R, .Rmd, .qmd) could be read in. There were
+no parsing issues.</p>
+</div>
+</details>
+</div>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 1 reference with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="fine">Fine <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-9">Repository Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We found 7 files in 1 repository.</li>
+<li>We found 1 README file and 0 repositories without READMEs.</li>
+</ul>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(12)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-5">StatCheck</a></p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests detected</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-11">Data Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We classified 7 files: 3 code, 4 documentation.</li>
+<li>We found 0 tabular data files and extracted 0 columns from 0 of
+them.</li>
+<li>We grouped the files into 1 study group (ex1), plus 1
+collection-level file (README/ro-crate metadata). We found no readable
+tabular data files to validate.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="section-reproducibility_check">Reproducibility Check</h2>
+<p>We ran the paper’s 2 Python scripts in the order they depend on each
+other, each in an isolated container, for at most 5 minutes per
+script.</p>
+<p><strong>0 of 2 scripts ran to the end</strong>: 2 did not
+reproduce.</p>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Script</th>
+<th>Result</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MetricStabilityDataPreparation.ipynb</td>
+<td>Stopped with an error</td>
+<td><code>ValueError: No objects to concatenate</code></td>
+</tr>
+<tr class="even">
+<td>MetricStabilityAnalysis.ipynb</td>
+<td>Stopped with an error</td>
+<td><code>FileNotFoundError: [Errno 2] No such file or directory:
+‘metric_stability_panel.csv’</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-to-make-your-code-run-on-another-computer">How to make your
+code run on another computer</h3>
+<p>We ran your code on a clean computer, the way a reader or reviewer
+would. Below is each problem we found, the scripts it affects, and how
+to fix it. Fix them in the order given: a problem near the top can cause
+the ones below it.</p>
+<p><strong>A script needs a file that another script should have
+made.</strong></p>
+<ul>
+<li><code>MetricStabilityAnalysis.ipynb</code> needs
+<code>metric_stability_panel.csv</code>, which
+<code>MetricStabilityDataPreparation.ipynb</code> makes.</li>
+</ul>
+<p>The other script stopped before it made the file, so fix that script
+first; this one may then run as well. To make the order clear to
+readers, number your scripts in the order they run
+(<code>01_clean.R</code>, <code>02_model.R</code>), or add one main
+script that runs the others in order.</p>
+<p><strong>Metacheck can’t automatically establish what caused the
+error, or how it should be improved.</strong></p>
+<ul>
+<li><code>MetricStabilityDataPreparation.ipynb</code></li>
+</ul>
+<p>The error message of each script is in the table above.</p>
+<h3 id="comparison-with-the-paper">Comparison with the paper</h3>
+<p>Of the 26 statistical tests reported in the paper, 4 were found in
+the output of the code. No script ran to the end, so the results the
+scripts would have printed after the point where they stopped are
+missing from the comparison.</p>
+<details>
+<summary>
+All details of the Reproducibility Check
+</summary>
+<div class="fold">
+<h3 id="python-code">Python code</h3>
+<p>This module also assesses whether the paper’s Python code could be
+run on its data, and — because <code>execute = TRUE</code> —
+<strong>actually ran it</strong>. We examined 2 Python code files.</p>
+<h4 id="run-order">Run order</h4>
+<p>The scripts were ordered by their data dependencies (a script writing
+a file another reads runs first) and numeric filename prefixes. Python
+has no <code>source()</code>-equivalent import-based ordering signal (an
+<code>import</code> loads a module, not the paper’s own analysis flow),
+so that basis never applies here.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th class="dt-right">Order</th><th>File</th><th>Runs after</th><th>Basis</th></tr></thead><tbody><tr><td class="dt-right">1</td><td>MetricStabilityDataPreparation.ipynb</td><td>—</td><td>none</td></tr><tr><td class="dt-right">2</td><td>MetricStabilityAnalysis.ipynb</td><td>MetricStabilityDataPreparation.ipynb</td><td>dependency</td></tr></tbody></table></div>
+<h4 id="file-paths">File paths</h4>
+<p>The data paths in the code to files the repository holds work as
+deposited, but 1 path names a file the repository does not hold:
+<code>metric_stability_panel.csv</code>.</p>
+<h4 id="execution">Execution</h4>
+<p><strong>The Python code was run.</strong> Each script ran in an
+isolated Docker container against a throwaway copy of the repository, in
+the run order above, with a 300-second per-script timeout. Of 2 scripts:
+0 ran without error, 2 errored, 0 timed out, 0 could not run because one
+of its own dependencies is unavailable, 0 did not parse, and 0 are
+written for Python 2 and not run. Running against current package
+versions: a break can reflect version drift, which argues for pinning
+versions (e.g. in a <code>requirements.txt</code>).</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Outcome</th><th>Detail</th><th class="dt-right">Time (s)</th></tr></thead><tbody><tr><td>MetricStabilityDataPreparation.ipynb</td><td>errored</td><td>ValueError</td><td class="dt-right">1.3</td></tr><tr><td>MetricStabilityAnalysis.ipynb</td><td>errored</td><td>FileNotFoundError</td><td class="dt-right">3.3</td></tr></tbody></table></div>
+<p><em>Expand a row below to see the output each script
+produced.</em></p>
+<details>
+<summary>
+Output — MetricStabilityDataPreparation.ipynb (errored)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">======================================================================
+METRIC STABILITY — DATA PREPARATION
+======================================================================
+
+  Seasons        : 8
+  Season pairs   : 7
+  MIN_90S filter : 5.0
+  Leagues        : Premier League, Ligue 1, Bundesliga, Serie A, La Liga
+
+  Stats per position group:
+    FWD (10): [&#39;KP&#39;, &#39;PrgP&#39;, &#39;PrgC&#39;, &#39;SCA&#39;, &#39;Goals&#39;, &#39;Assists&#39;, &#39;xG&#39;, &#39;npxG&#39;, &#39;GCA&#39;, &#39;PPA&#39;]
+    MID (8): [&#39;KP&#39;, &#39;PrgP&#39;, &#39;PrgC&#39;, &#39;SCA&#39;, &#39;GCA&#39;, &#39;PPA&#39;, &#39;PassPct&#39;, &#39;PrgDist&#39;]
+    DEF (6): [&#39;TklW&#39;, &#39;Int&#39;, &#39;Clr&#39;, &#39;Blocks&#39;, &#39;PrgP&#39;, &#39;PassPct&#39;]
+
+  Union of all metrics (16): [&#39;Assists&#39;, &#39;Blocks&#39;, &#39;Clr&#39;, &#39;GCA&#39;, &#39;Goals&#39;, &#39;Int&#39;, &#39;KP&#39;, &#39;PPA&#39;, &#39;PassPct&#39;, &#39;PrgC&#39;, &#39;PrgDist&#39;, &#39;PrgP&#39;, &#39;SCA&#39;, &#39;TklW&#39;, &#39;npxG&#39;, &#39;xG&#39;]
+✓ Loading helpers defined
+✓ Column mapping helpers defined
+Loading all seasons...
+
+  ⚠  File not found: players_data-2017_2018.csv — skipping
+  ⚠  File not found: players_data-2018_2019.csv — skipping
+  ⚠  File not found: players_data-2019_2020.csv — skipping
+  ⚠  File not found: players_data-2020_2021.csv — skipping
+  ⚠  File not found: players_data-2021_2022.csv — skipping
+  ⚠  File not found: players_data-2022_2023.csv — skipping
+  ⚠  File not found: players_data-2023_2024.csv — skipping
+  ⚠  File not found: players_data-2024_2025.csv — skipping
+
+✓ Loaded 0 seasons
+Applying league filter and minimum playing time filter...
+
+
+  Total player-seasons after filtering: 0
+
+  Note: filtered at MIN_90S_SAVE=3.0 — analysis script applies chosen MIN_90S=5.0 before stability computation
+Constructing consecutive season pairs...
+
+  ⚠  Skipping 2017_2018 → 2018_2019 (missing data)
+  ⚠  Skipping 2018_2019 → 2019_2020 (missing data)
+  ⚠  Skipping 2019_2020 → 2020_2021 (missing data)
+  ⚠  Skipping 2020_2021 → 2021_2022 (missing data)
+  ⚠  Skipping 2021_2022 → 2022_2023 (missing data)
+  ⚠  Skipping 2022_2023 → 2023_2024 (missing data)
+  ⚠  Skipping 2023_2024 → 2024_2025 (missing data)
+
+✓ All pairs constructed</pre>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">Traceback (most recent call last):
+  File &quot;/sandbox/code/MetricStabilityDataPreparation.ipynb.py&quot;, line 321, in &lt;module&gt;
+    panel = pd.concat(pair_dfs, ignore_index=True)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/core/reshape/concat.py&quot;, line 426, in concat
+    objs, keys, ndims = _clean_keys_and_objs(objs, keys)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/core/reshape/concat.py&quot;, line 842, in _clean_keys_and_objs
+    raise ValueError(&quot;No objects to concatenate&quot;)
+ValueError: No objects to concatenate</pre>
+</details>
+<details>
+<summary>
+Output — MetricStabilityAnalysis.ipynb (errored)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">✓ Configuration set
+
+  Position stat counts: FWD=10, MID=8, DEF=6
+  Stability thresholds: High ≥ 0.7, Moderate ≥ 0.5, Low &lt; 0.5</pre>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">Traceback (most recent call last):
+  File &quot;/sandbox/code/MetricStabilityAnalysis.ipynb.py&quot;, line 82, in &lt;module&gt;
+    panel = pd.read_csv(&#39;metric_stability_panel.csv&#39;)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 1876, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 425, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 2731, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/parsers/readers.py&quot;, line 2998, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File &quot;/usr/local/lib/python3.11/site-packages/pandas/io/common.py&quot;, line 954, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: &#39;metric_stability_panel.csv&#39;</pre>
+</details>
+<p>Dependencies were installed into a throwaway library before running
+(<code>pip install</code>): 5 succeeded, 0 failed. matplotlib, numpy,
+pandas, scipy, seaborn were installed.</p>
+<h3 id="all-code-and-output">All code and output</h3>
+<h4 id="reported-vs.-reproduced">Reported vs. reproduced</h4>
+<p>26 statistical tests reported in the manuscript text were checked
+against the extracted analysis output: 4 matched (4 fully, 0 partially)
+— 15.4% found.</p>
+<p>Some reported values were only found alongside OTHER components after
+being separated from their own originally-reported neighbours (e.g. a
+mean split from its own confidence interval). The “Plausible” column
+marks whether that split is well-supported: TRUE when the pieces still
+trace back to the same underlying variable (via the output’s own row
+labels), FALSE when no such link was found — a FALSE match is not
+necessarily wrong, but is worth checking against its own Source
+file/Analysis columns before treating it as confirmed.</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:40em;overflow:auto;"><table class="dt-static"><thead><tr><th>Reported</th><th>Found</th><th>Confidence</th><th>Plausible</th><th>Matched values</th><th>Not matched</th><th>Source file</th><th>Analysis</th></tr></thead><tbody><tr><td>r=0.672</td><td>TRUE</td><td>full</td><td>yes</td><td>r=0.672</td><td></td><td>MetricStabilityAnalysis.ipynb</td><td>Cell 23</td></tr><tr><td>r=0.646</td><td>TRUE</td><td>full</td><td>yes</td><td>r=0.646</td><td></td><td>MetricStabilityAnalysis.ipynb</td><td>Cell 23</td></tr><tr><td>r=0.675</td><td>TRUE</td><td>full</td><td>yes</td><td>r=0.675</td><td></td><td>MetricStabilityAnalysis.ipynb</td><td>Cell 23</td></tr><tr><td>r=0.635</td><td>TRUE</td><td>full</td><td>yes</td><td>r=0.635</td><td></td><td>MetricStabilityAnalysis.ipynb</td><td>Cell 23</td></tr><tr><td>z=-6.19 p=&lt;0.001</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>z=-5.91 p=&lt;0.001</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>z=-4.48 p=&lt;0.001</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>z=-6.35 p=&lt;0.001</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>z=-5.78 p=&lt;0.001</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>z=-2.74 p=&lt;0.01</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=0.772</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=0.861</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=0.348</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=0.462</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=0.34</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=0.433</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=0.81</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=0.782</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=0.768</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=0.754</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=-0.124</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=-0.12</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=-0.119</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=0.616</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=0.024</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr><tr><td>r=0.006</td><td>FALSE</td><td>none</td><td>yes</td><td></td><td></td><td></td><td></td></tr></tbody></table></div></div>
+<h4 id="self-reproducible-output-jasp-jamovi-spss-viewer-jupyter-notebook">Self-reproducible
+output (JASP / jamovi / SPSS Viewer / Jupyter notebook)</h4>
+<p>2 JASP/jamovi/SPSS-Viewer/notebook files bundle the analyses and
+their saved results together, so the reported statistics are recoverable
+from the files itself, with nothing re-run. We extracted 101 result
+tables (136 individual statistics), typed with the STATO ontology, and
+export them as a statistical-output JSON document (in the logs) and as
+queryable rows.</p>
+</div>
+</details>
+<h2 id="files">Files in the repository</h2>
+<p>Where the files sit within each repository. Each file is followed by
+how it was classified, which study it belongs to; junk files, hidden
+files and empty folders are marked.</p>
+<p><strong>Repository: <a href="https://github.com/mohammadarshan/football-metric-stability" class="uri">https://github.com/mohammadarshan/football-metric-stability</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>├── code/
+│   ├── MetricStabilityAnalysis.ipynb         💻 code          ex1
+│   └── MetricStabilityDataPreparation.ipynb  💻 code          ex1
+├── outputs/
+│   ├── outputmsa.pdf                         📖 documentation ex1
+│   └── outputmsdp.pdf                        📖 documentation ex1
+├── LICENSE                                   📖 documentation
+├── README.md                                 📄 readme
+└── requirements.txt                          💻 code          ex1</code></pre>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a statement that there are no data), so we do not
+expect an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>This study analyses publicly available aggregate player performance
+data from sports statistics databases and does not involve human
+subjects research, clinical trials, or personal data collection.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-5">
+<summary>
+StatCheck
+</summary>
+<div class="fold">
+<p>No t-tests or F-tests detected.</p>
+<p>The accuracy of StatCheck has only been validated for
+<em>t</em>-tests and <em>F</em>-tests.</p>
+</div>
+</details>
+<details id="detail-9">
+<summary>
+Repository Check
+</summary>
+<div class="fold">
+<h4 id="whose-deposits">Whose Deposits</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://github.com/mohammadarshan/football-metric-stability" target="_blank">github.com/mohammadarshan/football-metric-stability</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>the deposit names this paper (its DOI, its title, or a link to it)</td></tr></tbody></table></div>
+<h4 id="repositories">Repositories</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://github.com/mohammadarshan/football-metric-stability" target="_blank">github.com/mohammadarshan/football-metric-stability</a></td><td>github</td><td class="dt-right">7</td><td class="dt-right">0</td><td class="dt-right">3</td><td class="dt-right">1</td><td class="dt-right">0</td></tr></tbody></table></div>
+<h4 id="files-1">Files</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>File</th><th>Size</th><th>Type</th></tr></thead><tbody><tr><td>https://github.com/mohammadarshan/football-metric-stability</td><td><a href="https://raw.githubusercontent.com/mohammadarshan/football-metric-stability/main/LICENSE" target="_blank">LICENSE</a></td><td>1.1 kB</td><td>other</td></tr><tr><td>https://github.com/mohammadarshan/football-metric-stability</td><td><a href="https://raw.githubusercontent.com/mohammadarshan/football-metric-stability/main/README.md" target="_blank">README.md</a></td><td>3.7 kB</td><td>readme</td></tr><tr><td>https://github.com/mohammadarshan/football-metric-stability</td><td><a href="https://raw.githubusercontent.com/mohammadarshan/football-metric-stability/main/code/MetricStabilityAnalysis.ipynb" target="_blank">MetricStabilityAnalysis.ipynb</a></td><td>3.8 MB</td><td>code</td></tr><tr><td>https://github.com/mohammadarshan/football-metric-stability</td><td><a href="https://raw.githubusercontent.com/mohammadarshan/football-metric-stability/main/code/MetricStabilityDataPreparation.ipynb" target="_blank">MetricStabilityDataPreparation.ipynb</a></td><td>25.8 kB</td><td>code</td></tr><tr><td>https://github.com/mohammadarshan/football-metric-stability</td><td><a href="https://raw.githubusercontent.com/mohammadarshan/football-metric-stability/main/outputs/outputmsa.pdf" target="_blank">outputmsa.pdf</a></td><td>2.6 MB</td><td>text</td></tr><tr><td>https://github.com/mohammadarshan/football-metric-stability</td><td><a href="https://raw.githubusercontent.com/mohammadarshan/football-metric-stability/main/outputs/outputmsdp.pdf" target="_blank">outputmsdp.pdf</a></td><td>66 kB</td><td>text</td></tr><tr><td>https://github.com/mohammadarshan/football-metric-stability</td><td><a href="https://raw.githubusercontent.com/mohammadarshan/football-metric-stability/main/requirements.txt" target="_blank">requirements.txt</a></td><td>75 B</td><td>text</td></tr></tbody></table></div>
+<p>README files were found in all repositories.</p>
+<h4 id="file-classification">File Classification</h4>
+<details>
+<summary>
+See how every file was classified and grouped
+</summary>
+<p><strong>code</strong> (3 files)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>MetricStabilityAnalysis.ipynb</td><td>ex1</td><td>code/MetricStabilityAnalysis.ipynb</td></tr><tr><td>MetricStabilityDataPreparation.ipynb</td><td>ex1</td><td>code/MetricStabilityDataPreparation.ipynb</td></tr><tr><td>requirements.txt</td><td>ex1</td><td>requirements.txt</td></tr></tbody></table></div>
+<p><strong>documentation</strong> (4 files)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>LICENSE</td><td>—</td><td>LICENSE</td></tr><tr><td>README.md</td><td>—</td><td>README.md</td></tr><tr><td>outputmsa.pdf</td><td>ex1</td><td>outputs/outputmsa.pdf</td></tr><tr><td>outputmsdp.pdf</td><td>ex1</td><td>outputs/outputmsdp.pdf</td></tr></tbody></table></div>
+</details>
+</div>
+</details>
+<details id="detail-11">
+<summary>
+Data Check
+</summary>
+<div class="fold">
+<p>This module classifies repository files and, for tabular data files
+available locally, extracts each column’s type and summary
+statistics.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 9 of 15 references; 6 had no DOI. You cited 1 reference
+with comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Koo, T. K., &amp; Li, M. Y. (2016). A guideline of selecting and reporting intraclass correlation coefficients for reliability research. Journal of Chiropractic Medicine, 15 (2), 155-163.</td><td class="dt-right">1</td><td>Adrian Barnett</td><td><a href="https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21" target="_blank">link</a></td></tr></tbody></table></div>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 9 of 15 references; 6 had no DOI. No citations to articles
+in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 9 of 15 references; 6 had no DOI. No citations to articles
+in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped. The notes below a table are read as well;
+the module tries to leave them out (see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Understanding which player performance metrics remain consistent from one season to the next is fundamental to football analytics, yet position-specific evidence across multiple leagues and a long time horizon remains scarce. We construct a panel of 8,207 player-season pairs from all five major European leagues across seven consecutive season pairs (2017/18-2024/25), covering 2,866 unique players. For each of three position groups (forwards, midfielders, defenders), we compute Pearson correlations and intraclass correlation coefficients (ICC) across 24 position-metric combinations, and extend the analysis to age-group comparisons via Fisher z-tests, league-level variation, two-year stability decay, and sensitivity analyses. Pass completion percentage (the proportion of attempted passes that reach a teammate) emerges as the most stable metric overall (r = 0.824), while ball-progression statistics form a reliable second tier for forwards. Defensive volume counts display low stability (r &lt; 0.50). Veterans are systematically more stable than under-23 players in 18 of 24 position-metric combinations (p &lt; 0.05). All 24 combinations exhibit stability decay at the two-year horizon. Results are robust to the playing-time threshold (∆r = 0.006) and to the exclusion of position-changers (23/24 combinations).</p>
+<h3>1 Introduction</h3>
+<p>A recurring assumption in football analytics is that player performance metrics measured in one season can inform predictions about the next. Transfer-fee models, scouting algorithms, and performance-projection frameworks all implicitly or explicitly rely on some degree of metric stability over time. Yet the extent to which individual metrics actually persist from one season to the next, and how that persistence varies by playing position, player age, and league, has received surprisingly little systematic attention in the published literature.</p>
+<p>This matters for at least two reasons. First, recruitment decisions are made on the basis of historical statistics; if a metric fluctuates substantially year to year, its predictive value for subsequent seasons is limited regardless of its face validity as a performance indicator. Second, analysts and practitioners need to know not just what a player has done, but how reliably that history predicts future performance, a question that depends directly on metric stability.</p>
+<p>Metric stability is most naturally operationalised as the year-to-year correlation of a statistic across players. A high correlation implies that players who score highly on a metric in season t tend to do so again in season t + 1, indicating that the metric reflects a stable underlying trait. A low correlation suggests that season-to-season variation is large relative to between-player differences, making the metric unreliable as a predictive signal.</p>
+<p>Existing work has addressed related questions. Pappalardo et al. (2019) examined individual performance consistency using composite performance indices across European leagues, establishing that multi-metric representations provide more stable player profiles than single-metric approaches. Franks et al. (2016) investigated the repeatability of various metrics in ice hockey, introducing the concept of meta-analytics to evaluate the statistical properties of sports metrics; their decomposition of variance into signal and noise components provides the conceptual foundation adopted here. The year-to-year reliability analysis tradition in baseball (Albert and Bennett, 2003) further informed the methodological choices used in this study. More recently, Decroos et al. (2019) introduced VAEP (Valuing Actions by Estimating Probabilities), emphasising that player contribution is tightly linked to tactical role and game state, supporting the position-specific modelling approach adopted here.</p>
+<p>In football specifically, cross-context performance adjustment has been studied through league translation frameworks (Glazer, 2026), which estimate how player statistics change when moving between competitive environments. Muller et al. (2017) demonstrated that market value estimation benefits from stable, context-adjusted metrics, motivating an explicit understanding of which metrics are most reliable across seasons. Van Roy et al. (2020) applied deep learning to event-level data for player rating, illustrating the breadth of methodology now applied to cross-context performance evaluation. Spearman (2018) demonstrated that structural league differences in tactics, possession style, and defensive pressure create systematic differences in how process metrics accumulate, motivating position-specific and context-specific modelling of metric stability. Brooks et al. (2016) examined the reliability of baseball pitch-type metrics, providing a methodological parallel for the stability analysis conducted here.</p>
+<p>However, while prior work has examined the reliability of individual sports metrics and tracking-derived measures, a comprehensive position-specific stability ranking across multiple seasons and leagues has not previously been reported for elite football. No study has provided a full positional breakdown across all Big Five European leagues over an eight-season window, with formal age-group comparisons and multi-year decay estimation.</p>
+<p>The present paper addresses this gap by providing a practical framework for identifying which football metrics yield reliable signals for player evaluation. Our specific contributions are: 1.</p>
+<p>A panel of 8,207 player-season pairs across five leagues and seven consecutive season pairs (2017/18-2024/25), enabling position-specific stability estimates with sufficient statistical power.</p>
+<p>2. Stability estimates for 24 position-metric combinations (10 forward, 8 midfielder, 6 defender metrics), with Pearson r and ICC reported alongside 95% confidence intervals, forming a reference guide for practitioners selecting metrics for scouting or projection models.</p>
+<p>3. Fisher z-test comparisons between age groups, showing that veterans are systematically more stable across the majority of metrics, with direct implications for how uncertainty should be scaled when projecting younger players.</p>
+<p>4. A two-year stability decay analysis, demonstrating that t → t + 2 correlations are uniformly lower than t → t + 1 correlations, informing how analysts should weight multi-season histories.</p>
+<p>5. Robustness checks covering playing-time threshold sensitivity and position-change contamination, validating that findings are not artefacts of sample construction choices.</p>
+<p>Collectively, these results provide actionable guidance for performance analysts, recruitment departments, and modellers deciding which metrics to prioritise and how much confidence to place in historical statistics of different types.</p>
+<h3>2 Methods</h3>
+<h3>2.1 Data Source and Season Coverage</h3>
+<p>Data were obtained from two publicly available FBref-derived Kaggle datasets covering the English Premier League, Spanish La Liga, German Bundesliga, Italian Serie A, and French Ligue 1. A historical dataset covering 2017/18-2023/24 (Krithick, 2024) was combined with a separate 2024/25 dataset (Sidorowicz, 2025) that uses different column naming conventions; a standardisation layer reconciled column names and units across both formats. Full pipeline details are available at the code repository listed in the Data Availability statement. Eight seasons in total were used, generating seven consecutive season pairs.</p>
+<p>Player names were Unicode-normalised and stripped of diacritics before lower-casing and concatenating tokens to form a unique Player_Key, enabling reliable within-player matching across seasons and data formats.</p>
+<h3>2.2 Position Groups and Metric Selection</h3>
+<p>Each player was assigned to one of three position buckets (FWD: forward; MID: midfielder; DEF: defender) based on the primary component of their reported position code. Players whose primary position code contained &#x27;D&#x27; were classified as defenders; those with &#x27;M&#x27; as midfielders; those with &#x27;F&#x27; as forwards. Players coded as &#x27;OTHER&#x27; were excluded.</p>
+<p>All metrics are expressed as season totals unless otherwise stated, reflecting total production over the season. The per-90 rate for any counting metric (e.g., goals per 90 minutes) is simply the season total divided by the player&#x27;s total minutes played divided by 90; we work with season totals to assess total production predictability, which is the quantity relevant for recruitment. The metrics analysed and their definitions are as follows: • Key Passes (KP): passes that directly create a shot attempt for a teammate, counting the final pass before the shot.</p>
+<p>• Progressive Passes (PrgP): completed passes that move the ball at least 10 yards closer to the opponent&#x27;s goal, excluding passes in the defensive third of the pitch.</p>
+<p>• Progressive Carries (PrgC): dribbles or ball carries that move the ball at least 5 yards closer to the opponent&#x27;s goal, excluding carries that begin in the defensive third.</p>
+<p>• Shot-Creating Actions (SCA): the two offensive actions (passes, dribbles, or drawn fouls) immediately preceding a shot attempt by any teammate. A player receives credit for each of the two actions that directly created the shot.</p>
+<p>• Goals: the total number of goals scored from open play, set pieces, and penalties.</p>
+<p>• Assists: passes or actions that directly lead to a teammate scoring a goal.</p>
+<p>• Expected Goals (xG): a probabilistic estimate of the number of goals a player would be expected to score given the quality of shot attempts, based on historical shot conversion rates from comparable positions and situations (Rathke, 2017).</p>
+<p>• Non-Penalty Expected Goals (npxG): expected goals with penalty kick attempts excluded, isolating open-play and set-piece shooting quality.</p>
+<p>• Goal-Creating Actions (GCA): the two offensive actions immediately preceding a goal scored by any teammate; analogous to SCA but requiring the shot to result in a goal.</p>
+<p>• Passes into the Penalty Area (PPA): completed passes that enter the opponent&#x27;s 18-yard box, capturing the frequency with which a player delivers the ball into dangerous areas.</p>
+<p>• Pass Completion Percentage (PassPct): the proportion of attempted passes that are completed (i.e., reach a teammate), expressed as a percentage. This rate metric captures passing style, technical execution, and tactical role simultaneously.</p>
+<p>• Progressive Passing Distance (PrgDist): the total distance in yards covered by completed progressive passes in a season, combining the frequency and average length of progressive passing actions.</p>
+<p>• Tackles Won (TklW): the number of tackle attempts in which the player wins the ball outright from an opponent, requiring physical contact and possession gain.</p>
+<p>• Interceptions (Int): the number of times a player intercepts a pass intended for an opponent, cutting out the ball before it reaches its target.</p>
+<p>• Clearances (Clr): the number of times a player clears the ball away from their own penalty area or defensive zone when under immediate threat.</p>
+<p>• Blocks: the number of times a player blocks a shot or pass by getting their body in the trajectory of the ball.</p>
+<p>Metrics were assigned to position groups as follows: • FWD (10 metrics): KP, PrgP, PrgC, SCA, Goals, Assists, xG, npxG, GCA, PPA.</p>
+<p>• MID (8 metrics): KP, PrgP, PrgC, SCA, GCA, PPA, PassPct, PrgDist.</p>
+<p>• DEF (6 metrics): TklW, Int, Clr, Blocks, PrgP, PassPct.</p>
+<p>Several metrics appear in more than one position group (e.g., PrgP spans all three groups; KP, PPA, SCA, and GCA appear in both FWD and MID); where this occurs, stability is estimated separately for each positional context, since the distributions and sample compositions differ substantially.</p>
+<p>Volume metrics (Goals, Assists, TklW, etc.) and passing-volume metrics (KP, PrgP, PrgC, etc.) were measured as raw season totals. PassPct, stored as a per-90 rate in the historical dataset, was converted to a seasonal total by multiplying by 90-minute equivalents (90s) prior to analysis. SCA and GCA were similarly converted. All season totals thus represent the player&#x27;s aggregate production across their playing time in that season.</p>
+<h3>2.3 Sample Construction</h3>
+<p>For each consecutive season pair (t, t + 1), we merged the two season files on Player_Key and retained only players appearing in the same league in both seasons (within-league stability). Where a player appeared for multiple clubs in the same season, we retained the row with the highest number of 90-minute equivalents (90s), reflecting their primary stint.</p>
+<p>A minimum playing-time threshold of MIN_90S = 5.0 (that is, at least 5 ×90 = 450 minutes played in each of the two seasons) was applied in both seasons of each pair, removing part-season participants whose statistics are subject to excessive sampling noise. The sensitivity of results to this threshold is examined explicitly in Section 3.6. Table 1 summarises the resulting panel.</p>
+<p>Table 1: Sample summary. Seven consecutive season pairs drawn from the Big Five European leagues, 2017/18-2024/25, after applying the MIN_90S = 5.0 filter. Dimension Value Season pairs 7 Leagues 5 (PL, La Liga, Bundesliga, Serie A, Ligue 1) Player-season pairs (filtered) 8,207 Unique players 2,866 Position breakdown FWD 1,925 (23.5%) MID 2,815 (34.3%) DEF 3,467 (42.2%) Age group breakdown Young (U23) 2,272 (25.3%) Prime (23-29) 5,210 (57.9%) Veteran (30+) 1,511 (16.8%)</p>
+<h3>2.4 Stability Estimation</h3>
+<h3>2.4.1 Primary Statistic: Pearson r</h3>
+<p>For each position-metric combination, we computed the Pearson correlation between each player&#x27;s metric value in season t and season t + 1, pooling all seven season pairs. Pearson r is computed on raw season totals, capturing both the rate and the playing-time components of a metric; this is appropriate for recruitment-facing analyses where the question is whether a player&#x27;s total production is predictable, not just their rate per 90 minutes.</p>
+<p>Ninety-five percent confidence intervals were constructed via Fisher z-transformation:</p>
+<h3>2.4.2 Secondary Statistic: ICC</h3>
+<p>To provide a complementary estimate that is not inflated by between-player playing-time variance, we also computed the two-way random-effects intraclass correlation coefficient (ICC) under an absolute-agreement model (Shrout and Fleiss, 1979), following Case 2 of Shrout and Fleiss. The ICC quantifies the proportion of total variance that is attributable to stable between-player differences, rather than within-player year-to-year fluctuation or measurement noise: where k = 2 (seasons t and t + 1), and M S R , M S C , M S E are the row, column, and error mean squares from a two-way ANOVA respectively.</p>
+<p>ICC was computed on per-90 rates rather than raw totals, explicitly removing the playing-time scale that inflates raw-count ICCs. PassPct is already a rate and was used directly.</p>
+<p>Stability labels were assigned on the basis of Pearson r (the primary metric): Very High (r ≥ 0.80), High (r ≥ 0.70), Moderate (0.50 ≤ r &lt; 0.70), and Low (r &lt; 0.50), following conventions commonly applied in sports science reliability research (Koo and Li, 2016).</p>
+<h3>2.5 Extension Analyses</h3>
+<h3>2.5.1 Age Group Comparisons (Fisher z-Tests)</h3>
+<p>Players were stratified into three age groups based on age at the start of season t: Young (U23: &lt; 23 years), Prime (23-29), and Veteran (30+). Pearson r was computed separately for each age group within each position-metric combination. Pairwise differences between age groups were formally tested using the two-sample Fisher z-test: with significance assessed at the two-tailed α = 0.05 level.</p>
+<h3>2.5.2 League-Level Stability</h3>
+<p>Pearson r was computed separately for each of the five leagues within each positionmetric combination, yielding a metrics × leagues stability matrix per position group.</p>
+<p>No formal cross-league significance tests were conducted given the multiple-comparison burden; league stability matrices are presented descriptively.</p>
+<h3>2.5.3 Two-Year Stability Decay (t → t + 2)</h3>
+<p>To assess whether stability degrades over a two-season horizon, t → t + 2 pairs were constructed by chaining consecutive season pairs: for each triplet (s t , s mid , s t+2 ), a player must appear in the same league in all three seasons. This yielded 4,844 t → t + 2 observations (1,886 unique players across six triplets). Pearson r(t → t+2) was compared to r(t → t + 1) for each position-metric combination; a decay criterion of ∆r &lt; -0.03 was used.</p>
+<h3>2.5.4 Sensitivity to Playing-Time Threshold</h3>
+<p>MIN_90S was swept from 3.0 to 7.0 in increments of 0.5. Mean Pearson r across all 24 position-metric combinations was recomputed at each threshold, and the range ∆r sweep quantified robustness to the threshold choice.</p>
+<h3>2.5.5 Role-Change Sensitivity</h3>
+<p>Players who changed position bucket between season t and season t + 1 (682/8,207; 8.3%) were flagged. Stability was recomputed on the same-role-only subset and compared to full-sample estimates; |∆r| &lt; 0.02 was the criterion for robustness.</p>
+<h3>3 Results</h3>
+<h3>3.1 Overall Stability: Primary Findings</h3>
+<p>Table 2 presents Pearson r and ICC for all 24 position-metric combinations, ranked by stability within each position group. Figure 1 displays the same data as a colour-coded heatmap. The dominant finding is the uniformly high stability of pass completion percentage (PassPct), which achieves r = 0.824 for both midfielders and defenders, with ICC values of 0.823 and 0.822 respectively. The near-perfect agreement between the Pearson and ICC estimates confirms that this result does not depend on playing-time variance. PassPct reflects a stylistic trait that is largely determined by a player&#x27;s positional role, passing range preferences, and technical profile, all of which change slowly over a career.</p>
+<p>Ball-progression statistics form a reliable second tier among forwards. Progressive carries (PrgC: r = 0.733), progressive passes (PrgP: r = 0.709), and passes into the penalty area (PPA: r = 0.707) all cross the High stability threshold. These statistics capture habitual movement and passing behaviour that reflects positional roles rather than purely luck-driven outcomes. The same metrics show only Moderate stability for midfielders (PrgC: r = 0.672; PrgP: r = 0.646; PPA: r = 0.675), suggesting that the forward role concentrates these behaviours in a more player-specific way than the midfielder role, which spans a wider range of tactical functions.</p>
+<p>Expected goals (xG: r = 0.664) and non-penalty xG (npxG: r = 0.635) exhibit Moderate stability for forwards, higher than raw goal counts (Goals: r = 0.593) and substantially higher than assists (r = 0.428), the only Low-stability metric among forwards. This ordering is consistent with the view that xG strips some of the finishing-luck component from goal counts (Rathke, 2017; Caley, 2015), making it a more reliable forecasting input. Assists are more dependent on teammate quality, tactical scheme, and the decisions of other players at the moment of delivery, factors that are not attributable to the assisting player alone.</p>
+<p>Defensive volume statistics exhibit the lowest stability in the dataset. TklW (r = 0.414), Blocks (r = 0.399), and Int (r = 0.476) all fall in the Low category, while Clr (r = 0.588) and PrgP (r = 0.529) reach Moderate status. This pattern likely reflects the dual sensitivity of defensive volume counts to both individual positioning and team-level defensive structure: a defender who changes clubs or whose team alters its pressing shape will exhibit discontinuous changes in raw defensive action counts even if their individual effort and positional diligence remain constant (Spearman, 2018).</p>
+<h3>3.2 Overlapping Metrics Across Position Groups</h3>
+<p>Seven metrics appear in more than one position group: GCA, KP, PPA, PassPct, PrgC, PrgP, and SCA. Figure 3 compares their stability across positions. PassPct is uniformly the most stable metric in every context it appears. PrgP is the only metric appearing across all three groups; it is most stable among forwards (High) and comparably Moderate for midfielders and defenders. KP, SCA, GCA, and PPA show consistently higher stability for forwards than midfielders, consistent with the positional-concentration argument: the forward role imposes tighter behavioural constraints than the midfielder role, which encompasses a wider range of tactical functions and positional sub-types.</p>
+<h3>3.3 Stability by Age Group</h3>
+<p>Table 3 presents Pearson r by age group for each position-metric combination. Figure 4 traces the age trajectory for each metric within each position group.</p>
+<p>The dominant pattern is monotonic: stability is lowest for Young (U23) players and highest for Veterans (30+) in the large majority of cases. The formal Fisher z-tests confirm this: 18 of 24 Young vs Veteran comparisons are statistically significant at p &lt; 0.05, with 15 of those reaching p &lt; 0.001 (Table 4).</p>
+<p>The age effect is strongest for attacking and midfield metrics. For forwards, nine of ten Young vs Veteran comparisons are significant; PrgP (z = -6.19, p &lt; 0.001), PPA (z = -5.91, p &lt; 0.001), and SCA (z = -4.48, p &lt; 0.001) show the largest differentials.</p>
+<p>For midfielders, all eight comparisons are significant, with PassPct (z = -6.35, p &lt; 0.001) and KP (z = -5.78, p &lt; 0.001) leading.</p>
+<p>Defenders are the notable exception: only PassPct (z = -2.74, p &lt; 0.01) reaches significance among the six defensive metrics. The uniformly low stability of defensive volume statistics (TklW, Blocks, Int) appears to overwhelm any age-related signal, with Clr and PrgP also showing non-significant trends. This suggests that for defenders, team-context and tactical factors that drive defensive action counts dominate individual-level continuity regardless of career stage. Table 3: Year-to-year stability (Pearson r) by age group. Columns: Young (U23, &lt;23 years), Prime (23-29), Veteran (30+). Position Metric Young (U23) Prime (23-29) Veteran (30+) Forwards FWD KP 0.592 0.602 0.725 FWD PrgP 0.621 0.688 0.825 FWD PrgC 0.678 0.738 0.828 FWD SCA 0.590 0.603 0.761 FWD Goals 0.595 0.517 0.749 FWD Assists 0.459 0.363 0.550 FWD xG 0.643 0.609 0.809 FWD npxG 0.621 0.590 0.777 FWD GCA 0.522 0.467 0.692 FWD PPA 0.619 0.698 0.817 Midfielders MID KP 0.521 0.676 0.733 MID PrgP 0.581 0.661 0.690 MID PrgC 0.607 0.693 0.713 MID SCA 0.537 0.654 0.717 MID GCA 0.473 0.529 0.587 MID PPA 0.586 0.695 0.724 MID PassPct 0.763 0.834 0.884 MID PrgDist 0.600 0.685 0.720 Defenders DEF TklW 0.399 0.418 0.432 DEF Int 0.458 0.485 0.490 DEF Clr 0.553 0.610 0.550 DEF Blocks 0.406 0.407 0.392 DEF PrgP 0.541 0.528 0.546 DEF PassPct 0.791 0.831 0.840</p>
+<h3>3.4 Stability by League</h3>
+<p>Figure 5 presents the league-level stability matrices for each position group. Table 5 provides the full numerical values. The main finding is league-level consistency: stability rankings across metrics are broadly preserved across all five leagues, and the absolute magnitude of r does not vary dramatically within any metric. For example, PassPct among midfielders ranges from r = 0.772 (Serie A) to r = 0.861 (La Liga), a range of 0.089, compared to a pooled estimate of 0.824. TklW for defenders ranges from r = 0.348 (Ligue 1) to r = 0.462 (Bundesliga).</p>
+<p>Ligue 1 tends to show somewhat lower stability values on attacking metrics. The Bundesliga shows lower forward stability for Assists (r = 0.340) and GCA (r = 0.433), potentially reflecting the higher turnover rate of offensive talent in that league. La Liga tends to show higher forward stability for ball-progression metrics (PrgC: r = 0.810; PPA: r = 0.782), consistent with the possession-dominated playing style of its leading clubs, which imposes consistent spatial roles on attackers from season to season (Spearman, 2018).</p>
+<h3>3.5 Two-Year Stability Decay</h3>
+<p>Every one of the 24 position-metric combinations shows a decline in Pearson r from the one-year (t → t + 1) to the two-year (t → t + 2) horizon (∆r &lt; -0.03 in all 24 cases; Figure 6). The median decline is -0.097 (IQR: [-0.118, -0.083]). The most stable metric at one year (PassPct: r = 0.824 for MID and DEF) falls to r = 0.768 and r = 0.754 respectively at the two-year horizon, indicating still High stability but meaningfully lower values. The most susceptible metrics are the defensive volume statistics: DEF PrgP declines from 0.529 to 0.405 (∆r = -0.124), TklW from 0.414 to 0.293 (∆r = -0.120), and Int from 0.476 to 0.357 (∆r = -0.119).</p>
+<p>This universal decay has a direct implication for practice: analysts using metric histories stretching two or more seasons back should weight recent seasons more heavily than older ones, and should not assume that long-run stability estimates are interchangeable with one-year estimates.</p>
+<h3>3.6 Sensitivity Analyses</h3>
+<h3>3.6.1 Playing-Time Threshold</h3>
+<p>The MIN_90S sweep (Figure 7) shows that mean Pearson r across all 24 position-metric combinations varies by at most ∆ = 0.006 across thresholds ranging from 3.0 to 7.0 ninety-minute equivalents. Stability estimates at the chosen threshold of MIN_90S = 5.0 (r = 0.616) are representative of the full sweep range (0.614-0.620). The positional ranking (MID &gt; FWD &gt; DEF) is preserved at all thresholds.</p>
+<h3>3.6.2 Role-Change Exclusion</h3>
+<p>Of the 8,207 player-season pairs, 682 (8.3%) involved a player changing position bucket between season t and t + 1. Excluding these changes the role-specific stability estimates by less than |∆r| = 0.02 in 23 of 24 position-metric combinations (the single exception is FWD PrgP, where same-role-only r = 0.733 vs full-sample r = 0.709, ∆r = +0.024).</p>
+<p>Results are therefore robust to this source of potential contamination.</p>
+<h3>3.7 Stability Class Summary</h3>
+<p>Table 6 consolidates the full set of 24 position-metric combinations into four stability classes, providing a single-glance reference for practitioners. Metrics appearing in multiple position groups are assigned the class corresponding to their pooled estimate; where the class differs by position (e.g., PPA is High for FWD but Moderate for MID), both are listed.</p>
+<h3>4 Discussion</h3>
+<p>Before interpreting the individual findings, Table 7 summarises the practical recommendations that follow from the stability results, intended as a reference guide for performance analysts and recruitment practitioners.</p>
+<h3>4.1 Interpreting the Stability Hierarchy</h3>
+<p>The principal finding is that pass completion percentage is the most stable metric across all positional contexts (r = 0.824 for both midfielders and defenders), with a clear practical implication: recruitment departments should place greater weight on PassPct when evaluating future performance, since it reflects a player&#x27;s passing choices (short versus long, safe versus risky) that are determined by tactical role, individual playing style, and technical aptitude, all of which change slowly over a career. This aligns with the wellestablished finding in football analytics that possession and ball-retention metrics exhibit the highest signal-to-noise ratios among available event-level statistics (Pappalardo et al., 2019).</p>
+<p>The ordering within the forward group is informative for scouting practice. Ballprogression metrics (PrgC, PrgP, PPA) rank higher than outcome metrics (Goals, xG, Assists). Progressive carrying and passing should therefore be treated as more reliable indicators of a forward&#x27;s future contribution than goal or assist tallies. This is consistent with the view that progression behaviour reflects habitual spatial tendencies and role-specific movement patterns (Decroos et al., 2019), whereas outcome realisation introduces additional randomness at the point of shooting or assist delivery. The finding connects to broader arguments that process metrics provide more stable assessments of player quality than outcome metrics (Muller et al., 2017).</p>
+<p>The relative stability advantage of xG over raw Goals (r = 0.664 vs r = 0.593) further supports the view that expected metrics strip some of the finishing-luck component from goal counts (Rathke, 2017), making them more reliable forecasting inputs. Caley (2015) noted that shot quality models reduce the noise in goal-based performance estimation; the present results corroborate this at the season-to-season stability level.</p>
+<p>The low stability of assists (r = 0.428 for forwards) deserves particular emphasis. A high-assist season is only weakly predictive of a high-assist following season, which is substantially weaker than an equivalent xG season. Recruitment analysts who weight assists heavily when evaluating attacking players risk over-pricing a metric that is disproportionately driven by teammate quality and tactical scheme rather than individual contribution. This is consistent with the finding of Brooks et al. (2016) in baseball that outcome metrics involving other players&#x27; contributions display lower reliability than metrics reflecting only the focal player&#x27;s actions.</p>
+<h3>4.2 The Unreliability of Defensive Volume Metrics</h3>
+<p>The defensive volume statistics (TklW: r = 0.414; Blocks: r = 0.399; Int: r = 0.476) represent the lowest-stability metrics in the entire dataset, and this finding warrants explicit discussion given how prominently these metrics feature in defensive player assessments.</p>
+<p>These statistics are widely used in scouting contexts as proxies for defensive activity and work rate. The present results suggest that such use should be treated with considerable caution. A player who records high tackle and interception counts in one season is not reliably predicted to do so the following season, even within the same league and club. This is most plausibly explained by the strong sensitivity of these counts to team context: a defender&#x27;s tackle count depends not just on their individual positioning and effort, but on how often their team defends, how high up the pitch the defensive line sits, whether teammates win the ball before it reaches them, and how opponents are set up to attack. A change in manager, a shift in formation, or a squad strengthening elsewhere can substantially alter a defender&#x27;s defensive action count without any change in their individual quality (Spearman, 2018).</p>
+<p>This finding has important practical consequences. Defensive volume metrics should not be used as standalone indicators of individual defensive quality in scouting or recruitment contexts. Where possible, analysts should contextualise them relative to team defensive metrics, or prefer metrics less sensitive to team structure. The comparatively higher stability of clearances (Clr: r = 0.588) and progressive passes (PrgP: r = 0.529) among defenders suggests that output-based and ball-playing contributions may provide a more stable signal of individual defensive quality than pure volume counts.</p>
+<h3>4.3 Age Effects and Implications for Recruitment</h3>
+<p>The systematic stability advantage of veterans over young players across attacking and midfield metrics likely reflects career-stage phenomena: experienced players have converged to stable positional and tactical roles, whereas younger players are still developing, experimenting with their game, or moving between tactical systems. The non-significant age effect among defensive volume metrics is consistent with the team-context argument: if team structure dominates individual signal for those metrics, age-related convergence has little room to manifest.</p>
+<p>The practical implication is direct: recruitment analysts should apply greater uncertainty when projecting younger players, even when their recent statistics are comparable to veterans (Muller et al., 2017). A 22-year-old forward&#x27;s xG history is a noisier signal of future xG than a 32-year-old&#x27;s comparable history, because more of the younger player&#x27;s production reflects a developmental trajectory that has not yet stabilised. Projection models and transfer-fee models that treat all age groups symmetrically will systematically underestimate uncertainty for younger players and overestimate it for veterans.</p>
+<h3>4.4 Two-Year Decay and Temporal Weighting</h3>
+<p>The universal two-year decay, with a median ∆r = -0.097, implies that two-season-old statistics carry substantially less predictive signal than one-season-old statistics. The magnitude is large enough to be practically significant: a metric with r = 0.65 at one year drops to approximately r = 0.55 at two years, representing the difference between Moderate and nearing the boundary of Low stability. Analysts assembling multi-season statistics panels should apply temporal discounting, upweighting recent seasons, rather than treating all historical seasons equally. For the least stable metrics (defensive volume statistics, where the two-year r drops below 0.30), statistics older than one season arguably carry negligible individual-level signal and should be used with great caution in any projection context.</p>
+<h3>4.5 Stability, Skill, and Contextual Confounding</h3>
+<p>An important conceptual clarification: a high stability coefficient does not mean a metric is a pure measure of individual skill. PassPct is highly stable, but that stability may reflect not only technical aptitude but also tactical role (a deep-lying playmaker in a possession team will tend to have a high PassPct by design) and team style (squads with high average possession will systematically elevate individual completion rates). Two players with the same PassPct may represent very different levels of underlying skill if they operate in structurally different environments (Franks et al., 2016).</p>
+<p>This distinction matters for how stability estimates should be used in practice. A high r tells us that a player&#x27;s observed metric value is a reliable predictor of their future observed value, which is exactly what analysts need when selecting features for projection models or setting performance benchmarks. It does not, by itself, tell us that the metric isolates individual quality from context. Analysts seeking to separate player skill from team context should combine stability information with contextual adjustment methods such as league translation frameworks (Glazer, 2026); stability estimates of the kind reported here inform which metrics are worth that additional effort.</p>
+<h3>4.6 Limitations</h3>
+<p>Several limitations merit acknowledgement. First, stability estimates are pooled across all seven season pairs; we do not model temporal trends in stability, which may exist if tactical styles across the Big Five have changed systematically over the 2017/18-2024/25 period. Second, the within-league design (requiring the same league in both seasons) excludes transfer-year observations, meaning our estimates describe within-context stability and may not directly translate to cross-context predictions; that question is addressed by league translation research (Glazer, 2026). Third, position buckets are coarse; stability differences within each bucket (e.g., between central midfielders and wingers both classified as MID) may be informative but are beyond the scope of this analysis.</p>
+<p>Fourth, the analysis does not account for several unmeasured confounders that may reduce within-player year-to-year consistency independently of any metric-level signal: significant injuries mid-season can truncate a player&#x27;s statistics even above the MIN_90S threshold; major tactical changes (new manager, formation shift) mid-season can alter role-dependent counts substantially; and squad role transitions (e.g., a player moving from squad rotation to first-choice starter, or vice versa) change both playing time and the competitive context in which statistics are accumulated. These factors may particularly affect the lower-stability metrics, where individual signal is already weak relative to contextual noise.</p>
+<h3>4.7 Future Directions</h3>
+<p>A natural extension of this work is to evaluate how the stability categories identified here translate into actual forecasting accuracy. Specifically, it would be informative to benchmark out-of-sample prediction error across metrics stratified by their stability class, quantifying the extent to which higher stability translates into lower projection error in practice. A second extension would apply the same framework to within-season split-half reliability, which would disentangle year-to-year contextual change from the fundamental reliability of each metric as a measurement instrument. Finally, finer-grained positional analysis, distinguishing central defenders from fullbacks or central midfielders from wide midfielders, could reveal within-bucket heterogeneity that the current three-group taxonomy obscures.</p>
+<h3>4.8 Implications for Scouting, Recruitment, and Forecasting</h3>
+<p>The results reported here have broad implications for any model or workflow that uses historical player statistics as inputs. Scouting systems that rank players on single-season metrics should weight stable metrics (PassPct, PrgC, PrgP) more heavily than volatile ones (Assists, TklW, Blocks), since a high score on a Low-stability metric is more likely to reflect transient circumstances than a genuine individual trait. Recruitment models that aggregate multi-season histories should apply temporal discounting rather than treating all seasons equally. Forecasting pipelines should incorporate age-group-specific uncertainty: the same historical statistic carries a meaningfully different predictive confidence for a 21-year-old versus a 31-year-old. The stability classes in Table 6 provide a ready reference for practitioners making these decisions.</p>
+<h3>5 Conclusions</h3>
+<p>This paper has developed a practical framework for identifying which football performance metrics provide reliable signals for player evaluation across the Big Five European leagues. Using 8,207 player-season pairs across seven consecutive season pairs and all five major European leagues, we show that: 1.</p>
+<p>Pass completion percentage is the single most stable metric (r = 0.824 for midfielders and defenders), and should be prioritised in player profiling and projection models across all positional contexts.</p>
+<p>2. Ball-progression statistics are the most reliable scouting signals for forwards (PrgC: r = 0.733; PrgP: r = 0.709; PPA: r = 0.707) and should be weighted above outcome metrics such as goals and assists.</p>
+<p>3. Defensive volume statistics (TklW, Blocks, Int) are the least stable metrics in the dataset (r &lt; 0.50) and should not be used as standalone indicators of individual defensive quality; their sensitivity to team context limits their value in player assessment.</p>
+<p>4. Veterans (≥30 years) are systematically more stable than young players for attacking and midfield metrics (18/24 Fisher z-tests significant); recruitment analysts should apply greater uncertainty when projecting U23 players.</p>
+<p>5. Stability decays universally at the two-year horizon (all 24 combinations; median ∆r = -0.097); statistics older than one season should be temporally discounted in projection pipelines.</p>
+<p>6. Results are robust to the playing-time threshold (∆ = 0.006 in mean r across MIN_90S ∈ [3.0, 7.0]) and to the exclusion of position-changers (23/24 combinations |∆r| &lt; 0.02).</p>
+<p>These findings provide actionable guidance for performance analysts, recruitment departments, and modellers. The practitioner takeaways in Table 7 summarise the metric-level recommendations. More broadly, the results demonstrate that metric stability varies substantially across positions and metric types, and that treating all statistics as equally reliable signals of future performance is an assumption that the data do not support.</p>
+<h3>Funding</h3>
+<p>This research received no specific grant from any public, commercial, or not-for-profit funding agency.</p>
+<h3>Data Availability</h3>
+<p>All data used in this study are publicly available via the FBref-derived Kaggle datasets cited in Section 2. The processed analysis panel and fully reproducible analysis code are available at: https://github.com/mohammadarshan/football-metric-stability.</p>
+<h3>Declaration of Conflicting Interest</h3>
+<p>The author declared no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.</p>
+<h3>Ethical Considerations</h3>
+<p>Not applicable. This study analyses publicly available aggregate player performance data from sports statistics databases and does not involve human subjects research, clinical trials, or personal data collection.</p>
+<h3>Consent to Participate</h3>
+<p>Not applicable.</p>
+<h3>Consent for Publication</h3>
+<p>Not applicable.</p>
+<h3>References</h3>
+<p>Albert, J., &amp; Bennett, J. (2003). Curve Ball: Baseball, Statistics, and the Role of Chance in the Game. Copernicus/Springer-Verlag, New York.</p>
+<p>Brooks, J., Kerr, M., &amp; Guttag, J. (2016). Developing a data-driven player ranking in soccer using predictive model weights. In Proceedings of the 22nd ACM SIGKDD In- ternational Conference on Knowledge Discovery and Data Mining (pp. 49-55). ACM. https://doi.org/10.1145/2939672.2939695</p>
+<p>Caley, M. (2015). Premier League projections and new expected goals. Cartilage Free Captain [Online article].</p>
+<p>Decroos, T., Bransen, L., Van Haaren, J., &amp; Davis, J. (2019). Actions speak louder than goals: Valuing player actions in soccer. In Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (pp. 1851-1861). ACM. https://doi.org/10.1145/3292500.3330758</p>
+<p>Franks, A., D&#x27;Amour, A., Cervone, D., &amp; Bornn, L. (2016). Meta-analytics: Tools for un- derstanding the statistical properties of sports metrics. Journal of Quantitative Analysis in Sports, 12 (4), 151-165.</p>
+<p>Glazer, A. K. (2026). Nuthin&#x27; but a G League: Estimating league translation factors. Journal of Sports Analytics. https://doi.org/10.1177/22150218261428808</p>
+<p>Krithick, A. (2024). FBRef 2017-2024 for Europe&#x27;s Top 5 Leagues [Kaggle dataset]. https://www.kaggle.com/datasets/akshankrithick/ fbref-2017-2024-for-europes-top-5-leagues</p>
+<p>Koo, T. K., &amp; Li, M. Y. (2016). A guideline of selecting and reporting intraclass correlation coefficients for reliability research. Journal of Chiropractic Medicine, 15 (2), 155-163.</p>
+<p>Müller, O., Simons, A., &amp; Weinmann, M. (2017). Beyond crowd judgments: Data-driven estimation of market value in association football. European Journal of Operational Research, 263 (2), 611-624. https://doi.org/10.1016/j.ejor.2017.05.005</p>
+<p>Pappalardo, L., Cintia, P., Rossi, A., Massucco, E., Ferragina, P., Pedreschi, D., &amp; Gi- annotti, F. (2019). PlayeRank: Data-driven performance evaluation of soccer players. Scientific Data, 6, 236. https://doi.org/10.1038/s41597-019-0247-7</p>
+<p>Rathke, A. (2017). An examination of expected goals and shot efficiency in soccer. Journal of Human Sport and Exercise, 12 (2proc), S514-S529. https://doi.org/10.14198/jhse.2017.12.Proc2.05</p>
+<p>Sidorowicz, H. (2025). Football Players Stats 2024-2025 [Kaggle dataset]. https://www. kaggle.com/datasets/hubertsidorowicz/football-players-stats-2024-2025</p>
+<p>Shrout, P. E., &amp; Fleiss, J. L. (1979). Intraclass correlations: Uses in assessing rater reliability. Psychological Bulletin, 86 (2), 420-428.</p>
+<p>Spearman, W. (2018). Beyond expected goals: Correcting for selection bias in soccer shooting data. In Proceedings of the 12th MIT Sloan Sports Analytics Conference. MIT, Cambridge, MA.</p>
+<p>Van Roy, M., Robberechts, P., Yang, W., De Raedt, L., &amp; Davis, J. (2020). Valuing the art of pressing in soccer. In Proceedings of the AAAI Workshop on AI in Team Sports. AAAI, New York. Statements and Declarations</p>
+<p>Figure 1: Year-to-year metric stability heatmap by position group. Colour scale: red = low stability (r ≈ 0), green = high stability (r ≈ 1). Stability labels (Very High/High/Moderate/Low) annotated to the right of each row. Sample sizes: FWD n = 1,925; MID n = 2,815; DEF n = 3,467.</p>
+<p>Figure 2: Scatter plots of season t vs season t + 1 metric values, ordered by stability rank within each position group. Each point represents one player-season pair. Regression line colour encodes stability label (blue = High, orange = Moderate, red = Low).</p>
+<p>Figure 3: Stability comparison for overlapping metrics (appearing in more than one position group). Bars show Pearson r with 95% CI error bars. Horizontal dashed lines indicate High (r = 0.70) and Moderate (r = 0.50) thresholds.</p>
+<p>Figure 4: Year-to-year metric stability by age group (U23, 23-29, 30+). Each line represents one metric within the position group. Horizontal dashed lines mark the High (r = 0.70) and Moderate (r = 0.50) thresholds. Monotonic increases from young to veteran are generally visible for attacking and midfield metrics; defensive volume metrics show flat or non-monotonic patterns.</p>
+<p>Figure 5: Year-to-year metric stability heatmap by league (columns: PL = Premier League, La Liga, Bund. = Bundesliga, Serie A, L1 = Ligue 1) for each position group. Colour scale: red = low, green = high. Stability rankings are broadly preserved across leagues.</p>
+<p>Figure 6: Two-year stability decay by position group. Darker bars show r(t → t + 1); lighter bars show r(t → t + 2). Red arrows indicate metric-position combinations where ∆r &lt; -0.03. All 24 combinations decay.</p>
+<p>Figure 7: Sensitivity of stability estimates to the playing-time threshold (MIN_90S). Left panel: mean Pearson r by position group across thresholds 3.0-7.0; dashed vertical line marks the chosen threshold of 5.0. Right panel: corresponding sample sizes. Results are stable across the full sweep (∆ = 0.006 in mean r).</p>
+<p>Table 2: Year-to-year metric stability for all position-metric combinations (n = playerseason pairs; Pearson r on raw counts; ICC on per-90 rates; 95% CI via Fisher ztransformation; MIN_90S = 5.0; seven season pairs, 2017/18-2024/25). Stability labels: Very High r ≥ 0.80; High r ≥ 0.70; Moderate0.50 ≤ r &lt; 0.70; Low r &lt; 0.50.</p>
+<p>Table 4: Fisher z-test results for Young (U23) vs Veteran (30+) stability differences. Significance: * p &lt; 0.05, * * p &lt; 0.01, * * * p &lt; 0.001, ns = not significant. Position Metric r (Young) r (Veteran) z-stat Sig. 18/24 combinations significant at p &lt; 0.05; 15/24 at p &lt; 0.001.</p>
+<p>Table 5: Year-to-year metric stability (Pearson r) by league. Columns: PL = Premier League, La Liga, Bund. = Bundesliga, SA = Serie A, L1 = Ligue 1. Metrics ranked by overall pooled stability within each position group (as in Table2). Seven season pairs, 2017/18-2024/25; MIN_90S = 5.0.</p>
+<p>Table 6: Metric stability classes across all position groups (pooled seven-season estimates, MIN_90S = 5.0). Thresholds: Very High r ≥ 0.80; High0.70 ≤ r &lt; 0.80; Moderate0.50 ≤ r &lt; 0.70; Low r &lt; 0.50. Metrics appearing in multiple position groups are annotated where their class differs by position.</p>
+<p>Table 7: Practitioner takeaways: metric stability categories and recommendations for player evaluation and projection. Stability categories from Table2; recommendations derived from the stability estimates and age-group results reported in Section 3.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>

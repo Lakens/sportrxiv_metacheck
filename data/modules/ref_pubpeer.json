@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "954_v1",
   "956_v1",
   "957_v1",
   "959_v1",
@@ -956,6 +957,22 @@
      "reference": "Steele, C. M., & Aronson, J. (1995). Stereotype threat and the intellectual test performance of African Americans. Journal of Personality and Social Psychology, 69(5), 797-811. https://doi.org/10.1037/0022-3514.69.5.797",
      "link": "https://pubpeer.com/publications/2DE4A5E1182DD0616AF5BBC99CF3BA",
      "note": "1 comment on PubPeer"
+    }
+   ]
+  },
+  {
+   "id": "954_v1",
+   "title": "Year-to-Year Metric Stability in Elite Football: A Positional Analysis Across the Big Five European Leagues",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/954",
+   "published": "2026-07-06",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Koo, T. K., & Li, M. Y. (2016). A guideline of selecting and reporting intraclass correlation coefficients for reliability research. Journal of Chiropractic Medicine, 15 (2), 155-163.",
+     "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
+     "note": "1 comment on PubPeer (by Adrian Barnett)"
     }
    ]
   }

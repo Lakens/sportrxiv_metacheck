@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "954_v1",
   "956_v1",
   "957_v1",
   "959_v1",
@@ -1426,6 +1427,30 @@
      "outcome": "errored",
      "reason": "file",
      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'players_data-2017_2018.csv'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 2
+  },
+  {
+   "id": "954_v1",
+   "title": "Year-to-Year Metric Stability in Elite Football: A Positional Analysis Across the Big Five European Leagues",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/954",
+   "published": "2026-07-06",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "MetricStabilityAnalysis.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'metric_stability_panel.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "MetricStabilityDataPreparation.ipynb",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: No objects to concatenate",
      "missing_files": null
     }
    ],

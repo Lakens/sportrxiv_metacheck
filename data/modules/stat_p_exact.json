@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "954_v1",
   "956_v1",
   "957_v1",
   "959_v1",
@@ -1469,6 +1470,32 @@
     {
      "sentence": "They found that higher momentary stress was associated with a greater motivational state (e.g., desire, urge) for rest (p < .01), and momentary stress was not directly associated with MVPA, LPA, or sedentary behavior after accounting for motivational states.",
      "mark": "p < .01",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "954_v1",
+   "title": "Year-to-Year Metric Stability in Elite Football: A Positional Analysis Across the Big Five European Leagues",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/954",
+   "published": "2026-07-06",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 14 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Veterans are systematically more stable than under-23 players in 18 of 24 position-metric combinations (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The formal Fisher z-tests confirm this: 18 of 24 Young vs Veteran comparisons are statistically significant at p < 0.05, with 15 of those reaching p < 0.001 (Table 4).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Defenders are the notable exception: only PassPct (z = -2.74, p < 0.01) reaches significance among the six defensive metrics.",
+     "mark": "p < 0.01",
      "note": "imprecise"
     }
    ]
