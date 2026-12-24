@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "902_v1",
+  "910_v1",
   "912_v1",
   "915_v1",
   "916_v1",
@@ -998,6 +999,22 @@
      "reference": "Koo, T. K., & Li, M. Y. (2016). A guideline of selecting and reporting intraclass correlation coefficients for reliability research. Journal of Chiropractic Medicine, 15 (2), 155-163.",
      "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
      "note": "1 comment on PubPeer (by Adrian Barnett)"
+    }
+   ]
+  },
+  {
+   "id": "910_v1",
+   "title": "Modeling the Trajectory of Skeletal Muscle Hypertrophy During Resistance Training: A Systematic Review and Meta-Analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/910",
+   "published": "2026-06-26",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Schoenfeld BJ. The mechanisms of muscle hypertrophy and their application to resistance training. J Strength Cond Res. 2010;24(10):2857-72.",
+     "link": "https://pubpeer.com/publications/3E582863075DCA41B2A6C3CD5C1E8F",
+     "note": "1 comment on PubPeer (by Aphelonyx persica)"
     }
    ]
   },
