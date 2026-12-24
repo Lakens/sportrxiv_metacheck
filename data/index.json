@@ -2413,6 +2413,38 @@
    }
   },
   {
+   "id": "947_v3",
+   "base_id": "947",
+   "version": 3,
+   "title": "Measuring Championship Venue Difficulty in US Open Golf : A Cross-Dataset Analysis Using Adjusted Field Scoring Average, Formal Inferential Tests, Women's Open Results, and Amateur Stroke Play Data",
+   "authors": [
+    "Junaid Mohiuddin"
+   ],
+   "published": "2026-10-13",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/947",
+   "checked": "2026-12-24T22:13:45+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "yellow",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1106_v1",
    "base_id": "1106",
    "version": 1,

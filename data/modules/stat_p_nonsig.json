@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "942_v1",
+  "947_v3",
   "948_v1",
   "950_v3",
   "951_v1",
@@ -508,6 +509,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "947_v3",
+   "title": "Measuring Championship Venue Difficulty in US Open Golf : A Cross-Dataset Analysis Using Adjusted Field Scoring Average, Formal Inferential Tests, Women's Open Results, and Amateur Stroke Play Data",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/947",
+   "published": "2026-10-13",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 7 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {

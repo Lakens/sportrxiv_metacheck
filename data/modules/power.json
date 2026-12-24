@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "942_v1",
+  "947_v3",
   "948_v1",
   "950_v3",
   "951_v1",
@@ -416,6 +417,21 @@
     {
      "sentence": "In a factorial MANOVA with sex, treatment group and their interaction as factors, the multivariate effect of sex was significant (Wilks' Λ = 0.535, F(12, 37) = 2.68, p = 0.011, partial η² = 0.465, observed power = 0.94), whereas the warm-up (group) effect was not (Wilks' Λ = 0.203, F(60, 177) = 1.20, p = 0.185, partial η² = 0.273), and there was no sex × group interaction (Wilks' Λ = 0.294, F(60, 177) = 0.88, p = 0.710, partial η² = 0.217). Without sex in the model, the group-only multivariate criterion was at best borderline (Wilks' Λ = 0.202, p = 0.047; Pillai's trace = 1.249, p = 0.085).",
      "note": "Not found: the sample size, the alpha level, the software."
+    }
+   ]
+  },
+  {
+   "id": "947_v3",
+   "title": "Measuring Championship Venue Difficulty in US Open Golf : A Cross-Dataset Analysis Using Adjusted Field Scoring Average, Formal Inferential Tests, Women's Open Results, and Amateur Stroke Play Data",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/947",
+   "published": "2026-10-13",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Figure 2. The co-host natural experiments at Oakmont (2021) and Merion East (2026). Each championship split its field across two courses, identifying the venue difference independently of setup. Merion's premium is 15% of Oakmont's, produced over 262 fewer yards. The single-day figures in Table 7a deserve comment, because they illustrate why venue comparisons require pairing. The Round 1 contrast -+0.046, t = 0.10, p = 0.92 -would, read on its own, suggest the two courses are indistinguishable. It is an unpaired half-field comparison with a standard error of 0.445 and a minimum detectable eff…",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the software."
     }
    ]
   },

@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "942_v1",
+  "947_v3",
   "948_v1",
   "950_v3",
   "951_v1",
@@ -582,6 +583,67 @@
      "sentence": "In a factorial MANOVA with sex, treatment group and their interaction as factors, the multivariate effect of sex was significant (Wilks' Λ = 0.535, F(12, 37) = 2.68, p = 0.011, partial η² = 0.465, observed power = 0.94), whereas the warm-up (group) effect was not (Wilks' Λ = 0.203, F(60, 177) = 1.20, p = 0.185, partial η² = 0.273), and there was no sex × group interaction (Wilks' Λ = 0.294, F(60, 177) = 0.88, p = 0.710, partial η² = 0.217).",
      "mark": "F(60, 177) = 0.88",
      "note": "The effect size partial η² = 0.217 does not fit the test. No match under partial eta-squared formula from F and dfs. Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
+    }
+   ]
+  },
+  {
+   "id": "947_v3",
+   "title": "Measuring Championship Venue Difficulty in US Open Golf : A Cross-Dataset Analysis Using Adjusted Field Scoring Average, Formal Inferential Tests, Women's Open Results, and Amateur Stroke Play Data",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/947",
+   "published": "2026-10-13",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 10 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Welch's two-sample t-test confirmed a statistically significant difference between groups: t(14.5) = 3.408, p = 0.0041 (two-tailed).",
+     "mark": "t(14.5) = 3.408",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Third, the result is robust to SD assumptions: with per-player SDs of 5.0 at both venues (conservative overestimate), t ≈ 6.832, p < 0.0001, confirming the conclusion regardless of estimation uncertainty.",
+     "mark": "t ≈ 6.832",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Robustness check: SD = 5.0 at both venues gives t ≈ 6.832, p < 0.0001.",
+     "mark": "t ≈ 6.832",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "2026 U.S. Amateur -Merion East vs. Philadelphia Country Club (n = 311) Comparison Merion East Philadelphia CC Difference Test All rounds, both days 73.958 (+3.96) 73.151 (+3.15) +0.807 descriptive Round 1 only, unpaired 73.239 (n = 155) 73.192 (n = 156) +0.046 t = 0.10, p = 0.92 Round 2 only, unpaired 74.673 (n = 156) 73.110 (n = 155) +1.563 descriptive Paired, within player --+0.807 t = 3.106, p = 0.0021 Crossover, day effect removed --+0.805 SE 0.257, t = 3.128, p = 0.0019 95% CI +0.299 to +1.311.",
+     "mark": "t = 0.10",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "2026 U.S. Amateur -Merion East vs. Philadelphia Country Club (n = 311) Comparison Merion East Philadelphia CC Difference Test All rounds, both days 73.958 (+3.96) 73.151 (+3.15) +0.807 descriptive Round 1 only, unpaired 73.239 (n = 155) 73.192 (n = 156) +0.046 t = 0.10, p = 0.92 Round 2 only, unpaired 74.673 (n = 156) 73.110 (n = 155) +1.563 descriptive Paired, within player --+0.807 t = 3.106, p = 0.0021 Crossover, day effect removed --+0.805 SE 0.257, t = 3.128, p = 0.0019 95% CI +0.299 to +1.311.",
+     "mark": "t = 3.106",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "2026 U.S. Amateur -Merion East vs. Philadelphia Country Club (n = 311) Comparison Merion East Philadelphia CC Difference Test All rounds, both days 73.958 (+3.96) 73.151 (+3.15) +0.807 descriptive Round 1 only, unpaired 73.239 (n = 155) 73.192 (n = 156) +0.046 t = 0.10, p = 0.92 Round 2 only, unpaired 74.673 (n = 156) 73.110 (n = 155) +1.563 descriptive Paired, within player --+0.807 t = 3.106, p = 0.0021 Crossover, day effect removed --+0.805 SE 0.257, t = 3.128, p = 0.0019 95% CI +0.299 to +1.311.",
+     "mark": "t = 3.128",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Only 3 players broke par in SP; co-host Pittsburgh FC far easier Oakmont CC 2021 +3 (cut) R1 avg at Oakmont 77.16 vs. Longue Vue 71.69 (Δ = 5.47; t ≈ 9.85, p < 0.0001) Winged Foot (W)2004 ~+2 Medalist Ryan Moore 139 (+3); elevated vs. typical Amateur medalist Merion (East)2005 ~-5 (med) Medalist James Lepp 135 (-5); superseded as evidence by the 2026 crossover below Pebble Beach 2018 +5 (cut) High cut; consistent with Open-year variance analysis ( §4.2.4) Pinehurst No. 2 2019 +5 (cut) Highest cut in 2016-2021 period; confirms condition-sensitivity Olympic Club (L) 2025 +4.89 (Lake) / +3.94 (Ocean) Co-host format (all players played both); Lake harder by ~0.95 strokes across two rounds (R1: 75.03 vs. 74.34; R²: 74.75 vs. 73.53) Merion (East) 2026 73.96 avg Co-host crossover vs. Philadelphia CC; Merion harder by 0.81 strokes (95% CI 0.30-1.31; n = 311; §4.4.1) SP = stroke play qualifying.",
+     "mark": "t ≈ 9.85",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The conclusion (p < 0.0001) is robust to reasonable variation: with SDs of 5.0 at both venues, t ≈ 6.832 and p < 0.0001.",
+     "mark": "t ≈ 6.832",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Figure 2. The co-host natural experiments at Oakmont (2021) and Merion East (2026). Each championship split its field across two courses, identifying the venue difference independently of setup. Merion's premium is 15% of Oakmont's, produced over 262 fewer yards. The single-day figures in Table 7a deserve comment, because they illustrate why venue comparisons require pairing. The Round 1 contrast -+0.046, t = 0.10, p = 0.92 -would, read on its own, suggest the two courses are indistinguishable. It is an unpaired half-field comparison with a standard error of 0.445 and a minimum detectable effect near 1.25 strokes at conventional power; it could not have detected the true effect of 0.81 under any circumstance. Pairing within player raises precision by roughly 1.7× and is what makes the effect visible at all. The same caution applies to any single-round venue comparison in this literature, including figures reported in the golf analytics press at the time of the championship.",
+     "mark": "t = 0.10",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Figure 3. Merion's premium over Philadelphia Country Club by player ability, 2026 U.S. Amateur (n = 311). Points are quartile estimates with 95% confidence intervals; the line is fitted on individual paired differences controlling for wave.Regressing the paired difference on 36-hole total, controlling for wave, gives +0.0886 strokes per stroke of total (SE = 0.0431, t = 2.05, p = 0.041). Across the field's observed range of 132 to 170, that is 3.4 strokes of variation in how much harder Merion plays than its co-host: a predicted premium of 0.26 strokes for a player totalling 141 against 1.42 strokes for one totalling 154. This is the first ability gradient reported in this literature, and it qualifies the entire tier framework, including the version proposed in this paper. A venue's difficulty is not a scalar. Within a field spanning roughly six strokes per round of ability -a narrow band by any standard, consisting entirely of elite amateurs -Merion's premium nearly quadruples. The finding is consistent with the Pinehurst 2014 pattern ( §4.3), where the shorter-hitting field returned a higher cut score despite playing 913 fewer yards, and with Merion's architectural signature of small, crowned, severely contoured greens, which punish the steeper approach trajectory that a shorter player must use.Unlike the Pinehurst comparison, it is identified within a single field, so no cross-field scoring-level confound arises.Two implications follow. First, FSA+/-computed on elite fields understates what these venues ask of the broader golfing population, by an amount that varies by venue and is therefore not removable by any constant adjustment.",
+     "mark": "t = 2.05",
+     "note": "No effect size reported with this test."
     }
    ]
   },

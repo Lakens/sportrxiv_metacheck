@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "942_v1",
+  "947_v3",
   "948_v1",
   "950_v3",
   "951_v1",
@@ -358,6 +359,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1 file in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 1 file naming problem to fix.",
+   "findings": []
+  },
+  {
+   "id": "947_v3",
+   "title": "Measuring Championship Venue Difficulty in US Open Golf : A Cross-Dataset Analysis Using Adjusted Field Scoring Average, Formal Inferential Tests, Women's Open Results, and Amateur Stroke Play Data",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/947",
+   "published": "2026-10-13",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 2 repositories: https://doi.org/10.17605/OSF.IO/HQVAB (private); https://doi.org/10.17605/OSF.IO/HPQBX (private).\n-  We found 0 files in 2 repositories.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   },
   {

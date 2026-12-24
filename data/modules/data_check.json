@@ -132,6 +132,7 @@
   "1242_v1",
   "902_v1",
   "942_v1",
+  "947_v3",
   "948_v1",
   "950_v3",
   "951_v1",
@@ -25399,6 +25400,16 @@
      "detail": "1 column is empty or has a blank header."
     }
    ]
+  },
+  {
+   "id": "947_v3",
+   "title": "Measuring Championship Venue Difficulty in US Open Golf : A Cross-Dataset Analysis Using Adjusted Field Scoring Average, Formal Inferential Tests, Women's Open Results, and Amateur Stroke Play Data",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/947",
+   "published": "2026-10-13",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 2 repositories, so the checks did not see all their files: https://doi.org/10.17605/OSF.IO/HQVAB (could not be listed: private); https://doi.org/10.17605/OSF.IO/HPQBX (could not be listed: private).",
+   "findings": []
   },
   {
    "id": "1093_v1",
