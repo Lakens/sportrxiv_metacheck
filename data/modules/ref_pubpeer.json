@@ -133,6 +133,7 @@
   "902_v1",
   "923_v1",
   "926_v1",
+  "928_v1",
   "930_v1",
   "931_v5",
   "935_v1",
@@ -1006,6 +1007,32 @@
      "reference": "Dominski, F.H., R.A. Tibana, and A. Andrade, \"Functional Fitness Training\", CrossFit, HIMT, or HIFT: What is the preferable terminology? Frontiers in Sports and Active Living, 2022.4: p. 882195.",
      "link": "https://pubpeer.com/publications/EEDCF4144303D07FD8F00EAF5FBF0E",
      "note": "1 comment on PubPeer (by Arthrobacter citreus)"
+    }
+   ]
+  },
+  {
+   "id": "928_v1",
+   "title": "Who Benefits? Interindividual Variability in Exercise-Induced Cognitive Enhancement",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/928",
+   "published": "2026-06-15",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 3 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Button, K. S., Ioannidis, J. P., Mokrysz, C., Nosek, B. A., Flint, J., Robinson, E. S., & Munafò, M. R. (2013). Power failure: Why small sample size undermines the reliability of neuroscience. Nature Reviews Neuroscience, 14(5), 365-376.",
+     "link": "https://pubpeer.com/publications/1A49C6B369AF016708117C098A0E52",
+     "note": "5 comments on PubPeer (by Peer 1, Peer 2, Unregistered Submission, Peer 4, Epilachna gedeensis)"
+    },
+    {
+     "reference": "Erickson, K. I., Voss, M. W., Prakash, R. S., Basak, C., Szabo, A., Chaddock, L., Kim, J. S., Heo, S., Alves, H., White, S. M., Wojcicki, T. R., Mailey, E., Vieira, V. J., Martin, S. A., Pence, B. D., Woods, J. A., McAuley, E., & Kramer, A. F. (2011). Exercise training increases size of hippocampus and improves memory. Proceedings of the National Academy of Sciences, 108(7), 3017-3022.",
+     "link": "https://pubpeer.com/publications/6C7B8AF11ACC863EB9E83FC83343E0",
+     "note": "2 comments on PubPeer (by Chamaecrista pascuorum, Unregistered Submission)"
+    },
+    {
+     "reference": "Hedge, C., Powell, G., & Sumner, P. (2018). The reliability paradox: Why robust cognitive tasks do not produce reliable individual differences. Behavior Research Methods, 50(3), 1166-1186.",
+     "link": "https://pubpeer.com/publications/B5C273B5044909B3023D7BC8EF14D5",
+     "note": "1 comment on PubPeer (by Guillaume A. Rousselet)"
     }
    ]
   },
