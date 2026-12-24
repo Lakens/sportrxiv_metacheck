@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "899_v1",
   "900_v2",
   "902_v1",
   "903_v2",
@@ -563,6 +564,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "899_v1",
+   "title": "Being a Football Fan as My Antidote: An Autoethnographic Journey of Finding Identity and Community",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/899",
+   "published": "2026-06-03",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
    "findings": []
   }
  ]
