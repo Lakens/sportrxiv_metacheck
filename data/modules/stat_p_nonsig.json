@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "847_v1",
   "848_v1",
   "849_v1",
   "850_v1",
@@ -1006,6 +1007,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "847_v1",
+   "title": "Foam rolling improves postural stability and reduces interlimb asymmetry across surface conditions, but vibration provides no additional benefit in trained men: Foam rolling improves stability and reduces asymmetry",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/847",
+   "published": "2026-05-06",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 14 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {

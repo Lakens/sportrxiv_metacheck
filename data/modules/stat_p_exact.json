@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "847_v1",
   "848_v1",
   "849_v1",
   "850_v1",
@@ -2017,6 +2018,52 @@
     {
      "sentence": "p <0.01",
      "mark": "p <0.01",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "847_v1",
+   "title": "Foam rolling improves postural stability and reduces interlimb asymmetry across surface conditions, but vibration provides no additional benefit in trained men: Foam rolling improves stability and reduces asymmetry",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/847",
+   "published": "2026-05-06",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 7 imprecise *p* values out of 32 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "FR significantly reduced AP and ML sway velocity compared with control (p < 0.01), with no differences between FR and VFR (p > 0.05).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "FR significantly reduced AP and ML sway velocity compared with control (p < 0.01), with no differences between FR and VFR (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Surface instability increased all CoP variables (p < 0.05), with the largest effect on sway area, and no surface × condition interaction.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Levene's test confirmed the homogeneity of variances across all conditions (p > 0.05), validating the assumptions for the analyses performed.",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "No significant differences were found between the intervention groups for any variable (p > 0.05 for all comparisons) (Table 3).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In contrast, no significant differences between limbs were observed in either the foam rolling or vibration foam rolling conditions (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "No other interaction effects reached statistical significance for any variable (p > 0.05).",
+     "mark": "p > 0.05",
      "note": "imprecise"
     }
    ]
