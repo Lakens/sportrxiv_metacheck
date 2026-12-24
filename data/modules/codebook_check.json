@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "896_v1",
   "897_v1",
   "899_v1",
   "900_v2",
@@ -605,6 +606,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 18 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "896_v1",
+   "title": "Lower-body lean mass, not surface-EMG amplitude, tracks jump concentric impulse change in baseball athletes: a longitudinal cohort study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/896",
+   "published": "2026-06-09",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 103 extracted data columns.",
    "findings": []
   }
  ]
