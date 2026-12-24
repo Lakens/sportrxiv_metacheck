@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "841_v1",
+  "842_v1",
   "844_v1",
   "845_v1",
   "847_v1",
@@ -1215,6 +1216,22 @@
      "reference": "Koo, T. K., & Li, M. Y. (2016). A Guideline of Selecting and Reporting Intraclass Correlation Coefficients for Reliability Research. Journal of Chiropractic Medicine, 15(2), 155- 163. https://doi.org/https://doi.org/10.1016/j.jcm.2016.02.012",
      "link": "https://pubpeer.com/publications/D44337470654D361ED2CFAED903F21",
      "note": "1 comment on PubPeer (by Adrian Barnett)"
+    }
+   ]
+  },
+  {
+   "id": "842_v1",
+   "title": "Data rich but knowledge poor? The Data-CAPS framework to support data-informed practice and research in high-performance sport",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/842",
+   "published": "2026-04-29",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Weissgerber TL, Milic NM, Winham SJ, Garovic VD. Beyond bar and line graphs: Time for a new data presentation paradigm. PLOS Biology. 2015;13(4):e1002128. https://doi.org/10.1371/journal.pbio.1002128",
+     "link": "https://pubpeer.com/publications/88FDF1702D12B6237F437DCA47E43A",
+     "note": "21 comments on PubPeer (by Peer 2, Peer 3, Peer 4, Peer 5, Unregistered Submission, Peer 7, Peer 8, Peer 9, David Colquhoun)"
     }
    ]
   },

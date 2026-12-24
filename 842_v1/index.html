@@ -1,0 +1,2053 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Data rich but knowledge poor? The Data-CAPS
+framework to support data-informed practice and research in
+high-performance sport</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Data rich but knowledge poor? The Data-CAPS framework to support data-informed practice and research in high-performance sport">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/842_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/842_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Data rich but knowledge poor? The Data-CAPS framework to support data-informed practice and research in high-performance sport">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Data rich but knowledge poor? The Data-CAPS framework to support
+data-informed practice and research in high-performance sport
+</p>
+<p class="meta">
+2026-12-25 · Metacheck 0.6.1.32 · DOI 10.51224/sportrxiv.842
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>15</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 1 reference with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="fine">Fine <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>All papers that appeared to report data about people or animals that
+need an ethics statement contained one.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(15)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper appears to analyse data about people, from a source we
+could not identify, and it has an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Frequently, once data quality is assessed, it transpires that
+existing data are incomplete, inconsistent, noisy, lacking necessary
+context, or simply invalid.</p>
+</blockquote>
+<blockquote>
+<p>The scoping of the details (Stage ii: Capability) is essentially an
+audit of the available data infrastructure and personnel, as well as any
+pre-existing data if relevant, and likely requires greater input from
+data-domain expertise to ensure and maintain data integrity (Table
+2).</p>
+</blockquote>
+<blockquote>
+<p>Our intention is to describe what is required when organisations or
+collaborating Universities intend to use pre-existing data to address
+questions.</p>
+</blockquote>
+<p>Ethics statement:</p>
+<blockquote>
+<p>In university-led research projects, proposal evaluation may relate
+to the ethical approval process, but in some sporting organisations
+formal processes may not exist prior to data collection for day-to-day
+athlete support or longer-term research.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 72 of 93 references; 21 had no DOI. You cited 1 reference
+with comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Weissgerber TL, Milic NM, Winham SJ, Garovic VD. Beyond bar and line graphs: Time for a new data presentation paradigm. PLOS Biology. 2015;13(4):e1002128. https://doi.org/10.1371/journal.pbio.1002128</td><td class="dt-right">21</td><td>Peer 2, Peer 3, Peer 4, Peer 5, Unregistered Submission, Peer 7, Peer 8, Peer 9, David Colquhoun</td><td><a href="https://pubpeer.com/publications/88FDF1702D12B6237F437DCA47E43A" target="_blank">link</a></td></tr></tbody></table></div>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 72 of 93 references; 21 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 72 of 93 references; 21 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped. The notes below a table are read as well;
+the module tries to leave them out (see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>The collection and analysis of data continues to be increasingly prevalent in high-performance sport. However, the transformation of data into valuable knowledge that informs performance decisions can be limited for many reasons. We therefore present the Data Collection and Analysis for Performance in Sport (Data-CAPS) framework to support the adoption of a datainformed approach to improving athlete performance. The Data-CAPS framework is the first to span the entire data lifecycle in sporting applications and is underpinned by four fundamental considerations throughout: 1) athlete-centred design, 2) being data-informed, not data-driven, 3) the need to integrate expertise from sports and data domains, and 4) ensuring validity. The framework therefore considers the importance of conditions internal and external to the organisation, as well as the continuing importance of governance and culture throughout the lifecycle. This deliberately high-level framework is structured around four Stages that comprise a total of 10 Components, each of which provide guiding principles to enable versatile application across different sports, organisations, projects and objectives. Iteration through the Data-CAPS Components will support organisations in identifying methods and approaches relevant to their specific context, and can be used in tasks such as capability mapping, project planning or collaborative research design. The Data-CAPS framework is a novel contribution to ongoing efforts to enhance the quality and impact of data-informed support and research for those at the centre of high-performance sport: the athletes.</p>
+<h3>1. Introduction</h3>
+<p>High-performance sport, like many domains of life, has seen a rapid rise in technology adoption and consequent data accumulation [1] [2] [3] [4]. Many sporting organisations therefore appear data &#x27;rich&#x27; as they possess a wealth of observations that are intended to provide measures relevant to understanding athlete performance. However, competitive advantage from data does not come from capture alone; rather, it comes from being better than competitors at transforming these data to yield actionable information and knowledge. Sporting organisations are therefore developing and adopting systems of varying complexity to better manage, analyse and use data [5, 6], whether pre-existing or planned for collection, and whether intended for routine day-to-day athlete support or for longer-term research.</p>
+<p>For the purposes of this framework, we consider data to be recorded observations that are intended to provide measures relevant to athlete performance. We intentionally do not specify variables or types of data that should be included (or excluded) because that depends on many considerations (e.g. the specific performance question being posed, the rationale for the constructs and measures required to address that question, the validity of the measures, and more as we clarify in Stage i of the framework). A more detailed consideration of the definition of data is therefore beyond the scope of this work, and readers are directed towards other work that considers this as well as the progression from data to information and knowledge that has informed some of the terminology used in our framework [7] [8] [9].</p>
+<h3>1.1. Framework rationale</h3>
+<p>In our experiences across numerous high-performance sport settings, there is often a considerable gap between the apparent wealth of data within organisations and the transformation of that data into valuable knowledge to inform performance decisions. The reasons vary between and within organisations. Frequently, once data quality is assessed, it transpires that existing data are incomplete, inconsistent, noisy, lacking necessary context, or simply invalid. Data may also have been collected without sufficient legal or ethical authorisation to enable specific uses. These issues can be both caused and exacerbated by poor data hygiene and infrastructure, both of which may be a function of organisational culture, resources, or both.</p>
+<p>Where sufficient quality and quantity of data exist, data processing to yield actionable performance-relevant knowledge presents a subsequent challenge, contingent on possessing suitably diverse expertise to analyse, interpret and report. Even when these obstacles are overcome, data are often managed reactively to a given performance question. Authorisation, data collection/extraction, analysis and translation can then come at a considerable time and labour cost, by which point the performance question may be redundant or already partlyaddressed in a less data-informed manner.</p>
+<p>To proactively address the above challenges, we present the &#x27;Data-CAPS&#x27; (Data Collection and Analysis for Performance in Sport) framework. It is specifically intended for highperformance sporting organisations wishing to take a data-informed approach to improving athlete performance 1 , often in collaboration with academic expertise.</p>
+<h3>1.2. Framework context in relation to existing methodologies and frameworks</h3>
+<p>The Data-CAPS framework builds upon both cross-industry data science and sportspecific methodologies and frameworks that have emerged over the past three decades. Crossindustry approaches such as the Knowledge Discovery in Databases (KDD) process [10], Cross Industry Standard Process for Data Mining (CRISP-DM; [11]), and the Team Data Science Process [12] established foundational concepts including data lifecycle phases, iterative approaches, and the importance of business understanding [13]. Within sport, previous work has considered several phases of the whole data lifecycle, often secondary to a focus on technology. For example, Ofoghi et al. [14] proposed a framework to apply data mining techniques to elite sports performance data, while Ward et al. [15] developed a business intelligence framework for data to support decision making in professional sport. Torres-Ronda and Schelling [16] emphasised athlete-centricity and the critical role of interdisciplinary team collaboration in technology implementation, and Windt et al. [17] developed a framework specifically addressing decisionmaking prior to technology adoption. Schelling and Robertson [18] outlined processes for decision support system development, while Robertson et al. [19] provided technology quality standards through expert consensus.</p>
+<p>Table 1 presents a concise systematic comparison of the above frameworks across 13 dimensions spanning principles, processes, and implementation characteristics, enabling identification of their respective strengths and the gaps our framework addresses. Other sportfocussed frameworks exist that individually detail specific aspects or applications such as data analysis approaches [20], result prediction [21], analysis and visualisation in athlete management systems [22], tracking system data [23] or tactical analysis in soccer [24]. These will 1 It is not designed for other applications of data -whether internal or external to the organisation -such as, but not limited to, commercial, fan engagement, or gambling. be discussed where relevant in the context of the Data-CAPS framework&#x27;s Stages and Components (section 3). The cross-industry frameworks offer robust technical foundations but lack sport-specific considerations, and are typically intended to inform data-driven practices (e.g. data mining) rather than data-informed ones (see section 2.2). The sport-specific frameworks each address important considerations but are typically focussed on specific decision points -often with the focus on technology implementation -rather than the entire data lifecycle. Critical gaps identified in Table 1 include: no existing sport-specific framework spans the entire data lifecycle including prior to data collection, athlete-centred design has not been considered as a foundational concept integrated with governance throughout, philosophies are typically datadriven or not explicit rather than data-informed, required expertise and team structure is often assumed or unclear, and data validity is considered in parts but not systematically across the entire lifecycle. Torres-Ronda and Schelling [16] established important precedents including athlete-centricity as a technology consideration, interdisciplinary and transdisciplinary team collaboration, and validity as a vetting checkpoint for device selection. However, their framework centred on the critical process for technology implementation and vetting rather than providing comprehensive governance across the broader data lifecycle.</p>
+<h3>1.3. Framework aims and scope</h3>
+<p>The Data-CAPS framework is intended to be versatile across sports and organisations.</p>
+<p>Importantly, it spans the complete data lifecycle from consideration of purpose and capability prior to data collection or extraction, followed by analysis of data and translation of knowledge, as well as subsequent reflection and review. The framework is intentionally high-level; it considers key principles but intentionally does not prescribe specific methods as these must be selected in the context of various conditions internal and external to the organisation. This enables its application to a diversity of data types, performance contexts, and scales of organisation from small entities with few staff and limited infrastructure to well-resourced professional franchises and large national institutes. It is therefore capable of supporting both frequent operational decisions as well as less-frequent strategic decisions and organisational philosophies [15]. It can similarly help structure applied research projects between universities and sporting collaborators. A final virtue of the framework is that it provides a template against which current capacity and future plans can be mapped in both small and large organisations and projects. It has been designed to facilitate compliance with legal, ethical and organisational requirements while enhancing the quality and impact of data-informed support and research on those at the centre of high-performance sport: the athletes.</p>
+<h3>2. Four fundamental considerations that shaped the framework</h3>
+<p>Four fundamental considerations have informed the development (see full version history in Appendix A), design and underpinning structure (Figure 1) of the Data-CAPS framework. These are: (1) athlete-centred design, (2) being data-informed, not data-driven, (3) integrating expertise from sports and data domains, and (4) ensuring validity.</p>
+<h3>Figure 1.</h3>
+<p>Underpinning structure of the Data-CAPS framework. This includes the range of sports-and data-domain expertise spanning out from the athlete (and coaching staff) at the centre, and layers that influence the framework&#x27;s implementation and must be considered around it. The Data-CAPS framework is contained within the central white circle (&#x27;Data-informed sports performance practice&#x27;; see Figure 3): Components positioned nearer the centre of the framework require greater input from sports sciences practitioners (e.g. physiologists, psychologists, biomechanists, skill acquisition specialists), physiotherapists and other medical practitioners, whereas Components positioned further towards the periphery likely require greater input from data-domain expertise (e.g. performance analyst/data analyst, data scientist, data engineer as they progress outwards). Management and administrative expertise are also required (i.e. the interaction between the &#x27;Data-informed sports performance practice&#x27; and the external and internal conditions, as partly depicted by the culture &amp; governance layer) but these expertise requirements are not included on this visualisation that intentionally represents our third fundamental framework consideration: integrating expertise from sports and data domains.</p>
+<h3>2.1. Athlete-centred design</h3>
+<p>Our framework is intentionally athlete-centric in principle and design (Figure 1). While athlete-centred sports analytics has previously been conceptualised as individualisation of models and insight [25], we define it as prioritising the best interests of athletes in all data-related decisions [26]. While voluntary, informed, and specific consent is a condition of collecting and using athlete personal data, the high volume of data collection in high-performance sport raises challenges of consent fatigue and weak athlete bargaining power [1]. A combination of rationalised collection and system-level leadership can help address this challenge [26].</p>
+<p>The justification for any data collection must be communicated functionally to athletes, who should be able to understand when and how data will be, and are, used, and to access the data in question [26, 27]. There should also be system-level processes and governance to attend holistically to questions like the interests of third-party technology providers in athlete information and the implications of performance data practices within and beyond athletes&#x27; sports careers [1, 26]. An athlete-centred approach has previously been advocated for technology implementation decisions [16], but we extend this by emphasising that athlete interests must shape the entire data lifecycle, from the initial question definition through to the eventual knowledge dissemination.</p>
+<p>The Data-CAPS framework exists within a series of layers (Figure 1). External conditions are laws, regulations, funding and societal expectations, all of which are highly influential on sports organisations. Laws and regulations differ by geographical location and data type, and remain relatively fixed. Other external conditions, such as funding, are moderately dynamic (e.g. between seasons or Olympic cycles). Societal norms and expectations have a reliable foundation [28] but can be significantly influenced by unpredictable events.</p>
+<p>Organisational culture is a key factor that can either facilitate or impede technology adoption [29]. Even with an ideal implementation of our framework, technical sophistication and proficiency are insufficient without cultural receptivity. All staff must value both the potential for relevant, valid data to inform their decision making and practice the importance of all associated considerations such as integrity and compliance. This applies at all levels including those working &#x27;on-the-ground&#x27; and those in leadership positions and making strategic decisions, including funding and recruitment. Establishing a data-informed culture in sporting environments that may have a traditional and/or heavy reliance on skilled intuition [30, 31] can be challenging, and it is crucial that this is complemented with an athlete-centric culture where there is athlete authorisation and high-integrity management of relevant, valid data.</p>
+<p>Governance ensures effective implementation through oversight, auditing and redress.</p>
+<p>While data governance has occasionally been considered in sports data narratives or frameworks [32] it has only more recently been explicitly identified as central [1, 4, 26]. The internal conditions include aspects such as systems, policies, practices, and athlete expectations. These interact with the external conditions, culture and governance to support the effective &#x27;Data-informed sports performance practice&#x27; that is the focus of the Data-CAPS framework (Figure 1). Clear, appropriate and pragmatic athlete-centric data governance is therefore reflected as a crosscutting layer around our entire framework, not a discrete stage, forethought or afterthought.</p>
+<p>Effective governance will ensure that what is actually done in practice, not just what exists in policies, rules or documents, is appropriate and aligns with the culture and conditions.</p>
+<h3>2.2. Being data-informed, not data-driven</h3>
+<p>Organisations should strive for a data-informed rather than data-driven approach [33].</p>
+<p>While data can support efficiency in high-performance sport environments, it is crucial that data do not drive decisions; rather, they should be used to provide additional information and knowledge to guide decision making [33], reducing speculation and guesswork [34]. A major reason for this is that the experiential knowledge of coaches and others within multidisciplinary performance teams remains a highly valuable resource that often cannot be captured by data, risking decisions biased toward what can be measured [31, 34]. This parallels evidence-based medicine, where clinical expertise must be integrated with the best available scientific evidence to ensure practice is appropriate for an individual patient [35]. In data-informed sport, organisations must effectively integrate skilled coaching intuition, scientific evidence, and information derived from athlete data rather than deferring uncritically to any single source, and this requires a range of expertise.</p>
+<h3>2.3. Integrating expertise from sports and data domains</h3>
+<p>To successfully achieve data-informed practice in sport, a genuine interdisciplinary/interprofessional (rather than multidisciplinary/multiprofessional; [16, 36, 37]) combination of expertise is required [14, [38] [39] [40]. Expertise from a wide range of disciplines is needed for implementation of the Data-CAPS framework to be effective and legitimate, particularly regarding the wider context of relevant legal, ethical and societal issues that are implicated by such projects, as indicated by the framework&#x27;s outer layers (Figure 1). However, this fundamental consideration is specifically referring to the integration of sports sciences (including medical) and data science expertise within the &#x27;Data-informed sports performance practice&#x27; (Figure 1).</p>
+<p>The Data-CAPS framework visualises this &#x27;Data-informed sports performance practice&#x27; as progressing from athlete-facing staff with greater sports-domain expertise (towards the centre; Figure 1) to non-athlete-facing roles with greater data-domain expertise (towards the outside). We use these two broad terms intentionally. Sports-domain expertise (beyond coaching staff, depicted separately around the athlete) includes numerous sports sciences and medicine skillsets that may relate to physiology, psychology, biomechanics, skill acquisition, physiotherapy, sports medicine, and more. Data-domain expertise for sports performance applications also includes numerous skillsets [40] that may relate to data audit, systems architecture and engineering, wrangling and curation, analysis, statistics, modelling and machine learning, and more.</p>
+<p>Windt et al. [39] presented an excellent perspective with the data scientist(s) sitting as an additional layer of support to others in a sporting multidisciplinary team. This structure enables data scientists to support integration that informs decision-making and allows others to focus on their core expertise [39]. However, even this perspective may over-simplify required skillsets, lumping diverse data-domain roles under that of an overworked and under-skilled &#x27;data scientist&#x27;.</p>
+<p>We therefore broadly refer to the three key role families determined by Fayyad and Hamutcu [41]: data analysts, data scientists and data engineers. It is unreasonable to expect that a single individual -the so-called &#x27;data science unicorn&#x27; -will possess mastery across all required competencies, as has been critiqued in the broader data science literature [41] [42] [43] [44].</p>
+<p>Data science has been proposed to require a team effort [42, 43, 45, 46], and applications in sport are no exception. In practice, terms for specific roles in high-performance sport organisations are sometimes used interchangeably (e.g., data analyst/scientist/engineer across similar sporting job descriptions) and remits may overlap (e.g., performance analysis, biomechanics and skill acquisition expertise required for a &#x27;movement scientist&#x27;). Ultimately, a broad range of expertise is required for successful implementation of data-informed practice.</p>
+<p>Whether this comes from a few sufficiently skilled people with diverse skillsets or many with specific skillsets depends on organisational size, resources, and priorities. This will affect the timescales for achieving outcomes and can affect outcome quality; the Data-CAPS framework can help organisations identify specific skillsets required when hiring.</p>
+<h3>2.4. Ensuring validity</h3>
+<p>The validity of data used to address performance questions is fundamental to athletecentred design [26] and therefore to the Data-CAPS framework. It is not appropriate to collect data lacking validity, and athletes should be able to trust that any data collected are both necessary and valid [26, 47].</p>
+<p>Validity is a complex, context-dependent concept comprising numerous types [48]. A detailed discussion of validity is beyond our scope, but many such articles exist in sports sciences contexts [17, 18, 49, 50]. Ultimately, the Data-CAPS framework aims to establish and maintain validity throughout the entire data lifecycle. At a high level, we consider validity through three phases: measurement, analysis, and interpretation (Table 2).</p>
+<p>Crucially, our four fundamental considerations discussed in this section are not 2) will be considered in more detail where relevant in each of the 10 Components as we now introduce the Data-CAPS framework.</p>
+<h3>3. The Data-CAPS framework Stages and Components</h3>
+<p>Having established the rationale, context, aims and scope of a framework that encompasses the entire data lifecycle for performance-focussed questions in high-performance sporting organisations (section 1), and then introduced the four fundamental considerations that shaped the underpinning structure around the framework (section 2), we will now discuss the Data-CAPS framework that sits within the &#x27;Data informed sports performance practice&#x27; section of this structure, as visualised in Figure 1.</p>
+<p>The framework is firstly divided into four Stages: i) Purpose, ii) Capability, iii) Analysis, and iv) Translation. These can be viewed as the four quadrants, working clockwise from 12 o&#x27;clock (Figure 2). Importantly, the vertical and horizontal divisions delimit different foci: 2). It must be led by sports-domain expertise. The scoping of the details (Stage ii: Capability) is essentially an audit of the available data infrastructure and personnel, as well as any pre-existing data if relevant, and likely requires greater input from data-domain expertise to ensure and maintain data integrity (Table 2). Implementing the details (Stage iii: Analysis) relates to the curation, analysis and modelling of data, and while likely led by data-domain expertise to ensure analytical validity, it also requires input from sports-domain expertise to ensure the face validity of outputs (Table 2). Implementing these outputs back into the big picture (Stage iv: Translation) ensures that knowledge generated from the analysis is appropriately translated back into practice, again requiring sports-domain expertise to ensure face and ecological validity (Table 2). Although only a very low-resolution representation, this breadth of expertise is evident when the 10 Components of the framework are viewed within these four Stages (Figure 3). Consistent with our underpinning structure (Figure 1), Components requiring greater input from sports-domain expertise are positioned nearer the centre, whereas Components requiring greater input from data-domain expertise are positioned nearer the periphery. Sports-domain expertise is clearly a priority to both initiate (Stage i) and complete (Stage iv) the process of informing a performance question with data [24], while greater interdisciplinary/interprofessional collaboration with datadomain expertise is required in the intermediate Components in Stages ii and iii (Figure 3). The Data-CAPS Stages and Components are visualised working clockwise from 12 o&#x27;clock (Figures 2 and 3). However, it is crucial to note that this is not intended as a simple unidirectional process. There is likely considerable overlap and iteration, similar to the crossindustry CRISP-DM model [11], the de facto standard for mining projects [51] whose circular representation explicitly symbolises a non-strict sequence of phases [11], a principle also discussed by Schelling and Robertson [18] in a sporting context. Aside from the depicted iterative interaction between the three Analysis Stage (iii) Components ( 7-9</p>
+<h3>3.1. Stage i: Purpose</h3>
+<p>Stage i of the Data-CAPS framework relates to clearly specifying, and justifying the rationale for, the intended use of the data: should we do this? It comprises (1) question definition, (2) construct identification and (3) data &amp; analysis selection. In addition to being general good practice -and often already done well in applied sports sciences -the overarching principle is that all decisions relating to data collection from athletes must be clearly justified [26]. If the purpose is clear, specific and justified, and the data obtained are relevant and accurate, then the decision about whether to collect these data should be easier to make.</p>
+<h3>3.1.1. Component 1: Question definition</h3>
+<p>A clear question that defines the scope for all subsequent Components must lead the process. In practice, the question is ideally driven by coaching staff and should avoid ambiguity or inaccuracy that may affect subsequent decisions, before being agreed by all involved.</p>
+<p>Being question-driven is not a new concept in applied sports sciences, and many sports data narratives have discussed its importance [2, 5, 16, 17, 33, 38]. However, it can still be overlooked, especially when data mining and/or proceeding without sports-domain expertise. As evident in this Component&#x27;s location nearer the framework&#x27;s centre (Figure 3), sports-domain knowledge is essential to ensure that questions are relevant and that subsequent actions are implementable in practice. The scale and focus of the question will depend on the maturity and size of the organisation, and the expertise of those contributing to its definition.</p>
+<p>Clearly and carefully defining the question sets the necessary foundation for athletecentric practice [26], avoiding a &#x27;collect everything&#x27; approach [1, 4, 47]. This ensures that what is necessary is collected -even if this includes additional measures that are required to contextualise the primary measure -rather than just what is possible or is routinely collected.</p>
+<h3>3.1.2. Component 2: Construct identification</h3>
+<p>Having specified the question, the constructs -not data -that need quantification should next be identified. In practice, this should be relatively straightforward if the question has been well defined, and it helps to avoid questions and projects being driven by shoehorning in available or easily collectible data.</p>
+<p>Construct identification is intentionally a separate Component because it must precede the determination of the data that will quantify these constructs, and certainly the investment in any technology [33]. Contributors to this Component depend on the question and organisation, but it is again likely led by those with greater sports-domain knowledge (Figure 3). Athletes involved in decision making, such as those in leadership groups or certain individual sports, may also contribute. A key guiding concept is further establishing rationale and validity -why is the measurement of certain constructs necessary to address the question of interest? Evidence here can take a variety of forms: coaches&#x27; experiential knowledge is valuable because highperformance sport knowledge often lies with coaches who are typically ahead of academic literature. The next Component is typically when scientific evidence is required to support the relevance and accuracy of variables used as construct measures.</p>
+<h3>3.1.3. Component 3: Data and analysis selection</h3>
+<p>Component 3 completes the Purpose Stage as it selects the measures that will quantify the constructs identified in Component 2 and determines how they will be used to address the question posed in Component 1. In practice, this is likely considerably more time-consuming than Component 2 because the fundamental consideration of validity (section 2.4) is crucial to consider: do these data appropriately and accurately quantify the constructs and does the proposed modelling approach ensure analysis validity?</p>
+<p>Component 1 initiated measurement validity considerations with ecological validity, while Component 2 added construct validity. Component 3 then builds on this by considering content, face, ecological, and criterion validity -the latter being particularly important when new technology and/or field-based measures are used -and it also initiates analytical validity considerations (Table 2). A further aspect interacting with validity is the sensitivity of a measurement; for more sensitive or intrusive measurements, higher scrutiny of the rationale and validity should be applied. Such appraisals are likely the responsibility of the panel reviewing proposals (see section 3.1.4).</p>
+<p>The identification of data that validly measure a construct of interest is not trivial. Poor quality data are unfortunately common in practice [18]. Establishing the validity and reliability of data -especially from large pre-existing datasets -is a time-consuming and challenging undertaking [38], but this cannot be an excuse. Component 3 is therefore also when technology should be carefully evaluated to appraise whether it is suitable for the intended purpose, for example using existing frameworks such as the four-question approach proposed by Windt et al. [17]. Well-trained sports scientists must apply such due diligence before adopting any new technology or methods [3, 23, 33, 49] or proposing to use data from existing technology and methods that have been routinely used in practice but not previously evaluated. Ideally, evaluation is undertaken in-house for the specific application and environment, by the intended users, and includes a validity and reliability assessment [16, 49]. This ensures that identified measurement errors are context-relevant [19] rather than generic estimates from scientific literature or manufacturers. Informed adoption decisions can then be made, ideally incorporating specific a priori thresholds that reflect analytical goals and the change that would need to be accurately detected [22, 52].</p>
+<p>An additional data selection consideration is the necessary context to ensure maximal data value [2]. In dynamic sporting environments, numerous contextual factors can influence measured datapoints: who collected the data, which protocol was used, the weather conditions, the athlete&#x27;s &#x27;state&#x27;, and many other factors [49]. This is important for prospective data collection; although not collected as primary for the construct of interest, this information provides necessary context -fundamentally this contextual information is metadata.</p>
+<p>There must still be a rationale for collecting such metadata, but those evaluating proposals must appreciate the value of additional context necessary for a more complete and accurate understanding in subsequent analyses and models (Stage iii).</p>
+<p>Component 3 also comprises the identification of appropriate data analysis methods.</p>
+<p>This requires greater data-domain expertise to facilitate analytical validity, as indicated by the extension of this Component further towards the periphery (Figure 3). Data analysis and modelling methods should be proposed to enable evaluation (see next section) of their suitability to address the question of interest with the selected data. These likely relate to the general modelling approach, and rationale for it, rather than specific details such as model hyperparameters that may only be finalised during the Analysis Stage (iii). Consistent with our high-level approach, we propose principles rather than specific methods, and those relevant to data modelling decisions will be further discussed in Component 8 (section 3.4.3).</p>
+<h3>3.1.4. Proposal evaluation</h3>
+<p>A proposal must be developed and approved through organisational systems prior to data collection or extraction. This is not a numbered Component; in practice it reflects a necessary interaction between the &#x27;Data-informed sports performance practice&#x27; and the outer layers (Figure 1), including the governance processes. Again, we do not propose specific processes given our high-level approach. All scoping elements of the framework (Stages i and ii; Figure 2) likely contribute to a proposal, but how and where it occurs, and whether it comprises one or multiple phases, may depend on internal factors. Ultimately, the legitimacy of what is proposed must be approved within the numerous internal and external conditions.</p>
+<p>In university-led research projects, proposal evaluation may relate to the ethical approval process, but in some sporting organisations formal processes may not exist prior to data collection for day-to-day athlete support or longer-term research. In collaborative projects between universities and sporting organisations, questions and delays often arise while data access and use is assessed, data ownership is queried, and/or data-sharing, intellectual property (IP) and publication agreements are established. While some sports data science papers and frameworks touch on data security and privacy rights [18] these are often peripheral rather than integrated. Only recently have these necessary processes been more openly acknowledged [1, 4, 26], and they must be considered during the scoping Stages.</p>
+<p>The proposal must reflect the three Stage i Components to enable an informed decision about the legitimacy of data collection or extraction, helping reduce data to what is necessary and valid. This approach parallels developments in research ethics more broadly, where institutional review processes provide systemic oversight that complements rather than replaces individual consent. The decision is seldom black-or-white, making panel composition and expertise critically relevant. Organisations are encouraged to explore independent governance panels for reviewing proposals, ideally including athlete or ex-athlete representation. This aligns with approaches used in population data science where the public are represented on governance panels [53] and with athlete rights frameworks emphasising representation in decisions affecting athlete data [54]. Ultimately, this provides expertise that may improve research while minimising unintended consequences for athletes. Panel composition should also include data science representation, particularly as the proposed analysis and modelling methods should form part of the proposal. While developing such procedures takes time initially (much like new infrastructure; Component 5), proactive adoption of efficient proposal processes should not limit appropriate practice and supports athlete-centric data governance [26]. This process also supports important governance considerations regarding the business case and potential return on investment. For example, it could inform decisions related to purchasing new technology or -in organisations requiring better data storage systems -to infrastructure and/or personnel (Stage ii: Capability).</p>
+<h3>3.2. Stage ii: Capability</h3>
+<p>&gt;Stage ii: Capability</p>
+<h3>3.2.1. Component 4: Data audit</h3>
+<p>This broad term could be interpreted in various ways. Our intention is to describe what is required when organisations or collaborating Universities intend to use pre-existing data to address questions. In practice, this can be a thankless task of determining where all data are stored, how they have been transformed from raw form, and associating them with necessary contextual metadata.</p>
+<p>The aim of Component 4 is to minimise dataset gaps and maximise data integrity, adding to validity considerations by appraising technology, user, and context to evaluate measurement accuracy (Table 2). In many sporting organisations, this requires extensive auditing across numerous systems in various forms (paper copies, local hard drives, cloud-based platforms, etc.). As improved infrastructure and personnel are established, ongoing storage should become clear and logical, removing the need for such audits once historical data are transferred to appropriate systems.</p>
+<h3>3.2.2. Component 5: Infrastructure and personnel audit</h3>
+<p>Component 5 audits data infrastructure and personnel with data-related responsibilities.</p>
+<p>For projects using both newly captured and pre-existing data, it likely runs in parallel with Component 4 to address two key questions: where are all data stored, and how and where will all future data be stored? The maintenance of data integrity through storage indirectly supports validity (Table 2) since validity would be undermined if data were corrupted, lost, or inadequately secured.</p>
+<p>Effective structures must be in place to store and process the often many data streams in high-performance sport [15, 32]. Combining data from different sources effectively without creating silos is challenging [16, 17], and is where many sporting organisations struggle, including those in apparently more advanced sports like soccer [40, 55]. Silos created by inefficient data management and duplicate information systems limit insight generation, whereas one common platform reduces interoperability requirements and facilitates enhanced integrated analysis [3, 16, 32]. Raw, read-only data from all sources can ideally be stored in one platform, with clear policies ensuring compliant and secure storage and access [3, 19, 56]. An appropriate information security management system (ISMS) defining and managing necessary controls sensibly protects data confidentiality, availability, and integrity from threats and vulnerabilities. This helps to ensure compliance by design, limiting the need for additional audit or approval processes when decisions require data-informing under time-pressure, as is often the case in high-performance sport.</p>
+<p>Data storage platforms can be developed or purchased through in-house personnel, external consultants, or third-party athlete management systems [17], but must accommodate new data if new technology is added [3]. Cost is clearly an issue as start-up and ongoing infrastructure costs, alongside human resources, must be considered [5, 40]. Questions pertaining to data storage -that intersect with data integration, collection, hygiene, curation, analysis, interpretation and dissemination -are paramount, but equally as important are the personnel responsible for maintenance and operation of the storage systems.</p>
+<p>Larger organisations valuing analytics will likely resource numerous staff in various datafocussed roles under the general data analyst, data scientist and data engineer families [41].</p>
+<p>Smaller organisations may seek to upskill sports scientists in data and system-related tasks [5], risking additional burden on already full workloads and generalists attempting roles outside of their primary expertise. Consistent with our third fundamental consideration (section 2.3), organisations must prioritise their requirements or ideally build teams with complementary expertise and clear understanding of role boundaries rather than seeking &#x27;unicorns&#x27; [41] [42] [43] [44] [45] [46].</p>
+<p>These teams should be supported by initiatives to remove barriers to interdisciplinary collaboration that can result from different terminology, methodologies, foundational knowledge, and cultural influences [57]. The same principle applies to data-informed research projects between sporting organisations and universities. Researchers cannot be expected to master the entire skillset radius; required skills for a given project should be identified in advance, and collaborators spanning appropriate expertise should be identified and given ample support to collaborate effectively.</p>
+<p>Organisations must carefully consider data storage design and role [32] and ultimately determine the complexity of system that they are ready for [18]. If they have the required expertise and finances, the aim should be avoiding technical debt by designing compliant, efficient systems. While some larger and more advanced sporting organisations possess complex and appropriate data architecture design patterns, many smaller and/or less advanced organisations could likely realise considerable benefit from improved database quality and use. Other data architecture design patterns (e.g. data warehouses, data lakes, data lakehouses) may eventually offer value as the breadth and volume of data within an organisation grows, but a detailed discussion of these is beyond our scope. Although not fully evident on Figure 3 given the parallel nature of Components 4 and 5, architecture design decisions should be informed by expertise spanning the full range because the primary users of such systems -likely data analysts and/or sports scientists -contribute important contextual expertise to design. This will help ensure the most fit-for-purpose system and buy-in from all, supporting a data-informed culture and increasing likelihood of processes adherence, further minimising risks to athlete data security.</p>
+<h3>3.3. The collection/extraction of data</h3>
+<p>If Stages i and ii have been appropriately undertaken, data collection and/or extraction should be straightforward as the necessary data are clearly defined, justified and approved, with all related processes established. Sports sciences practitioners should be well-trained in bestpractice data collection principles, but due care must still be ensured given applied measurement challenges [3]. Careful, appropriate data collection enhances data integrity and reduces subsequent data wrangling and curation burden [17], while concurrent collection of necessary contextual metadata supports data completeness.</p>
+<p>As multiple people may be involved in data collection, transparency and reproducibilityand appropriate documentation thereof -are crucial. The interpretation of information from even the most sophisticated data storage platform is only as good as the raw data within it [32], meaning all Stage ii investment is wasted if data integrity is not ensured at collection.</p>
+<h3>3.4. Stage iii: Analysis</h3>
+<p>Stage iii of the Data-CAPS framework aims to ensure complete transparency of everything that is done to the data post-collection. In practice, this means that all processes applied to the raw data should be fully reproducible. Having established potential data validity in Stage i, we envisage Stage iii as maintaining validity (integrity) of the data through its (6) wrangling and curation, (7) analysis and visualisation, and ( 8) modelling (Table 2).</p>
+<p>While reproducible, script-driven and documented analysis from read-only raw data has become standard practice in other domains [58, 59], such procedures remain less common in applied sport where analysis is often spreadsheet-based with manual input [50, 55]. Numerous resources outline key features of reproducible research (e.g. [58, 60, 61]). Many guides and conventions exist that address best practice in raw data storage and structure, scripted data curation, transformation, analysis, and related tasks (e.g. [50, [61] [62] [63] [64]) that organisations can adopt or adapt. Consistent with our approach throughout, we address this as a high-level principle: transparent reproducible analysis is crucial, but specific methods are beyond our scope. Our three Components within this Stage are broadly aligned with the &#x27;tidy data&#x27; approach [62].</p>
+<p>In high-performance sport, broader data and method sharing may not be possible (owing to confidentiality) or preferred (owing to competitive advantage considerations), but we maintain that reproducible analysis methods are highly valuable within these environments because the greatest beneficiary of adopting reproducible research practices is often oneself [65]. Other options such as synthetic data [66] also exist to facilitate wider sharing if desired and appropriate.</p>
+<p>Given that different staff often contribute to varying stages in the data lifecycle, and the relatively frequent turnover of personnel in high-performance sporting environments, complete data transparency within the organisation is imperative for data integrity. Staff must be able to trace how raw data have been transformed into the insights that ultimately inform knowledge dissemination to coaches and athletes [16]. This general approach is consistent with systemic calls for improved transparency in sports and exercise sciences research [56, 67, 68] and evidence that the majority of sports medicine publications lack necessary reproducibility resources such as protocols, data, or analysis scripts [56, 69].</p>
+<p>Finally, and crucially, Stage iii requires a genuine interdisciplinary/interprofessional collaboration of sports-domain, mathematical and statistical, and computer science expertise [46, 70], as illustrated by the combined three Components spanning the full framework radius and the circular arrow between them (Figure 3). While we can and should endeavour to upskill sports sciences practitioners in data management and analysis, we must remain mindful of the &#x27;unicorn&#x27; (section 2.3): such work should be led by those with sufficient data expertise, provided that integration with sports practitioner expertise ensures appropriate contextualisation [23, 47]. This mitigates against the risks that statistical methods or machine learning models are applied in ways that violate fundamental mathematical or statistical assumptions [71], and that complex models are applied in ways that overlook or fail to properly reflect fundamental applied and/or scientific sporting principles.</p>
+<h3>3.4.1. Component 6: Data wrangling and curation</h3>
+<p>While numerous terms are often used either interchangeably or to describe specific processes within this Component, we broadly refer to the hygienic preparation of data prior to any analysis or visualisation, including tidying, transforming, linking, harmonising, and related tasks. Our interactions with data scientists working in sporting organisations confirm wellestablished observations [62, 72, 73] that data wrangling and curation can occupy a large proportion of their time. In practice, this work is best conducted as an objective, scripted process on read-only raw data, but even in apparently more &#x27;data-advanced&#x27; sports such as soccer, spreadsheets remain the most popular solution for data wrangling [55].</p>
+<p>The shift to fully reproducible, transparent script-driven processes is often constrained by resources (specifically expertise), typically as a function of financial limitations and consequent strategic decisions. This task is most efficient when performed by those with data science expertise, for whom it is often relatively straightforward. However, data wrangling and curation can be highly dependent on the nature of the sport; nuanced knowledge of rules and competition formats prove invaluable for ensuring data hygiene [14]. At minimum, basic sportsdomain knowledge, or input from someone with such knowledge, is crucial to maintain data integrity, providing further validity protection by identifying artefacts missed during data collection and ensuring these do not persist in the database.</p>
+<p>In our experience, some sports sciences graduates are developing stronger data wrangling and curation skills and becoming increasingly capable of undertaking this work.</p>
+<p>Nevertheless, this Component is often where the documented lineage breaks down, rendering the reproducibility of outputs impossible. Improving workflows in prior Components should reduce the demand of wrangling and curation tasks and help ensure data integrity. This will enable the relevant staff to spend less time here and more on the subsequent Stage iii Components. However, wrangling and curation will always likely remain crucial [73], especially in applied sports organisations given the varied nature of data collected.</p>
+<h3>3.4.2. Component 7: Exploratory data analysis &amp; visualisation</h3>
+<p>This Component is where the data begin to be explored in the context of the original question posed in Component 1. In practice, exploratory data analysis (EDA) typically involves the creation of summary statistics and visualisations, and it often overlaps with data wrangling and curation (Figure 3), as it can be fundamental to identifying features that are erroneous, or that require transformation or harmonisation.</p>
+<p>A sound understanding of basic statistics and data visualisation is important [64], and such skills should be possessed by appropriately trained sports sciences graduates. Provided that data curation and wrangling has been performed appropriately, such personnel can lead this Component. The original question must remain the focus throughout [64], and data must be explored in that context. This does not preclude more exploratory investigations, but the question must necessitate that, and such use of data must be approved. Data use has only been sanctioned for the purposes approved in the scoping proposal (section 3.1.4); using data or analysis methods not determined in Component 3 is illegitimate and undermines athlete-centric, system-led governance [26].</p>
+<p>In data-rich organisations with well-established data architecture, personnel, and curation processes (Components 4-6), the current Component can be performed with relative immediacy and used for a &#x27;fast&#x27; analysis [74] to inform daily training decisions, particularly if effective pipelines are created. This is evident in soccer, where EDA (albeit typically spreadsheetbased) is the most employed analytical approach [55]. In contrast, modelling is considerably less prevalent, perhaps due to limited relevant skills and expertise, but possibly also attributable to insufficient high-quality data [55], particularly when compared with other domains that possess considerably greater volumes of data.</p>
+<h3>3.4.3. Component 8: Data modelling</h3>
+<p>With the continued growth of data in high-performance sport, the scope for more complex data modelling also increases. In practice, statistical and machine learning models can help address complex &#x27;slower&#x27; questions to inform longer-term strategic decisions and organisational philosophies, and may also inform the approaches used in day-to-day &#x27;fast&#x27; analyses [15, 74].</p>
+<p>This Component strongly aligns with our fundamental consideration of integrating sportsand data-domain expertise (section 2.3). Statistical and machine learning expertise are crucial to appropriately model concepts that are common in applied sport research, such as dependence of observations [5] and complex longitudinal datasets [17, 75] that often comprise time-varying confounders. Statistical expertise is also likely required to address the uncertainty in predictive accuracy [20] given the often-small datasets relative to other fields where similar modelling approaches are typically applied. Relative merits of the application of different machine learning approaches to sporting data (including accounting for the contextual metadata when appropriately captured) have been discussed extensively (e.g. [20, 21, 63, [76] [77] [78] [79]) and are beyond our scope. However, the question and context must still drive the choice of modelling methods to ensure validity [14]; sports-domain expertise is required to appropriately consider &#x27;real-world&#x27; mechanisms and constraints that are paramount to modelling and applicationrelated decisions.</p>
+<p>Combined expertise will ultimately facilitate an appropriate balance of analytical and face validity (Table 2), yielding parsimonious models that are sufficiently complex, yet interpretable [80]. Model outputs must be communicable to, and actionable by, the intended end-users. This may inform data-expertise-led decisions regarding trade-offs such as imprecision versus inaccuracy or parsimony versus accuracy [18]. Ultimately, sports-domain expertise leads decisions on what to include, while data-domain expertise leads decisions on how these are included. The most useful models for addressing performance questions in sport will emerge when these domains of expertise are effectively integrated.</p>
+<h3>3.5. Stage iv: Translation</h3>
+<p>Stage iv of the Data-CAPS framework aims to create information and knowledge from the modelling and analysis outputs, and to disseminate this to inform decisions and impact practice.</p>
+<p>This Translation Stage emerges from the Analysis Stage (iii) rather than constituting a distinct transition (Figure 3), and while it could be considered a single Component, we have purposefully divided it. Information creation, visualisation and interpretation (9) requires some data-domain expertise to create reports, dashboards and visualisations before these are interpreted within the relevant context by those with more sports-domain expertise, before knowledge dissemination (10), typically back to coaches and athletes, occurs. The effective sports scientist must digest and interpret information in Component 9 before conveying it in the most appropriate means in Component 10, as validity remains a fundamental consideration until the very end of the process (Table 2).</p>
+<h3>3.5.1. Component 9: Information creation, visualisation &amp; interpretation</h3>
+<p>This Component supports the presentation of the information obtained from the data with maximum clarity in the context of the question posed. In practice, it aims to ensure that any results communicated can be accurately understood by end users, addressing validity during interpretation. While highly complex modelling may have occurred in Component 8, this must be translated into information and knowledge that supports the conveyance of key messages to coaches [17]. Technically valid analyses that are misunderstood or misapplied through ineffective summarising or visualisation ultimately render all prior Components futile [3, 16].</p>
+<p>Interpreting the relevant information from model outputs and creating effective visuals to enable the development of narratives through them is important. This can be achieved through interactive dashboards that allow exploration, manipulation, and filtering of outputs to facilitate further conversation [15]. Clarity and meaningfulness must be guided by the intended audience, not by the person designing the outputs [81, 82], and interaction with those closer to the centre of the framework is therefore essential. Many excellent resources support data visualisation in applied sporting and other contexts (e.g. [22, [81] [82] [83] [84] [85] [86] [87]). All visualisations must continue the theme of validity and data integrity (Table 2), ensuring honesty in what is presented, without creating actual, or apparent, biases. Of equal importance is the interpretation of these outputs to translate them into actionable insight. This was previously facilitated by sports-domain expertise inputting to prior modelling decisions, but sports-domain expertise likely leads the process once more to support face validity in what is presented. This ensures that information is interpreted within the relevant context, best enabling subsequent dissemination of the resulting knowledge.</p>
+<h3>3.5.2. Component 10: Knowledge dissemination</h3>
+<p>This final Component is where the knowledge gained from Stage iii is fed back into the applied decision-making process to impact practice. In practice, this could range from relatively &#x27;fast&#x27; feedback to coaches and athletes through conversation and concise, actionable messaging prior to receiving visualisations and data -if they want those at all -to &#x27;slower&#x27; strategic considerations that may involve multiple staff and relate to longer-term decision-making and planning.</p>
+<p>Similar to the point discussed in Component 9 -but essentially fundamental in all prior Components -if this Component is not effective, then all prior Components are futile, no matter the complexity or completeness with which they have been achieved. Also consistent with our high-level approach throughout the Data-CAPS framework, we cannot prescribe exactly how work undertaken in this Component should be implemented, but it should be led by sportsdomain expertise (Figure 3). Visualisations and reports created in Component 9 should be interpreted in the current context by those with relevant sports-domain expertise to inform decisions related to the question initially posed in Component 1 [88]. The organisation-and context-specific methods to most effectively disseminate this new knowledge back into practice will likely have been determined by practitioners who have developed trusted relationships with athletes and coaching staff through considerable time and effort [15].</p>
+<h3>3.6. Reflection &amp; review</h3>
+<p>We felt this was important to visualise on the framework rather than assuming it as implicit good practice. This process includes reflection amongst all those involved to evaluate the effectiveness of the systems and processes used throughout the framework, and to consider refinement for future data-informed questions. There may also be opportunity for transfer: what was learned that could be applied to other organisational aspects and -in larger institutes engaging with multiple stakeholders or sports -what could translate more widely? Furthermore, there is a need to continue monitoring relevant data to evaluate efficacy of decisions made as outcomes of the process, and to monitor their impact [33, 63]. Assessing the impact of the datainformed responses to original questions may not be short-term, but it is necessary to assess efficacy of implementations into practice or strategy based on knowledge gleaned from the data.</p>
+<p>This aligns with the iterative nature of data-informed work emphasised throughout, learning from each cycle to improve subsequent ones.</p>
+<p>Governance review (two-way red arrow; Figure 3) is important to evaluate the alignment between the data and processes used in Stage iii and the initial purpose proposed in Stage i, as well as any developments that have transpired in the meantime in external and internal conditions. This athlete-centric data governance practice [26] should include review of Stage iv outputs in the context of the question originally posed, ensuring that data were only used for their intended purpose [17] and that athlete best interests remain the central focus. Various processes and levels of formality could apply here, similar to the initial proposal (section 3.1.4). As a function of the entire framework, potential burden in this is minimised through compliance by design in the proposal processes in Stage i, and in the data, personnel and infrastructure audits in Stage ii. However, for effective governance ensuring legitimate use of athlete data throughout the entire process [26], this review is a crucial aspect of the continued governance.</p>
+<h3>4. Discussion</h3>
+<p>The Data-CAPS framework aims to guide thought and action. We are certain that our framework is not perfect, and that it likely may never be -as Box (1976, p. 792) [89] famously stated, &quot;all models are wrong&quot;, right? However, we are confident that this framework is useful to support data-informed research and practice in high-performance sport. In this concluding section, we summarise the framework&#x27;s contribution, describe its practical applications to date, acknowledge implementation considerations and limitations, and outline directions for future development.</p>
+<h3>4.1 Contribution</h3>
+<p>This framework makes numerous contributions to the emerging frameworks and narrative literature on sports data science (Table 1). We group these into five main themes based firstly around our overarching aim (section 1.3), and then our four fundamental considerations (section 2). First, the Data-CAPS framework spans the complete data lifecycle from defining the purpose through to knowledge dissemination and subsequent reflection, explicitly addressing &#x27;should we?&#x27; and &#x27;can we?&#x27; before any data are collected or extracted. Second, it adopts an athletecentred design and positions culture and governance as a foundational cross-cutting layer integrated throughout all Components. Third, it explicitly articulates a data-informed rather than data-driven philosophy, valuing experiential knowledge equally with empirical evidence. Fourth, it articulates the &#x27;no unicorn&#x27; philosophy requiring integration of expertise from sports and data domains with explicit mapping for each Component. Fifth, it explicitly considers validity throughout the data lifecycle, mapping specific types across all ten Components (Table 2). The framework&#x27;s deliberately high-level design reflects our aim to provide guiding principles applicable across diverse sporting contexts rather than prescriptive methods suited to specific applications. We recognise that each Component warrants detailed treatment; indeed, excellent work already exists on many individual Components, as we have cited throughout. Our intention is not to replace such work but to provide an integrative structure within which Component-specific guidance can be situated.</p>
+<h3>4.2 Practical applications</h3>
+<p>The Data-CAPS framework arose because of an identified need in practice. Versions of it have been applied in several contexts during its development, informing both its refinement (Appendix A) and our confidence in its practical utility. Three specific applications are worth highlighting: • Diagnostic assessment: The framework helps identify gaps in organisations&#x27; data strategies, infrastructure, and expertise.</p>
+<p>As we have done with collaborating partners, mapping current capabilities against the 10 Components enables organisations to systematically identify where they excel and where investment or development is required. This diagnostic function is particularly valuable for organisations seeking to move beyond immediate project-by-project solutions toward more systematic approaches.</p>
+<p>• Project planning: For specific data-informed projects, the framework provides a structured approach to scoping by identifying required competencies and anticipating potential challenges. The explicit attention to the &#x27;Scoping&#x27; Stages (Purpose and Capability; Figure 2) ensures that questions of legitimacy, validity, and feasibility are addressed before data collection or extraction begins, reducing the risk of projects floundering or under-delivering due to inadequate planning.</p>
+<p>• Collaborative research design: In university-industry partnerships, the framework helps clarify roles and responsibilities across academic and practitioner teams. By mapping contributors&#x27; expertise across the sports-to data-domain continuum (Figure 1) and the specific framework Components (Figure 3), project teams can identify where expertise resides, where gaps exist, and what competencies are required in recruited personnel, including doctoral and post-doctoral candidates.</p>
+<p>These applications based on stakeholder engagement represent formative evaluation during development rather than summative validation of a finalised framework, a distinction we address in the limitations (section 4.4).</p>
+<h3>4.3 Implementation considerations</h3>
+<p>Resistance to change is a key challenge for implementing digital technology in sport [90].</p>
+<p>Adopting the framework therefore requires careful attention to change management.</p>
+<p>Organisations identifying deficiencies across multiple Components should resist the temptation to address everything simultaneously. Instead, a staged approach is advisable: prioritising foundational elements such as culture and governance structures (section 2.1), infrastructure and personnel (Component 5), and Purpose (Stage i) mapping is desirable before advancing to more sophisticated analytical capabilities. Any change is a function of resource constraints -a reality for many sporting organisations, particularly those outside elite or professional contexts.</p>
+<p>We do not intend to imply that all organisations must excel across all 10 Components. Rather, organisations can make informed decisions against the framework about where to invest limited resources, accepting conscious trade-offs rather than experiencing capability gaps as unexpected failures.</p>
+<p>Successful framework implementation will depend on buy-in from practitioners. As emphasised in existing frameworks [17], tools and frameworks imposed without practitioner engagement rarely achieve sustained adoption. We therefore encourage organisations to involve all relevant staff, coaches, and, where possible, athlete representatives in decisions about how the framework is operationalised within their specific context. The Data-CAPS framework provides guiding high-level principles; context-specific implementation must be co-designed with those who will use it.</p>
+<h3>4.4 Limitations</h3>
+<p>Several limitations of this work must be acknowledged. The framework has been developed primarily through the authors&#x27; experiences in high-performance sport contexts in specific national settings, predominantly the United Kingdom and Australia. While we have aimed for generalisability, the framework is likely to require adaptation for community sport, recreational settings, or sporting systems with different external conditions or governance structures. The emphasis on formal governance processes, for example, may be more readily applicable in well-resourced organisations than in volunteer-led community sport.</p>
+<p>Although authors and other contributors from a variety of backgrounds, expertise and experience have contributed to the development of the framework, and it has been refined through iterative application in practice, formal empirical validation has not yet been conducted.</p>
+<p>Established approaches to framework validation, including systematic stakeholder evaluation, application across diverse contexts, and assessment of implementation outcomes [91], represent important next steps.</p>
+<p>The framework includes reference to External Conditions, but it intentionally does not fully engage with the rapidly evolving external regulatory landscape for athlete data. Data protection legislation (such as GDPR in Europe or equivalent frameworks elsewhere), sportspecific codes and requirements, and contract and employment law intersect in complex ways that vary across jurisdictions. Organisations must be aware of these to ensure their implementation of the systems and policies (i.e. internal conditions) that surround all Components of the framework comply with applicable legal requirements, generally necessitating specialist legal advice.</p>
+<p>The framework&#x27;s high-level perspective necessarily sacrifices specificity. This inherent trade-off was deliberate: greater specificity would limit applicability across diverse contexts, whereas our chosen level of abstraction requires users to undertake additional work to operationalise the guiding principles.</p>
+<p>While the framework emphasises athlete-centric practice as a fundamental consideration, its development has been primarily researcher-and practitioner-led. Direct athlete involvement in framework development and validation would strengthen confidence that the framework genuinely serves athlete interests as experienced by athletes themselves, rather than as interpreted by researchers and practitioners on their behalf.</p>
+<h3>4.5 Future directions</h3>
+<p>Several priorities for future research and development emerge from this work, and are listed and briefly discussed here.</p>
+<h3>Empirical validation:</h3>
+<p>Systematic evaluation of the framework&#x27;s utility across diverse sporting contexts is required. This might include structured assessment by practitioners in different sports, organisational types, and national contexts; longitudinal studies of implementation processes and outcomes; and comparative analysis with alternative approaches.</p>
+<h3>Assessment resources:</h3>
+<p>Development of practical resources enabling organisations to audit their current capabilities against each framework Component would enhance utility. Such resources might take the form of self-assessment questionnaires, maturity models, or diagnostic instruments that help organisations identify priorities for development.</p>
+<p>Component-specific guidance: Each of the 10 Components warrants detailed treatment beyond our scope here. As we have highlighted throughout, this exists for some components, and future work might extend or develop sport-specific guidance in any of the Stages or Components. Cross-sector learning: While this framework is designed for performance applications in highperformance sport, parallels exist with data challenges in other domains such as healthcare, education, and workplace monitoring. Examining how these sectors have addressed similar challenges, in particular tensions between data utility and individual rights may yield insights applicable to sport, just as lessons from sport may inform practice elsewhere. Learning from other sporting applications excluded from this framework, such as commercial, fan engagement, or gambling may also offer valuable insight, particularly with regard to the real-time handling of large datasets, but athlete-centred design and practice must remain the primary consideration.</p>
+<h3>Athlete perspectives:</h3>
+<h3>4.6 Conclusion</h3>
+<p>We have presented a framework for data-informed research and practice in highperformance sport. The framework comprises four stages (Purpose, Capability, Analysis, Translation) and 10 Components across the entire data lifecycle. It requires the effective integration of expertise spanning sports-and data-domains, supported throughout by management and administrative expertise. This interdisciplinary/interprofessional collaboration facilitates validity throughout the process, enabling data to effectively inform decision making.</p>
+<p>The framework is structured around foundational athlete-centric commitments and appropriate authorisation and governance. Effective data practice requires not only technical capability but also scientific and ethical grounding; the question of whether we can collect and analyse data must always be accompanied by careful consideration of whether we should, and if so, how?</p>
+<p>The Data-CAPS framework is a contribution to ongoing dialogue about how highperformance sporting organisations can realise the considerable potential of data science to support athlete performance. Data practices in sport will continue to evolve rapidly; frameworks must evolve with them. This work provides a foundation upon which such evolution can build, always keeping athletes at the centre.</p>
+<h3>Acknowledgements</h3>
+<p>The development of this framework was supported by the Swansea University Impact Acceleration Account (IAA) that is funded by the Economic and Social Research Council (ESRC) through UK Research and Innovation (UKRI). The authors are grateful to the many people in a variety of high-performance sport roles, academic disciplines, and other related industries with whom ongoing collaboration and conversation has influenced the framework&#x27;s evolution. We are also highly grateful to the following who have all offered their critical feedback on one or more versions of the framework through its development: Thomas Bridge, Richard Buchanan, Jon Callard, Luke Charteris, Dr Hywel Evans, Prof. Felicity Flack, Rob Garlick, Erwan Izri, Prof. Ronan Lyons OBE, Dr Andrew Lyttle, Jon Malvern, Prof. Laura Mason, Dr Ross Nicholas, Chris Orton, Prof. Pete Peeling, Dr Cat Shin, Dr Chelsea Starbuck, Christian Vassallo, Dr Mark Waldron, Jake Walkinshaw, Dr Mark White.</p>
+<p>This article was last modified on 29 th April 2026.</p>
+<p>Please cite as Bezodis, N., Jones, S., Powles, J., Kilduff, L., Mara, J., Farmer, D., Thomas, D., Bayne, H., Brown, M.R., Thomas, A., Mifsud, R. &amp; Alderson, J. (2026). Data rich but knowledge poor? The Data-CAPS framework to support data-informed practice and research in high-performance sport. SportRχiv.</p>
+<h3>References</h3>
+<p>Powles J, Walsh T, Henne K, Weber J, Moses L, Elliott A, Innes M, Graham M, Starre K, Harris R, Hughes D, Alderson J. Getting ahead of the game: Athlete data in professional sport [Internet]. Canberra: Australian Academy of Science; 2022 [cited 2024 Nov 14]. Available from: https://science.org.au/datainsport/</p>
+<p>Memmert D. Editorial for sports performance section of Journal of Sports Sciences: Moving match analysis forward -Guidelines and perspectives. Journal of Sports Sciences. 2025;43(18):1899-906. https://doi.org/10.1080/02640414.2025.2535850</p>
+<p>Torres Ronda L. Technological implementation. In: French DN, Torres Ronda L, editors. NSCA&#x27;s Essentials of Sports Science. Champaign, IL: Human Kinetics; 2021. p. 91-9.</p>
+<p>West SW, Clubb J, Blake TA, Fern J, Bowles H, Dalen-Lorentsen T. Big data. Big potential. Big problems? BMJ Open Sport &amp; Exercise Medicine. 2024;10(2):e001994. https://doi.org/10.1136/bmjsem-2024-001994</p>
+<p>Robertson S, Bartlett JD, Gastin PB. Red, amber, or green? Athlete monitoring in team sport: The need for decision- support systems. International Journal of Sports Physiology and Performance. 2017;12(s2):S2-73-S2-79. https://doi.org/10.1123/ijspp.2016-0541</p>
+<p>Robertson S. Man &amp; machine: Adaptive tools for the contemporary performance analyst. Journal of Sports Sciences. 2020;38(18):2118-26. https://doi.org/10.1080/02640414.2020.1774143</p>
+<p>Zeleny M. Management support systems: Towards integrated knowledge management. Human Systems Management. 1987;7(1):59-70. https://doi.org/10.3233/HSM-1987-7108</p>
+<p>Ackoff RL. From data to wisdom. Journal of applied systems analysis. 1989;16(1):3-9.</p>
+<p>Rowley J. The wisdom hierarchy: Representations of the DIKW hierarchy. Journal of Information Science. 2007;33(2):163-80. https://doi.org/10.1177/0165551506070706</p>
+<p>Fayyad UM, Piatetsky-Shapiro G, Smyth P. Knowledge discovery and data mining: Towards a unifying framework. In: Proceedings of the Second International Conference on Knowledge Discovery and Data Mining. Portland, OR, USA; 1996. p. 82-8.</p>
+<p>Wirth R, Hipp J. CRISP-DM: Towards a standard process model for data mining. In: Proceedings of the 4th international conference on the practical applications of knowledge discovery and data mining. Manchester, UK; 2000. p. 29-39.</p>
+<p>Microsoft Corporation. Team Data Science Process (TDSP) [Archived documentation repository]. (2017-2023). GitHub, retrieved 19 April 2026, from https://github.com/Azure/Microsoft-TDSP (Originally published at https://learn.microsoft.com/en-us/azure/architecture/data-science-process/overview; superseded July 2025 by Microsoft&#x27;s &quot;Plan for AI adoption&quot; Cloud Adoption Framework content.)</p>
+<p>Salazar-Salazar G, Mora M, Duran-Limon HA, Rodríguez FJÁ. A selective comparative review of CRISP-DM and TDSP development methodologies for big data analytics systems. In: Mora M, Wang F, Marx Gomez J, Duran-Limon H, editors. Development Methodologies for Big Data Analytics Systems: Plan-driven, Agile, Hybrid, Lightweight Approaches. Cham: Springer International Publishing; 2024. p. 161-85. (Transactions on Computational Science and Computational Intelligence). https://doi.org/10.1007/978-3-031-40956-1_6</p>
+<p>Ofoghi B, Zeleznikow J, MacMahon C, Raab M. Data mining in elite sports: A review and a framework. Measurement in Physical Education and Exercise Science. 2013;17(3):171-86. https://doi.org/10.1080/1091367X.2013.805137</p>
+<p>Ward P, Windt J, Kempton T. Business intelligence: How sport scientists can support organization decision making in professional sport. International Journal of Sports Physiology and Performance. 2019;14(4):544-6. https://doi.org/10.1123/ijspp.2018-0903</p>
+<p>Torres Ronda L, Schelling X. Critical process for the implementation of technology in sport organizations. Strength &amp; Conditioning Journal. 2017;39(6):54-9. https://doi.org/10.1519/SSC.0000000000000339</p>
+<p>Windt J, MacDonald K, Taylor D, Zumbo BD, Sporer BC, Martin DT. &quot;To tech or not to tech?&quot; A critical decision- making framework for implementing technology in sport. Journal of Athletic Training. 2020;55(9):902-10. https://doi.org/10.4085/1062-6050-0540.19</p>
+<p>Schelling X, Robertson S. A development framework for decision support systems in high-performance sport. International Journal of Computer Science in Sport. 2020;19(1):1-23. https://doi.org/10.2478/ijcss-2020-0001</p>
+<p>Robertson S, Zendler J, De Mey K, Haycraft J, Ash G, Brockett C, Seshadri D, Woods C, Kober L, Aughey R, others. Development of a sports technology quality framework. Journal of sports sciences. 2023;41(22):1983-93. https://doi.org/10.1080/02640414.2024.2308435</p>
+<p>Houtmeyers KC, Jaspers A, Figueiredo P. Managing the training process in elite sports: From descriptive to prescriptive data analytics. International Journal of Sports Physiology and Performance. 2021;16(11):1719-23. https://doi.org/10.1123/ijspp.2020-0958</p>
+<p>Bunker RP, Thabtah F. A machine learning framework for sport result prediction. Applied Computing and Informatics. 2019;15(1):27-33. https://doi.org/10.1016/j.aci.2017.09.005</p>
+<p>Thornton HR, Delaney JA, Duthie GM, Dascombe BJ. Developing athlete monitoring systems in team sports: Data analysis and visualization. International Journal of Sports Physiology and Performance. 2019;14(6):698-705. https://doi.org/10.1123/ijspp.2018-0169</p>
+<p>Torres Ronda L, Beanland E, Whitehead S, Sweeting A, Clubb J. Tracking systems in team sports: A narrative review of applications of the data and sport specific analysis. Sports Medicine -Open. 2022;8:15. https://doi.org/10.1186/s40798-022-00408-z</p>
+<p>Goes FR, Meerhoff LA, Bueno MJO, Rodrigues D m., Moura FA, Brink MS, Elferink-Gemser MT, Knobbe AJ, Cunha SA, Torres RS, Lemmink KAPM. Unlocking the potential of big data to support tactical performance analysis in professional soccer: A systematic review. European Journal of Sport Science. 2021;21(4):481-96. https://doi.org/10.1080/17461391.2020.1747552</p>
+<p>Exel J, Dabnichki P. Precision sports science: What is next for data analytics for athlete performance and well- being optimization? Applied Sciences. 2024;14(8):8. https://doi.org/10.3390/app14083361</p>
+<p>Powles J, Alderson J. Best practice principles on athlete-centric governance of technology and athlete information [Internet]. Australian Institute of Sport; 2023. Available from: https://www.ausport.gov.au/ais/performance- support/topicinitiative/data-governance</p>
+<p>Toner J. Wearable technology in elite sport: A critical examination. Routledge; 2023.</p>
+<p>Nissenbaum H. Privacy in context: Technology, policy, and the integrity of social life. In: Privacy in context. Stanford University Press; 2009.</p>
+<p>Saghafian M, Laumann K, Skogstad MR. Stagewise overview of issues influencing organizational technology adoption and use. Frontiers in Psychology. 2021;12. https://doi.org/10.3389/fpsyg.2021.630145</p>
+<p>Olaniyan O, Dehe B, Bamford D, Ward S. Enhancing on-pitch learning capabilities with data analytics and technologies in elite sports. European Sport Management Quarterly. 2024;24(6):1195-214. https://doi.org/10.1080/16184742.2023.2270565</p>
+<p>Fransen J, Crowcroft S. Integrating intuition and information for the development of coaching expertise [Internet]. SportRxiv; 2025 [cited 2026 Feb 4]. Available from: https://sportrxiv.org/index.php/server/preprint/view/588 https://doi.org/10.51224/SRXIV.588</p>
+<p>Vincent J, Stergiou P, Katz L. The role of databases in sport science: Current practice and future potential. International Journal of Computer Science in Sport. 2009;8(2):50-66.</p>
+<p>Gamble P, Chia L, Allen S. The illogic of being data-driven: Reasserting control and restoring balance in our relationship with data and technology in football. Science and Medicine in Football. 2020;4(4):338-41. https://doi.org/10.1080/24733938.2020.1854842</p>
+<p>Brewer C. Performance interventions and operationalizing data. In: French DN, Torres Ronda L, editors. NSCA&#x27;s Essentials of Sports Science. Champaign, IL: Human Kinetics; 2021. p. 339-51.</p>
+<p>Sackett DL, Rosenberg WMC, Gray JAM, Haynes RB, Richardson WS. Evidence based medicine: What it is and what it isn&#x27;t. BMJ. 1996;312(7023):71-2. https://doi.org/10.1136/bmj.312.7023.71</p>
+<p>Choi BC, Pak AW. Multidisciplinarity, interdisciplinarity and transdisciplinarity in health research, services, education and policy: 1. Definitions, objectives, and evidence of effectiveness. Clinical &amp; Investigative Medicine. 2006;29(6):351-64.</p>
+<p>Körner M, Bütof S, Müller C, Zimmermann L, Becker S, Bengel J. Interprofessional teamwork and team interventions in chronic care: A systematic review. Journal of Interprofessional Care. 2016;30(1):15-28. https://doi.org/10.3109/13561820.2015.1051616</p>
+<p>Passfield L, Hopker JG. A mine of information: Can sports analytics provide wisdom from your data? International Journal of Sports Physiology and Performance. 2017;12(7):851-5. https://doi.org/10.1123/ijspp.2016-0644</p>
+<p>Windt J, Taylor D, Little D, Sporer BC. Making everyone&#x27;s job easier. How do data scientists fit as a critical member of integrated support teams? British Journal of Sports Medicine. 2021;55(2):73-5. https://doi.org/10.1136/bjsports-2020-102938</p>
+<p>Lolli L, Bauer P, Irving C, Bonanno D, Höner O, Gregson W, Di Salvo V. Data analytics in the football industry: A survey investigating operational frameworks and practices in professional clubs and national federations from around the world. Science and Medicine in Football. 2025;9(2):189-98. https://doi.org/10.1080/24733938.2024.2341837</p>
+<p>Fayyad U, Hamutcu H. From unicorn data scientist to key roles in data science: Standardizing roles. Harvard Data Science Review. 2022;4(3). https://doi.org/10.1162/99608f92.008b5006</p>
+<p>Olavsrud T. Don&#x27;t look for unicorns, build a data science team. CIO [Internet]. 2015 [cited 2026 Apr 16]. Available from: https://www.cio.com/article/242796/dont-look-for-unicorns-build-a-data-science-team.html</p>
+<p>Zhang V. Stop searching for that data scientist unicorn. InfoWorld [Internet]. 2019 [cited 2026 Apr 16]. Available from: https://www.infoworld.com/article/2262360/stop-searching-for-that-data-science-unicorn.html</p>
+<p>Davenport T. Beyond unicorns: Educating, classifying, and certifying business data scientists. Harvard Data Science Review. 2020;2(2). https://doi.org/10.1162/99608f92.55546b4a</p>
+<p>Zhang AX, Muller M, Wang D. How do data science workers collaborate? Roles, workflows, and tools. Proceedings of the ACM on Human-Computer Interaction. 2020;4(CSCW1):1-23. https://doi.org/10.1145/3392826</p>
+<p>Gunklach J, Nadj M, Michalczyk S, Jacob K, Gröger C, Mädche A. Beyond the unicorn? Job roles in data science. Business &amp; Information Systems Engineering. 2025. https://doi.org/10.1007/s12599-025-00954-2</p>
+<p>Coutts AJ. In the age of technology, Occam&#x27;s razor still applies. International Journal of Sports Physiology and Performance. 2014;9(5):741. https://doi.org/10.1123/ijspp.2014-0353</p>
+<p>Messick S. Validity. In: Linn RL, editor. Educational measurement. 3rd edn. American Council on Education and Macmillan, New York, NY; 1989. p. 13-103.</p>
+<p>Weakley J, Black G, McLaren S, Scantlebury S, Suchomel TJ, McMahon E, Watts D, Read DB. Testing and profiling athletes: Recommendations for test selection, implementation, and maximizing information. Strength &amp; Conditioning Journal. 2024;46(2):159-79. https://doi.org/10.1519/SSC.0000000000000784</p>
+<p>Varley MC, Lovell R, Carey D. Data hygiene. In: French DN, Torres Ronda L, editors. NSCA&#x27;s Essentials of Sports Science. Champaign, IL: Human Kinetics; 2021. p. 101-12.</p>
+<p>Schröer C, Kruse F, Gómez JM. A systematic literature review on applying CRISP-DM process model. Procedia Computer Science. 2021;181:526-34. https://doi.org/10.1016/j.procs.2021.01.199</p>
+<p>Atkinson G, Nevill AM. Statistical methods for assessing measurement error (reliability) in variables relevant to sports medicine. Sports Medicine. 1998;26(4):217-38. https://doi.org/10.2165/00007256-199826040-00002</p>
+<p>Ford DV, Jones KH, Verplancke JP, Lyons RA, John G, Brown G, Brooks CJ, Thompson S, Bodger O, Couch T, Leake K. The SAIL Databank: Building a national architecture for e-health research and evaluation. BMC Health Serv Res. 2009;9(1):157. https://doi.org/10.1186/1472-6963-9-157</p>
+<p>Tuakli-Wosornu YA, Goutos D, Ramia I, Galea NR, Mountjoy M, Grimm K, Bekker S. Development and validation of the athletes&#x27; rights survey. BMJ Open Sport &amp; Exercise Medicine. 2021;7(4):e001186. https://doi.org/10.1136/bmjsem-2021-001186</p>
+<p>Dello Iacono A, Datson N, Clubb J, Lacome M, Sullivan A, Shushan T. Data analytics practices and reporting strategies in senior football: insights into athlete health and performance from over 200 practitioners worldwide. Science and Medicine in Football. 2026;10(1):80-95. https://doi.org/10.1080/24733938.2025.2476478</p>
+<p>Bullock GS, Ward P, Kluzek S, Hughes T, Shanley E, Arundale AJH, Ranson C, Nimphius S, Riley RD, Collins GS, Impellizzeri FM. Paving the way for greater open science in sports and exercise medicine: navigating the barriers to adopting open and accessible data practices. Br J Sports Med. 2024;58(6):293-5. https://doi.org/10.1136/bjsports-2023-107225</p>
+<p>Lane AM, Kreider RB. Breaking barriers in interdisciplinary research: The case for a unified approach in sports science and public health. Sports. 2025;13(3):82. https://doi.org/10.3390/sports13030082</p>
+<p>Peng RD. Reproducible research in computational science. Science. 2011;334(6060):1226-7. https://doi.org/10.1126/science.1213847</p>
+<p>Peng RD, Hicks SC. Reproducible research: A retrospective. Annual Review of Public Health. 2021;42:79-93. https://doi.org/10.1146/annurev-publhealth-012420-105110</p>
+<p>Sandve GK, Nekrutenko A, Taylor J, Hovig E. Ten simple rules for reproducible computational research. PLOS Computational Biology. 2013;9(10):e1003285. https://doi.org/10.1371/journal.pcbi.1003285</p>
+<p>Wilson G, Bryan J, Cranston K, Kitzes J, Nederbragt L, Teal TK. Good enough practices in scientific computing. PLOS Computational Biology. 2017;13(6):e1005510. https://doi.org/10.1371/journal.pcbi.1005510</p>
+<p>Wickham H. Tidy data. Journal of Statistical Software. 2014;59(10):1-23. https://doi.org/10.18637/jss.v059.i10</p>
+<p>Pifer ND, Lumpkin A, Henry T. Applications of data literacy to course design in sport performance analytics. Sport Management Education Journal. 2023;17(2):144-57. https://doi.org/10.1123/smej.2022-0054</p>
+<p>Jovanović M, Torres Ronda L, French DN. Statistical modelling. In: French DN, Torres Ronda L, editors. NSCA&#x27;s Essentials of Sports Science. Champaign, IL: Human Kinetics; 2021. p. 257-85.</p>
+<p>Claerbout J, Schwab M. CD-ROM versus the web. Stanford Exploration Project. 2001;84:1-387.</p>
+<p>Naughton M, Weaving D, Scott T, Compton H. Synthetic data as a strategy to resolve data privacy and confidentiality concerns in the sport sciences: Practical examples and an R shiny application. International Journal of Sports Physiology and Performance. 2023;18(10):1213-8. https://doi.org/10.1123/ijspp.2023-0007</p>
+<p>Caldwell AR, Vigotsky AD, Tenan MS, Radel R, Mellor DT, Kreutzer A, Lahart IM, Mills JP, Boisgontier MP, Boardley I, Bouza B, Cheval B, Chow ZR, Contreras B, Dieter B, Halperin I, Haun C, Knudson D, Lahti J, Miller M, Morin JB, Naughton M, Neva J, Nuckols G, Peters S, Roberts B, Rosa-Caldwell M, Schmidt J, Schoenfeld BJ, Severin R, Skarabot J, Steele J, Twomey R, Zenko Z, Lohse KR, Nunan D, Consortium for Transparency in Exercise Science (COTES) Collaborators. Moving sport and exercise science forward: A call for the adoption of more transparent research practices. Sports Med. 2020;50(3):449-59. https://doi.org/10.1007/s40279-019-01227-1</p>
+<p>Hansford HJ, Cashin AG, Wewege MA, Ferraro MC, McAuley JH, Jones MD, Collaborators the TSS. Open and transparent sports science research: The role of journals to move the field forward. Knee Surgery, Sports Traumatology, Arthroscopy. 2022;30(11):3599-601. https://doi.org/10.1007/s00167-022-06893-9</p>
+<p>Evans S, Fladie IA, Anderson JM, Tritz D, Vassar M. Evaluation of reproducible and transparent research practices in sports medicine research: A cross-sectional study [Internet]. bioRxiv; 2019 [cited 2026 Feb 4]. p. 773473. Available from: https://www.biorxiv.org/content/10.1101/773473v1 https://doi.org/10.1101/773473</p>
+<p>Mike K, Hazzan O. What is data science? Communications of the ACM. 2023;66(2):12-3. https://doi.org/10.1145/3575663</p>
+<p>Sainani KL, Borg DN, Caldwell AR, Butson ML, Tenan MS, Vickers AJ, Vigotsky AD, Warmenhoven J, Nguyen R, Lohse KR, Knight EJ, Bargary N. Call to increase statistical collaboration in sports science, sport and exercise medicine and sports physiotherapy. British Journal of Sports Medicine. 2021;55(2):118-22. https://doi.org/10.1136/bjsports-2020-102607</p>
+<p>Dasu T, Johnson T. Exploratory data mining and data cleaning: An overview. In: Exploratory Data Mining and Data Cleaning [Internet].</p>
+<p>John Wiley &amp; Sons, Ltd; 2003 [cited 2026 Feb 4]. p. 1-16. Available from: https://onlinelibrary.wiley.com/doi/abs/10.1002/0471448354.ch1 https://doi.org/10.1002/0471448354.ch1</p>
+<p>Lohr S. For big-data scientists, &#x27;janitor work&#x27; is key hurdle to insights. The New York Times [Internet]. 2014 [cited 2026 Apr 17]. Available from: https://www.nytimes.com/2014/08/18/technology/for-big-data-scientists-hurdle- to-insights-is-janitor-work.html</p>
+<p>Coutts AJ. Working fast and working slow: The benefits of embedding research in high-performance sport. International Journal of Sports Physiology and Performance. 2016;11(1):1-2. https://doi.org/10.1123/IJSPP.2015-0781</p>
+<p>West S, Ward P, Plisky P, Beiting J, Martin C, Losciale JM, Stitzel J, Marshall S, Butler R, Morrison S, Bullock G. Getting the most from your data: Using statistical process controls for data quality assurance in sport science data. The Journal of Strength &amp; Conditioning Research. 2026;40(2):e202-10. https://doi.org/10.1519/JSC.0000000000005341</p>
+<p>Beato M, Jaward MH, Nassis GP, Figueiredo P, Clemente FM, Krustrup P. An educational review on machine learning: A SWOT analysis for implementing machine learning techniques in football. International Journal of Sports Physiology and Performance. 2024;20(2):183-91. https://doi.org/10.1123/ijspp.2024-0247</p>
+<p>Robertson S. Data mining and nonlinear data analysis. In: French DN, Torres Ronda L, editors. NSCA&#x27;s Essentials of Sports Science [Internet].</p>
+<p>Champaign, IL: Human Kinetics; 2021 [cited 2025 Mar 24]. p. 301-12. Available from: http://vuir.vu.edu.au/</p>
+<p>Davis J, Bransen L, Devos L, Jaspers A, Meert W, Robberechts P, Van Haaren J, Van Roy M. Methodology and evaluation in sports analytics: Challenges, approaches, and lessons learned. Mach Learn. 2024;113(9):6977- 7010. https://doi.org/10.1007/s10994-024-06585-0</p>
+<p>Richter C, O&#x27;Reilly M, Delahunt E. Machine learning in sports science: Challenges and opportunities. Sports Biomechanics. 2024;23(8):961-7. https://doi.org/10.1080/14763141.2021.1910334</p>
+<p>Parker S, Duthie G, Robertson S. A framework for player movement analysis in team sports. Front Sports Act Living. 2024;6. https://doi.org/10.3389/fspor.2024.1375513</p>
+<p>Bosch TA, Tran J. Data delivery and reporting. In: French DN, Torres Ronda L, editors. NSCA&#x27;s Essentials of Sports Science. Champaign, IL: Human Kinetics; 2021. p. 313-38.</p>
+<p>Le Meur Y. Information dissemination. In: French DN, Torres Ronda L, editors. NSCA&#x27;s Essentials of Sports Science. Champaign, IL: Human Kinetics; 2021. p. 461-73.</p>
+<p>Nimphius S, Jordan MJ. Show me the data, Jerry! Data visualization and transparency. International Journal of Sports Physiology and Performance. 2020;15(10):1353-5. https://doi.org/10.1123/ijspp.2020-0813</p>
+<p>Weissgerber TL, Milic NM, Winham SJ, Garovic VD. Beyond bar and line graphs: Time for a new data presentation paradigm. PLOS Biology. 2015;13(4):e1002128. https://doi.org/10.1371/journal.pbio.1002128</p>
+<p>Weissgerber TL, Winham SJ, Heinzen EP, Milin-Lazovic JS, Garcia-Valencia O, Bukumiric Z, Savic MD, Garovic VD, Milic NM. Reveal, don&#x27;t conceal: Transforming data visualization to improve transparency. Circulation. 2019;140(18):1506-18. https://doi.org/10.1161/CIRCULATIONAHA.118.037777</p>
+<p>Midway SR. Principles of effective data visualization. Patterns. 2020;1(9). https://doi.org/10.1016/j.patter.2020.100141</p>
+<p>Krause A, Rennie N, Tarran B. Best practices for data visualisation. The Royal Statistical Society [Internet]. 2023 [cited 2025 Apr 25]. Available from: https://royal-statistical-society.github.io/datavisguide/</p>
+<p>Wilson PJ, Kiely J. Developing decision-making expertise in professional sports staff: What we can learn from the good judgement project. Sports Medicine -Open. 2023;9(1):100. https://doi.org/10.1186/s40798-023-00629-w</p>
+<p>Box GEP. Science and statistics. Journal of the American Statistical Association. 1976;71(356):791-9. https://doi.org/10.1080/01621459.1976.10480949</p>
+<p>Qi Y, Sajadi SM, Baghaei S, Rezaei R, Li W. Digital technologies in sports: Opportunities, challenges, and strategies for safeguarding athlete wellbeing and competitive integrity in the digital era. Technology in Society. 2024;77:102496. https://doi.org/10.1016/j.techsoc.2024.102496</p>
+<p>Fynn JF, Hardeman W, Milton K, Jones AP. A scoping review of evaluation frameworks and their applicability to real- world physical activity and dietary change programme evaluation. BMC Public Health. 2020;20(1):1000. https://doi.org/10.1186/s12889-020-09062-0</p>
+<p>3.6. Reflection &amp; review .................................................................................................... 4. Discussion .............................................................................................................. 4.1 Contribution ............................................................................................................... 4.2 Practical applications ................................................................................................. 4.3 Implementation considerations ................................................................................... 4.4 Limitations .................................................................................................................. 4.5 Future directions ......................................................................................................... 4.6 Conclusion ................................................................................................................. Acknowledgements ..................................................................................................... References .................................................................................................................</p>
+<p>independent. Data validity is a function of the range of expertise that contributes to decisions made and procedures undertaken throughout the data lifecycle. Validity in measurement requires staff with an understanding of the sport and those trained in proper data collection protocols; validity in analysis requires statistical and computational expertise to select and implement appropriate methods while also requiring sport-domain expertise to ensure outputs are interpretable; validity in interpretation requires communication skills and understanding of end-user needs. Specific types of validity in each of these phases (Table</p>
+<p>Right half (Stages i and ii): Scoping ▪ Left half (Stages iii and iv): Implementing ▪ Top half (Stages i and iv): Big picture ▪ Bottom half (Stages ii and iii): Details The initial scoping of the big picture (Stage i: Purpose) clearly specifies and justifies the question and purpose, ensuring many types of validity important to measurement (Table</p>
+<p>Figure 2. The four high level Stages comprising the Data-CAPS framework. The top half (Stages i and iv) relates to the big picture; the bottom half (Stages ii and iii) relates to the details. The right-hand side (Stages i and ii) relates to scoping; while the left-hand side (Stages iii and iv) relates to implementing.</p>
+<p>Figure 3. The full Data-CAPS framework including all 10 process-related Components.</p>
+<p>), we have not indicated the numerous other likely iterations to maintain visual simplicity. Iteration is particularly likely within the scoping half of the framework (Stages i and ii), but where it occurs depends on organisational strengths and/or project specifics. Many leading sporting organisations already excel at the Purpose Stage (i), meaning capability audits (Stage ii) may need to occur prior to, or simultaneously with this.The framework intentionally encompasses the complete data lifecycle. Organisations proficient in certain Components need not dwell on those. Ideally, organisations will develop and implement future-proofed infrastructure (Component 5) with all existing data securely stored and audited (Component 4), rendering the Capability Stage (ii) largely redundant except for assessing whether data exist to address newly identified purposes. Where clear and rationalised questions have been defined, the data to be obtained are valid and appropriate, and relevant approval is granted, organisations can proceed to data collection or extraction quickly following initial conception. This should be the ultimate goal, but many sporting organisations are far from such efficiency at present.It is also important to note that the sizes of each Component are not intended to reflect importance or typical time allocation. If the latter were the case, anyone involved in data wrangling or curation practices in a sporting organisation would advocate that Component 6 comprises considerably more of the circle, even though it would be a largely redundant process in an ideal scenario. We have visually divided the framework equally into its four major Stages (Figure2), with Components within each Stage relatively equally sized. More important is whether the Components within each Stage typically occur in series (e.g., Stage i: Purpose), in parallel (e.g., Stage ii: Capability), or with overlap (e.g., Stage 3: Analysis). It is also vital to note that data collection/extraction does not occur until halfway through the framework, intentionally depicting the substantial scoping work (Figure2) required beforehand, which can often be neglected in our experience. The Data-CAPS framework has undergone numerous iterations towards its current representation (Appendix A). The circular representation may not be perfect but, as discussed in section 2, it best enables the emphasis of our fundamental considerations of being athletecentric with cross-cutting culture and governance that interact with internal conditions to respond to external conditions, and requiring a range of expertise across sporting and data domains to facilitate valid, data-informed practice.</p>
+<p>Stage ii of the Data-CAPS framework scopes the specific abilities of the organisation to implement what it is proposing to do: can we do this? In practice, this includes an audit of (4) preexisting data if their use is proposed, and (5) personnel and data infrastructure. Both of these can support valid and timely decision-making. Stage ii ideally becomes largely redundant as wellresourced organisations establish excellent systems and personnel but, in our experiences, such organisations are in the minority in high-performance sport when compared with the sophistication evident in some other domains. This Stage has taken many forms in framework iterations (Appendix A), and where it best sits remains challenging to depict. It needs consideration prior to data collection, but whether it occurs after, simultaneously with, or before the Purpose Stage (i) may depend on the organisation and situation. In many sporting organisations, the capability and capacity of data infrastructure and personnel is a major limitation, frequently resulting in delays in data-informed practice and research. Data typically exist in numerous forms and locations, often duplicated and lacking context or information about transformations from raw form. This often stems from lack of resource, sometimes owing to a lack of strategic prioritisation to enable this. While such approaches can be adequate on a project-by-project basis, they are far from efficient and typically leave the organisation in constant technical debt with patch-up solutions requiring future rework and existing staff trying to upskill in new areas. We are not naïve to the resources and time required to develop efficient and effective systems, whether it comes from internal personnel, external consultants, university collaborations or other sources[17], but sports cannot deliver excellent and timely data analytics without serious investment in infrastructure and qualified personnel.</p>
+<p>These contributions represent substantive advances over existing frameworks. The complete coverage integrates technical data science considerations with an athlete-centric approach across the entire data lifecycle, from initial authorisation through post-implementation review and reflection. The governance positioning explicitly rejects treatment of governance as an administrative afterthought disconnected from analytical work, instead embedding it as foundational. The data-informed philosophy provides an alternative to data-driven assumptions that default to empirical evidence while overlooking experiential knowledge. The &#x27;no unicorn&#x27; philosophy, with its explicit competency mapping across the sports-domain to data-domain expertise spectrum, provides a conceptual basis for workforce development and organisational capability assessment, specifying the interdisciplinary expertise required across the data lifecycle. The systematic validity mapping treats validity not as a discrete concern but as an ongoing consideration embedded throughout the framework.</p>
+<p>Research examining how athletes experience data practices -including their understanding of how their data is used, their sense of agency and control, and their trust in organisational governance -would provide an important complement to this practitionerfocused framework. Such research might also inform refinement of the framework&#x27;s athletecentric principles. Implementation science: Understanding factors that facilitate, or hinder, framework adoption represents a distinct research agenda. Questions might include: What organisational characteristics predict successful implementation? What change management strategies are most effective? How do resource constraints shape adaptation? What role do individual champions play? Addressing such questions, and interactions between them, would support translation from framework to practice.</p>
+<p>Table 1. Comparison of existing cross-industry (blue) and sport-specific (purple) data science frameworks, including the proposed Data-CAPS framework, across 13 relevant dimensions. Unique or substantially enhanced features of the proposed Data-CAPS framework Abbreviations: KDD = Knowledge Discovery in Databases; CRISP-DM = Cross-Industry Standard Process for Data Mining; TDSP = Team Data Science Process; CAPS = Collection and Analysis for Performance in Sport. Colour Key: ■ Addressed ■ Partially addressed ■ Not explicitly addressed ■ Not addressed ■</p>
+<p>Table 2. Specific validity considerations that are fundamental to the different Stages and Components of the Data-CAPS framework.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
