@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "866_v1",
   "868_v1",
   "871_v1",
   "872_v1",
@@ -718,6 +719,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We could not check 10 repositories: https://osf.io/4uaqr (private); https://osf.io/n6cqt (private); https://osf.io/7nj6d (private); https://osf.io/fgyeb (private); https://osf.io/9n7dm (private); https://osf.io/6d7am (private); https://osf.io/23ngw (private); https://osf.io/9a5wv (private); https://osf.io/c2zpj (private); https://osf.io/7rmjb (private).\n-  We found 64 files in 11 repositories.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We could not classify 1 file.\n-  We found 6 file naming problems to fix.\n-  We left out 1 file that does not belong in a repository: R history (1). Remove it from the repository.",
+   "findings": []
+  },
+  {
+   "id": "866_v1",
+   "title": "Feeling the heat: A systematic review with meta-analysis on the effects of post-resistance training thermal therapy on muscular adaptations",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/866",
+   "published": "2026-05-09",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 2 repositories: https://osf.io/jv7xr/overview (private); https://osf.io/rxta8/overview (private).\n-  We found 0 files in 2 repositories.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]
