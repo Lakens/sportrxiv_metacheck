@@ -6277,6 +6277,38 @@
    }
   },
   {
+   "id": "904_v1",
+   "base_id": "904",
+   "version": 1,
+   "title": "The limits of anthropometric prediction in elite road cycling: a multi-season analysis (2015-2025)",
+   "authors": [
+    "Karsten Øvretveit"
+   ],
+   "published": "2026-06-09",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/904",
+   "checked": "2026-12-24T22:49:32+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "919_v1",
    "base_id": "919",
    "version": 1,
