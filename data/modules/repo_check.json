@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "767_v2",
   "768_v1",
   "770_v1",
   "775_v2",
@@ -758,6 +759,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://osf.io/ymu82 (private).\n-  We found 0 files in 1 repository.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/z6h8q/overview.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "767_v2",
+   "title": "Development and initial validation of the athlete-reported Profileo Coach Questionnaire 360: A first step toward multisource coach assessment",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/767",
+   "published": "2026-06-17",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://doi.org/10.17605/OSF.IO/R3YJE (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   },
   {

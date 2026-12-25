@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "767_v2",
   "768_v1",
   "770_v1",
   "775_v2",
@@ -838,6 +839,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 19 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (top_games_selection.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "767_v2",
+   "title": "Development and initial validation of the athlete-reported Profileo Coach Questionnaire 360: A first step toward multisource coach assessment",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/767",
+   "published": "2026-06-17",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.17605/OSF.IO/R3YJE (could not be listed: private).",
    "findings": []
   },
   {
