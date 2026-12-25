@@ -8951,6 +8951,41 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "753_v1",
+   "base_id": "753",
+   "version": 1,
+   "title": "Understanding Basketball Practitioners’ Perspectives on Maturity Bias and the Selection of Youth Players in the Early Stages of the Talent Pathway",
+   "authors": [
+    "Corey Butcher",
+    "Job Fransen",
+    "Frederick Rohan Walker",
+    "Mitchell Smith"
+   ],
+   "published": "2026-03-03",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/753",
+   "checked": "2026-12-25T03:54:00+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

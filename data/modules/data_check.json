@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "753_v1",
   "754_v1",
   "756_v4",
   "758_v1",
@@ -30329,6 +30330,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: http://doi.org/10.17605/OSF.IO/W8DTY (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "753_v1",
+   "title": "Understanding Basketball Practitioners’ Perspectives on Maturity Bias and the Selection of Youth Players in the Early Stages of the Talent Pathway",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/753",
+   "published": "2026-03-03",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/96k45/?view_only=aeff5cd519264d4faf14a7f5af2db855 (could not be listed: private).",
    "findings": []
   }
  ]
