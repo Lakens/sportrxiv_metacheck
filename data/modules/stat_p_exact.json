@@ -132,6 +132,7 @@
   "1242_v1",
   "834_v1",
   "835_v2",
+  "838_v1",
   "839_v1",
   "841_v1",
   "842_v1",
@@ -2183,6 +2184,22 @@
     {
      "sentence": "p < 0.05 ",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "838_v1",
+   "title": "Relationship of Quadriceps Geometry and Strength in Male and Female national-level Soccer Players",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/838",
+   "published": "2026-04-22",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 12 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "For isometric strength, an intercept-only model best fit residuals (t(38) ≈ 0, p > .999), though a model including VL PA (50% and 66%) and ACSA (50% and 66%) was plausible (ΔAIC = 4.25).",
+     "mark": "p > .999",
      "note": "imprecise"
     }
    ]

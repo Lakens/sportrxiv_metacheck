@@ -132,6 +132,7 @@
   "1242_v1",
   "834_v1",
   "835_v2",
+  "838_v1",
   "839_v1",
   "841_v1",
   "842_v1",
@@ -1064,6 +1065,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 8 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "838_v1",
+   "title": "Relationship of Quadriceps Geometry and Strength in Male and Female national-level Soccer Players",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/838",
+   "published": "2026-04-22",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 6 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
