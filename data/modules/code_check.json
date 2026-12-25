@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "764_v1",
   "767_v2",
   "768_v1",
   "770_v1",
@@ -1019,6 +1020,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: http://doi.org/10.17605/OSF.IO/W8DTY (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "764_v1",
+   "title": "Exploiting the Joint Outcome Space of Paired Football Fixtures: An Analytical Dutch Framework for the English Premier League",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/764",
+   "published": "2026-03-18",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 1 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in EPL_Selective_Dutch_Framework_Implementation.ipynb.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]
