@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "743_v1",
   "744_v1",
   "745_v1",
   "747_v1",
@@ -30368,6 +30369,95 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/4ntrc (could not be listed: private).",
    "findings": []
+  },
+  {
+   "id": "743_v1",
+   "title": "Long-Term Performance Trajectories in Classic Powerlifting: An Exploratory Analysis of Competition Data from 6,506 Athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/743",
+   "published": "2026-02-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 46 files: 29 data, 10 code, 7 materials.\n-  We found 29 tabular data files and extracted 252 columns from 28 of them.\n-  We grouped the files into 1 study group (ex1).\n-  1 tabular data file could not be read because it was not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy. We ran automated data-quality checks on 252 columns; 13 columns have at least one potential issue (5 columns with numeric values stored as text; 3 columns with inconsistent category casing; 3 columns whose name contains file-illegal characters or is excessively long; 2 columns with no observed values (entirely empty)). We detected demographic columns for Age, Gender.",
+   "findings": [
+    {
+     "file": "figure5_annual_best_pct_of_peak_by_year_in_sport.csv",
+     "column": "WeightClassKg",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"120+\", \"84+\""
+    },
+    {
+     "file": "figure5_annual_best_pct_of_peak_by_year_in_sport.csv",
+     "column": "CompFreqCat",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \">6\""
+    },
+    {
+     "file": "figure7_peak_level_multivariable_type2_anova.csv",
+     "column": "PR(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "figure6_peak_timing_multivariable_type2_anova.csv",
+     "column": "PR(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "figure3_mixedlm_model_info.csv",
+     "column": "method",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "figure3_mixedlm_model_info.csv",
+     "column": "random_effect_var",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "openipf_clean_SBD_Raw_10meets_post2012_selectedWCs_no72_rebucketed.csv",
+     "column": "Division",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: MR-Sj/MR-SJ; FR-SJ/FR-Sj; F-JR/F-Jr; M-JR/M-Jr; M-SJ/M-Sj"
+    },
+    {
+     "file": "openipf_clean_SBD_Raw_10meets_post2012_selectedWCs_no72_rebucketed.csv",
+     "column": "WeightClassKg",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"84+\", \"120+\""
+    },
+    {
+     "file": "openipf_clean_SBD_Raw_10meets_post2012_selectedWCs_no72_rebucketed.csv",
+     "column": "Place",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 4 values cannot be parsed: \"DQ\", \"DD\", \"G\", \"NS\""
+    },
+    {
+     "file": "openipf_clean_SBD_Raw_10meets_post2012_selectedWCs_no72_rebucketed.csv",
+     "column": "MeetTown",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Istanbul/İSTANBUL; San Zenone al Lambro/San Zenone Al Lambro; CINCINNATI/Cincinnati; Kenmore/KENMORE; Alhaurín de la Torre/Alhaurín De La Torre; El Viso De San Juan/El Viso de San Juan; Klubblokalet/klubblokalet; Alta AK/Alta ak; OdinHallen Bergen/Odinhallen Berge…"
+    },
+    {
+     "file": "openipf_clean_SBD_Raw_10meets_post2012_selectedWCs_no72_rebucketed.csv",
+     "column": "MeetName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Open de la Réunion/Open de La Réunion; On lève ça power/On Lève Ça Power; Kansallinen voimanostokilpailu/Kansallinen Voimanostokilpailu; Klassinen voimanosto/Klassinen Voimanosto; Kansallinen voimanostokilpailut/Kansallinen Voimanostokilpailut; Kansalliset klassin…"
+    },
+    {
+     "file": "figure5_peak_timing_multivariable_type2_anova.csv",
+     "column": "PR(>F)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\">\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "figure3_annual_progress_transitions_IPF_GL_Points.csv",
+     "column": "CompFreqCat",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \">6\""
+    }
+   ]
   }
  ]
 }

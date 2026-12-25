@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "743_v1",
   "744_v1",
   "745_v1",
   "747_v1",
@@ -1072,6 +1073,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/4ntrc (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "743_v1",
+   "title": "Long-Term Performance Trajectories in Classic Powerlifting: An Exploratory Analysis of Competition Data from 6,506 Athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/743",
+   "published": "2026-02-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 10 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files (constants.py, utils.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

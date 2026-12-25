@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "743_v1",
   "744_v1",
   "745_v1",
   "747_v1",
@@ -2637,6 +2638,27 @@
     {
      "sentence": "Bold labels indicate significance at p < .001, normal labels indicate significance at p < .050 compared to the stated label's condition.",
      "mark": "p < .050",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "743_v1",
+   "title": "Long-Term Performance Trajectories in Classic Powerlifting: An Exploratory Analysis of Competition Data from 6,506 Athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/743",
+   "published": "2026-02-19",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 32 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "In contrast, weight-class change pa.ern was not meaningfully associated with annual performance progression in the mulTvariable model (all p > 0.29).",
+     "mark": "p > 0.29",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Differences for the 18-23 and 24-39 year groups relaTve to <18 were not staTsTcally significant (p ≥ 0.17).",
+     "mark": "p ≥ 0.17",
      "note": "imprecise"
     }
    ]

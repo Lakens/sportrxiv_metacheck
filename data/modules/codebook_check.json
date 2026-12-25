@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "743_v1",
   "744_v1",
   "745_v1",
   "747_v1",
@@ -792,6 +793,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 37 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "743_v1",
+   "title": "Long-Term Performance Trajectories in Classic Powerlifting: An Exploratory Analysis of Competition Data from 6,506 Athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/743",
+   "published": "2026-02-19",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 252 extracted data columns.",
    "findings": []
   }
  ]
