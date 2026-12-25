@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "821_v1",
   "822_v2",
   "823_v1",
   "824_v1",
@@ -884,6 +885,29 @@
     {
      "sentence": "A sensitivity analysis indicated that this target sample size provides adequate power to detect large correlations (|r| ≈ 0.65).",
      "note": "Not found: the sample size, the alpha level, the power, the software."
+    }
+   ]
+  },
+  {
+   "id": "821_v1",
+   "title": "Weighted-ball throwing in youth pitchers: pitch speed mediates elbow and shoulder kinetic differences across ball weights",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/821",
+   "published": "2026-04-16",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 3 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "N = 30 is a modest sample, even if it is among the largest within-subject youth weighted-ball datasets we are aware of. The post-hoc power analysis agrees: the velocity-controlled 4 oz vs. 5 oz contrast sits at g ≈ 0.2 and would need roughly an order of magnitude more athletes to detect reliably. Ages 12 to 14 may not generalize to younger or older adolescents.",
+     "note": "Not found: the statistical test, the alpha level, the power, the software."
+    },
+    {
+     "sentence": "This study was not pre-registered. We specified the primary hypothesis before analysis: mass correction would alter the ball-weight ordering of EVM. The velocity-mediation model and the waveform localization analyses both came after we saw the initial point-estimate results, so we treat them as exploratory. Post-hoc power for the paired effects, computed at N = 30 and α=0.05, was 0.71 for the 4 oz vs. 5 oz EVM contrast (g = 0.53) and >0.99 for the 6 oz vs. 5 oz contrast (g = 1.06).",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "This study was not pre-registered. We specified the primary hypothesis before analysis: mass correction would alter the ball-weight ordering of EVM. The velocity-mediation model and the waveform localization analyses both came after we saw the initial point-estimate results, so we treat them as exploratory. Post-hoc power for the paired effects, computed at N = 30 and α=0.05, was 0.71 for the 4 oz vs. 5 oz EVM contrast (g = 0.53) and >0.99 for the 6 oz vs. 5 oz contrast (g = 1.06).",
+     "note": "Not found: the power, the software."
     }
    ]
   }

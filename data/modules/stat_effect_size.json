@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "821_v1",
   "822_v2",
   "823_v1",
   "824_v1",
@@ -1128,6 +1129,22 @@
     {
      "sentence": "For isometric strength, an intercept-only model best fit residuals (t(38) ≈ 0, p > .999), though a model including VL PA (50% and 66%) and ACSA (50% and 66%) was plausible (ΔAIC = 4.25).",
      "mark": "t(38) ≈ 0",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "821_v1",
+   "title": "Weighted-ball throwing in youth pitchers: pitch speed mediates elbow and shoulder kinetic differences across ball weights",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/821",
+   "published": "2026-04-16",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 t-test and/or F-test where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Joint moment, joint angle, joint velocity, joint force, and segmental energetics time-series were stored at the 300 Hz capture rate (Δ t ≈ 3.3 ms) for the waveform and energetics analyses that followed.",
+     "mark": "t ≈ 3.3",
      "note": "No effect size reported with this test."
     }
    ]

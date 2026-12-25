@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "821_v1",
   "822_v2",
   "823_v1",
   "824_v1",
@@ -1132,6 +1133,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 7 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "821_v1",
+   "title": "Weighted-ball throwing in youth pitchers: pitch speed mediates elbow and shoulder kinetic differences across ball weights",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/821",
+   "published": "2026-04-16",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

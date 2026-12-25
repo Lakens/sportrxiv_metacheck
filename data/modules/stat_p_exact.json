@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "821_v1",
   "822_v2",
   "823_v1",
   "824_v1",
@@ -2270,6 +2271,42 @@
     {
      "sentence": "Boxplot visualisations revealed no extreme outliers, and Shapiro–Wilk tests were non-significant across variables (p > .05).",
      "mark": "p > .05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "821_v1",
+   "title": "Weighted-ball throwing in youth pitchers: pitch speed mediates elbow and shoulder kinetic differences across ball weights",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/821",
+   "published": "2026-04-16",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 5 imprecise *p* values out of 24 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "The velocity-torque loading rate was approximately 2.4 Nm/mph at the elbow and 2.8 Nm/mph at the shoulder, and this slope did not differ between ball weight conditions (p > 0.3).",
+     "mark": "p > 0.3",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Post-hoc testing showed the 5 oz vs. 6 oz difference was significant from 49-80% (p < 0.05, Bonferroni corrected).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Eleven of 21 kinematic variables differed significantly across ball weight conditions (Friedman test, p < 0.05; Table 4).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Only variables with Friedman p < 0.05 are shown.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Variable 4 oz 5 oz 6 oz p Pitch speed (mph) 64.6 ± 6.6 63.0 ± 7.1 59.9 ± 6.4 <0.001 Shoulder IR velocity (°/s) 4572 ± 437 4542 ± 459 4396 ± 483 <0.001 Elbow extension velocity (°/s) 2116 ± 204 2111 ± 203 2040 ± 190 <0.001 Torso rotation velocity (°/s) 825 ± 112 833 ± 110 808 ± 99 0.005 Hip-shoulder separation (°) 20.0 ± 6.2 19.8 ± 6.6 18.3 ± 6.3 <0.001 Max shoulder ER (°) 181.3 ± 8.2 182.1 ± 8.4 181.0 ± 8.0 0.020 Non-significant (p > 0.05): Stride length (cm) n/a n/a n/a 0.27 COG velocity (m/s) n/a n/a n/a 0.27 P-D timing (s) n/a n/a n/a 0.67 Energy generation and transfer",
+     "mark": "p > 0.05",
      "note": "imprecise"
     }
    ]
