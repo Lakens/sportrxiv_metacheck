@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "809_v1",
   "810_v3",
   "811_v6",
   "813_v1",
@@ -2392,6 +2393,42 @@
     {
      "sentence": "2 p < .01, indicating no effect of physical effort perception on effort-related changes in feedback processing.",
      "mark": "p < .01",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "809_v1",
+   "title": "Short‑term Low‑carbohydrate Diet enhances Power Profile in Supramaximal Intermittent Cycling",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/809",
+   "published": "2026-04-09",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 5 imprecise *p* values out of 5 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Results: The LOW-CHO diet provided less carbohydrate and more protein than the HABITUAL diet (CHO: 31.9 ± 17.2 vs 47.4 ± 6.8% of daily energy intake; PROT: 31.7 ± 9.6 vs 18.5 ± 5.2%; FAT: 36.3 ± 9.0 vs 34.2 ± 6.2% for LOW-CHO and HABITUAL, respectively; CHO and PROT p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "*Significant main effect of diet (two-way repeated measures, p < 0.05). 1st bout 2nd Bout 3rd Bout Normal Paleo Normal Paleo Normal Paleo Peak Power (W/kg) * 10.52 11.20 9.81 10.54 8.68 9.43 Mean Power (W/kg) 7.50 7.67 6.78 6.80 6.21 6.13 Fatigue Index * 0.51 0.45 0.48 0.41 0.51 0.42",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 3. Peak power (W•kg⁻¹) across three 30 s Wingate bouts under LOW-CHO and HABITUAL diets. Values are mean ± SD. *Significant main effect of diet (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 4. Fatigue index across three 30 s Wingate bouts under LOW-CHO and HABITUAL diets. Values are mean ± SD. *Significant main effect of diet (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Table 2. Macronutrient distribution as percentage of daily energy intake (% DEI) under LOW-CHO and HABITUAL diet conditions (n = 8).Values are mean ± SD. *Significant differences between diets (paired t-test/Wilcoxon test, p < 0.05).",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]
