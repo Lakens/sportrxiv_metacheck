@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "758_v1",
   "763_v1",
   "764_v1",
   "767_v2",
@@ -2521,6 +2522,22 @@
     {
      "sentence": "Between-group comparisons revealed that the experimental group reported higher CO scores at T2 compared to the comparison group, t(108) = -3.46, p < .01.",
      "mark": "p < .01",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "758_v1",
+   "title": "Effect of Home-Based Rehabilitation in Frail Older Adults after Cardiac Surgery: a Pilot Study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/758",
+   "published": "2026-03-10",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 6 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "*Significant difference over time between D0-W6 (p<0.05).",
+     "mark": "p<0.05",
      "note": "imprecise"
     }
    ]
