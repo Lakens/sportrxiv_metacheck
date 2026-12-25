@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "692_v1",
   "696_v1",
   "699_v1",
   "700_v1",
@@ -893,6 +894,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "692_v1",
+   "title": "High-Intensity Exercise and Sport Type Are Associated with Lower Epigenetic Biological Age in Middle-Aged Men",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/692",
+   "published": "2026-01-05",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   }
  ]
