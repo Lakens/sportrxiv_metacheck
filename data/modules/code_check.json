@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "719_v1",
   "720_v1",
   "721_v1",
   "732_v1",
@@ -1111,6 +1112,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/39v5e (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "719_v1",
+   "title": "Cool in Theory, Not in Practice: Effects of Interset Palm Cooling on Resistance Exercise Performance and Psychophysiology Responses",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/719",
+   "published": "2026-02-03",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/dp983/overview (could not be listed: private).",
    "findings": []
   }
  ]

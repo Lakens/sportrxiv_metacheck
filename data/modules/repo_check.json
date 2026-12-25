@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "719_v1",
   "720_v1",
   "721_v1",
   "732_v1",
@@ -1021,6 +1022,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://osf.io/39v5e (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "719_v1",
+   "title": "Cool in Theory, Not in Practice: Effects of Interset Palm Cooling on Resistance Exercise Performance and Psychophysiology Responses",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/719",
+   "published": "2026-02-03",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://osf.io/dp983/overview (private).\n-  We found 0 files in 1 repository.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/ugkpt.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]

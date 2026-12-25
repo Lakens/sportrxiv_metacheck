@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "719_v1",
   "720_v1",
   "721_v1",
   "732_v1",
@@ -2699,6 +2700,22 @@
     {
      "sentence": "No proportional bias was observed in both comparisons (p > 0.05).",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "719_v1",
+   "title": "Cool in Theory, Not in Practice: Effects of Interset Palm Cooling on Resistance Exercise Performance and Psychophysiology Responses",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/719",
+   "published": "2026-02-03",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 1 detected *p* value.",
+   "findings": [
+    {
+     "sentence": "However, the probability that the true difference lay within the ROPE of ±1.5 cm was p ≥ 0.731.",
+     "mark": "p ≥ 0.731",
      "note": "imprecise"
     }
    ]
