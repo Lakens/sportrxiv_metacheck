@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "835_v2",
   "839_v1",
   "841_v1",
   "842_v1",
@@ -844,6 +845,21 @@
     {
      "sentence": "An a posteriori sensitivity analysis conducted in G*Power (version, 3.1.9.7; (28)) indicated that for the binary comparisons between healthy and pooled pathology, this study was adequately powered to detect a minimum effect size of d = 0.464 (moderate) with 80% power and α = 0.05. For comparisons between healthy and all individual pathology groups, a one-way ANOVA model (five groups, n = 301), indicated adequate sensitivity to detect a minimum effect size of f = 0.200 (small) with 80% power and α = 0.05. Statistical analyses were conducted in JASP (version 0.95.4). Assumptions of normality an…",
      "note": "Not found: the sample size."
+    }
+   ]
+  },
+  {
+   "id": "835_v2",
+   "title": "Reappraising Stress: The Effects of a Combined Stress-Is-Enhancing and Stress Arousal Reappraisal Intervention on Anxiety and Self-Confidence Among Physical Training Instructor Trainees in Trinidad and Tobago",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/835",
+   "published": "2026-04-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "Finally, the study was modestly powered for medium effects (sensitivity d ≈ 0.55) but underpowered to detect small effects, and no long-term follow-up was conducted. Longitudinal tracking is needed to determine whether mindset shifts are maintained post-intervention or require periodic reinforcement. Examination of mediating variables (e.g., perceived control, emotional intelligence, resilience) and moderating influences (e.g., prior training experience, gender, cultural values) could further sharpen theoretical understanding and support more personalised intervention design.",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the power, the software."
     }
    ]
   }

@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "835_v2",
   "839_v1",
   "841_v1",
   "842_v1",
@@ -2095,6 +2096,22 @@
     {
      "sentence": "In addition, tests for flatness were non-significant (all ps ≥ .888), suggesting that the significant were unlikely to reflect only bias or selective reporting.",
      "mark": "ps ≥ .888",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "835_v2",
+   "title": "Reappraising Stress: The Effects of a Combined Stress-Is-Enhancing and Stress Arousal Reappraisal Intervention on Anxiety and Self-Confidence Among Physical Training Instructor Trainees in Trinidad and Tobago",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/835",
+   "published": "2026-04-21",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 9 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Boxplot visualisations revealed no extreme outliers, and Shapiro–Wilk tests were non-significant across variables (p > .05).",
+     "mark": "p > .05",
      "note": "imprecise"
     }
    ]
