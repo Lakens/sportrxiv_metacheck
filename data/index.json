@@ -9792,6 +9792,41 @@
    }
   },
   {
+   "id": "703_v1",
+   "base_id": "703",
+   "version": 1,
+   "title": "Systematic Review of Factors Influencing Balance in Dance",
+   "authors": [
+    "Miko Gianola Fratnik",
+    "Matthew Banger",
+    "Alison McGregor",
+    "Richard Abel"
+   ],
+   "published": "2026-01-23",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/703",
+   "checked": "2026-12-25T05:07:47+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
+  },
+  {
    "id": "701_v1",
    "base_id": "701",
    "version": 1,

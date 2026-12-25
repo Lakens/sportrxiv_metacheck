@@ -132,6 +132,7 @@
   "1242_v1",
   "700_v1",
   "701_v1",
+  "703_v1",
   "704_v2",
   "709_v1",
   "711_v2",
@@ -507,6 +508,22 @@
      "reference": "Meyerholz, L., Irzinger, J., Witthöft, M., Gerlach, A. L., & Pohl, A. (2019). Contingent biofeedback outperforms other methods to enhance the accuracy of cardiac interoception: A comparison of short interventions. Journal of Behavior Therapy and Experimental Psychiatry, 63, 12-20. https://doi.org/10.1016/j.jbtep.2018.12.002",
      "link": "https://doi.org/10.1371/journal.pone.0248246",
      "note": "Replication, outcome: failed. Rominger, C., Graßmann, T. M., Weber, B., & Schwerdtfeger, A. R. (2021). Does contingent biofeedback improve cardiac interoception? A preregistered replication of Meyerholz, Irzinger, Withöft, Gerlach, and Pohl (2019) using the heartbeat discrimination task in a randomised control trial. Plos One, 16(3), e0248246."
+    }
+   ]
+  },
+  {
+   "id": "703_v1",
+   "title": "Systematic Review of Factors Influencing Balance in Dance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/703",
+   "published": "2026-01-23",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Caspi A, Sugden K, Moffitt TE, Taylor A, Craig IW, Harrington H, et al. Influence of Life Stress on Depression: Moderation by a Polymorphism in the 5-HTT Gene. Science. 2003 July 18;301(5631):386- 9.",
+     "link": "https://doi.org/10.1176/appi.ajp.2015.14070896",
+     "note": "Replication, outcome: successful. Rocha, T. B.-M., Hutz, M. H., Salatino-Oliveira, A., Genro, J. P., Polanczyk, G. V., Sato, J. R., Wehrmeister, F. C., Barros, F. C., Menezes, A. M. B., Rohde, L. A., Anselmi, L., & Kieling, C. (2015). Gene-Environment Interaction in Youth Depression: Replication of the 5-HTTLPR Moderation in a Diverse Setting. American Journal of Psychiatry, 172(10), 978–985."
     }
    ]
   }

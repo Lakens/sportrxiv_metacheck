@@ -132,6 +132,7 @@
   "1242_v1",
   "700_v1",
   "701_v1",
+  "703_v1",
   "704_v2",
   "709_v1",
   "711_v2",
@@ -2724,6 +2725,67 @@
     {
      "sentence": "However, the probability that the true difference lay within the ROPE of ±1.5 cm was p ≥ 0.731.",
      "mark": "p ≥ 0.731",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "703_v1",
+   "title": "Systematic Review of Factors Influencing Balance in Dance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/703",
+   "published": "2026-01-23",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 10 imprecise *p* values out of 41 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Both groups showed improvement in their balance performance scores, but the EC group showed statistically different improvement (p<0.01) in all tests but the rSEBTreach.",
+     "mark": "p<0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Subjects maintained balance on relevé for significantly different durations under low light conditions (p < 0.0001), and their stability was significantly different from other conditions (p <0.01) but no significant differences in balance duration between the mirror and no mirror conditions were found.",
+     "mark": "p <0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Their finding reported that dancers had more unwanted movements when instructed to \"don't wobble\" vs \"hold steady\" (p< 0.025).",
+     "mark": "p< 0.025",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Nevertheless, no statistically significant interaction was found between cognitive load and instruction modalities ( p< 0.171).",
+     "mark": "p< 0.171",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The analysis showed significant difference in balance under diverse occupational conditions (1st position TTL p <0.01, Fifth position (LR) TTL p=<0.05 p=<0.03, monopodalic R TTL p<0.01 OCA p<0.05).",
+     "mark": "p <0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The analysis showed significant difference in balance under diverse occupational conditions (1st position TTL p <0.01, Fifth position (LR) TTL p=<0.05 p=<0.03, monopodalic R TTL p<0.01 OCA p<0.05).",
+     "mark": "p=<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The analysis showed significant difference in balance under diverse occupational conditions (1st position TTL p <0.01, Fifth position (LR) TTL p=<0.05 p=<0.03, monopodalic R TTL p<0.01 OCA p<0.05).",
+     "mark": "p=<0.03",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The analysis showed significant difference in balance under diverse occupational conditions (1st position TTL p <0.01, Fifth position (LR) TTL p=<0.05 p=<0.03, monopodalic R TTL p<0.01 OCA p<0.05).",
+     "mark": "p<0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The analysis showed significant difference in balance under diverse occupational conditions (1st position TTL p <0.01, Fifth position (LR) TTL p=<0.05 p=<0.03, monopodalic R TTL p<0.01 OCA p<0.05).",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The training intervention, was compared to dance classes alone, and significant differences were noted in balance across all balance test (all p<0.01) while KT improved scores in semi-dynamic (p = 0,003) (airplane) and dynamic tests (p=0.04).",
+     "mark": "p<0.01",
      "note": "imprecise"
     }
    ]
