@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "813_v1",
   "815_v5",
   "817_v1",
   "818_v1",
@@ -2358,6 +2359,37 @@
     {
      "sentence": "Variable 4 oz 5 oz 6 oz p Pitch speed (mph) 64.6 ± 6.6 63.0 ± 7.1 59.9 ± 6.4 <0.001 Shoulder IR velocity (°/s) 4572 ± 437 4542 ± 459 4396 ± 483 <0.001 Elbow extension velocity (°/s) 2116 ± 204 2111 ± 203 2040 ± 190 <0.001 Torso rotation velocity (°/s) 825 ± 112 833 ± 110 808 ± 99 0.005 Hip-shoulder separation (°) 20.0 ± 6.2 19.8 ± 6.6 18.3 ± 6.3 <0.001 Max shoulder ER (°) 181.3 ± 8.2 182.1 ± 8.4 181.0 ± 8.0 0.020 Non-significant (p > 0.05): Stride length (cm) n/a n/a n/a 0.27 COG velocity (m/s) n/a n/a n/a 0.27 P-D timing (s) n/a n/a n/a 0.67 Energy generation and transfer",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "813_v1",
+   "title": "Tracking the Temporal Dynamics of Effort-Based Reward Valuation: The Role of Individual Differences in Physical Effort Perception",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/813",
+   "published": "2026-04-15",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 imprecise *p* values out of 33 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "2 p < .01, nor an Effort × Feedback interaction F(1, 60) = 0.56, p = .456, !",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "2 p < .01.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "2 p < .01, nor PES_Avo, F(1, 120) = 0.02, p = .897, !",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "2 p < .01, indicating no effect of physical effort perception on effort-related changes in feedback processing.",
+     "mark": "p < .01",
      "note": "imprecise"
     }
    ]

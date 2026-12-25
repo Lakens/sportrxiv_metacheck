@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "813_v1",
   "815_v5",
   "817_v1",
   "818_v1",
@@ -29875,6 +29876,35 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/SciBorgo/fifa-2026-environmental-stress (could not be listed: invalid or inaccessible GitHub repository).",
    "findings": []
+  },
+  {
+   "id": "813_v1",
+   "title": "Tracking the Temporal Dynamics of Effort-Based Reward Valuation: The Role of Individual Differences in Physical Effort Perception",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/813",
+   "published": "2026-04-15",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 30 files: 5 data, 7 code, 3 documentation, 14 materials, 1 unknown.\n-  We found 5 tabular data files and extracted 117 columns from 5 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 117 columns and found no issues. We detected demographic columns for Age, Gender. 3 of 5 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "loopTemplate.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "loopTemplate2.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "36 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "loopTemplate1.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "36 cells use fill colour to encode information; colour is lost on CSV export."
+    }
+   ]
   },
   {
    "id": "818_v1",

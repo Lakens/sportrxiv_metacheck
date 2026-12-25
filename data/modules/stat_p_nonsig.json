@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "813_v1",
   "815_v5",
   "817_v1",
   "818_v1",
@@ -1167,6 +1168,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "813_v1",
+   "title": "Tracking the Temporal Dynamics of Effort-Based Reward Valuation: The Role of Individual Differences in Physical Effort Perception",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/813",
+   "published": "2026-04-15",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 20 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

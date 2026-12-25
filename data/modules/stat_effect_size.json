@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "813_v1",
   "815_v5",
   "817_v1",
   "818_v1",
@@ -1149,6 +1150,62 @@
     {
      "sentence": "Joint moment, joint angle, joint velocity, joint force, and segmental energetics time-series were stored at the 300 Hz capture rate (Δ t ≈ 3.3 ms) for the waveform and energetics analyses that followed.",
      "mark": "t ≈ 3.3",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "813_v1",
+   "title": "Tracking the Temporal Dynamics of Effort-Based Reward Valuation: The Role of Individual Differences in Physical Effort Perception",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/813",
+   "published": "2026-04-15",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 9 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "A robust main effect of feedback was observed, F(1, 60) = 68.94, p < .001, !",
+     "mark": "F(1, 60) = 68.94",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "In contrast, there was no significant main effect of effort, F(1, 60) = 0.16, p = .687, !",
+     "mark": "F(1, 60) = 0.16",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "2 p < .01, nor an Effort × Feedback interaction F(1, 60) = 0.56, p = .456, !",
+     "mark": "F(1, 60) = 0.56",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The three-way Effort × Feedback × PES interactions were not significant for PES_App, F(1, 120) = 1.11, p = .295, !",
+     "mark": "F(1, 120) = 1.11",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "2 p < .01, nor PES_Avo, F(1, 120) = 0.02, p = .897, !",
+     "mark": "F(1, 120) = 0.02",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "However, Feedback × PES interactions that were around conventional significance were observed for PES_App, F(1, 60) = 3.46, p = .068, !",
+     "mark": "F(1, 60) = 3.46",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "2 p = .06, PES_Avo, F(1, 60) = 4.21, p = .044, !",
+     "mark": "F(1, 60) = 4.21",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Specifically, the interactions were around conventional significance for PES_App, F(1, 60) = 3.46, p = .068, !",
+     "mark": "F(1, 60) = 3.46",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "2 p = .06, and remained significant for PES_Avo, F(1, 60) = 4.21, p = .044, !",
+     "mark": "F(1, 60) = 4.21",
      "note": "No effect size reported with this test."
     }
    ]

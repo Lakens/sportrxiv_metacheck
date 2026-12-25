@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "813_v1",
   "815_v5",
   "817_v1",
   "818_v1",
@@ -807,6 +808,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://github.com/SciBorgo/fifa-2026-environmental-stress (invalid or inaccessible GitHub repository).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "813_v1",
+   "title": "Tracking the Temporal Dynamics of Effort-Based Reward Valuation: The Role of Individual Differences in Physical Effort Perception",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/813",
+   "published": "2026-04-15",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We found 30 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We could not classify 1 file.\n-  We found 3 file naming problems to fix.\n-  We left out 45 files that do not belong in a repository: operating system (45). Remove them from the repository.",
    "findings": []
   },
   {

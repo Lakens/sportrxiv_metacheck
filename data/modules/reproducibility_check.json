@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "813_v1",
   "815_v5",
   "817_v1",
   "818_v1",
@@ -1858,6 +1859,30 @@
     }
    ],
    "scripts": 3
+  },
+  {
+   "id": "813_v1",
+   "title": "Tracking the Temporal Dynamics of Effort-Based Reward Valuation: The Role of Individual Differences in Physical Effort Perception",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/813",
+   "published": "2026-04-15",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Effort_Reward_Final.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in readTIFF(\"~/Desktop/RewP/0_Fig/RewP Gain minus Loss.tif\") : unable to open /home/rcheck/Desktop/RewP/0_Fig/RewP Gain minus Loss.tif",
+     "missing_files": null
+    },
+    {
+     "file": "effortDoor_lastrun.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'psychopy'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 2
   }
  ]
 }
