@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "804_v1",
   "809_v1",
   "810_v3",
   "811_v6",
@@ -671,6 +672,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "804_v1",
+   "title": "Performance Snapshot of the Footbar Wearable Device Using Multiple Reference Measurements (End 2025)",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/804",
+   "published": "2026-04-07",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
    "findings": []
   }
  ]
