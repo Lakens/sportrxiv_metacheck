@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "681_v1",
   "683_v1",
   "686_v1",
   "687_v1",
@@ -1438,6 +1439,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "681_v1",
+   "title": "Individual Responses to Pectoral Static Stretch Intensities",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/681",
+   "published": "2025-12-17",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 13 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "681_v1",
   "683_v1",
   "686_v1",
   "687_v1",
@@ -2947,6 +2948,27 @@
     {
      "sentence": "4. Insert Fig 4 about hereNetwork meta-regression was not conducted for the maximum dynamic strength outcome due to similarity in methods between studies.Visual inspection of the funnel plot and the Egger's test (p = 0.17) did not indicate publication bias (Supplementary File I). Regarding heterogeneity, τ² was 0 and I² was 0% (95% CI: 0, 70.8%). The global test of the full design-by-treatment interaction random-effects model indicated no evidence of inconsistency across the network (Q = 0.27, p = 0.87). Node-splitting analysis revealed no statistically significant disagreement between direct and indirect evidence under the random-effects model (p > 0.05). Under a common-effects framework, design-specific inconsistency diagnostics indicated that no single design was an influential contributor to network inconsistency (p > 0.05). Results were robust to sensitivity analyses (Bayesian lens, exclusion of high-risk-of-bias studies, and removal or exploration of contrasts contributing to heterogeneity or incoherence). Full sensitivity analysis results are presented",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "681_v1",
+   "title": "Individual Responses to Pectoral Static Stretch Intensities",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/681",
+   "published": "2025-12-17",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 20 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Normality of the data was determined using Shapiro-Wilk test for normality, where p<.05 would indicate a violation of normality.",
+     "mark": "p<.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Data were not normally distributed (p<.05) for 𝑥 (i.e., sum of PRE and POST values divided by 2) maximal haROM, 𝑥 moderate pectoralis major SWV, and 𝑥 and D moderate and maximal pectoralis minor SWV; thus, Spearman rank correlations were conducted on these variables.",
+     "mark": "p<.05",
      "note": "imprecise"
     }
    ]
