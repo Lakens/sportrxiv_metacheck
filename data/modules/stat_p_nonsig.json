@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "692_v1",
+  "695_v1",
   "696_v1",
   "699_v1",
   "700_v1",
@@ -1384,6 +1385,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "695_v1",
+   "title": "The Relationship Between Motor Variability and Skill Level: A Scoping Review",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/695",
+   "published": "2026-01-09",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 19 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
