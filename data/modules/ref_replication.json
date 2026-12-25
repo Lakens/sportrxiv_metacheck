@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "732_v1",
   "733_v1",
   "737_v1",
   "740_v1",
@@ -478,6 +479,22 @@
      "reference": "Chen, M., & Bargh, J. A. (1999). Consequences of automatic evaluation: Immediate behavioral predispositions to approach or avoid the stimulus. Pers. Soc. Psychol. Bull., 25(2), 215-224. https://doi.org/10.1177/0146167299025002007",
      "link": "https://doi.org/10.3389/fpsyg.2015.00335",
      "note": "Replication, outcome: failed. Rotteveel, M., Gierholz, A., Koch, G., van Aalst, C., Pinto, Y., Matzke, D., Steingroever, H., Verhagen, J., Beek, T. F., Selker, R., Sasiadek, A., & Wagenmakers, E.-J. (2015). On the automatic link between affect and tendencies to approach and avoid: Chen and Bargh (1999) revisited. Frontiers in Psychology, 6."
+    }
+   ]
+  },
+  {
+   "id": "732_v1",
+   "title": "Interoceptive Intelligence in Sports: A Framework for Athletic Performance and Wellbeing",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/732",
+   "published": "2026-02-13",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Meyerholz, L., Irzinger, J., Witthöft, M., Gerlach, A. L., & Pohl, A. (2019). Contingent biofeedback outperforms other methods to enhance the accuracy of cardiac interoception: A comparison of short interventions. Journal of Behavior Therapy and Experimental Psychiatry, 63, 12-20. https://doi.org/10.1016/j.jbtep.2018.12.002",
+     "link": "https://doi.org/10.1371/journal.pone.0248246",
+     "note": "Replication, outcome: failed. Rominger, C., Graßmann, T. M., Weber, B., & Schwerdtfeger, A. R. (2021). Does contingent biofeedback improve cardiac interoception? A preregistered replication of Meyerholz, Irzinger, Withöft, Gerlach, and Pohl (2019) using the heartbeat discrimination task in a randomised control trial. Plos One, 16(3), e0248246."
     }
    ]
   }
