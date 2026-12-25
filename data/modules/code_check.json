@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "815_v5",
   "817_v1",
   "818_v1",
   "820_v1",
@@ -396,6 +397,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 2 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  setwd() calls were found.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "815_v5",
+   "title": "Habitual physical activity and motor cortical neurophysiology: A systematic review with meta-analyses of transcranial magnetic stimulation measures",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/815",
+   "published": "2026-11-04",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 2 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 2 repositories, so the checks did not see all their files: https://github.com/Lab/Dataset-physical-activity-and-TMS (could not be listed: invalid or inaccessible GitHub repository); github.com/Boisgontier- (could not be listed: links to a GitHub account, not to a specific repository).\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in 2026-08-18_TMS-meta.Rmd, 2026-08-18_TMS-meta.Rmd.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   },
   {

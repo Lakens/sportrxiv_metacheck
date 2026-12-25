@@ -1518,6 +1518,42 @@
    }
   },
   {
+   "id": "815_v5",
+   "base_id": "815",
+   "version": 5,
+   "title": "Habitual physical activity and motor cortical neurophysiology: A systematic review with meta-analyses of transcranial magnetic stimulation measures",
+   "authors": [
+    "Ata Farajzadeh",
+    "Kayne Park",
+    "Ian M. Lahart",
+    "Anthony N. Carlsen",
+    "Matthieu P. Boisgontier"
+   ],
+   "published": "2026-11-04",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/815",
+   "checked": "2026-12-25T02:15:13+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "scale_check": "info",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1145_v1",
    "base_id": "1145",
    "version": 1,

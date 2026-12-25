@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "815_v5",
   "817_v1",
   "818_v1",
   "820_v1",
@@ -521,6 +522,22 @@
     {
      "sentence": "With this sample size, correlations of |r| ≥ .055 are significant at p < .05, |r| ≥ .072 at p < .01, and |r| ≥ .092 at p < .001 (two-tailed); the only non-significant coefficient involving Preoccupation is the one with competence satisfaction (p = .237).",
      "mark": "p < .01",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "815_v5",
+   "title": "Habitual physical activity and motor cortical neurophysiology: A systematic review with meta-analyses of transcranial magnetic stimulation measures",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/815",
+   "published": "2026-11-04",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 15 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Meta-regression analyses indicated that the association between habitual physical activity and TMS measures was not significantly moderated by the proportion of women, age, or study quality (all p > 0.119).",
+     "mark": "p > 0.119",
      "note": "imprecise"
     }
    ]

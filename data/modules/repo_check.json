@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "815_v5",
   "817_v1",
   "818_v1",
   "820_v1",
@@ -376,6 +377,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 3 files in 3 repositories.\n-  We found 0 README files and 3 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "815_v5",
+   "title": "Habitual physical activity and motor cortical neurophysiology: A systematic review with meta-analyses of transcranial magnetic stimulation measures",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/815",
+   "published": "2026-11-04",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 2 repositories: https://github.com/Lab/Dataset-physical-activity-and-TMS (invalid or inaccessible GitHub repository); github.com/Boisgontier- (links to a GitHub account, not to a specific repository).\n-  We found 19 files in 4 repositories. The paper cites https://github.com/Lab/Dataset-physical-activity-and-TMS, https://doi.org/10.5281/zenodo.22069859, github.com/Boisgontier- only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  We found 2 README files and 0 repositories without READMEs.",
    "findings": []
   },
   {

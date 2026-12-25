@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "815_v5",
   "817_v1",
   "818_v1",
   "820_v1",
@@ -599,6 +600,23 @@
     }
    ],
    "scripts": 2
+  },
+  {
+   "id": "815_v5",
+   "title": "Habitual physical activity and motor cortical neurophysiology: A systematic review with meta-analyses of transcranial magnetic stimulation measures",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/815",
+   "published": "2026-11-04",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "2026-08-18_TMS-meta.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(dmetar) : there is no package called ‘dmetar’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 1
   },
   {
    "id": "1100_v2",
