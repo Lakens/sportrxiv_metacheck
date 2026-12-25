@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "810_v3",
   "813_v1",
   "815_v5",
   "817_v1",
@@ -898,6 +899,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/SciBorgo/fifa-2026-environmental-stress (could not be listed: invalid or inaccessible GitHub repository).",
+   "findings": []
+  },
+  {
+   "id": "810_v3",
+   "title": "A test of higher and lower fractional volumes of resistance training upon arm and thigh muscle area: A multi-site randomised trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/810",
+   "published": "2026-04-23",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 5 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 2 repositories, so the checks did not see all their files: https://osf.io/bxa8p (could not be listed: private); https://osf.io/z8vck (could not be listed: private).\n-  3 code files (pre_print.qmd, submission_manuscript.qmd, submission_manuscript_anonymous.qmd) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A pinned R/package environment was found (renv.lock).",
    "findings": []
   },
   {

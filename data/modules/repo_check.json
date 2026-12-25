@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "810_v3",
   "813_v1",
   "815_v5",
   "817_v1",
@@ -808,6 +809,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://github.com/SciBorgo/fifa-2026-environmental-stress (invalid or inaccessible GitHub repository).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "810_v3",
+   "title": "A test of higher and lower fractional volumes of resistance training upon arm and thigh muscle area: A multi-site randomised trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/810",
+   "published": "2026-04-23",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 2 repositories: https://osf.io/bxa8p (private); https://osf.io/z8vck (private).\n-  We found 51 files in 3 repositories.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://doi.org/10.17605/OSF.IO/7VMXK.\n-  We found 1 README file and 0 repositories without READMEs.",
    "findings": []
   },
   {

@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "810_v3",
   "813_v1",
   "815_v5",
   "817_v1",
@@ -860,6 +861,33 @@
     {
      "sentence": "An a posteriori sensitivity analysis conducted in G*Power (version, 3.1.9.7; (28)) indicated that for the binary comparisons between healthy and pooled pathology, this study was adequately powered to detect a minimum effect size of d = 0.464 (moderate) with 80% power and α = 0.05. For comparisons between healthy and all individual pathology groups, a one-way ANOVA model (five groups, n = 301), indicated adequate sensitivity to detect a minimum effect size of f = 0.200 (small) with 80% power and α = 0.05. Statistical analyses were conducted in JASP (version 0.95.4). Assumptions of normality an…",
      "note": "Not found: the sample size."
+    }
+   ]
+  },
+  {
+   "id": "810_v3",
+   "title": "A test of higher and lower fractional volumes of resistance training upon arm and thigh muscle area: A multi-site randomised trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/810",
+   "published": "2026-04-23",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 4 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "Note, our pre-registration underwent several updates which are documented clearly in the pre-registration due to both logistical reasons and some errors noticed in the original simulations and sample size planning. To summarise here for the reader, three major updates are relevant to highlight. Firstly, due to a clerical error some participants in the low volume group began the intervention period undertaking an earlier version of the proposed low volume intervention and as such it was decided to halt the study, allow a one-week washout of no training/testing, and then have them restart inclu…",
+     "note": "Not found: the statistical test, the sample size, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Our pre-registered target sample size for recruitment was 120 participants (across 24 Discover Strength sites, target of 5 participants recruited at each site). The full details of the updated sample size justification for statistical power including simulations, assumptions, analyses, and inference criteria can be seen in the preregistration. Briefly, we assumed the aforementioned theoretical linear-log growth function and estimated the expected main effect of time (SMD of ~0.05) for participants with the prior training experience required for inclusion, noted below, and assumed any conditio…",
+     "note": "Not found: the statistical test, the alpha level, the power, the effect size, the software."
+    },
+    {
+     "sentence": "Although we report statistical equivalence within the range of our SESOI in this study, it may remain a possibility that the theory of positive monotonic dose response effects of RT volume do indeed continue to play out in trained participants and perhaps it is just the case that the effects are very small. It could be argued that true small effects favouring higher volumes may yet still exist and that our study was unable to detect them. It is assuredly the case that our study would have been underpowered to detect very small effects and indeed alongside our simulations to determine power at…",
+     "note": "Not found: the statistical test, the alpha level, the software."
+    },
+    {
+     "sentence": "Again, some may suggest that the operationalisations used for hypertrophy (i.e., estimated muscle CSA from circumference and skinfolds) in this study are not gold-standard and thus will have less resolution to detect effects due to greater measurement error. However, similarly to our previous work, we acknowledged this in study planning and explicitly estimated the measurement error with our prior data using these methods, used this in simulating to determine sample size for the desired statistical power, and also made use of multiple measurements to account for the error associated with sing…",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
     }
    ]
   },

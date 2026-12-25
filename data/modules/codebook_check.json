@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "810_v3",
   "813_v1",
   "815_v5",
   "817_v1",
@@ -698,6 +699,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 75 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "810_v3",
+   "title": "A test of higher and lower fractional volumes of resistance training upon arm and thigh muscle area: A multi-site randomised trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/810",
+   "published": "2026-04-23",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 34 extracted data columns.",
    "findings": []
   },
   {
