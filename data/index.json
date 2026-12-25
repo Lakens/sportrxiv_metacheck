@@ -9570,6 +9570,44 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "717_v1",
+   "base_id": "717",
+   "version": 1,
+   "title": "Forecasting Respiratory Illnesses at the Milano Cortina 2026 Winter Olympic and Paralympic Games Using Structured Expert Elicitation",
+   "authors": [
+    "Travis Anderson",
+    "Ashley N. Triplett",
+    "Jacob F. Oeding",
+    "Amber Donaldson",
+    "Jonathan T. Finnoff",
+    "Heather K. Vincent",
+    "Eric G. Post"
+   ],
+   "published": "2026-02-03",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/717",
+   "checked": "2026-12-25T04:38:55+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
