@@ -7651,6 +7651,41 @@
    }
   },
   {
+   "id": "817_v1",
+   "base_id": "817",
+   "version": 1,
+   "title": "Subsequent injury risk following concussion in AFL male athletes. Is it a case of a player being ‘luckless’?",
+   "authors": [
+    "Alan J Pearce",
+    "Samuel Hardy",
+    "Kane Middleton",
+    "Doug King"
+   ],
+   "published": "2026-04-23",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/817",
+   "checked": "2026-12-25T02:06:24+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "838_v1",
    "base_id": "838",
    "version": 1,

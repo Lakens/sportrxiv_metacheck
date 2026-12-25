@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "817_v1",
   "818_v1",
   "820_v1",
   "821_v1",
@@ -1095,6 +1096,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 8 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "817_v1",
+   "title": "Subsequent injury risk following concussion in AFL male athletes. Is it a case of a player being ‘luckless’?",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/817",
+   "published": "2026-04-23",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 19 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
