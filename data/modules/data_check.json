@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "818_v1",
   "820_v1",
   "821_v1",
   "822_v2",
@@ -29825,6 +29826,143 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/SciBorgo/fifa-2026-environmental-stress (could not be listed: invalid or inaccessible GitHub repository).",
    "findings": []
+  },
+  {
+   "id": "818_v1",
+   "title": "Development and Validation of a Novel Training Load Calculator for Resistance Training",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/818",
+   "published": "2026-04-14",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 17 files: 7 data, 5 code, 5 documentation.\n-  We found 7 tabular data files and extracted 110 columns from 7 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 110 columns; 21 columns have at least one potential issue (20 columns with numeric values stored as text; 1 column with no observed values (entirely empty)). We detected demographic columns for Age, Gender.",
+   "findings": [
+    {
+     "file": "correlation.csv",
+     "column": "excluded_subjects",
+     "label": "Empty column",
+     "detail": "Column is empty: all 13 values are missing."
+    },
+    {
+     "file": "data.csv",
+     "column": "1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"F\""
+    },
+    {
+     "file": "data.csv",
+     "column": "2",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"M\""
+    },
+    {
+     "file": "data.csv",
+     "column": "3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"M\""
+    },
+    {
+     "file": "data.csv",
+     "column": "4",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"M\""
+    },
+    {
+     "file": "data.csv",
+     "column": "5",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"M\""
+    },
+    {
+     "file": "data.csv",
+     "column": "6",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"M\""
+    },
+    {
+     "file": "data.csv",
+     "column": "7",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"M\""
+    },
+    {
+     "file": "data.csv",
+     "column": "8",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"F\""
+    },
+    {
+     "file": "data.csv",
+     "column": "9",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"M\""
+    },
+    {
+     "file": "data.csv",
+     "column": "10",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"M\""
+    },
+    {
+     "file": "data.csv",
+     "column": "11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"F\""
+    },
+    {
+     "file": "data.csv",
+     "column": "12",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"F\""
+    },
+    {
+     "file": "data.csv",
+     "column": "13",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"F\""
+    },
+    {
+     "file": "data.csv",
+     "column": "14",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"M\""
+    },
+    {
+     "file": "data.csv",
+     "column": "15",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"F\""
+    },
+    {
+     "file": "data.csv",
+     "column": "16",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"F\""
+    },
+    {
+     "file": "data.csv",
+     "column": "17",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"M\""
+    },
+    {
+     "file": "data.csv",
+     "column": "18",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"F\""
+    },
+    {
+     "file": "data.csv",
+     "column": "19",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"F\""
+    },
+    {
+     "file": "data.csv",
+     "column": "20",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"F\""
+    }
+   ]
   }
  ]
 }

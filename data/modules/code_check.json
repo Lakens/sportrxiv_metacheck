@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "818_v1",
   "820_v1",
   "821_v1",
   "822_v2",
@@ -884,6 +885,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/SciBorgo/fifa-2026-environmental-stress (could not be listed: invalid or inaccessible GitHub repository).",
+   "findings": []
+  },
+  {
+   "id": "818_v1",
+   "title": "Development and Validation of a Novel Training Load Calculator for Resistance Training",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/818",
+   "published": "2026-04-14",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 5 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in 5cor.py, 4biomarker_descriptives.py, 3load_descriptives.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]
