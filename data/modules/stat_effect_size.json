@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "751_v1",
   "752_v1",
   "753_v1",
   "754_v1",
@@ -1301,6 +1302,42 @@
     {
      "sentence": "Within the experimental group, CO increased significantly from T1 (M = 5.86; SD = 2.11) to T2 (M = 7.14; SD = 1.78), t(108) = -6.28, p < .001.",
      "mark": "t(108) = -6.28",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "751_v1",
+   "title": "Developmental Differences in Range-of-Motion in Baseball Athletes: A Motion Capture Application",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/751",
+   "published": "2026-03-03",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 5 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "A one-way multivariate analysis of variance (MANOVA) indicated a significant difference in the combined dominant-side ROM profile between groups (Wilks' λ = 0.369, F(5,50) = 17.07, p < 0.001).",
+     "mark": "F(5,50) = 17.07",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "MANOVA results for dominant-side ROM variables by group Test Statistic Value F(df) p-value Wilks' λ 0.369 F(5, 50) = 17.07 < 0.001 Pillai's Trace 0.631 F(5, 50) = 17.07 < 0.001 Hotelling-Lawley Trace 1.707 F(5, 50) = 17.07 < 0.001 Roy's Largest Root 1.707 F(5, 50) = 17.07 < 0.001 A one-way multivariate analysis of variance (MANOVA) was conducted to examine differences in dominant-side range of motion (ROM) variables between youth and collegiate baseball players.",
+     "mark": "F(5, 50) = 17.07",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "MANOVA results for dominant-side ROM variables by group Test Statistic Value F(df) p-value Wilks' λ 0.369 F(5, 50) = 17.07 < 0.001 Pillai's Trace 0.631 F(5, 50) = 17.07 < 0.001 Hotelling-Lawley Trace 1.707 F(5, 50) = 17.07 < 0.001 Roy's Largest Root 1.707 F(5, 50) = 17.07 < 0.001 A one-way multivariate analysis of variance (MANOVA) was conducted to examine differences in dominant-side range of motion (ROM) variables between youth and collegiate baseball players.",
+     "mark": "F(5, 50) = 17.07",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "MANOVA results for dominant-side ROM variables by group Test Statistic Value F(df) p-value Wilks' λ 0.369 F(5, 50) = 17.07 < 0.001 Pillai's Trace 0.631 F(5, 50) = 17.07 < 0.001 Hotelling-Lawley Trace 1.707 F(5, 50) = 17.07 < 0.001 Roy's Largest Root 1.707 F(5, 50) = 17.07 < 0.001 A one-way multivariate analysis of variance (MANOVA) was conducted to examine differences in dominant-side range of motion (ROM) variables between youth and collegiate baseball players.",
+     "mark": "F(5, 50) = 17.07",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "MANOVA results for dominant-side ROM variables by group Test Statistic Value F(df) p-value Wilks' λ 0.369 F(5, 50) = 17.07 < 0.001 Pillai's Trace 0.631 F(5, 50) = 17.07 < 0.001 Hotelling-Lawley Trace 1.707 F(5, 50) = 17.07 < 0.001 Roy's Largest Root 1.707 F(5, 50) = 17.07 < 0.001 A one-way multivariate analysis of variance (MANOVA) was conducted to examine differences in dominant-side range of motion (ROM) variables between youth and collegiate baseball players.",
+     "mark": "F(5, 50) = 17.07",
      "note": "No effect size reported with this test."
     }
    ]

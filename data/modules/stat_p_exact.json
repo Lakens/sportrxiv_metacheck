@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "751_v1",
   "752_v1",
   "753_v1",
   "754_v1",
@@ -2542,6 +2543,22 @@
     {
      "sentence": "*Significant difference over time between D0-W6 (p<0.05).",
      "mark": "p<0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "751_v1",
+   "title": "Developmental Differences in Range-of-Motion in Baseball Athletes: A Motion Capture Application",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/751",
+   "published": "2026-03-03",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 7 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "In follow-up univariate analyses, collegiate athletes demonstrated greater dominant shoulder external rotation (p < 0.001, η²p = 0.303) and lower dominant torso rotation (p < 0.001, η²p = 0.538) compared with youth athletes, while no significant differences were observed for dominant hip IR, hip ER, or shoulder IR (p > 0.05).",
+     "mark": "p > 0.05",
      "note": "imprecise"
     }
    ]
