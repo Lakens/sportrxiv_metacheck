@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "785_v1",
   "786_v1",
   "791_v1",
   "794_v1",
@@ -1373,6 +1374,22 @@
      "reference": "Ratamess et al. American College of Sports Medicine Position Stand. Progression Models in Resistance Training for Healthy Adults. Med Sci Sports Exerc. 2009;41(3):687-708. doi:10.1249/MSS.0b013e3181915670",
      "link": "https://pubpeer.com/publications/8ED3FE64C595AF801A419D09449DC0",
      "note": "1 comment on PubPeer (by Polyommatus dagestanicus)"
+    }
+   ]
+  },
+  {
+   "id": "785_v1",
+   "title": "Feasibility and acceptability of an adapted physical activity programme specific to the pelvic floor in women",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/785",
+   "published": "2026-04-16",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Tammy C. Hoffmann, Paul P. Glasziou, Isabelle Boutron, Ruairidh Milne, Rafael Perera, David Moher, Douglas G. Altman, Virginia Barbour, Helen Macdonald, Marie Johnston, Sarah E. Lamb, Mary Dixon-Woods, Peter McCulloch, Jeremy C. Wyatt, An-Wen Chan, Susan Michie. (2014). Better reporting of interventions: template for intervention description and replication (TIDieR) checklist and guide. BMJ, 348, g1687. https://doi.org/10.1136/bmj.g1687",
+     "link": "https://pubpeer.com/publications/8E1047223E9E5CAD3738C488D794D6",
+     "note": "2 comments on PubPeer (by Polistes nimpha PMC: Paul Glasziou)"
     }
    ]
   }
