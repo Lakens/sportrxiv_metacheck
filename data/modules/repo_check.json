@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "754_v1",
   "756_v4",
   "758_v1",
   "763_v1",
@@ -923,6 +924,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: http://doi.org/10.17605/OSF.IO/W8DTY (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "754_v1",
+   "title": "Recovery Latency as a Dynamic Biomarker of Adaptive Capacity",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/754",
+   "published": "2026-03-05",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 4 files in 1 repository.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 2 file naming problems to fix.",
    "findings": []
   }
  ]
