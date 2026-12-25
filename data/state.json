@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-25T04:01:10Z",
  "backfill_day": "2026-02-21",
- "backfill_sent": 263,
+ "backfill_sent": 264,
  "queue": [
-  {
-   "id": "747_v1",
-   "published": null,
-   "source": "older"
-  },
   {
    "id": "745_v1",
    "published": null,
@@ -26,7 +21,7 @@
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-25T04:02:19+00:00",
+ "older_sent_at": "2026-12-25T04:02:56+00:00",
  "not_stored": {},
  "restarts": {
   "1082_v1": 2
