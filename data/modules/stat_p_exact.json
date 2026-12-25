@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "740_v1",
   "743_v1",
   "744_v1",
   "745_v1",
@@ -2617,6 +2618,22 @@
     {
      "sentence": "Significant differences in biceps brachii activation were observed across grip conditions (p < 0.05), whereas latissimus dorsi activation remained relatively consistent.",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "740_v1",
+   "title": "Effects of Nasal versus Oral Breathing on Ventilatory Efficiency at the First Ventilatory Threshold in Elite Endurance Athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/740",
+   "published": "2026-02-25",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 12 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "VO₂ was stable (62.3 ± 1.9 ml•kg⁻¹•min⁻¹; p > 0.05).",
+     "mark": "p > 0.05",
      "note": "imprecise"
     }
    ]
