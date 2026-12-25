@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "810_v3",
+  "811_v6",
   "813_v1",
   "815_v5",
   "817_v1",
@@ -241,6 +242,16 @@
   "998_v1"
  ],
  "papers": [
+  {
+   "id": "811_v6",
+   "title": "Robot-based Go/No-Go cognitive bias modification intervention targeting approach-avoidance tendencies and physical activity in older adults: A pilot study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/811",
+   "published": "2026-12-04",
+   "report_page": true,
+   "light": "info",
+   "summary": "No OSF or AsPredicted preregistration links were found. We found 1 registration in other registries (ClinicalTrials.gov).",
+   "findings": []
+  },
   {
    "id": "1185_v1",
    "title": "Momentum or table ends? Exact permutation tests for game-to-game dependence in 172,864 table tennis matches",

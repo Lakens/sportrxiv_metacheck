@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "810_v3",
+  "811_v6",
   "813_v1",
   "815_v5",
   "817_v1",
@@ -299,6 +300,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "811_v6",
+   "title": "Robot-based Go/No-Go cognitive bias modification intervention targeting approach-avoidance tendencies and physical activity in older adults: A pilot study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/811",
+   "published": "2026-12-04",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 3 MATLAB, and 0 JASP code files.\n-  1 code file (extractPA.m) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   },
   {

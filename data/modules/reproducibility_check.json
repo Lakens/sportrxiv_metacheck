@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "810_v3",
+  "811_v6",
   "813_v1",
   "815_v5",
   "817_v1",
@@ -357,6 +358,23 @@
      "outcome": "timed_out",
      "reason": "time",
      "message": "timed out after 300s",
+     "missing_files": null
+    }
+   ],
+   "scripts": 1
+  },
+  {
+   "id": "811_v6",
+   "title": "Robot-based Go/No-Go cognitive bias modification intervention targeting approach-avoidance tendencies and physical activity in older adults: A pilot study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/811",
+   "published": "2026-12-04",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "ggirStartKP_260407.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in GGIR(datadir = \"C:/Users/apark2/Documents/rStuff/actiInputRaw\", : Directory specified by argument datadir does not exist",
      "missing_files": null
     }
    ],
