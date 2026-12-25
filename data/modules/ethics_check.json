@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "779_v1",
   "782_v2",
   "784_v1",
   "785_v1",
@@ -729,6 +730,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "779_v1",
+   "title": "What is Athletic Talent? Redefining Movement Proficiency Based on the Control of Mechanical Structures and Learning Compatibility",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/779",
+   "published": "2026-03-27",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
    "findings": []
   }
  ]
