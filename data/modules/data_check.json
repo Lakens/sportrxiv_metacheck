@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "748_v2",
   "749_v1",
   "751_v1",
   "752_v1",
@@ -26829,6 +26830,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/t8g6w (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "748_v2",
+   "title": "Relationship between Momentary Stress, Motivation States for Physical Activity and Objective Measures of Physical Activity",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/748",
+   "published": "2026-08-13",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 3 repositories, so the checks did not see all their files: https://zenodo.org/records/1XX (could not be listed: unfound); https://zenodo.org/records/1 (could not be listed: unfound); https://doi.org/10.6084/m9.figshare.31568341 (could not be listed: unfound).",
    "findings": []
   },
   {

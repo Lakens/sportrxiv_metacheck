@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "748_v2",
   "749_v1",
   "751_v1",
   "752_v1",
@@ -1355,6 +1356,22 @@
     {
      "sentence": "There was no evidence of an effect of hip-shoulder separation (p > 0.05) on pitch velocity at any point during the motion from initial contact to ball release (Figure 3 and 4). fastball velocity (mph).",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "748_v2",
+   "title": "Relationship between Momentary Stress, Motivation States for Physical Activity and Objective Measures of Physical Activity",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/748",
+   "published": "2026-08-13",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 3 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "To achieve parsimony, covariates that were nonsignificant (p ≥ .05) were removed from final models.",
+     "mark": "p ≥ .05",
      "note": "imprecise"
     }
    ]
