@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "825_v1",
   "829_v4",
   "833_v1",
   "834_v1",
@@ -228,5 +229,21 @@
   "997_v1",
   "998_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "825_v1",
+   "title": "Proof of Concept - The Impact of Resistance Training on Female Biological Age: Evidence from a Sex-Specific Epigenetic Clock (UmmuAge)",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/825",
+   "published": "2026-04-17",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 article in the RetractionWatch database.",
+   "findings": [
+    {
+     "reference": "Horvath S. DNA methylation age of human tissues and cell types. Genome Biol. 2013;14(10):R115. doi: 10.1186/gb-2013-14-10-r115. Erratum in: Genome Biol. 2015 May 13;16:96. doi: 10.1186/s13059-015-0649-6. PMID: 24138928; PMCID: PMC4015143.",
+     "note": "In the RetractionWatch database: Correction"
+    }
+   ]
+  }
+ ]
 }

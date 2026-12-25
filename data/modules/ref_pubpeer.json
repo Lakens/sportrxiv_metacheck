@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "825_v1",
   "829_v4",
   "833_v1",
   "834_v1",
@@ -1307,6 +1308,22 @@
      "reference": "Guadagnoli, M. A., & Lee, T. D. (2004). Challenge point: A framework for conceptualizing the effects of various practice conditions in motor learning. Journal of Motor Behavior, 36(2), 212-224. https://doi.org/10.3200/JMBR.36.2.212-224",
      "link": "https://pubpeer.com/publications/F5C556E41E42A9C136BE6669422599",
      "note": "1 comment on PubPeer (by Rajiv Ranganathan)"
+    }
+   ]
+  },
+  {
+   "id": "825_v1",
+   "title": "Proof of Concept - The Impact of Resistance Training on Female Biological Age: Evidence from a Sex-Specific Epigenetic Clock (UmmuAge)",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/825",
+   "published": "2026-04-17",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Horvath S. DNA methylation age of human tissues and cell types. Genome Biol. 2013;14(10):R115. doi: 10.1186/gb-2013-14-10-r115. Erratum in: Genome Biol. 2015 May 13;16:96. doi: 10.1186/s13059-015-0649-6. PMID: 24138928; PMCID: PMC4015143.",
+     "link": "https://pubpeer.com/publications/4F78D09810EEB75CB30AD07DC5C2D8",
+     "note": "7 comments on PubPeer (by Unregistered Submission, Steve Horvath, Anthemis plutonia)"
     }
    ]
   }
