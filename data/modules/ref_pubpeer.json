@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "778_v1",
   "779_v1",
   "780_v1",
   "782_v2",
@@ -1412,6 +1413,22 @@
      "reference": "Hardwicke, T. E., & Vazire, S. (2024). Transparency is now the default at Psychological Science. Psychological Science, 35(7), 708-711. https://doi.org/10.1177/09567976231221573",
      "link": "https://pubpeer.com/publications/2A15539B5B7371CB83CEFDC982E200",
      "note": "5 comments on PubPeer (by Episcea extravagans, Cyttaria hariotii, Aspergillus lacticoffeatus, Aspergillus dimorphicus)"
+    }
+   ]
+  },
+  {
+   "id": "778_v1",
+   "title": "A Critique of 'Social Construction as Measurement'",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/778",
+   "published": "2026-03-24",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Hilton, E. N., & Lundberg, T. R. (2021). Transgender women in the female category of sport: Perspectives on testosterone suppression and performance advantage. Sports Medicine, 51(2), 199-214. https://doi.org/10.1007/s40279-020-01389-3",
+     "link": "https://pubpeer.com/publications/253F867669162AEF21A78EB4E1A972",
+     "note": "8 comments on PubPeer (by Galerina nana, Emma N. Hilton, Desulfovibrio longreachensis, Schoenoxiphium schweickerdtii, Stenochironomus pannus)"
     }
    ]
   }
