@@ -98,12 +98,12 @@ SERVER_PLACES = 3
 # POLL_SECONDS it looks at its jobs, and saves and commits each result when
 # its job ends. The rule above still holds for every job: with SERVER_PLACES
 # 3 and 4 places on the server, one place stays free.
-OWN_JOBS = 3
+OWN_JOBS = 1                    # 1 since 25 December 2026 (Daniel: pace the OSF)
 # When the OSF refuses or limits a check (a repository or preregistration
 # check says the OSF did not answer, or that a key reached its limit), or the
-# server reports a problem with its OSF key, older preprints wait
-# OSF_BRAKE_MINUTES; new preprints and checks again go on (Daniel, 24 December
-# 2026: three jobs at once ask the OSF about three times as much).
+# server reports a problem with its OSF key, no new check is sent for
+# OSF_BRAKE_MINUTES (Daniel, 25 December 2026; until then only older
+# preprints waited).
 OSF_BRAKE_MINUTES = 60
 # the checks the SURF server runs for its regular report; with run_code=true the
 # server adds reproducibility_check, which runs the paper's code in the sandbox.
@@ -134,9 +134,11 @@ SOURCE_DOWN_MIN = 3
 # not count as a try; later ones do, as the job itself may be their cause
 RESTART_FREE = 2
 RESTARTED = "The service restarted while the job was running"
-BACKFILL_LIMIT = 3000           # older preprints sent to the server, at most (Daniel,
-                                # 24 December 2026; 1000 since 21 December, 100 since
-                                # 6 December, 0 at first: only new ones)
+# Going back is switched off (BACKFILL_LIMIT 0; Daniel, 25 December 2026:
+# the OSF blocked our requests after many downloads; 3000 before). Older
+# preprints already in the queue wait there until it is raised again.
+# Earlier: Daniel, 24 December 2026; 1000 since 21 December, 100 since 6 December, 0 at first: only new ones.
+BACKFILL_LIMIT = 0              # older preprints sent to the server, at most
 OLDER_GAP_MINUTES = 0           # an older preprint is sent at most once in this time;
                                 # 0: no wait (Daniel, 24 December 2026; 60 since 6 December,
                                 # when the SURF server's OSF key reached the OSF's limit
@@ -1023,7 +1025,8 @@ def server_idle():
     # record is cleared once they have finished); False otherwise, also when
     # it cannot be reached. False too in the REST_SECONDS after one of this
     # run's jobs ended, so that the other sites' runs get their turn. A
-    # problem with the server's OSF key starts the OSF brake (osf_brake()).
+    # problem with the server's OSF key starts the OSF brake (osf_brake()), and
+    # gives False.
     if time.time() - LAST_JOB_END < REST_SECONDS:
         return False
     try:
@@ -1034,7 +1037,9 @@ def server_idle():
         return False
     osf = [p for p in health.get("key_problems") or [] if isinstance(p, dict) and p.get("service") == "osf"]
     if osf:
+        # no new check while the OSF brake is on (Daniel, 25 December 2026)
         osf_brake(STATE, f"the server's OSF key: {osf[0].get('problem') or osf[0].get('message')}")
+        return False
     return (health.get("status") == "ok" and (health.get("jobs_running") or 0) < SERVER_PLACES
             and not health.get("jobs_waiting"))
 
@@ -2267,18 +2272,29 @@ def main():
                 else:
                     nap(POLL_SECONDS)
                 continue
-            # older preprints wait while the OSF brake is on (and, where
-            # OLDER_GAP_MINUTES is set, until it has passed since the last);
-            # a preprint of another kind goes first
+            # while the OSF brake is on, no new check is sent (the jobs running
+            # are still collected)
+            brake = osf_brake_left(state)
+            if brake > 0:
+                if said != "brake":
+                    print(f"The OSF refused or limited a request; no new check for about {brake // 60 + 1} min.", flush=True)
+                    said = "brake"
+                nap(min(brake, 120))
+                continue
+            # older preprints wait while going back is switched off (BACKFILL_LIMIT
+            # reached) and, where OLDER_GAP_MINUTES is set, until it has passed since
+            # the last; a preprint of another kind goes first
             item = waiting[0]
-            hold = max(osf_brake_left(state), older_wait(state))
-            if item["source"] == "older" and hold > 0:
+            older_off = state["backfill_sent"] >= BACKFILL_LIMIT
+            hold = older_wait(state)
+            if item["source"] == "older" and (older_off or hold > 0):
                 item = next((q for q in waiting if q["source"] != "older"), None)
                 if item is None:
                     if said != "older":
-                        print(f"Older preprints wait: the next one in about {hold // 60 + 1} min.", flush=True)
+                        print("Older preprints wait: going back is switched off (BACKFILL_LIMIT)." if older_off
+                              else f"Older preprints wait: the next one in about {hold // 60 + 1} min.", flush=True)
                         said = "older"
-                    nap(min(hold, 120))
+                    nap(600 if older_off else min(hold, 120))
                     continue
             # a job only when the server has a place free (SERVER_PLACES),
             # nothing waiting, and this site has fewer than OWN_JOBS there
