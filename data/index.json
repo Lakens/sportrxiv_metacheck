@@ -10034,6 +10034,43 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "687_v1",
+   "base_id": "687",
+   "version": 1,
+   "title": "The interplay of time-motion profiles and physiological responses in winners versus losers of elite Muay Thai: a prospective, matched-pairs observational study.: Time-motion, physiology and winning in Muay Thai",
+   "authors": [
+    "Niromlee Makaje",
+    "Aunchaya Yupanon",
+    "Ratree Reungthai",
+    "Torsak Kaewjaratwilai",
+    "Monchai Chottidao",
+    "Giuseppe Cimadoro"
+   ],
+   "published": "2025-12-30",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/687",
+   "checked": "2026-12-25T05:22:09+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "red",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

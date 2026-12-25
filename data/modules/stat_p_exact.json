@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "687_v1",
   "692_v1",
   "695_v1",
   "696_v1",
@@ -2892,6 +2893,22 @@
     {
      "sentence": "Table 1: Chronological vs. biological age in exercise groups that showed significant age differences. The walking group (n = 30) had an average actual age of 43 years and an average DNAm age of 41 years, about 2 years younger biologically. This difference was smaller than for the vigorous exercise groups, but it was statistically significant at the p=0.02 level. While a 2-year age reduction is modest, it suggests that consistent moderate activity (brisk walking) can still impart some epigenetic aging advantage over a sedentary lifestyle. Other moderate-intensity individual activities (running, cycling, swimming, etc.) showed trends toward lower DNAm age but did not reach the significance cutoff in this dataset, potentially due to sample size or variability. Biological age was calculated from saliva DNA methylation using the 10-CpG clock. p-values refer to paired tests (chronological vs biological age within the group). p<0.01 marked with (); p<0.05 marked with (). Only groups meeting the significance threshold p*<0.02 are shown.",
      "mark": "p<0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "687_v1",
+   "title": "The interplay of time-motion profiles and physiological responses in winners versus losers of elite Muay Thai: a prospective, matched-pairs observational study.: Time-motion, physiology and winning in Muay Thai",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/687",
+   "published": "2025-12-30",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 17 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Figure 2. Heart rate data. Panels A-C show the progression from raw unadjusted paired data to adjusted temporal dynamics and their standardised magnitudes for average heart rate (as % of HRmax) responses during 5x3-min (2-min rest periods) Muay Thai contests. A) Raw paired data in temporal shown as a Gardner-Altman estimation plot. Each line connects paired observations. We computed winner minus loser. B) Adjusted average %HRₘₐₓ across rounds and rest periods from the linear mixed model (pair = random intercept, VO₂max covariate). The contest-outcome × contest phases interaction was significant (p < 0.01). C) Standardised effects (Hedges' g) from model-based post-hoc comparisons for each round/rest. Diamonds indicate point estimates (bootstrapped 95% CIs, 5000 samples).",
+     "mark": "p < 0.01",
      "note": "imprecise"
     }
    ]

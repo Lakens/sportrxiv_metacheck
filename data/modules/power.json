@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "687_v1",
   "692_v1",
   "695_v1",
   "696_v1",
@@ -997,6 +998,21 @@
     {
      "sentence": "This study was not pre-registered. We specified the primary hypothesis before analysis: mass correction would alter the ball-weight ordering of EVM. The velocity-mediation model and the waveform localization analyses both came after we saw the initial point-estimate results, so we treat them as exploratory. Post-hoc power for the paired effects, computed at N = 30 and α=0.05, was 0.71 for the 4 oz vs. 5 oz EVM contrast (g = 0.53) and >0.99 for the 6 oz vs. 5 oz contrast (g = 1.06).",
      "note": "Not found: the power, the software."
+    }
+   ]
+  },
+  {
+   "id": "687_v1",
+   "title": "The interplay of time-motion profiles and physiological responses in winners versus losers of elite Muay Thai: a prospective, matched-pairs observational study.: Time-motion, physiology and winning in Muay Thai",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/687",
+   "published": "2025-12-30",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Availability and the prize money budget limited recruitment. Elite was defined as a fighter who professionally competed at prime stadiums in Thailand (e.g., Lumpinee, Rajadamnern) at least five times. We performed a sensitivity power analysis 14 to determine the minimum detectable effect size of baseline comparisons, and key performance metrics (see Suppl. ST1). Athletes were matched to take part to one of the 8 contests to face fair opponents (see Suppl. ST2) and brought supporters for a competitive environment 12 . Athletes provided consent in accordance with the declaration of Helsinki. Ka…",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
     }
    ]
   }

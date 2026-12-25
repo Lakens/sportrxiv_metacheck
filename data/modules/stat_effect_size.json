@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "687_v1",
   "692_v1",
   "695_v1",
   "696_v1",
@@ -1366,6 +1367,37 @@
     {
      "sentence": "MANOVA results for dominant-side ROM variables by group Test Statistic Value F(df) p-value Wilks' λ 0.369 F(5, 50) = 17.07 < 0.001 Pillai's Trace 0.631 F(5, 50) = 17.07 < 0.001 Hotelling-Lawley Trace 1.707 F(5, 50) = 17.07 < 0.001 Roy's Largest Root 1.707 F(5, 50) = 17.07 < 0.001 A one-way multivariate analysis of variance (MANOVA) was conducted to examine differences in dominant-side range of motion (ROM) variables between youth and collegiate baseball players.",
      "mark": "F(5, 50) = 17.07",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "687_v1",
+   "title": "The interplay of time-motion profiles and physiological responses in winners versus losers of elite Muay Thai: a prospective, matched-pairs observational study.: Time-motion, physiology and winning in Muay Thai",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/687",
+   "published": "2025-12-30",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Equivalence testing confirmed that winners (65.49 kg ± 5.71) and losers (65.59 kg ± 6.01) were paired within the ± 1 kg limit (mean difference = -0.10 90% CIBCa [-0.28, 0.12]; TOST: t(7) = 8.49 and -6.95, both p < 0.001, g = 0.26 small 90% CIstandard [0.20, 0.38]).",
+     "mark": "t(7) = 8.49",
+     "note": "The effect size g = 0.26 does not fit the test. No match under tested assumptions (paired dz, independent equal-n, independent unequal-n range, each also with Hedges' small-sample correction). Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
+    },
+    {
+     "sentence": "We found a significant Outcome × Round interaction (F(4, 63) = 12.35, p < .001) (Figure 3B).",
+     "mark": "F(4, 63) = 12.35",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "We found no significant Outcome × Round interaction (F(4, 63) = 1.11, p = .361).",
+     "mark": "F(4, 63) = 1.11",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "We found a main effect of Round (F(4, 63) = 25.61, p < .001).",
+     "mark": "F(4, 63) = 25.61",
      "note": "No effect size reported with this test."
     }
    ]

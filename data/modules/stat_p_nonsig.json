@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "687_v1",
   "692_v1",
   "695_v1",
   "696_v1",
@@ -1405,6 +1406,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 38 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "687_v1",
+   "title": "The interplay of time-motion profiles and physiological responses in winners versus losers of elite Muay Thai: a prospective, matched-pairs observational study.: Time-motion, physiology and winning in Muay Thai",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/687",
+   "published": "2025-12-30",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 6 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
