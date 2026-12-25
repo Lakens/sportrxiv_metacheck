@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "745_v1",
   "747_v1",
   "748_v2",
   "749_v1",
@@ -2578,6 +2579,42 @@
     {
      "sentence": "In follow-up univariate analyses, collegiate athletes demonstrated greater dominant shoulder external rotation (p < 0.001, η²p = 0.303) and lower dominant torso rotation (p < 0.001, η²p = 0.538) compared with youth athletes, while no significant differences were observed for dominant hip IR, hip ER, or shoulder IR (p > 0.05).",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "745_v1",
+   "title": "Transferability of Weighted Pull-Ups to Upper-Body Strength Performance: A Narrative Review of Electromyographic and Biomechanical Evidence",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/745",
+   "published": "2026-02-25",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 5 imprecise *p* values out of 6 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Direct comparisons demonstrate significantly greater concentric-phase biceps brachii and erector spinae activation during closed-chain execution compared with lat pulldown (p < 0.05) [2], suggesting increased axial stabilization demands.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "During the concentric phase, which represents the primary forceproducing portion of the exercise, biceps brachii activation was significantly greater during the closed-chain condition compared with lat pulldown (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Erector spinae activation was also significantly greater during closed-chain execution (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In contrast, rectus abdominis activation during the eccentric phase was significantly greater during lat pulldown (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Significant differences in biceps brachii activation were observed across grip conditions (p < 0.05), whereas latissimus dorsi activation remained relatively consistent.",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]

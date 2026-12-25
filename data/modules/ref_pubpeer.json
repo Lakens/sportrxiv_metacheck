@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "745_v1",
   "747_v1",
   "748_v2",
   "749_v1",
@@ -1478,6 +1479,22 @@
      "reference": "Hilton, E. N., & Lundberg, T. R. (2021). Transgender women in the female category of sport: perspectives on testosterone suppression and performance advantage. Sports Medicine, 51(2), 199-214. https://doi.org/10.1007/s40279-020-01389-3",
      "link": "https://pubpeer.com/publications/253F867669162AEF21A78EB4E1A972",
      "note": "8 comments on PubPeer (by Galerina nana, Emma N. Hilton, Desulfovibrio longreachensis, Schoenoxiphium schweickerdtii, Stenochironomus pannus)"
+    }
+   ]
+  },
+  {
+   "id": "745_v1",
+   "title": "Transferability of Weighted Pull-Ups to Upper-Body Strength Performance: A Narrative Review of Electromyographic and Biomechanical Evidence",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/745",
+   "published": "2026-02-25",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Schoenfeld, B. J. (2010). The mechanisms of muscle hypertrophy and their application to resistance training. Journal of Strength and Conditioning Research, 24(10), 2857-2872. DOI: 10.1519/JSC.0b013e3181e840f3",
+     "link": "https://pubpeer.com/publications/3E582863075DCA41B2A6C3CD5C1E8F",
+     "note": "1 comment on PubPeer (by Aphelonyx persica)"
     }
    ]
   }
