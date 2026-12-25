@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "784_v1",
   "785_v1",
   "786_v1",
   "791_v1",
@@ -1390,6 +1391,22 @@
      "reference": "Tammy C. Hoffmann, Paul P. Glasziou, Isabelle Boutron, Ruairidh Milne, Rafael Perera, David Moher, Douglas G. Altman, Virginia Barbour, Helen Macdonald, Marie Johnston, Sarah E. Lamb, Mary Dixon-Woods, Peter McCulloch, Jeremy C. Wyatt, An-Wen Chan, Susan Michie. (2014). Better reporting of interventions: template for intervention description and replication (TIDieR) checklist and guide. BMJ, 348, g1687. https://doi.org/10.1136/bmj.g1687",
      "link": "https://pubpeer.com/publications/8E1047223E9E5CAD3738C488D794D6",
      "note": "2 comments on PubPeer (by Polistes nimpha PMC: Paul Glasziou)"
+    }
+   ]
+  },
+  {
+   "id": "784_v1",
+   "title": "STORK Publications: Communications in Kinesiology, SportRχiv, and Kinesiology Books: Editorial from the Chair of Publications",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/784",
+   "published": "2026-03-26",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Hardwicke, T. E., & Vazire, S. (2024). Transparency is now the default at Psychological Science. Psychological Science, 35(7), 708-711. https://doi.org/10.1177/09567976231221573",
+     "link": "https://pubpeer.com/publications/2A15539B5B7371CB83CEFDC982E200",
+     "note": "5 comments on PubPeer (by Episcea extravagans, Cyttaria hariotii, Aspergillus lacticoffeatus, Aspergillus dimorphicus)"
     }
    ]
   }
