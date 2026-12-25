@@ -133,6 +133,7 @@
   "779_v1",
   "780_v1",
   "782_v2",
+  "783_v2",
   "784_v1",
   "785_v1",
   "786_v1",
@@ -1529,6 +1530,93 @@
     }
    ],
    "scripts": 9
+  },
+  {
+   "id": "783_v2",
+   "title": "Little evidence for meaningful additive intervention effect heterogeneity of resistance training upon strength and hypertrophy: Evidence from causal inference and meta-analytic variance comparisons in a large dataset of randomised controlled trials",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/783",
+   "published": "2026-07-21",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Analysis - Meta-Analysis of Variation in Sport and Exercise Science.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_fetch_memory(url, handle = handle): Couldn't resolve host name [www.ebi.ac.uk]: Could not resolve host: www.ebi.ac.uk Request failed [ERROR]. Retrying in 1 seconds... Error in curl::curl_fetch_memory(url, handle = handle): Couldn't resolve host name [www.ebi.ac.uk]: Could not re…",
+     "missing_files": null
+    },
+    {
+     "file": "Final Paper Word Doc - Meta-Analysis of Variation in Sport and Exercise Science.qmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in e1 + e2 + plot_layout(ncol = 1) : non-numeric argument to binary operator",
+     "missing_files": null
+    },
+    {
+     "file": "Paper - Meta-Analysis of Variation in Sport and Exercise Science - anonymous.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in e1 + e2 + plot_layout(ncol = 1) : non-numeric argument to binary operator",
+     "missing_files": null
+    },
+    {
+     "file": "Paper - Meta-Analysis of Variation in Sport and Exercise Science.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in e1 + e2 + plot_layout(ncol = 1) : non-numeric argument to binary operator",
+     "missing_files": null
+    },
+    {
+     "file": "Pre-print - Meta-Analysis of Variation in Sport and Exercise Science.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in e1 + e2 + plot_layout(ncol = 1) : non-numeric argument to binary operator",
+     "missing_files": null
+    },
+    {
+     "file": "Revised Paper - Meta-Analysis of Variation in Sport and Exercise Science - anonymous.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in e1 + e2 + plot_layout(ncol = 1) : non-numeric argument to binary operator",
+     "missing_files": null
+    },
+    {
+     "file": "Revised Paper - Meta-Analysis of Variation in Sport and Exercise Science - test.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in e1 + e2 + plot_layout(ncol = 1) : non-numeric argument to binary operator",
+     "missing_files": null
+    },
+    {
+     "file": "Revised Paper - Meta-Analysis of Variation in Sport and Exercise Science.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in e1 + e2 + plot_layout(ncol = 1) : non-numeric argument to binary operator",
+     "missing_files": null
+    },
+    {
+     "file": "Revised Paper 2 - Meta-Analysis of Variation in Sport and Exercise Science.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in e1 + e2 + plot_layout(ncol = 1) : non-numeric argument to binary operator",
+     "missing_files": null
+    },
+    {
+     "file": "Revised Pre-print - Meta-Analysis of Variation in Sport and Exercise Science.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in e1 + e2 + plot_layout(ncol = 1) : non-numeric argument to binary operator",
+     "missing_files": null
+    },
+    {
+     "file": "Revised Pre-print 2 - Meta-Analysis of Variation in Sport and Exercise Science.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in e1 + e2 + plot_layout(ncol = 1) : non-numeric argument to binary operator",
+     "missing_files": null
+    }
+   ],
+   "scripts": 11
   },
   {
    "id": "959_v1",

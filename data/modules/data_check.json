@@ -133,6 +133,7 @@
   "779_v1",
   "780_v1",
   "782_v2",
+  "783_v2",
   "784_v1",
   "785_v1",
   "786_v1",
@@ -26910,6 +26911,41 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/nyvdw/overview?view_only=d072460db4a44cf4a1aae62d3155eacb (could not be listed: private).",
    "findings": []
+  },
+  {
+   "id": "783_v2",
+   "title": "Little evidence for meaningful additive intervention effect heterogeneity of resistance training upon strength and hypertrophy: Evidence from causal inference and meta-analytic variance comparisons in a large dataset of randomised controlled trials",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/783",
+   "published": "2026-07-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/jamessteeleii/ma_variation_irv_rt (could not be listed: invalid or inaccessible GitHub repository).\n-  We classified 407 files: 3 data, 14 code, 69 documentation, 86 materials, 235 unknown.\n-  We found 3 tabular data files and extracted 66 columns from 3 of them.\n-  We grouped the files into 1 study group (ex1), plus 2 collection-level files (README/ro-crate metadata).\n-  Repository https://github.com/jamessteeleii/Meta-Analysis-of-Variation-in-Resistance-Training/raw/refs/heads/main/data/Polito%20et%20al.%20RT%20Extracted%20Data.csv exceeds the 500 MB per-repository budget: downloaded the smallest files up to the cap, 12 files omitted. Raise `max_download_size` to include more. We ran automated data-quality checks on 66 columns; 3 columns have at least one potential issue (2 columns with no observed values (entirely empty); 1 column with values in a legacy (non-UTF-8) encoding; 1 column with leading/trailing whitespace). We detected demographic column for Age.",
+   "findings": [
+    {
+     "file": "Polito et al. RT Extracted Data.csv",
+     "column": "label",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Walker et al., Front Physiol, 2017 \""
+    },
+    {
+     "file": "Polito et al. RT Extracted Data.csv",
+     "column": "label",
+     "label": "Mixed encoding",
+     "detail": "59 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "Polito et al. RT Extracted Data.csv",
+     "column": "RT_delta_t_value",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1122 values are missing."
+    },
+    {
+     "file": "Polito et al. RT Extracted Data.csv",
+     "column": "CON_delta_t_value",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1122 values are missing."
+    }
+   ]
   },
   {
    "id": "975_v1",

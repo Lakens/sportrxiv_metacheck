@@ -133,6 +133,7 @@
   "779_v1",
   "780_v1",
   "782_v2",
+  "783_v2",
   "784_v1",
   "785_v1",
   "786_v1",
@@ -641,6 +642,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 125 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "783_v2",
+   "title": "Little evidence for meaningful additive intervention effect heterogeneity of resistance training upon strength and hypertrophy: Evidence from causal inference and meta-analytic variance comparisons in a large dataset of randomised controlled trials",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/783",
+   "published": "2026-07-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 66 extracted data columns.",
    "findings": []
   },
   {
