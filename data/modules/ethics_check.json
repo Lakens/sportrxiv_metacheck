@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "720_v1",
   "721_v1",
   "732_v1",
   "733_v1",
@@ -810,6 +811,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "720_v1",
+   "title": "The Effects of medium-chain triglyceride and medium-chain fatty acid supplementation on skeletal muscle morphology, metabolism and function in adult humans and animals: a protocol for a systematic review and meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/720",
+   "published": "2026-02-17",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   },
   {
