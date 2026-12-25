@@ -8955,6 +8955,38 @@
    }
   },
   {
+   "id": "711_v2",
+   "base_id": "711",
+   "version": 2,
+   "title": "The promise of foundational large language models in analysis and interpretation of wearable data: implications for physical behavior research",
+   "authors": [
+    "Vahid Farrahi"
+   ],
+   "published": "2026-03-06",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/711",
+   "checked": "2026-12-25T04:55:08+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "754_v1",
    "base_id": "754",
    "version": 1,
