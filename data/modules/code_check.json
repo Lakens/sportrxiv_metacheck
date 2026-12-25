@@ -132,6 +132,7 @@
   "1242_v1",
   "770_v1",
   "775_v2",
+  "776_v1",
   "777_v1",
   "778_v1",
   "779_v1",
@@ -996,6 +997,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/qspuw/overview (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "776_v1",
+   "title": "A Short Route to Stronger Identity: Testing a Brief Intervention in Sport Teams",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/776",
+   "published": "2026-03-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: http://doi.org/10.17605/OSF.IO/W8DTY (could not be listed: private).",
    "findings": []
   }
  ]

@@ -132,6 +132,7 @@
   "1242_v1",
   "770_v1",
   "775_v2",
+  "776_v1",
   "777_v1",
   "778_v1",
   "779_v1",
@@ -2470,6 +2471,52 @@
     {
      "sentence": "The Tour-Level Model shows that terrain variables (Distance, Vertical Gain, ProfileScore) were non-significant predictors once Year and Number of Stages were controlled (Table 2; all p > 0.35).",
      "mark": "p > 0.35",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "776_v1",
+   "title": "A Short Route to Stronger Identity: Testing a Brief Intervention in Sport Teams",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/776",
+   "published": "2026-03-21",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 7 imprecise *p* values out of 15 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Moreover, IT scores at T2 were significantly higher in the experimental group than in the comparison group, t(108) = –3.46, p < .05.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "A significant Group × Time interaction was observed, F(1,108) = 4.28, p < .05, η²p = .038.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The analysis yielded a significant Group × Time interaction, F(1,108) = 8.93, p < .01, η²p = .076.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In the experimental group, IA increased significantly from T1 (M = 5.92, SD = 0.84) to T2 (M = 6.19, SD = 0.78), t(108) = –3.72, p < .01.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "A significant Group × Time interaction was observed, F(1,108) = 12.00, p < .01, η²p = .100.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Interestingly, both groups group showed a significant difference over time in the comparison group from T1 (M = 6.00; SD = 2.24) and T2 (M = 6.50; SD = 1.63), t(108) = -2.87, p < .05, and in the experimental group from T1 (M = 5.98; SD = 1.73) and T2 (M = 7.06; SD = 1.56), t(108) = -6.22, p < .001.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Between-group comparisons revealed that the experimental group reported higher CO scores at T2 compared to the comparison group, t(108) = -3.46, p < .01.",
+     "mark": "p < .01",
      "note": "imprecise"
     }
    ]

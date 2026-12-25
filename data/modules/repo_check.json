@@ -132,6 +132,7 @@
   "1242_v1",
   "770_v1",
   "775_v2",
+  "776_v1",
   "777_v1",
   "778_v1",
   "779_v1",
@@ -896,6 +897,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://osf.io/qspuw/overview (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "776_v1",
+   "title": "A Short Route to Stronger Identity: Testing a Brief Intervention in Sport Teams",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/776",
+   "published": "2026-03-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: http://doi.org/10.17605/OSF.IO/W8DTY (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]

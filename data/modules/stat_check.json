@@ -132,6 +132,7 @@
   "1242_v1",
   "770_v1",
   "775_v2",
+  "776_v1",
   "777_v1",
   "778_v1",
   "779_v1",
@@ -447,6 +448,25 @@
      "decision_error": false,
      "one_tailed_in_text": false,
      "section": "Study characteristics"
+    }
+   ]
+  },
+  {
+   "id": "776_v1",
+   "title": "A Short Route to Stronger Identity: Testing a Brief Intervention in Sport Teams",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/776",
+   "published": "2026-03-21",
+   "report_page": true,
+   "findings": [
+    {
+     "test": "t(108) = –1.67, p < .001",
+     "sentence": "Post hoc analyses showed a significant pre-post increase in CC within the experimental group, from T1 (M = 5.19, SD = 0.98) to T2 (M = 5.61, SD = 0.93), t(108) = –1.67, p < .001.",
+     "reported_p": 0.001,
+     "p_comp": "<",
+     "computed_p": 0.0978152902251446,
+     "decision_error": true,
+     "one_tailed_in_text": false,
+     "section": "Cognitive Centrality (CC)"
     }
    ]
   }

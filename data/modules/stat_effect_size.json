@@ -132,6 +132,7 @@
   "1242_v1",
   "770_v1",
   "775_v2",
+  "776_v1",
   "777_v1",
   "778_v1",
   "779_v1",
@@ -1260,6 +1261,37 @@
     {
      "sentence": "Age category was also a significant moderator of the sex difference of the coefficient of variation ratio in absolute muscle strength after adjusting lnmass (F(5, 43) = 133.8, p < .0001).",
      "mark": "F(5, 43) = 133.8",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "776_v1",
+   "title": "A Short Route to Stronger Identity: Testing a Brief Intervention in Sport Teams",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/776",
+   "published": "2026-03-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 4 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Interestingly, both groups group showed a significant difference over time in the comparison group from T1 (M = 6.00; SD = 2.24) and T2 (M = 6.50; SD = 1.63), t(108) = -2.87, p < .05, and in the experimental group from T1 (M = 5.98; SD = 1.73) and T2 (M = 7.06; SD = 1.56), t(108) = -6.22, p < .001.",
+     "mark": "t(108) = -2.87",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Interestingly, both groups group showed a significant difference over time in the comparison group from T1 (M = 6.00; SD = 2.24) and T2 (M = 6.50; SD = 1.63), t(108) = -2.87, p < .05, and in the experimental group from T1 (M = 5.98; SD = 1.73) and T2 (M = 7.06; SD = 1.56), t(108) = -6.22, p < .001.",
+     "mark": "t(108) = -6.22",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Between-group comparisons revealed that the experimental group reported higher CO scores at T2 compared to the comparison group, t(108) = -3.46, p < .01.",
+     "mark": "t(108) = -3.46",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Within the experimental group, CO increased significantly from T1 (M = 5.86; SD = 2.11) to T2 (M = 7.14; SD = 1.78), t(108) = -6.28, p < .001.",
+     "mark": "t(108) = -6.28",
      "note": "No effect size reported with this test."
     }
    ]
