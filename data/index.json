@@ -9828,6 +9828,40 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "700_v1",
+   "base_id": "700",
+   "version": 1,
+   "title": "SOSTA AI: Multi-Task Residual Learning for Lap-Level Pit Stop Decision Support in Formula One",
+   "authors": [
+    "Shashank Kommanaboyina",
+    "Hitesh Reddy Dereddy",
+    "Gayatri Geethika Sree Dereddy"
+   ],
+   "published": "2026-01-14",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/700",
+   "checked": "2026-12-25T05:06:16+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
