@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "820_v1",
   "821_v1",
   "822_v2",
   "823_v1",
@@ -653,6 +654,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "820_v1",
+   "title": "Resistance Exercise: A Primary and Adjuvant Approach for Improving Health Outcomes in Chronic Kidney Disease",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/820",
+   "published": "2026-04-16",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   }
  ]

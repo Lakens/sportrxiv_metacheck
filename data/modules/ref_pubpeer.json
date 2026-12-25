@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "820_v1",
   "821_v1",
   "822_v2",
   "823_v1",
@@ -1345,6 +1346,22 @@
      "reference": "Horvath S. DNA methylation age of human tissues and cell types. Genome Biol. 2013;14(10):R115. doi: 10.1186/gb-2013-14-10-r115. Erratum in: Genome Biol. 2015 May 13;16:96. doi: 10.1186/s13059-015-0649-6. PMID: 24138928; PMCID: PMC4015143.",
      "link": "https://pubpeer.com/publications/4F78D09810EEB75CB30AD07DC5C2D8",
      "note": "7 comments on PubPeer (by Unregistered Submission, Steve Horvath, Anthemis plutonia)"
+    }
+   ]
+  },
+  {
+   "id": "820_v1",
+   "title": "Resistance Exercise: A Primary and Adjuvant Approach for Improving Health Outcomes in Chronic Kidney Disease",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/820",
+   "published": "2026-04-16",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Ratamess et al. American College of Sports Medicine Position Stand. Progression Models in Resistance Training for Healthy Adults. Med Sci Sports Exerc. 2009;41(3):687-708. doi:10.1249/MSS.0b013e3181915670",
+     "link": "https://pubpeer.com/publications/8ED3FE64C595AF801A419D09449DC0",
+     "note": "1 comment on PubPeer (by Polyommatus dagestanicus)"
     }
    ]
   }
