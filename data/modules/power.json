@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "833_v1",
   "834_v1",
   "835_v2",
   "838_v1",
@@ -862,6 +863,21 @@
     {
      "sentence": "Finally, the study was modestly powered for medium effects (sensitivity d ≈ 0.55) but underpowered to detect small effects, and no long-term follow-up was conducted. Longitudinal tracking is needed to determine whether mindset shifts are maintained post-intervention or require periodic reinforcement. Examination of mediating variables (e.g., perceived control, emotional intelligence, resilience) and moderating influences (e.g., prior training experience, gender, cultural values) could further sharpen theoretical understanding and support more personalised intervention design.",
      "note": "Not found: the statistical test, the sample size, the alpha level, the power, the software."
+    }
+   ]
+  },
+  {
+   "id": "833_v1",
+   "title": "Mechanisms of Body Rotation in the Discus Throw: Contributions of Ground Reaction Forces and the Free Moment to the Angular Momentum of the Body–Discus System",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/833",
+   "published": "2026-04-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "A sensitivity analysis indicated that this target sample size provides adequate power to detect large correlations (|r| ≈ 0.65).",
+     "note": "Not found: the sample size, the alpha level, the power, the software."
     }
    ]
   }
