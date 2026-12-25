@@ -132,6 +132,7 @@
   "1242_v1",
   "732_v1",
   "733_v1",
+  "735_v2",
   "737_v1",
   "740_v1",
   "742_v1",
@@ -30473,6 +30474,23 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 2 repositories, so the checks did not see all their files: https://autuni-my.sharepoint.com/personal/zsj7348_autuni_ac_nz/Documents/2Chapter%203/Chapter%203%20exerfly%20and%20musclelab%20agreement%20study/Manuscript/osf.io/acpvs (could not be listed: private); https://osf.io/acpvs (could not be listed: private).",
    "findings": []
+  },
+  {
+   "id": "735_v2",
+   "title": "Cadence-Conditioned Rolling Baseline Estimation for Wearable Running Data: Variance Stabilization, Threshold Robustness, and Intensity-Stratified Temporal Differentiation",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/735",
+   "published": "2026-02-18",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 149 files: 6 data, 93 code, 10 documentation, 40 materials.\n-  We found 2 tabular data files and extracted 10 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1), plus 3 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 10 columns; 1 column has at least one potential issue (1 column whose name contains file-illegal characters or is excessively long).",
+   "findings": [
+    {
+     "file": "paper_analysis_data.csv",
+     "column": "pace_mm:ss_per_km",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    }
+   ]
   }
  ]
 }

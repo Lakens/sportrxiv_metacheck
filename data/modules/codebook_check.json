@@ -132,6 +132,7 @@
   "1242_v1",
   "732_v1",
   "733_v1",
+  "735_v2",
   "737_v1",
   "740_v1",
   "742_v1",
@@ -808,6 +809,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 252 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "735_v2",
+   "title": "Cadence-Conditioned Rolling Baseline Estimation for Wearable Running Data: Variance Stabilization, Threshold Robustness, and Intensity-Stratified Temporal Differentiation",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/735",
+   "published": "2026-02-18",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 10 extracted data columns.",
    "findings": []
   }
  ]
