@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "686_v1",
   "687_v1",
   "692_v1",
   "695_v1",
@@ -1056,6 +1057,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://osf.io/hjfbw (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "686_v1",
+   "title": "The  effects of carbohydrate mouth rinsing on muscle strength and endurance: A systematic review with network meta-analysis: Ergogenic effects of carbohydrate mouth rinsing on resistance training performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/686",
+   "published": "2025-12-30",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: osf.io/9v68j (private).\n-  We found 0 files in 1 repository.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/3uwcb.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]

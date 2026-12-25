@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "686_v1",
   "687_v1",
   "692_v1",
   "695_v1",
@@ -1146,6 +1147,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/hjfbw (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "686_v1",
+   "title": "The  effects of carbohydrate mouth rinsing on muscle strength and endurance: A systematic review with network meta-analysis: Ergogenic effects of carbohydrate mouth rinsing on resistance training performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/686",
+   "published": "2025-12-30",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: osf.io/9v68j (could not be listed: private).",
    "findings": []
   }
  ]

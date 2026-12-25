@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "686_v1",
   "687_v1",
   "692_v1",
   "695_v1",
@@ -2909,6 +2910,42 @@
     {
      "sentence": "Figure 2. Heart rate data. Panels A-C show the progression from raw unadjusted paired data to adjusted temporal dynamics and their standardised magnitudes for average heart rate (as % of HRmax) responses during 5x3-min (2-min rest periods) Muay Thai contests. A) Raw paired data in temporal shown as a Gardner-Altman estimation plot. Each line connects paired observations. We computed winner minus loser. B) Adjusted average %HRₘₐₓ across rounds and rest periods from the linear mixed model (pair = random intercept, VO₂max covariate). The contest-outcome × contest phases interaction was significant (p < 0.01). C) Standardised effects (Hedges' g) from model-based post-hoc comparisons for each round/rest. Diamonds indicate point estimates (bootstrapped 95% CIs, 5000 samples).",
      "mark": "p < 0.01",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "686_v1",
+   "title": "The  effects of carbohydrate mouth rinsing on muscle strength and endurance: A systematic review with network meta-analysis: Ergogenic effects of carbohydrate mouth rinsing on resistance training performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/686",
+   "published": "2025-12-30",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 5 imprecise *p* values out of 50 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Across all contrasts in the network, meta-regression revealed no statistically significant moderating effects for fast duration, number of mouth rinses completed, or upper versus lower body exercise (all p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "All other contrasts for the tested moderators (i.e., fast duration, total sets completed, intensity, number of CMRs performed, upper versus lower exercise) were not statistically significant (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Node-splitting analysis revealed no statistically significant disagreement between direct and indirect evidence under the random-effects model (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "4. Insert Fig 4 about hereNetwork meta-regression was not conducted for the maximum dynamic strength outcome due to similarity in methods between studies.Visual inspection of the funnel plot and the Egger's test (p = 0.17) did not indicate publication bias (Supplementary File I). Regarding heterogeneity, τ² was 0 and I² was 0% (95% CI: 0, 70.8%). The global test of the full design-by-treatment interaction random-effects model indicated no evidence of inconsistency across the network (Q = 0.27, p = 0.87). Node-splitting analysis revealed no statistically significant disagreement between direct and indirect evidence under the random-effects model (p > 0.05). Under a common-effects framework, design-specific inconsistency diagnostics indicated that no single design was an influential contributor to network inconsistency (p > 0.05). Results were robust to sensitivity analyses (Bayesian lens, exclusion of high-risk-of-bias studies, and removal or exploration of contrasts contributing to heterogeneity or incoherence). Full sensitivity analysis results are presented",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "4. Insert Fig 4 about hereNetwork meta-regression was not conducted for the maximum dynamic strength outcome due to similarity in methods between studies.Visual inspection of the funnel plot and the Egger's test (p = 0.17) did not indicate publication bias (Supplementary File I). Regarding heterogeneity, τ² was 0 and I² was 0% (95% CI: 0, 70.8%). The global test of the full design-by-treatment interaction random-effects model indicated no evidence of inconsistency across the network (Q = 0.27, p = 0.87). Node-splitting analysis revealed no statistically significant disagreement between direct and indirect evidence under the random-effects model (p > 0.05). Under a common-effects framework, design-specific inconsistency diagnostics indicated that no single design was an influential contributor to network inconsistency (p > 0.05). Results were robust to sensitivity analyses (Bayesian lens, exclusion of high-risk-of-bias studies, and removal or exploration of contrasts contributing to heterogeneity or incoherence). Full sensitivity analysis results are presented",
+     "mark": "p > 0.05",
      "note": "imprecise"
     }
    ]

@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "686_v1",
   "687_v1",
   "692_v1",
   "695_v1",
@@ -529,6 +530,22 @@
      "reference": "Caspi A, Sugden K, Moffitt TE, Taylor A, Craig IW, Harrington H, et al. Influence of Life Stress on Depression: Moderation by a Polymorphism in the 5-HTT Gene. Science. 2003 July 18;301(5631):386- 9.",
      "link": "https://doi.org/10.1176/appi.ajp.2015.14070896",
      "note": "Replication, outcome: successful. Rocha, T. B.-M., Hutz, M. H., Salatino-Oliveira, A., Genro, J. P., Polanczyk, G. V., Sato, J. R., Wehrmeister, F. C., Barros, F. C., Menezes, A. M. B., Rohde, L. A., Anselmi, L., & Kieling, C. (2015). Gene-Environment Interaction in Youth Depression: Replication of the 5-HTTLPR Moderation in a Diverse Setting. American Journal of Psychiatry, 172(10), 978–985."
+    }
+   ]
+  },
+  {
+   "id": "686_v1",
+   "title": "The  effects of carbohydrate mouth rinsing on muscle strength and endurance: A systematic review with network meta-analysis: Ergogenic effects of carbohydrate mouth rinsing on resistance training performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/686",
+   "published": "2025-12-30",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Clarke ND, Hammond S, Kornilios E, et al. Carbohydrate mouth rinse improves morning high- intensity exercise performance. Eur J Sport Sci 2017; 17(8):955-63.",
+     "link": "https://doi.org/10.1007/s40279-025-02201-w",
+     "note": "Replication, outcome: successful. Murphy, J., Caldwell, A. R., Mesquida, C., Ladell, A. J. M., Encarnación-Martínez, A., Tual, A., Denys, A., Cameron, B., Van Hooren, B., Parr, B., DeLucia, B., Mason, B. R. J., Clark, B., Egan, B., Brown, C., Ade, C., Sforza, C., Taber, C. B., Kirk, C., … Warne, J. P. (2025). Estimating the Replicability of Sports and Exercise Science Research. Sports Medicine, 55(10), 2659–2679."
     }
    ]
   }
