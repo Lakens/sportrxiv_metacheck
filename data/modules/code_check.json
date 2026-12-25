@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "782_v2",
   "784_v1",
   "785_v1",
   "786_v1",
@@ -918,6 +919,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/SciBorgo/fifa-2026-environmental-stress (could not be listed: invalid or inaccessible GitHub repository).",
+   "findings": []
+  },
+  {
+   "id": "782_v2",
+   "title": "Heavy or Light: Is Muscle Fiber Growth Load-Specific? A Systematic Review and Meta-Regression",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/782",
+   "published": "2026-04-29",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 3 repositories, so the checks did not see all their files: https://osf.io/wgze9/overview?view_only=cb5a10d25a5e485c9329ace3580c97ab (could not be listed: private); https://osf.io/b9wat?view_only=cb5a10d25a5e485c9329ace3580c97ab (could not be listed: private); https://osf.io/dbx56?view_only=cb5a10d25a5e485c9329ace3580c97ab (could not be listed: private).",
    "findings": []
   },
   {

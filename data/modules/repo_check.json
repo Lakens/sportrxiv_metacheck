@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "782_v2",
   "784_v1",
   "785_v1",
   "786_v1",
@@ -818,6 +819,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://github.com/SciBorgo/fifa-2026-environmental-stress (invalid or inaccessible GitHub repository).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "782_v2",
+   "title": "Heavy or Light: Is Muscle Fiber Growth Load-Specific? A Systematic Review and Meta-Regression",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/782",
+   "published": "2026-04-29",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 3 repositories: https://osf.io/wgze9/overview?view_only=cb5a10d25a5e485c9329ace3580c97ab (private); https://osf.io/b9wat?view_only=cb5a10d25a5e485c9329ace3580c97ab (private); https://osf.io/dbx56?view_only=cb5a10d25a5e485c9329ace3580c97ab (private).\n-  We found 0 files in 3 repositories.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   },
   {
