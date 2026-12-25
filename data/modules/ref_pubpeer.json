@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "777_v1",
   "778_v1",
   "779_v1",
   "780_v1",
@@ -1427,6 +1428,22 @@
    "findings": [
     {
      "reference": "Hilton, E. N., & Lundberg, T. R. (2021). Transgender women in the female category of sport: Perspectives on testosterone suppression and performance advantage. Sports Medicine, 51(2), 199-214. https://doi.org/10.1007/s40279-020-01389-3",
+     "link": "https://pubpeer.com/publications/253F867669162AEF21A78EB4E1A972",
+     "note": "8 comments on PubPeer (by Galerina nana, Emma N. Hilton, Desulfovibrio longreachensis, Schoenoxiphium schweickerdtii, Stenochironomus pannus)"
+    }
+   ]
+  },
+  {
+   "id": "777_v1",
+   "title": "Sex difference in muscle strength relative to body mass: a meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/777",
+   "published": "2026-03-21",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Hilton, E. N., & Lundberg, T. R. (2021). Transgender women in the female category of sport: perspectives on testosterone suppression and performance advantage. Sports Medicine, 51(2), 199-214. https://doi.org/10.1007/s40279-020-01389-3",
      "link": "https://pubpeer.com/publications/253F867669162AEF21A78EB4E1A972",
      "note": "8 comments on PubPeer (by Galerina nana, Emma N. Hilton, Desulfovibrio longreachensis, Schoenoxiphium schweickerdtii, Stenochironomus pannus)"
     }

@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "777_v1",
   "778_v1",
   "779_v1",
   "780_v1",
@@ -1193,6 +1194,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 20 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "777_v1",
+   "title": "Sex difference in muscle strength relative to body mass: a meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/777",
+   "published": "2026-03-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 8 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

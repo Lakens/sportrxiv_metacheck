@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "777_v1",
   "778_v1",
   "779_v1",
   "780_v1",
@@ -873,6 +874,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 17 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 1 file naming problem to fix.",
+   "findings": []
+  },
+  {
+   "id": "777_v1",
+   "title": "Sex difference in muscle strength relative to body mass: a meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/777",
+   "published": "2026-03-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://osf.io/qspuw/overview (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]

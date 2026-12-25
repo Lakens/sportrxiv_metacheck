@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "777_v1",
   "778_v1",
   "779_v1",
   "780_v1",
@@ -1221,6 +1222,42 @@
     {
      "sentence": "2 p = .06, and remained significant for PES_Avo, F(1, 60) = 4.21, p = .044, !",
      "mark": "F(1, 60) = 4.21",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "777_v1",
+   "title": "Sex difference in muscle strength relative to body mass: a meta-analysis",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/777",
+   "published": "2026-03-21",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 5 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Age category was a significant moderator of the sex difference in relative variability for the strength-to-body mass ratio (F(4, 5) = 5.89, p = 0.039) (Figure 3).",
+     "mark": "F(4, 5) = 5.89",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Body region was a significant moderator of the mean sex difference in absolute muscle strength after adjusting lnmass (F(2, 60) = 18.29, p < .0001).",
+     "mark": "F(2, 60) = 18.29",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "In contrast, body region did not significantly moderate the coefficient of variation ratio of the sex difference in absolute muscle strength after adjusting lnmass (F(2, 60) = 0.27, p = 0.76) (Figure 5).",
+     "mark": "F(2, 60) = 0.27",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Age category was a significant moderator of the mean sex difference in absolute muscle strength after adjusting lnmass, with adults exhibiting a larger sex difference in absolute strength than children (F(5, 43) = 133.8, p < .0001).",
+     "mark": "F(5, 43) = 133.8",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Age category was also a significant moderator of the sex difference of the coefficient of variation ratio in absolute muscle strength after adjusting lnmass (F(5, 43) = 133.8, p < .0001).",
+     "mark": "F(5, 43) = 133.8",
      "note": "No effect size reported with this test."
     }
    ]
