@@ -198,6 +198,40 @@
    }
   },
   {
+   "id": "822_v2",
+   "base_id": "822",
+   "version": 2,
+   "title": "Behavioral apathy is not associated with resting-state M1 excitability in healthy adults",
+   "authors": [
+    "Ata Farajzadeh",
+    "Nesrine Harroum",
+    "Matthieu P. Boisgontier"
+   ],
+   "published": "2026-12-07",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/822",
+   "checked": "2026-12-25T01:57:08+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "green",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "scale_check": "info",
+    "reproducibility_check": "green",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1204_v1",
    "base_id": "1204",
    "version": 1,

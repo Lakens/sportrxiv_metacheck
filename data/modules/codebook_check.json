@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "822_v2",
   "823_v1",
   "824_v1",
   "825_v1",
@@ -233,6 +234,16 @@
   "998_v1"
  ],
  "papers": [
+  {
+   "id": "822_v2",
+   "title": "Behavioral apathy is not associated with resting-state M1 excitability in healthy adults",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/822",
+   "published": "2026-12-07",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 20 extracted data columns.",
+   "findings": []
+  },
   {
    "id": "1204_v1",
    "title": "Game-related statistics discriminating winning and successful teams in British professional basketball: A comparison of the British Basketball League and Super League Basketball eras",

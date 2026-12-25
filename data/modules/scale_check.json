@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "822_v2",
   "823_v1",
   "824_v1",
   "825_v1",
@@ -233,6 +234,16 @@
   "998_v1"
  ],
  "papers": [
+  {
+   "id": "822_v2",
+   "title": "Behavioral apathy is not associated with resting-state M1 excitability in healthy adults",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/822",
+   "published": "2026-12-07",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
+   "findings": []
+  },
   {
    "id": "1169_v1",
    "title": "Limb-differential fatigue-associated changes in early-landing peak vertical ground-reaction force during unilateral jump landings: a preregistered estimation-first secondary analysis",
