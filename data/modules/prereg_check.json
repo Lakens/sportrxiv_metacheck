@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "721_v1",
   "732_v1",
   "733_v1",
   "735_v2",
@@ -619,6 +620,16 @@
    "report_page": true,
    "light": "info",
    "summary": "No preregistration links were found.",
+   "findings": []
+  },
+  {
+   "id": "721_v1",
+   "title": "Estimating the risk of peripheral neuropathy in diabetes and chronic kidney disease:  a new equation based on physical tests: Peripheral neuropathy detection based on physical tests",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/721",
+   "published": "2026-02-11",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 OSF link, but no accessible registrations. 1 registration link could not be accessed (private, embargoed, or withdrawn). We found 1 registration in other registries (ClinicalTrials.gov). 1 was registered after the study started.",
    "findings": []
   }
  ]

@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "721_v1",
   "732_v1",
   "733_v1",
   "735_v2",
@@ -1009,6 +1010,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We found 149 files in 1 repository.\n-  We found 3 README files and 0 repositories without READMEs.\n-  We found 17 file naming problems to fix.\n-  We left out 2 files that do not belong in a repository: operating system (2). Remove them from the repository.",
+   "findings": []
+  },
+  {
+   "id": "721_v1",
+   "title": "Estimating the risk of peripheral neuropathy in diabetes and chronic kidney disease:  a new equation based on physical tests: Peripheral neuropathy detection based on physical tests",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/721",
+   "published": "2026-02-11",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://osf.io/39v5e (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]

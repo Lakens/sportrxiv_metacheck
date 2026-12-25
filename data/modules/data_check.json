@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "721_v1",
   "732_v1",
   "733_v1",
   "735_v2",
@@ -30491,6 +30492,16 @@
      "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     }
    ]
+  },
+  {
+   "id": "721_v1",
+   "title": "Estimating the risk of peripheral neuropathy in diabetes and chronic kidney disease:  a new equation based on physical tests: Peripheral neuropathy detection based on physical tests",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/721",
+   "published": "2026-02-11",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/39v5e (could not be listed: private).",
+   "findings": []
   }
  ]
 }

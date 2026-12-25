@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "721_v1",
   "732_v1",
   "733_v1",
   "735_v2",
@@ -1099,6 +1100,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 2 repositories, so the checks did not see all their files: https://autuni-my.sharepoint.com/personal/zsj7348_autuni_ac_nz/Documents/2Chapter%203/Chapter%203%20exerfly%20and%20musclelab%20agreement%20study/Manuscript/osf.io/acpvs (could not be listed: private); https://osf.io/acpvs (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "721_v1",
+   "title": "Estimating the risk of peripheral neuropathy in diabetes and chronic kidney disease:  a new equation based on physical tests: Peripheral neuropathy detection based on physical tests",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/721",
+   "published": "2026-02-11",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/39v5e (could not be listed: private).",
    "findings": []
   }
  ]
