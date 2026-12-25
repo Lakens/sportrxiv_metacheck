@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "829_v4",
   "833_v1",
   "834_v1",
   "835_v2",
@@ -315,6 +316,22 @@
      "reference": "D. Lakens. \"Calculating and reporting effect sizes to facilitate cumulative science: a practical primer for t-tests and ANOVAs\". In: Frontiers in Psychology 4 (2013), p. 863. URL: https://pubmed.ncbi.nlm.nih.gov/24324449/",
      "link": "https://pubpeer.com/publications/959075CB0244448DA48859A025357F",
      "note": "4 comments on PubPeer (by Unregistered Submission, Peer 2)"
+    }
+   ]
+  },
+  {
+   "id": "829_v4",
+   "title": "Postural Control Alterations in Persistent Postural-Perceptual Dizziness: A Scoping Review",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/829",
+   "published": "2026-11-24",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Horak, F. B. (2006). Postural orientation and equilibrium: what do we need to know about neural control of balance to prevent falls?. Age and ageing, 35 Suppl 2, ii7-ii11. https://doi.org/10.1093/ageing/afl077",
+     "link": "https://pubpeer.com/publications/31AE7ABAD004E3D73329530E2035E5",
+     "note": "1 comment on PubPeer (by Actinoplanes ianthinogenes)"
     }
    ]
   },
