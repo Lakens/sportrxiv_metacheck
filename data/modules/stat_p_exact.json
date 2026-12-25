@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "744_v1",
   "745_v1",
   "747_v1",
   "748_v2",
@@ -2615,6 +2616,27 @@
     {
      "sentence": "Significant differences in biceps brachii activation were observed across grip conditions (p < 0.05), whereas latissimus dorsi activation remained relatively consistent.",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "744_v1",
+   "title": "FFT-determined low-pass filter cut-offs increase vertical ground reaction force attenuation and decrease waveform similarity compared with conventional cut-offs during countermovement and drop jumps",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/744",
+   "published": "2026-02-24",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 15 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Bold labels indicate significance at p < .001, normal labels indicate significance at p < .050 compared to the stated label's condition.",
+     "mark": "p < .050",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Bold labels indicate significance at p < .001, normal labels indicate significance at p < .050 compared to the stated label's condition.",
+     "mark": "p < .050",
      "note": "imprecise"
     }
    ]
