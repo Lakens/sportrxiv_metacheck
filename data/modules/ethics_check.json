@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "791_v1",
   "794_v1",
   "804_v1",
   "809_v1",
@@ -683,6 +684,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "791_v1",
+   "title": "Association Between Session RPE and Edwards’ TRIMP as Indicators of Internal Load in Elite Male Basketball Players",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/791",
+   "published": "2026-03-31",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   }
  ]
