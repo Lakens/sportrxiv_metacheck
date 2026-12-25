@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "775_v2",
   "777_v1",
   "778_v1",
   "779_v1",
@@ -1398,6 +1399,22 @@
      "reference": "Tammy C. Hoffmann, Paul P. Glasziou, Isabelle Boutron, Ruairidh Milne, Rafael Perera, David Moher, Douglas G. Altman, Virginia Barbour, Helen Macdonald, Marie Johnston, Sarah E. Lamb, Mary Dixon-Woods, Peter McCulloch, Jeremy C. Wyatt, An-Wen Chan, Susan Michie. (2014). Better reporting of interventions: template for intervention description and replication (TIDieR) checklist and guide. BMJ, 348, g1687. https://doi.org/10.1136/bmj.g1687",
      "link": "https://pubpeer.com/publications/8E1047223E9E5CAD3738C488D794D6",
      "note": "2 comments on PubPeer (by Polistes nimpha PMC: Paul Glasziou)"
+    }
+   ]
+  },
+  {
+   "id": "775_v2",
+   "title": "The EMT-3 Hypertrophy Training System: A Three-Block Architecture",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/775",
+   "published": "2026-03-27",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Schoenfeld, B. J. (2010). The mechanisms of muscle hypertrophy and their application to resistance training. The Journal of Strength & Conditioning Research, 24(10), 2857-2872.",
+     "link": "https://pubpeer.com/publications/3E582863075DCA41B2A6C3CD5C1E8F",
+     "note": "1 comment on PubPeer (by Aphelonyx persica)"
     }
    ]
   },

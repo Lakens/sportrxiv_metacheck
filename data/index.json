@@ -8491,6 +8491,38 @@
    }
   },
   {
+   "id": "775_v2",
+   "base_id": "775",
+   "version": 2,
+   "title": "The EMT-3 Hypertrophy Training System: A Three-Block Architecture",
+   "authors": [
+    "Agustín Montenegro"
+   ],
+   "published": "2026-03-27",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/775",
+   "checked": "2026-12-25T03:21:24+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "784_v1",
    "base_id": "784",
    "version": 1,
