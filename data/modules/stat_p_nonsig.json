@@ -133,6 +133,7 @@
   "823_v1",
   "824_v1",
   "825_v1",
+  "826_v2",
   "829_v4",
   "833_v1",
   "834_v1",
@@ -930,6 +931,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "826_v2",
+   "title": "Blood flow restriction does not confer additional benefits to acute countermovement jump responses following bodyweight squat–induced post-activation performance enhancement in female recreational athletes",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/826",
+   "published": "2026-06-21",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 10 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
