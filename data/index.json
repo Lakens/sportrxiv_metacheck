@@ -7756,6 +7756,45 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "824_v1",
+   "base_id": "824",
+   "version": 1,
+   "title": "Development and Implementation of the Classification System for Applied Sports Psychology (CLASP)",
+   "authors": [
+    "Travis Anderson",
+    "James Doorley",
+    "Jessica Bartley",
+    "Ashley Triplett",
+    "Jonathan Finnoff",
+    "Kait Simpson",
+    "Heather Vincent",
+    "Eric Post"
+   ],
+   "published": "2026-04-17",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/824",
+   "checked": "2026-12-25T01:50:01+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
