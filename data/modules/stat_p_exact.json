@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "834_v1",
   "835_v2",
   "839_v1",
   "841_v1",
@@ -2096,6 +2097,92 @@
     {
      "sentence": "In addition, tests for flatness were non-significant (all ps ≥ .888), suggesting that the significant were unlikely to reflect only bias or selective reporting.",
      "mark": "ps ≥ .888",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "834_v1",
+   "title": "Feasibility and effects of contextual interference on motor learning in young wheelchair basketball players: A pilot randomized trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/834",
+   "published": "2026-04-23",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 15 imprecise *p* values out of 59 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "There were no statistically significant differences in baseline demographic and clinical characteristics, including age, gender, side dominance, playing experience, MMSE scores, and IWBF classification across groups (all p > 0.05; Table 2). [TT]) in all groups (p < 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "There were no statistically significant differences in baseline demographic and clinical characteristics, including age, gender, side dominance, playing experience, MMSE scores, and IWBF classification across groups (all p > 0.05; Table 2). [TT]) in all groups (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In the random practice group, significant reductions in passing error were observed from pre-test to DRT and from pre-test to TT, as well as from IRT to TT (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The systematically increasing CI group demonstrated a significant improvement from pre-test to IRT (p < 0.05), with no further statistically significant changes observed at later time points.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Whereas, the blocked practice group showed significant improvements from pre-test to IRT and from pre-test to TT (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Post hoc analysis indicated that the random practice group demonstrated lower passing error scores than the systematically increasing CI group at both DRT and TT (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Mobility drill times decreased significantly across the four time points in all groups (Friedman test, p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "No significant differences in mobility drill times were found between groups at any time point (Kruskal-Wallis, p > 0.05) (Table 4, Figure 6).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Within-group analysis showed significant improvements from pre-test to post-test in the random practice and blocked practice groups (p < 0.05), whereas no significant change was observed in the systematically increasing CI group.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Between-group comparisons were not statistically significant at either time point (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Both the random practice and blocked practice groups demonstrated significant increases in maximal pass distance from pre-test to post-test (p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Between-group differences were not statistically significant at either time point (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05 ",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05 ",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < 0.05 ",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]

@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "834_v1",
   "835_v2",
   "839_v1",
   "841_v1",
@@ -1053,6 +1054,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "834_v1",
+   "title": "Feasibility and effects of contextual interference on motor learning in young wheelchair basketball players: A pilot randomized trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/834",
+   "published": "2026-04-23",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 8 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {

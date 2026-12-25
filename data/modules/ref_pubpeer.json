@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "834_v1",
   "835_v2",
   "839_v1",
   "841_v1",
@@ -1271,6 +1272,22 @@
      "reference": "Szwed, A., Kim, E., & Jacinto, E. (2021). Regulation and metabolic functions of mTORC1 and mTORC2. Physiological reviews, 101(3), 1371-1426. https://doi.org/10.1152/physrev.00026.2020",
      "link": "https://pubpeer.com/publications/BDF3B4A6472D4858FA8AFC1ACB7C9D",
      "note": "1 comment on PubPeer (by Guillaume Cabanac)"
+    }
+   ]
+  },
+  {
+   "id": "834_v1",
+   "title": "Feasibility and effects of contextual interference on motor learning in young wheelchair basketball players: A pilot randomized trial",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/834",
+   "published": "2026-04-23",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Guadagnoli, M. A., & Lee, T. D. (2004). Challenge point: A framework for conceptualizing the effects of various practice conditions in motor learning. Journal of Motor Behavior, 36(2), 212-224. https://doi.org/10.3200/JMBR.36.2.212-224",
+     "link": "https://pubpeer.com/publications/F5C556E41E42A9C136BE6669422599",
+     "note": "1 comment on PubPeer (by Rajiv Ranganathan)"
     }
    ]
   }
