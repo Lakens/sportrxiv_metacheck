@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "770_v1",
   "775_v2",
   "777_v1",
   "778_v1",
@@ -2443,6 +2444,32 @@
     {
      "sentence": "Table 2. Macronutrient distribution as percentage of daily energy intake (% DEI) under LOW-CHO and HABITUAL diet conditions (n = 8).Values are mean ± SD. *Significant differences between diets (paired t-test/Wilcoxon test, p < 0.05).",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "770_v1",
+   "title": "What explains faster Tour de France speeds? A 40-year analysis and forecast",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/770",
+   "published": "2026-03-27",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 14 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Indeed, the rate of speed increase was 0.18 km/h/year from 1986-2015 (n=30, p=0.004) but -0.15 km/h/year from 2016-2025 (n=10, p=0.821). period 1990-2016 (all p > 0.05) by including number of stages as a continuous predictor.",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "However, none of the terrain variables reached statistical significance in the full model (all p > 0.35).",
+     "mark": "p > 0.35",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The Tour-Level Model shows that terrain variables (Distance, Vertical Gain, ProfileScore) were non-significant predictors once Year and Number of Stages were controlled (Table 2; all p > 0.35).",
+     "mark": "p > 0.35",
      "note": "imprecise"
     }
    ]

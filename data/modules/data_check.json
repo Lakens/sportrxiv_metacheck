@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "770_v1",
   "775_v2",
   "777_v1",
   "778_v1",
@@ -30281,6 +30282,16 @@
      "detail": "Column is 99% numeric but 1 value cannot be parsed: \"F\""
     }
    ]
+  },
+  {
+   "id": "770_v1",
+   "title": "What explains faster Tour de France speeds? A 40-year analysis and forecast",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/770",
+   "published": "2026-03-27",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/rhyb6 (could not be listed: private).",
+   "findings": []
   },
   {
    "id": "777_v1",
