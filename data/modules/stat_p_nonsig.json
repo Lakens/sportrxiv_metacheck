@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "733_v1",
   "737_v1",
   "740_v1",
   "742_v1",
@@ -1326,6 +1327,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "733_v1",
+   "title": "Validity and Within-Session Reliability of a Wearable Jump Sensor for Assessing Countermovement Jump Height in Elite Female Volleyball Players",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/733",
+   "published": "2026-02-13",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
