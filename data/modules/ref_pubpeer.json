@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "1250_v1",
   "681_v1",
   "683_v1",
   "684_v1",
@@ -302,6 +303,22 @@
   "998_v1"
  ],
  "papers": [
+  {
+   "id": "1250_v1",
+   "title": "An explicit model of effective repetitions and cluster sets",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1250",
+   "published": "2026-12-24T20:57:43Z",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "B. J. Schoenfeld et al., Resistance training volume enhances muscle hypertrophy but not strength in trained men. Med. Sci. Sports Exerc. 51, 94-103 (2019). doi",
+     "link": "https://pubpeer.com/publications/94595E6D4497DABC35EAE2B2DF9A6A",
+     "note": "3 comments on PubPeer (by Aphelonyx persica)"
+    }
+   ]
+  },
   {
    "id": "1235_v1",
    "title": "Quality of physical activity information on websites, YouTube, TikTok and Instagram: a cross-sectional content analysis",

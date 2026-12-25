@@ -130,6 +130,7 @@
   "1223_v1",
   "1235_v1",
   "1242_v1",
+  "1250_v1",
   "681_v1",
   "683_v1",
   "684_v1",
@@ -302,6 +303,37 @@
   "998_v1"
  ],
  "papers": [
+  {
+   "id": "1250_v1",
+   "title": "An explicit model of effective repetitions and cluster sets",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1250",
+   "published": "2026-12-24T20:57:43Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "growth.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "data/growth.csv is missing. Make it with growth_doses.py, see Data in README.md.",
+     "missing_files": null
+    },
+    {
+     "file": "growth_doses.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": "v2.ptf.data.xlsx, extracted_data.xlsx"
+    },
+    {
+     "file": "logarithm.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/growth.csv'",
+     "missing_files": "growth.csv"
+    }
+   ],
+   "scripts": 19
+  },
   {
    "id": "1198_v1",
    "title": "Faceoff Spot Choice and Quick Shots After Icing in the NHL",
