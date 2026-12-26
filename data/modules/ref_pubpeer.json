@@ -131,6 +131,7 @@
   "1235_v1",
   "1242_v1",
   "1250_v1",
+  "1253_v1",
   "681_v1",
   "683_v1",
   "684_v1",
@@ -303,6 +304,22 @@
   "998_v1"
  ],
  "papers": [
+  {
+   "id": "1253_v1",
+   "title": "When Should a Feature Shared by Experts Become a Training Target for Novices? Separating Commonality, Performance Relevance and Transferability in Motor Skill Learning",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1253",
+   "published": "2026-12-25T04:30:22Z",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Guadagnoli, M. A., & Lee, T. D. (2004). Challenge point: A framework for conceptualizing the effects of various practice conditions in motor learning. Journal of Motor Behavior, 36(2), 212-224. https://doi.org/10.3200/JMBR.36.2.212-224",
+     "link": "https://pubpeer.com/publications/F5C556E41E42A9C136BE6669422599",
+     "note": "1 comment on PubPeer (by Rajiv Ranganathan)"
+    }
+   ]
+  },
   {
    "id": "1250_v1",
    "title": "An explicit model of effective repetitions and cluster sets",
