@@ -1,8 +1,13 @@
 {
- "newest": "2026-12-26T16:44:54Z",
+ "newest": "2026-12-26T17:43:44Z",
  "backfill_day": "2025-12-10",
  "backfill_sent": 294,
  "queue": [
+  {
+   "id": "1253_v1",
+   "published": "2026-12-25T04:30:22Z",
+   "source": "new"
+  },
   {
    "id": "679_v1",
    "published": null,
@@ -42,7 +47,9 @@
   "1082_v1": "The service restarted while the job was running.",
   "911_v1": "The PDF has no text layer: no page holds text that can be selected, as in a scan saved as images, or a PDF printed with its text as shapes. GROBID cannot read it. Send a PDF with selectable text, or run text recognition (OCR) on it first."
  },
- "listed": {},
+ "listed": {
+  "1253": "2026-12-25T04:30:22Z"
+ },
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
