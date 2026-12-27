@@ -132,6 +132,7 @@
   "1242_v1",
   "1250_v1",
   "1253_v1",
+  "1257_v1",
   "681_v1",
   "683_v1",
   "684_v1",
@@ -304,6 +305,16 @@
   "998_v1"
  ],
  "papers": [
+  {
+   "id": "1257_v1",
+   "title": "Counting turns is not enough: a turning-contact perspective on external load during submaximal shuttle running in soccer players",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1257",
+   "published": "2026-12-26T13:42:01Z",
+   "report_page": true,
+   "light": "info",
+   "summary": "No preregistration links were found.",
+   "findings": []
+  },
   {
    "id": "811_v6",
    "title": "Robot-based Go/No-Go cognitive bias modification intervention targeting approach-avoidance tendencies and physical activity in older adults: A pilot study",

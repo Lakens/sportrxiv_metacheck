@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "1257_v1",
+   "base_id": "1257",
+   "version": 1,
+   "title": "Counting turns is not enough: a turning-contact perspective on external load during submaximal shuttle running in soccer players",
+   "authors": [
+    "Filippo Dolci"
+   ],
+   "published": "2026-12-26T13:42:01Z",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1257",
+   "checked": "2026-12-27T15:45:53+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "yellow",
+    "prereg_check": "info",
+    "marginal": "red",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "1253_v1",
    "base_id": "1253",
    "version": 1,

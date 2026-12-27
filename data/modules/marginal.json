@@ -132,6 +132,7 @@
   "1242_v1",
   "1250_v1",
   "1253_v1",
+  "1257_v1",
   "681_v1",
   "683_v1",
   "684_v1",
@@ -304,6 +305,20 @@
   "998_v1"
  ],
  "papers": [
+  {
+   "id": "1257_v1",
+   "title": "Counting turns is not enough: a turning-contact perspective on external load during submaximal shuttle running in soccer players",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1257",
+   "published": "2026-12-26T13:42:01Z",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 1 effect with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "The higher force per turn occurred without a clear change in AP impulse (about +5%; adjusted p = 0.34), while contact time tended to be shorter (about -6%; adjusted p = 0.056)."
+    }
+   ]
+  },
   {
    "id": "1242_v1",
    "title": "Independent Associations of Organized Sport Participation Versus Non-Sport Extracurricular Activities With Emotional Control, Task Persistence, and Mental Health Among U.S. School-Aged Children With and Without ADHD: A Cross-Sectional Analysis of the 2023–2025 NSCH",
