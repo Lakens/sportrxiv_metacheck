@@ -2133,6 +2133,23 @@
    "scripts": 10
   },
   {
+   "id": "721_v1",
+   "title": "Estimating the risk of peripheral neuropathy in diabetes and chronic kidney disease:  a new equation based on physical tests: Peripheral neuropathy detection based on physical tests",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/721",
+   "published": "2026-02-11",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "R_Script_Marie_et_al_2025.R",
+     "outcome": "errored",
+     "reason": "from_report",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "dataset_nathanv5.1.csv"
+    }
+   ],
+   "scripts": 1
+  },
+  {
    "id": "686_v1",
    "title": "The  effects of carbohydrate mouth rinsing on muscle strength and endurance: A systematic review with network meta-analysis: Ergogenic effects of carbohydrate mouth rinsing on resistance training performance",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/686",

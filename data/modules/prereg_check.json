@@ -662,7 +662,7 @@
    "published": "2026-02-11",
    "report_page": true,
    "light": "yellow",
-   "summary": "We found 1 OSF link, but no accessible registrations. 1 registration link could not be accessed (private, embargoed, or withdrawn). We found 1 registration in other registries (ClinicalTrials.gov). 1 was registered after the study started.",
+   "summary": "We found 1 OSF link, but no registrations. We found 1 registration in other registries (ClinicalTrials.gov). 1 was registered after the study started.",
    "findings": []
   },
   {
