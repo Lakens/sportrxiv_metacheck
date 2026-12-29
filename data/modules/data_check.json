@@ -30386,9 +30386,394 @@
    "url": "https://sportrxiv.org/index.php/server/preprint/view/753",
    "published": "2026-03-03",
    "report_page": true,
-   "light": "yellow",
-   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/96k45/?view_only=aeff5cd519264d4faf14a7f5af2db855 (could not be listed: private).",
-   "findings": []
+   "light": "red",
+   "summary": "-  We classified 4 files: 1 data, 3 documentation.\n-  We found 1 tabular data file and extracted 84 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 84 columns; 62 columns have at least one potential issue (61 columns whose name contains file-illegal characters or is excessively long; 3 columns of free text that may contain personal detail). We detected demographic column for Gender.",
+   "findings": [
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "1. Have you previously completed and submitted responses to this survey? ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 73 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "2. Are you 18 years of age or older?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "3. Do you currently or have you previously had a role in the selection process (i.e. evaluating skills, recruiting, scouting or selecting players) of male basketball players aged 10-16yrs or female basketball players aged 8-14yrs?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 230 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "4. Within the past 3 seasons, have you had a role with a local/regional junior representative basketball organisation or selective sporting school team (in any Australian state or territory)?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \"?\"); a length of 191 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscore…"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "6. How long have you been involved in the selection process of Male basketball players aged between 10-16yrs or Female basketball players aged 8-14yrs?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 151 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "7. In which state have you spent the most time selecting Male basketball players aged 10-16yrs or Female basketball players aged 8-14yrs?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 137 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "8. Which team role do you have the most experience with, during the selection process of youth basketball players aged 10-16yrs for Males or 8-14yrs for Females? ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 162 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "9. Which age group do you have experience in selecting?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "10. Strength/Power testing (e.g. Jump height tests)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "10. Speed/Agility testing (e.g. Sprinting/Change of direction tests)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 68 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "10. Anthropometric measurements (e.g. height, weight, arm span, hand span etc)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 78 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "11. To what extent do you agree that the listed characteristics are important in your selection decisions....22",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 111 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "11. To what extent do you agree that the listed characteristics are important in your selection decisions....23",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 111 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "11. To what extent do you agree that the listed characteristics are important in your selection decisions....24",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 111 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "11. To what extent do you agree that the listed characteristics are important in your selection decisions....25",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 111 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "11. To what extent do you agree that the listed characteristics are important in your selection decisions....26",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 111 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "11. To what extent do you agree that the listed characteristics are important in your selection decisions....27",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 111 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "12. To what extent do you agree that an individual's biological maturity influences the listed characteristics....28",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 116 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "12. To what extent do you agree that an individual's biological maturity influences the listed characteristics....29",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 116 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "12. To what extent do you agree that an individual's biological maturity influences the listed characteristics....30",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 116 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "12. To what extent do you agree that an individual's biological maturity influences the listed characteristics....31",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 116 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "12. To what extent do you agree that an individual's biological maturity influences the listed characteristics....32",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 116 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "12. To what extent do you agree that an individual's biological maturity influences the listed characteristics....33",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 116 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "13. Accounting for Biological Maturity Usefulness[Completely useless,Completely useful]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 87 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "13. Accounting for Biological Maturity Benefit[Highly detrimental,Highly beneficial]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 84 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "13. Accounting for Biological Maturity Wisdom[Very unwise,Very wise]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 68 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "13. Accounting for Biological Maturity Possibility[Impossible,Possible]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 71 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "13. Accounting for Biological Maturity Difficulty[Very difficult,Very easy]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 75 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "14. How likely is it that a player who reaches their adolescent growth spurt earlier than their peers (i.e. relatively more mature) will be selected into your team?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 164 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "15. How likely is it that a player who reaches their adolescent growth spurt later than their peers (i.e. relatively less mature) will be selected into your team?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 162 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "16. Indicate which of the following strategies you were aware of prior to this survey....41",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 91 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "16. Indicate which of the following strategies you were aware of prior to this survey....42",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 91 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "16. Indicate which of the following strategies you were aware of prior to this survey....43",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 91 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "17. Indicate which of the following strategies you have implemented in the past....44",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 85 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "17. Indicate which of the following strategies you have implemented in the past....45",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 85 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "17. Indicate which of the following strategies you have implemented in the past....46",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 85 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "18. To the best of your knowledge indicate which of the following strategies have been implemented by other practitioners (i.e coaches or selectors) that you know....47",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 168 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "18. To the best of your knowledge indicate which of the following strategies have been implemented by other practitioners (i.e coaches or selectors) that you know....48",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 168 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "18. To the best of your knowledge indicate which of the following strategies have been implemented by other practitioners (i.e coaches or selectors) that you know....49",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 168 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "19. Player labelling Usefulness[Completely useless,Completely useful]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 69 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "19. Player labelling Benefits[Highly detrimental,Highly beneficial]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 67 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "20. Bio-banding Other practitioners (e.g. coaches and selectors)[Strongly disagree,Strongly agree]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 98 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "20. Bio-banding Parents/guardians[Strongly disagree,Strongly agree]",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 67 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "20. Player labelling Other practitioners (e.g. coaches and selectors)[Strongly disagree,Strongly agree]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 103 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "20. Player labelling Parents/guardians[Strongly disagree,Strongly agree]",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 72 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "21. Player labelling Encouraging[Very discouraging,Very encouraging]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 68 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "21. Player labelling Supportive[Very unsupportive,Very Supportive]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "22. Player labelling Encouraging[Very discouraging,Very encouraging]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 68 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "22. Player labelling Supportive[Very unsupportive,Very Supportive]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "23. Player labelling Encouraging[Very discouraging,Very encouraging]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 68 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "23. Player labelling Supportive[Very unsupportive,Very Supportive]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "24. Including BIO-BANDING or PLAYER LABELLING into your current selection process would be difficult:...74",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"); a length of 106 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "24. Including BIO-BANDING or PLAYER LABELLING into your current selection process would be difficult:...75",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"); a length of 106 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "25. To what extent do you agree that you have the resources required (i.e. personnel, equipment, time, information) to implement BIO-BANDING or PLAYER LABELLING in your selection process. ...76",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 193 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "25. To what extent do you agree that you have the resources required (i.e. personnel, equipment, time, information) to implement BIO-BANDING or PLAYER LABELLING in your selection process. ...77",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 193 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "26. How much influence do you have over the decision to implement BIO-BANDING or PLAYER LABELLING in your selection process? ...78",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 130 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "26. How much influence do you have over the decision to implement BIO-BANDING or PLAYER LABELLING in your selection process? ...79",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 130 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "27. To what extent do you agree that you are likely to implement BIO-BANDED games in your selection process next season.",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "27. To what extent do you agree that you are likely to implement BIO-BANDED games in your selection process next season.",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 118 characters, 100% distinct, 52% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "28. To what extent do you agree that you are likely to implement PLAYER LABELLING in your selection process next season.",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "28. To what extent do you agree that you are likely to implement PLAYER LABELLING in your selection process next season.",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 65 characters, 100% distinct, 31% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "29. To what extent do you agree that you are likely to implement both BIO-BANDING and PLAYER LABELLING in your selection process next season.",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 141 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "30. Are you aware of any other strategies that can be used to account for individual differences in biological maturity during the selection process of youth basketball players aged 10-16yrs for Males or 8-14yrs for Females? ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 225 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Anonymised Raw dataset.xlsx",
+     "column": "30. Other strategies",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 90 characters, 100% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
+    }
+   ]
   },
   {
    "id": "743_v1",
