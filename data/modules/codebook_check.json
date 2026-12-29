@@ -856,6 +856,16 @@
    "findings": []
   },
   {
+   "id": "742_v1",
+   "title": "Validity and Within-Session Reliability of the Exerfly System: A Comparison of Motorised and Non-Motorised Flywheel Squats",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/742",
+   "published": "2026-02-18",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 28 extracted data columns.",
+   "findings": []
+  },
+  {
    "id": "686_v1",
    "title": "The  effects of carbohydrate mouth rinsing on muscle strength and endurance: A systematic review with network meta-analysis: Ergogenic effects of carbohydrate mouth rinsing on resistance training performance",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/686",

@@ -1022,7 +1022,7 @@
    "published": "2026-02-18",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We could not check 2 repositories: https://autuni-my.sharepoint.com/personal/zsj7348_autuni_ac_nz/Documents/2Chapter%203/Chapter%203%20exerfly%20and%20musclelab%20agreement%20study/Manuscript/osf.io/acpvs (private); https://osf.io/acpvs (private).\n-  We found 0 files in 2 repositories.\n-  The paper links to a file-sharing service (OneDrive), which is not a repository; share data and code in a stable repository such as Zenodo.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "summary": "-  We found 17 files in 1 repository.\n-  The paper links to a file-sharing service (OneDrive), which is not a repository; share data and code in a stable repository such as Zenodo.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 10 file naming problems to fix.",
    "findings": []
   },
   {
