@@ -30553,8 +30553,141 @@
    "published": "2025-12-30",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: osf.io/9v68j (could not be listed: private).",
-   "findings": []
+   "summary": "-  We classified 18 files: 12 data, 4 code, 2 documentation.\n-  We found 12 tabular data files and extracted 187 columns from 12 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 187 columns; 10 columns have at least one potential issue (6 columns with no observed values (entirely empty); 3 columns with numeric values stored as text; 1 column whose name contains file-illegal characters or is excessively long). We detected demographic column for Gender. 4 of 5 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "CHOMR RoB2 FINAL.xlsx",
+     "column": "Cochrane RoB-assessment tool for randomised trials [Sterne et al. (2019); Higgins et al. (2023)]",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 96 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Analysis/Pre-print version/chomr contrasts datasheet.xlsx",
+     "column": "pval_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 198 values are missing."
+    },
+    {
+     "file": "Analysis/Pre-print version/chomr contrasts datasheet.xlsx",
+     "column": "tval_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 198 values are missing."
+    },
+    {
+     "file": "Analysis/Pre-print version/chomr contrasts datasheet.xlsx",
+     "column": "pval_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 198 values are missing."
+    },
+    {
+     "file": "Analysis/Pre-print version/chomr contrasts datasheet.xlsx",
+     "column": "fast_duration",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Analysis/Publication version/chomr contrasts datasheet.xlsx",
+     "column": "pval_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "Analysis/Publication version/chomr contrasts datasheet.xlsx",
+     "column": "tval_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "Analysis/Publication version/chomr contrasts datasheet.xlsx",
+     "column": "pval_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "Analysis/Publication version/chomr contrasts datasheet.xlsx",
+     "column": "intensity",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "Analysis/Publication version/chomr contrasts datasheet.xlsx",
+     "column": "fast_duration",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "CHOMR RoB2 FINAL.xlsx",
+     "column": null,
+     "label": "Example",
+     "detail": "15 merged ranges (B59:D59, B38:D38, B46:D46, B47:D47, B54:D54) break the rectangular grid."
+    },
+    {
+     "file": "CHOMR RoB2 FINAL.xlsx",
+     "column": null,
+     "label": "Example",
+     "detail": "8 fully empty rows inside the data range."
+    },
+    {
+     "file": "CHOMR RoB2 FINAL.xlsx",
+     "column": null,
+     "label": "Example",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "CHOMR RoB2 FINAL.xlsx",
+     "column": null,
+     "label": "Main",
+     "detail": "385 merged ranges (B175:D175, B166:D166, B59:D59, B60:D60, B65:D65) break the rectangular grid."
+    },
+    {
+     "file": "CHOMR RoB2 FINAL.xlsx",
+     "column": null,
+     "label": "Main",
+     "detail": "200 fully empty rows inside the data range."
+    },
+    {
+     "file": "CHOMR RoB2 FINAL.xlsx",
+     "column": null,
+     "label": "Main",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "CMR RoB July2026 additions.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 cell uses fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "CMR RoB July2026 additions.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "55 merged ranges (B181:D181, B182:D182, B183:D183, B185:D185, B123:D123) break the rectangular grid."
+    },
+    {
+     "file": "CMR RoB July2026 additions.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "24 fully empty rows inside the data range."
+    },
+    {
+     "file": "CMR RoB July2026 additions.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "Analysis/Pre-print version/chomr contrasts datasheet.xlsx",
+     "column": null,
+     "label": "Performance",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Analysis/Publication version/chomr contrasts datasheet.xlsx",
+     "column": null,
+     "label": "Performance",
+     "detail": "3 columns are empty or have a blank header."
+    }
+   ]
   }
  ]
 }

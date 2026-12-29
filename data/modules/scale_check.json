@@ -574,6 +574,16 @@
    "light": "info",
    "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
    "findings": []
+  },
+  {
+   "id": "686_v1",
+   "title": "The  effects of carbohydrate mouth rinsing on muscle strength and endurance: A systematic review with network meta-analysis: Ergogenic effects of carbohydrate mouth rinsing on resistance training performance",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/686",
+   "published": "2025-12-30",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 2 sets of columns that we could not name.",
+   "findings": []
   }
  ]
 }
