@@ -1028,6 +1028,25 @@
    ]
   },
   {
+   "id": "719_v1",
+   "title": "Cool in Theory, Not in Practice: Effects of Interset Palm Cooling on Resistance Exercise Performance and Psychophysiology Responses",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/719",
+   "published": "2026-02-03",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 2 power analyses. For 2 we recommend additions.",
+   "findings": [
+    {
+     "sentence": "We estimated the sample size needed to achieve a target level of precision for the average treatment effect (ATE) on repetition performance using a Bayesian linear mixed model.",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "The model assumed normally distributed residuals and included a random intercept to account for participant-to-participant variability. We specified informative priors for the fixed effects (Var₀ = 9; Var₁ = 4) and for the variance components (random-intercept SD = 2; residual SD = 1.5). Given the planned design and these prior assumptions, we derived the posterior uncertainty for the treatment effect directly from the model (i.e., via an analytic calculation rather than repeated data simulation). We then iteratively increased the planned sample size until the posterior 95% credible interval …",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the power, the effect size, the effect size metric."
+    }
+   ]
+  },
+  {
    "id": "687_v1",
    "title": "The interplay of time-motion profiles and physiological responses in winners versus losers of elite Muay Thai: a prospective, matched-pairs observational study.: Time-motion, physiology and winning in Muay Thai",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/687",
