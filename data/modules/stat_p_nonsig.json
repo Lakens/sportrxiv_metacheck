@@ -1421,8 +1421,8 @@
    "url": "https://sportrxiv.org/index.php/server/preprint/view/696",
    "published": "2026-01-07",
    "report_page": true,
-   "light": "yellow",
-   "summary": "We found 38 non-significant p values that should be checked for appropriate interpretation.",
+   "light": "red",
+   "summary": "We checked 28 sentences with a nonsignificant p value. We flagged 3 that might misinterpret it.",
    "findings": []
   },
   {
