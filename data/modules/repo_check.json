@@ -842,7 +842,7 @@
    "published": "2026-06-10",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We could not check 1 repository: https://osf.io/p6a4e/overview?view_only=2dd8b8f454774b14b5338ef699b8c3eb (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "summary": "-  The OSF project https://osf.io/p6a4e is private. Metacheck examined the files through the view_only link. As the preprint is public, and the OSF Files are accessible to anyone, consider making the OSF project public.\n-  We found 4 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.",
    "findings": []
   },
   {
