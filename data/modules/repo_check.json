@@ -852,7 +852,7 @@
    "published": "2026-05-28",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We could not check 1 repository: https://osf.io/jad73 (private).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "summary": "-  We found 9 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 9 file naming problems to fix.",
    "findings": []
   },
   {
