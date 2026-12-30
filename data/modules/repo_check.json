@@ -872,7 +872,7 @@
    "published": "2026-05-09",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We could not check 2 repositories: https://osf.io/jv7xr/overview (private); https://osf.io/rxta8/overview (private).\n-  We found 0 files in 2 repositories.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "summary": "-  We found 4 files in 1 repository.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/jv7xr/overview.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 5 file naming problems to fix.",
    "findings": []
   },
   {
