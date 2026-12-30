@@ -922,7 +922,7 @@
    "published": "2026-04-23",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We could not check 2 repositories: https://osf.io/bxa8p (private); https://osf.io/z8vck (private).\n-  We found 51 files in 3 repositories.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://doi.org/10.17605/OSF.IO/7VMXK.\n-  We found 1 README file and 0 repositories without READMEs.",
+   "summary": "-  We listed only part of 1 OSF project, because the OSF refused part of the listing; run the check again.\n-  We found 52 files in 2 repositories.\n-  We found 1 README file and 1 repository without READMEs.",
    "findings": []
   },
   {
