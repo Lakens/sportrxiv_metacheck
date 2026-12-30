@@ -392,7 +392,7 @@
    "published": "2026-11-30",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/tud2b (could not be listed: private).",
+   "summary": "-  We found 0 R, 11 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/tud2b (listed in part: the request limit was reached).\n-  2 code files (d01_timing_descriptives.py, run_all.py) had no comments.\n-  Libraries/imports were loaded in multiple places in f01_figures.py, h00_common.py, h01_collect_sources.py, h03_figures.py, h04_claims_register.py, h05_build_portable_zip.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   },
   {

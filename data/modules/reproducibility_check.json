@@ -475,6 +475,86 @@
    "scripts": 1
   },
   {
+   "id": "943_v2",
+   "title": "Coordination Dynamics of Thoracic and Abdominal Breathing During Ramped Cycling",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/943",
+   "published": "2026-11-30",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "c01_crosswalk.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "ValueError: not enough values to unpack (expected 4, got 0)",
+     "missing_files": "main_build_log.json, manuscript.md"
+    },
+    {
+     "file": "d01_timing_descriptives.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "f01_figures.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": "02_w1_extended.csv, 01_physiology_markers.csv"
+    },
+    {
+     "file": "h01_collect_sources.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/Preprint_v2_materials_2026-11-24/Preprint_v2_OSF_2026-11-24/Reproducibility_Package.zip'",
+     "missing_files": "participant_metadata_v1.csv"
+    },
+    {
+     "file": "h02_tables.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/Preprint_v2_materials_2026-11-24/Preprint_v2_OSF_2026-11-24/03_Code/source_outputs/participant_characteristics_deidentified.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "h03_figures.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/Preprint_v2_materials_2026-11-24/Preprint_v2_OSF_2026-11-24/03_Code/source_outputs/participant_characteristics_deidentified.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "h04_claims_register.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/Preprint_v2_materials_2026-11-24/Preprint_v2_OSF_2026-11-24/03_Code/provenance/SOURCE_MANIFEST.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "h05_build_portable_zip.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'r4_common'",
+     "missing_files": null
+    },
+    {
+     "file": "h06_check_documents.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "AttributeError: 'DataFrame' object has no attribute 'claim_id'",
+     "missing_files": null
+    },
+    {
+     "file": "run_all.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "h01_collect_sources.py failed",
+     "missing_files": null
+    }
+   ],
+   "scripts": 11
+  },
+  {
    "id": "1175_v2",
    "title": "Energy System Contributions During a Pad-Based Simulation of Full Contact Kickboxing in Highly Trained to World Class Athletes",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/1175",

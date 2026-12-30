@@ -499,8 +499,213 @@
    "published": "2026-11-30",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/tud2b (could not be listed: private).",
-   "findings": []
+   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/tud2b (listed in part: the request limit was reached).\n-  We classified 136 files: 66 data, 11 code, 5 documentation, 54 materials.\n-  We found 66 tabular data files and extracted 796 columns from 61 of them.\n-  We grouped the files into 1 study group (ex1), plus 5 collection-level files (README/ro-crate metadata).\n-  5 files read as a table but are not a usable rectangular dataset (TableS16_reconciliation.csv: 100% of columns are free text, not variables; TableS1_analysis_classification.csv: 100% of columns are free text, not variables; TableS4_frequency_dependence.csv: 88% of columns are free text, not variables; TableS7_sensitivity.csv: 100% of columns are free text, not variables; Figure1_design_and_framework.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: TableS16_reconciliation.csv, TableS1_analysis_classification.csv, TableS4_frequency_dependence.csv, TableS7_sensitivity.csv, Figure1_design_and_framework.csv. We ran automated data-quality checks on 796 columns; 34 columns have at least one potential issue (25 columns whose name contains file-illegal characters or is excessively long; 7 columns with numeric values stored as text; 2 columns with no observed values (entirely empty)).",
+   "findings": [
+    {
+     "file": "Table1_participants.csv",
+     "column": "Final fR, cart (br/min)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table2_late_ramp.csv",
+     "column": "q (BH within family)",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"<0.001\""
+    },
+    {
+     "file": "Table2_late_ramp.csv",
+     "column": "Negative participant slopes (n/15)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table3_recurrence_consolidation.csv",
+     "column": "Frequency/construct ratio",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table3_recurrence_consolidation.csv",
+     "column": "q (BH across this table)",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"<0.001\""
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "To VO2peak (principal; n = 15) | est",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "To VO2peak (principal; n = 15) | lo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "To VO2peak (principal; n = 15) | hi",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "To VO2peak (principal; n = 15) | boot",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "Exercise only, to E_def (n = 15) | est",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "Exercise only, to E_def (n = 15) | lo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "Exercise only, to E_def (n = 15) | hi",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "Exercise only, to E_def (n = 15) | boot",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "Including uncertain transition, to T_late (sensitivity; n = 15) | est",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"); a length of 69 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "Including uncertain transition, to T_late (sensitivity; n = 15) | lo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"); a length of 68 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "Including uncertain transition, to T_late (sensitivity; n = 15) | hi",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"); a length of 68 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "Including uncertain transition, to T_late (sensitivity; n = 15) | boot",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"); a length of 70 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "Archived accelerometer axis (superseded; n = 13) | est",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "Archived accelerometer axis (superseded; n = 13) | lo",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "Archived accelerometer axis (superseded; n = 13) | hi",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Table4_terminal_exercise.csv",
+     "column": "Archived accelerometer axis (superseded; n = 13) | boot",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TableS2_measurement_alignment.csv",
+     "column": "Median |Δt| (s)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TableS2_measurement_alignment.csv",
+     "column": "Clock drift (s/100 s)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TableS2_measurement_alignment.csv",
+     "column": "RIP/cart fR, original 11-breath windows (median)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TableS5_landmark_anchored.csv",
+     "column": "p (RCP)",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"<0.001\""
+    },
+    {
+     "file": "TableS5_landmark_anchored.csv",
+     "column": "q F2 provisional (RCP)",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"<0.001\""
+    },
+    {
+     "file": "TableS6_trajectory_models.csv",
+     "column": "Decreasing (n/15)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TableS6_trajectory_models.csv",
+     "column": "Selected models (C/L/Q/1BP/2BP/Log/Exp/Spl)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "TableS8_statsmodels_validation.csv",
+     "column": "q lmm.py",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"<0.001\""
+    },
+    {
+     "file": "TableS8_statsmodels_validation.csv",
+     "column": "q statsmodels t(14)",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"<0.001\""
+    },
+    {
+     "file": "TableS8_statsmodels_validation.csv",
+     "column": "Singular (lmm.py / statsmodels)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Figure2_individual_trajectories.csv",
+     "column": "subject",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"median of participant bin means\""
+    },
+    {
+     "file": "DOCUMENT_CHECK.csv",
+     "column": "missing",
+     "label": "Empty column",
+     "detail": "Column is empty: all 219 values are missing."
+    },
+    {
+     "file": "W3_windows.csv",
+     "column": "normnew_COH_orig",
+     "label": "Empty column",
+     "detail": "Column is empty: all 405 values are missing."
+    }
+   ]
   },
   {
    "id": "1175_v2",
