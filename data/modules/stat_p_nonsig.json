@@ -1152,7 +1152,7 @@
    "published": "2026-05-07",
    "report_page": true,
    "light": "yellow",
-   "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
+   "summary": "We checked 9 sentences with a nonsignificant p value. We flagged 1 that might misinterpret it.",
    "findings": []
   },
   {

@@ -786,6 +786,16 @@
    "findings": []
   },
   {
+   "id": "855_v1",
+   "title": "Inter-Session Reliability of Motorised and Non-Motorised Flywheel Squats: Are Two Familiarisation Sessions Sufficient?",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/855",
+   "published": "2026-05-07",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 28 extracted data columns.",
+   "findings": []
+  },
+  {
    "id": "839_v1",
    "title": "Approach-avoidance tendencies and physical activity level: A systematic review and meta-analysis",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/839",
