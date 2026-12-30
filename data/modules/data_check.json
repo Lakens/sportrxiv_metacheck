@@ -30171,8 +30171,129 @@
    "published": "2026-04-29",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We found no files to analyse.\n-  We could not list every file of 3 repositories, so the checks did not see all their files: https://osf.io/wgze9/overview?view_only=cb5a10d25a5e485c9329ace3580c97ab (could not be listed: private); https://osf.io/b9wat?view_only=cb5a10d25a5e485c9329ace3580c97ab (could not be listed: private); https://osf.io/dbx56?view_only=cb5a10d25a5e485c9329ace3580c97ab (could not be listed: private).",
-   "findings": []
+   "summary": "-  We classified 15 files: 2 data, 1 code, 12 documentation.\n-  We found 2 tabular data files and extracted 135 columns from 2 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 135 columns; 14 columns have at least one potential issue (8 columns with no observed values (entirely empty); 6 columns with numeric values stored as text). We detected demographic columns for Age, Gender. 1 of 2 spreadsheet files has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "DATA.FINAL.xlsx [For.Analysis]",
+     "column": "pre.upper95ci",
+     "label": "Empty column",
+     "detail": "Column is empty: all 45 values are missing."
+    },
+    {
+     "file": "DATA.FINAL.xlsx [For.Analysis]",
+     "column": "pre.lower95ci",
+     "label": "Empty column",
+     "detail": "Column is empty: all 45 values are missing."
+    },
+    {
+     "file": "DATA.FINAL.xlsx [For.Analysis]",
+     "column": "post.upper95ci",
+     "label": "Empty column",
+     "detail": "Column is empty: all 45 values are missing."
+    },
+    {
+     "file": "DATA.FINAL.xlsx [For.Analysis]",
+     "column": "post.lower95ci",
+     "label": "Empty column",
+     "detail": "Column is empty: all 45 values are missing."
+    },
+    {
+     "file": "DATA.FINAL.xlsx [Study.Descriptives]",
+     "column": "age",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"20.8–25.0\""
+    },
+    {
+     "file": "DATA.FINAL.xlsx [Study.Descriptives]",
+     "column": "height",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"165.0–183.0\""
+    },
+    {
+     "file": "DATA.FINAL.xlsx [Study.Descriptives]",
+     "column": "mass",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"65.9–86.5\""
+    },
+    {
+     "file": "DATA.FINAL.xlsx [Study.Descriptives]",
+     "column": "sets.per.exercise",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "DATA.FINAL.xlsx [Study.Descriptives]",
+     "column": "direct.sets.muscle.week",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "DATA.FINAL.xlsx [Study.Descriptives]",
+     "column": "...21",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "DATA.FINAL.xlsx [Study.Descriptives]",
+     "column": "...22",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "DATA.FINAL.xlsx [Study.Descriptives]",
+     "column": "...26",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"age\""
+    },
+    {
+     "file": "DATA.FINAL.xlsx [Study.Descriptives]",
+     "column": "...27",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"height\""
+    },
+    {
+     "file": "DATA.FINAL.xlsx [Study.Descriptives]",
+     "column": "...28",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"mass\""
+    },
+    {
+     "file": "DATA.FINAL.xlsx",
+     "column": null,
+     "label": "For.Analysis",
+     "detail": "1 merged range (BD33:BD36) breaks the rectangular grid."
+    },
+    {
+     "file": "DATA.FINAL.xlsx",
+     "column": null,
+     "label": "For.Analysis",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "DATA.FINAL.xlsx",
+     "column": null,
+     "label": "Study.Descriptives",
+     "detail": "8 merged ranges (W23:W25, W27:Y27, W5:W7, W8:Y8, W11:W13) break the rectangular grid."
+    },
+    {
+     "file": "DATA.FINAL.xlsx",
+     "column": null,
+     "label": "Study.Descriptives",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "DATA.FINAL.xlsx",
+     "column": null,
+     "label": "Study.Descriptives",
+     "detail": "8 columns are empty or have a blank header."
+    },
+    {
+     "file": "DATA.FINAL.xlsx",
+     "column": null,
+     "label": "old",
+     "detail": "1 merged range (AJ35:AJ38) breaks the rectangular grid."
+    }
+   ]
   },
   {
    "id": "810_v3",

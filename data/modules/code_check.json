@@ -1022,7 +1022,7 @@
    "published": "2026-04-29",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 3 repositories, so the checks did not see all their files: https://osf.io/wgze9/overview?view_only=cb5a10d25a5e485c9329ace3580c97ab (could not be listed: private); https://osf.io/b9wat?view_only=cb5a10d25a5e485c9329ace3580c97ab (could not be listed: private); https://osf.io/dbx56?view_only=cb5a10d25a5e485c9329ace3580c97ab (could not be listed: private).",
+   "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   },
   {

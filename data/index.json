@@ -7924,7 +7924,7 @@
    ],
    "published": "2026-04-29",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/782",
-   "checked": "2026-12-25T02:55:00+00:00",
+   "checked": "2026-12-30T00:26:37+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "na",
@@ -7938,9 +7938,9 @@
     "repo_check": "yellow",
     "code_check": "yellow",
     "data_check": "yellow",
-    "codebook_check": "na",
-    "scale_check": "na",
-    "reproducibility_check": "na",
+    "codebook_check": "yellow",
+    "scale_check": "info",
+    "reproducibility_check": "red",
     "ref_pubpeer": "na",
     "ref_retraction": "na",
     "ref_replication": "na"

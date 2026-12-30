@@ -912,7 +912,7 @@
    "published": "2026-04-29",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We could not check 3 repositories: https://osf.io/wgze9/overview?view_only=cb5a10d25a5e485c9329ace3580c97ab (private); https://osf.io/b9wat?view_only=cb5a10d25a5e485c9329ace3580c97ab (private); https://osf.io/dbx56?view_only=cb5a10d25a5e485c9329ace3580c97ab (private).\n-  We found 0 files in 3 repositories.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "summary": "-  We found 15 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.",
    "findings": []
   },
   {
