@@ -827,6 +827,21 @@
    ]
   },
   {
+   "id": "975_v1",
+   "title": "Freedom of Choice? Effects of Self-Selected Rest Intervals on Muscular Adaptations and Time-Efficiency",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/975",
+   "published": "2026-07-15",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 power analysis. We recommend additions.",
+   "findings": [
+    {
+     "sentence": "We recruited 50 male and female volunteers from a university population. To determine sample size, we considered resource constraints and performed simulation-based calibration of Bayes factors. Using a modified version of the workflow suggested by Wang & Gelfand 9 and related recommendations 10, we evaluated the operating characteristics of our planned analysis: the probability of favoring the data-generating hypothesis and the distribution of Bayes factors/posterior model probabilities at the planned sample size.",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the power, the effect size, the effect size metric."
+    }
+   ]
+  },
+  {
    "id": "972_v1",
    "title": "Penalty-kill personnel deployment and offensive-value exposure in NCAA ice hockey: a box-score decision-support framework",
    "url": "https://sportrxiv.org/index.php/server/preprint/view/972",
