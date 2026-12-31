@@ -133,6 +133,7 @@
   "1250_v1",
   "1253_v1",
   "1257_v1",
+  "1261_v1",
   "681_v1",
   "683_v1",
   "684_v1",
@@ -305,6 +306,16 @@
   "998_v1"
  ],
  "papers": [
+  {
+   "id": "1261_v1",
+   "title": "How Well Can Existing Resistance Training Trials Distinguish Competing Dose–Response Relationships for Muscle Hypertrophy? A Multivariate Bayesian Reanalysis and Simulation Study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1261",
+   "published": "2026-12-31T00:25:01Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 1522 extracted data columns.",
+   "findings": []
+  },
   {
    "id": "1250_v1",
    "title": "An explicit model of effective repetitions and cluster sets",

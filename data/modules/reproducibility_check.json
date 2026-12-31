@@ -133,6 +133,7 @@
   "1250_v1",
   "1253_v1",
   "1257_v1",
+  "1261_v1",
   "681_v1",
   "683_v1",
   "684_v1",
@@ -305,6 +306,331 @@
   "998_v1"
  ],
  "papers": [
+  {
+   "id": "1261_v1",
+   "title": "How Well Can Existing Resistance Training Trials Distinguish Competing Dose–Response Relationships for Muscle Hypertrophy? A Multivariate Bayesian Reanalysis and Simulation Study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1261",
+   "published": "2026-12-31T00:25:01Z",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Pairwise.Comparision.Tables.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "1.Setup.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘Final.Volume.Data.xlsx’",
+     "missing_files": "final.volume.data.xlsx"
+    },
+    {
+     "file": "6.Sets.Week.Direct.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "4.Frequency.Total.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "2.Frequency.Fractional.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "3.Frequency.Direct.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "5.Sets.Week.Fractional.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "7.Sets.Week.Total.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Arm.Model.Comparison.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'data.hyp' not found",
+     "missing_files": null
+    },
+    {
+     "file": "Method.Model.Comparisons.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": "sets.session.fractional.hyp.arm.model.rdata, sets.session.direct.hyp.arm.model.rdata, sets.session.all.hyp.arm.model.rdata, sets.session.fractional.str.arm.model.rdata, sets.session.direct.str.arm.model.rdata, sets.session.all.str.arm.model.rdata"
+    },
+    {
+     "file": "Pub.Bias.Check.Weekly.Volume.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Pub.Bias.Check.Frequency.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Control.Group.Steele.2023.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "polito et al. rt extracted data.csv"
+    },
+    {
+     "file": "fetch.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(\"https://files.osf.io/v1/resources/6z3xu/providers/osfstorage/6721005417f8228d6711503b\", : cannot open URL 'https://files.osf.io/v1/resources/6z3xu/providers/osfstorage/6721005417f8228d6711503b'",
+     "missing_files": null
+    },
+    {
+     "file": "verify7.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "verify8.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "verify9.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "verify92.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "verify93.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "verify94.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "verify95.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "verify96.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "verify9_1.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "analysis9.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "anchor92.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "audit7.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "audit8.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'arms.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "curvature.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "duration92.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "empirical.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "flow92.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "frequency8.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "frequency96.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "joint.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "kernels92.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "plot7.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "prospective.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "recovery.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "revision93.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "revision94.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": "anchor==24 and sd==0.1"
+    },
+    {
+     "file": "revision96.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "revision97.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "revision9_1.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "source8.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "standard9.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'full.csv'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 54
+  },
   {
    "id": "1250_v1",
    "title": "An explicit model of effective repetitions and cluster sets",

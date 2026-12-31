@@ -133,6 +133,7 @@
   "1250_v1",
   "1253_v1",
   "1257_v1",
+  "1261_v1",
   "681_v1",
   "683_v1",
   "684_v1",
@@ -305,6 +306,16 @@
   "998_v1"
  ],
  "papers": [
+  {
+   "id": "1261_v1",
+   "title": "How Well Can Existing Resistance Training Trials Distinguish Competing Dose–Response Relationships for Muscle Hypertrophy? A Multivariate Bayesian Reanalysis and Simulation Study",
+   "url": "https://sportrxiv.org/index.php/server/preprint/view/1261",
+   "published": "2026-12-31T00:25:01Z",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 26 R, 28 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  23 code files (analysis9.py, anchor92.py, audit7.py, audit8.py, core7.py, duration92.py, empirical.py, fetch.R, flow94.py, frequency8.py, frequency96.py, inputs.py, joint.py, kernels92.py, models.py, plot7.py, recovery.py, revision94.py, revision96.py, standard9.py, verify93.R, verify94.R, verify95.R) had no comments.\n-  Libraries/imports were loaded in multiple places in core7.py, inputs.py, plot7.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
   {
    "id": "1250_v1",
    "title": "An explicit model of effective repetitions and cluster sets",
